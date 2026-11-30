@@ -1,5 +1,5 @@
 window.MARKET_DATA = {
-  "updated": "2026-11-28 03:32",
+  "updated": "2026-11-30 07:36",
   "spy": {
     "price": 728.32,
     "change_1d": 1.32,
