@@ -900,5 +900,16 @@
 "p_up": 0.5,
 "expected_move": 0.5,
 "lean": "either way"
+},
+{
+"id": "CRWD:takeover",
+"date": "2026-11-30",
+"ticker": "CRWD",
+"type": "takeover",
+"price_usd": 217.2,
+"p_big": 1.0,
+"p_up": 0.7,
+"expected_move": 2.0,
+"lean": "up"
 }
 ]
