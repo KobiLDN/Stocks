@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 07:50",
+ "updated": "2026-11-30 15:42",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,41 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 22,
+ "count": 29,
  "situations": [
+  {
+   "ticker": "SPCX",
+   "type": "takeover",
+   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+   "title": "Tesla-SpaceX merger talks",
+   "summary": "WSJ reports Tesla and SpaceX are haggling over merger price, with deal possible before year-end. Outcome would reshape both companies' valuations and capital structures.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Talks collapse, no deal",
+     "probability": 0.5,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Merger agreed on favorable terms",
+     "probability": 0.25,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Merger agreed on diluted terms",
+     "probability": 0.25,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.25,
+   "expected_move": -10.0,
+   "lean": "down",
+   "id": "SPCX:takeover",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 135.66
+  },
   {
    "ticker": "CORZ",
    "type": "regulatory",
@@ -82,6 +115,39 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-11-28",
    "price_at_flag": 1.73
+  },
+  {
+   "ticker": "NBIS",
+   "type": "financing",
+   "source": null,
+   "title": "Nebius funding gap and capex plan",
+   "summary": "Nebius plans $40-45B capex in 2027, with $6-11B still to raise. Prepayments cover 75-85% of capex, but debt and dilution risks remain. Q4 report due Feb will test if revenue can reach $3B in 2026.",
+   "key_date": "2027-02-28",
+   "outcomes": [
+    {
+     "label": "Partial funding, delays announced",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Funding secured, revenue on track",
+     "probability": 0.3,
+     "move_pct": 30.0
+    },
+    {
+     "label": "Funding shortfall, dilution or cutbacks",
+     "probability": 0.3,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "NBIS:financing",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 95.09
   },
   {
    "ticker": "BEAM",
@@ -150,32 +216,37 @@
    "price_at_flag": 85.36
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Japan Tobacco eyes Imperial Brands' US business",
-   "summary": "Japan Tobacco is reportedly interested in acquiring Imperial Brands' US operations. Imperial's stock surged 25% in a week on the rumor. A deal would provide a premium; failure to materialize could erase the gains.",
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry?",
+   "title": "Vertex drug approval delay",
+   "summary": "FDA decision on Vertex's next big drug has been pushed back. The delay raises uncertainty about approval timeline and potential revenue impact.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No deal, rumor fades",
-     "probability": 0.6,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Deal announced at premium",
+     "label": "Approval within 3 months",
      "probability": 0.4,
      "move_pct": 15.0
+    },
+    {
+     "label": "Further delay, no new date",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "FDA rejection or CRL",
+     "probability": 0.2,
+     "move_pct": -25.0
     }
    ],
    "p_big": 1.0,
    "p_up": 0.4,
    "expected_move": -3.0,
    "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
    "last_seen": "2026-11-30",
-   "price_at_flag": 45.27
+   "price_at_flag": 527.8
   },
   {
    "ticker": "CRWD",
@@ -277,6 +348,105 @@
    "price_at_flag": 384.68
   },
   {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "ASML sales hit by Match Act",
+   "summary": "JPMorgan says ASML's 2028 sales face a 10% cut under the proposed Match Act, a US export control bill. The legislation is pending; its passage would materially impact ASML's revenue outlook.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Match Act passes",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Match Act fails or watered down",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Stalled or delayed",
+     "probability": 0.2,
+     "move_pct": 0.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 1303.08
+  },
+  {
+   "ticker": "TSLA",
+   "type": "other",
+   "source": null,
+   "title": "Tesla-SpaceX merger speculation",
+   "summary": "WSJ reports a potential Tesla-SpaceX merger could happen before year-end. The deal is unconfirmed and faces regulatory and shareholder hurdles; if true, it would dramatically change Tesla.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "No merger, talks denied",
+     "probability": 0.6,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Merger announced",
+     "probability": 0.2,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Delayed or conditional",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.2,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "TSLA:other",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 408.08
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Imperial Brands US business bid talks",
+   "summary": "Japan Tobacco and Altria are reportedly eyeing Imperial Brands' US business. A deal is not yet agreed; the outcome could reshape the company's structure and valuation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No deal, talks collapse",
+     "probability": 0.45,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Takeover agreed at premium",
+     "probability": 0.35,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Partial sale or spin-off",
+     "probability": 0.2,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.55,
+   "expected_move": 1.2,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 45.27
+  },
+  {
    "ticker": "INTC",
    "type": "regulatory",
    "source": "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push",
@@ -341,39 +511,6 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-11-28",
    "price_at_flag": 10.99
-  },
-  {
-   "ticker": "CRDO",
-   "type": "results",
-   "source": "Credo Technology Group Holding (CRDO) Could Be 50% Below Fair Value After Marvell Settlement",
-   "title": "Credo Technology Q2 earnings report due Dec 1",
-   "summary": "Credo reports fiscal Q2 earnings on Dec 1 after a 33% monthly drop. The Marvell patent settlement removed a legal overhang, but focus is on revenue growth and cash flow. A beat could trigger a rebound; a miss may deepen losses.",
-   "key_date": "2026-12-01",
-   "outcomes": [
-    {
-     "label": "Beat expectations",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "In-line results",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Miss expectations",
-     "probability": 0.3,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 3.0,
-   "lean": "up",
-   "id": "CRDO:results",
-   "first_flagged": "2026-11-27",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 110.79
   },
   {
    "ticker": "MRVL",
@@ -442,6 +579,72 @@
    "price_at_flag": 380.14
   },
   {
+   "ticker": "ALNY",
+   "type": "regulatory",
+   "source": "What Alnylam Pharmaceuticals (ALNY)'s FDA Drug Approval Means For Shareholders",
+   "title": "Alnylam's FDA drug approval impact",
+   "summary": "Alnylam received FDA approval for a new drug. Market is assessing sales potential and competitive positioning. Follow-on decisions like pricing or label expansion may be pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Strong launch, sales beat expectations",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Moderate launch, in line with expectations",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Weak launch or competition concerns",
+     "probability": 0.2,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.8,
+   "expected_move": 2.4,
+   "lean": "up",
+   "id": "ALNY:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 159.32
+  },
+  {
+   "ticker": "CRDO",
+   "type": "results",
+   "source": null,
+   "title": "Credo Technology earnings due",
+   "summary": "Credo Technology reports earnings soon after a big run-up. The market expects strong AI-related results; a miss or guide-down could reverse recent gains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In-line, cautious outlook",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Beat and raise",
+     "probability": 0.35,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Miss and lower guidance",
+     "probability": 0.25,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.35,
+   "expected_move": -1.8,
+   "lean": "down",
+   "id": "CRDO:results",
+   "first_flagged": "2026-11-27",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 110.79
+  },
+  {
    "ticker": "WULF",
    "type": "activist",
    "source": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
@@ -508,39 +711,6 @@
    "price_at_flag": 301.08
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "Dutch Trade Minister: “The US Is Not the Boss of Veldhoven.” That’s Good News for ASML’s China Sales",
-   "title": "Dutch government pushes back on US export curbs",
-   "summary": "Dutch lawmakers are resisting US pressure to tighten export controls on ASML's chipmaking equipment to China. A decision on new restrictions is pending. Easing would boost ASML's China sales; tightening would hurt.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Status quo maintained",
-     "probability": 0.5,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Export restrictions eased",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Export restrictions tightened",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": 1.5,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 1303.08
-  },
-  {
    "ticker": "NBIS",
    "type": "regulatory",
    "source": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access",
@@ -605,6 +775,34 @@
    "first_flagged": "2026-11-28",
    "last_seen": "2026-11-30",
    "price_at_flag": 280.55
+  },
+  {
+   "ticker": "GSK",
+   "type": "regulatory",
+   "source": "FDA Accepts GSK's sNDA for Jideytro in First-Line ROS1-positive NSCLC",
+   "title": "FDA review of GSK's Jideytro for first-line NSCLC",
+   "summary": "FDA accepted sNDA for Jideytro (JNJ-61186372) in first-line ROS1-positive NSCLC. Approval would expand label and boost sales. Decision pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "FDA approves expanded label",
+     "probability": 0.7,
+     "move_pct": 8.0
+    },
+    {
+     "label": "FDA rejects or delays",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": 2.6,
+   "lean": "up",
+   "id": "GSK:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 25.39
   },
   {
    "ticker": "CRM",
@@ -675,35 +873,63 @@
   {
    "ticker": "UBER",
    "type": "takeover",
-   "source": "Uber takeover bid for Delivery Hero clears key shareholder hurdle",
-   "title": "Delivery Hero Acquisition Progress",
-   "summary": "Uber's takeover bid for Delivery Hero cleared a key shareholder hurdle but still needs regulatory approval. Outcome pending.",
+   "source": null,
+   "title": "Uber takeover of Delivery Hero",
+   "summary": "Uber secured 87% of Delivery Hero shares in its takeover offer. The remaining shares and regulatory approvals are pending; full control would expand Uber's food delivery footprint.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Deal completes as expected",
-     "probability": 0.6,
+     "label": "Full takeover completed",
+     "probability": 0.7,
      "move_pct": 5.0
     },
     {
-     "label": "Deal blocked by regulators",
+     "label": "Regulatory block or delay",
      "probability": 0.2,
-     "move_pct": -15.0
+     "move_pct": -10.0
     },
     {
-     "label": "Deal renegotiated downward",
-     "probability": 0.2,
-     "move_pct": -5.0
+     "label": "Offer extended or sweetened",
+     "probability": 0.1,
+     "move_pct": -3.0
     }
    ],
    "p_big": 0.2,
-   "p_up": 0.6,
-   "expected_move": -1.0,
+   "p_up": 0.7,
+   "expected_move": 1.2,
    "lean": "up",
    "id": "UBER:takeover",
    "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-28",
+   "last_seen": "2026-11-30",
    "price_at_flag": 66.63
+  },
+  {
+   "ticker": "KTOS",
+   "type": "regulatory",
+   "source": "Kratos Defense & Security Solutions (KTOS) Locks In Offshore Launch Access Starting In 2027",
+   "title": "Kratos locks offshore launch access from 2027",
+   "summary": "Kratos secured offshore launch access starting 2027, a key regulatory milestone for its space business. Final permits or operational details may still be pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Permits finalized, operations on track",
+     "probability": 0.8,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Regulatory or technical delays",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.8,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "KTOS:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 30.3
   },
   {
    "ticker": "CBK.DE",

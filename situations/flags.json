@@ -911,5 +911,82 @@
 "p_up": 0.7,
 "expected_move": 2.0,
 "lean": "up"
+},
+{
+"id": "TSLA:other",
+"date": "2026-11-30",
+"ticker": "TSLA",
+"type": "other",
+"price_usd": 408.08,
+"p_big": 0.8,
+"p_up": 0.2,
+"expected_move": -2.0,
+"lean": "down"
+},
+{
+"id": "NBIS:financing",
+"date": "2026-11-30",
+"ticker": "NBIS",
+"type": "financing",
+"price_usd": 95.09,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -4.0,
+"lean": "down"
+},
+{
+"id": "SPCX:takeover",
+"date": "2026-11-30",
+"ticker": "SPCX",
+"type": "takeover",
+"price_usd": 135.66,
+"p_big": 1.0,
+"p_up": 0.25,
+"expected_move": -10.0,
+"lean": "down"
+},
+{
+"id": "VRTX:regulatory",
+"date": "2026-11-30",
+"ticker": "VRTX",
+"type": "regulatory",
+"price_usd": 527.8,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -3.0,
+"lean": "down"
+},
+{
+"id": "GSK:regulatory",
+"date": "2026-11-30",
+"ticker": "GSK",
+"type": "regulatory",
+"price_usd": 25.39,
+"p_big": 0.3,
+"p_up": 0.7,
+"expected_move": 2.6,
+"lean": "up"
+},
+{
+"id": "KTOS:regulatory",
+"date": "2026-11-30",
+"ticker": "KTOS",
+"type": "regulatory",
+"price_usd": 30.3,
+"p_big": 0.2,
+"p_up": 0.8,
+"expected_move": 1.0,
+"lean": "up"
+},
+{
+"id": "ALNY:regulatory",
+"date": "2026-11-30",
+"ticker": "ALNY",
+"type": "regulatory",
+"price_usd": 159.32,
+"p_big": 0.6,
+"p_up": 0.8,
+"expected_move": 2.4,
+"lean": "up"
 }
 ]
