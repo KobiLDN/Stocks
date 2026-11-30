@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "53fa603d7844",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "KIM",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Kimco Realty delivered record portfolio occupancy of 96.6% and 6.8% FFO per share growth in Q3 2026, raising full-year guidance for the third consecutive year (+34% YTD, P/E 24.3).",
+      "drivers": [
+        "record occupancy 96.6%",
+        "FFO growth 6.8%",
+        "raised 2026 guidance",
+        "strong YTD momentum +34%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WELL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Welltower reported Q3 normalized FFO per share up 24.6% YoY and same-store NOI growth of 15.8%, driven by 21% seniors housing NOI growth (+35% YTD, P/E 105.8).",
+      "drivers": [
+        "FFO growth 24.6% YoY",
+        "SSNOI growth 15.8%",
+        "seniors housing NOI +21%",
+        "strong YTD +35%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Simon Property Group shows strong momentum with +32% YTD and +11% in the last month, supported by a reasonable P/E of 16.9 and a 3.9% dividend yield.",
+      "drivers": [
+        "YTD +32%",
+        "1M +11.4%",
+        "P/E 16.9 attractive",
+        "dividend yield 3.9%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Extra Space Storage has gained +28% YTD and +12% in the last month, with a P/E of 32.8 and a 4.0% dividend yield, benefiting from strong self-storage demand.",
+      "drivers": [
+        "YTD +28%",
+        "1M +11.8%",
+        "dividend yield 4.0%",
+        "self-storage demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "PSA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Public Storage is up +35% YTD and +9% in the last month, with a P/E of 35.5 and a 3.6% dividend yield, reflecting strong self-storage fundamentals.",
+      "drivers": [
+        "YTD +35%",
+        "1M +9.1%",
+        "dividend yield 3.6%",
+        "self-storage strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Healthpeak Properties has surged +37% YTD and +14% in the last month, with a P/E of 38.8 and a 5.8% dividend yield, driven by healthcare real estate demand.",
+      "drivers": [
+        "YTD +37%",
+        "1M +13.6%",
+        "dividend yield 5.8%",
+        "healthcare REIT demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "VTR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Ventas is up +17% YTD and +9% in the last month, with a P/E of 167.15 and a 2.4% dividend yield, benefiting from strong seniors housing and healthcare demand.",
+      "drivers": [
+        "YTD +17%",
+        "1M +9.3%",
+        "seniors housing demand",
+        "healthcare REIT"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CBRE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "CBRE reported Q3 Core EPS up 28% YoY and revenue up 13%, with strong infrastructure services growth (+50% trailing 12-month), despite a -13% YTD (-14% 1Y).",
+      "drivers": [
+        "Core EPS +28% YoY",
+        "revenue +13%",
+        "infrastructure services +50%",
+        "strong Q3 results"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ARE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Alexandria Real Estate Equities is down -7% YTD but has rebounded +9% in the last month, with a 6.6% dividend yield and a P/E of null, offering value in life sciences real estate.",
+      "drivers": [
+        "1M +8.7% rebound",
+        "dividend yield 6.6%",
+        "life sciences real estate",
+        "value opportunity"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CSGP",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "CoStar Group is down -47% YTD but has surged +27% in the last month and +22% in the last week, with a P/E of 79.4 and no dividend, as a potential turnaround play.",
+      "drivers": [
+        "1M +26.8% surge",
+        "1W +21.7%",
+        "turnaround potential",
+        "real estate services"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "KIM",
@@ -175,179 +348,6 @@
         "+5.01% 1M",
         "P/E 8.81",
         "dividend yield 5.34%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "KIM",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Kimco Realty shows +32.98% YTD, record 96.6% occupancy, and raised 2026 FFO guidance to $1.84-$1.86 per share, with a 7.7% dividend increase and $295M acquisition of grocery-anchored centers at a 6% cap rate.",
-      "drivers": [
-        "+32.98% YTD",
-        "record 96.6% occupancy",
-        "raised FFO guidance",
-        "7.7% dividend increase"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Extra Space Storage delivered +25.51% YTD, Q3 Core FFO of $2.17 (+4.3% YoY), same-store NOI growth of 4.6%, and repurchased $327M in stock, with strong self-storage demand.",
-      "drivers": [
-        "+25.51% YTD",
-        "Q3 Core FFO $2.17",
-        "same-store NOI +4.6%",
-        "$327M buyback"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "PSA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Public Storage has +32.29% YTD, +8.13% 1-month momentum, a 3.63% dividend yield, and benefits from steady self-storage demand and rate stability.",
-      "drivers": [
-        "+32.29% YTD",
-        "+8.13% 1M",
-        "3.63% dividend yield",
-        "self-storage demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Simon Property Group has +29.13% YTD, a low P/E of 16.39, +8.06% 1-month momentum, and benefits from strong retail foot traffic and high-quality mall assets.",
-      "drivers": [
-        "+29.13% YTD",
-        "P/E 16.39",
-        "+8.06% 1M",
-        "strong retail demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Healthpeak Properties has +33.40% YTD, +5.75% 1-month momentum, a 6.1% dividend yield, and benefits from aging demographics and healthcare real estate demand.",
-      "drivers": [
-        "+33.40% YTD",
-        "6.1% dividend yield",
-        "+5.75% 1M",
-        "healthcare demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "O",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Realty Income offers a 5.61% dividend yield, +8.61% YTD, +4.68% 1-month momentum, and a low beta of 0.649, providing stable income from net-lease properties.",
-      "drivers": [
-        "5.61% dividend yield",
-        "+8.61% YTD",
-        "low beta 0.649",
-        "stable net-lease income"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CBRE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CBRE Group shows strong short-term momentum with +8.63% 1-month and +3.17% 1-day gains, a buy consensus (score 1.54), and benefits from recovering commercial real estate transaction volumes.",
-      "drivers": [
-        "+8.63% 1M",
-        "buy consensus 1.54",
-        "recovering transaction volumes",
-        "low short interest 1.48%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "WY",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Weyerhaeuser has a strong_buy analyst consensus (score 1.5), +3.22% 1-month momentum, a 4.25% dividend yield, and benefits from timberland demand and housing market recovery.",
-      "drivers": [
-        "strong_buy consensus 1.5",
-        "+3.22% 1M",
-        "4.25% dividend yield",
-        "timberland demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VICI",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Vici Properties offers a high 7.62% dividend yield, a low P/E of 11.19, +3.12% 1-month momentum, and benefits from stable gaming and hospitality lease income.",
-      "drivers": [
-        "7.62% dividend yield",
-        "P/E 11.19",
-        "+3.12% 1M",
-        "stable gaming leases"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "LAND.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Land Securities has +11.66% YTD, +5.01% 1-month momentum, a P/E of 10.46, and a 5.93% dividend yield, with UK commercial property recovery supporting its diversified portfolio.",
-      "drivers": [
-        "+11.66% YTD",
-        "P/E 10.46",
-        "5.93% dividend yield",
-        "UK property recovery"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

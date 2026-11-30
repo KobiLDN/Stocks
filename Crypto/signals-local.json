@@ -1,13 +1,186 @@
 {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "b5edfdd40218",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TAO",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "TAO shows strong momentum (+2.41% 1D) and a 1-year return of -15% (best in AI category). Web search reveals subnet capacity expanded to 160, annualized subnet revenue hit $70M (up 40% from October), and Grayscale filed to convert its Bittensor Trust into an ETF \u2014 all bullish catalysts.",
+      "drivers": [
+        "+2.41% 1D momentum",
+        "subnet capacity expansion to 160",
+        "annualized subnet revenue $70M (+40% MoM)",
+        "Grayscale ETF conversion filing"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "LINK",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "LINK has a 1-year return of -25% (better than most large caps), +2.37% 1W momentum, and launched 24/7 pricing feeds for tokenized assets \u2014 a key catalyst for institutional adoption. Market cap $6.99B provides relative stability.",
+      "drivers": [
+        "+2.37% 1W momentum",
+        "launched 24/7 pricing feeds for tokenized assets",
+        "1-year return -25% (outperforming peers)",
+        "market cap $6.99B"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "TRX",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "TRX is the only asset with positive YTD (+4.90%) and 1-year (+5%) returns in the entire universe. Web search confirms continued treasury accumulation (holdings >724M TRX) and $2.18T in Q3 stablecoin transfers, though technicals show near-term weakness (RSI 34).",
+      "drivers": [
+        "+4.90% YTD (best in universe)",
+        "treasury accumulation >724M TRX",
+        "$2.18T Q3 stablecoin transfers",
+        "RSI 34 near oversold"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BNB",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "BNB has a 1-year return of -36% (better than ETH/SOL), positive news sentiment of 0.123, and a market cap of $72.9B providing strong relative value. The 1W decline of -0.32% is minimal, suggesting stabilization.",
+      "drivers": [
+        "1-year return -36% (outperforming ETH/SOL)",
+        "positive news sentiment 0.123",
+        "market cap $72.9B (large-cap stability)",
+        "minimal 1W decline -0.32%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "RNDR",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "RNDR has a positive 1-year return of +2% and YTD of +2.21%, making it one of the few assets with positive annual performance. The 1M decline of -16.79% is less severe than most peers, and the AI narrative remains a long-term catalyst.",
+      "drivers": [
+        "+2% 1-year return (positive)",
+        "+2.21% YTD",
+        "AI narrative catalyst",
+        "1M decline -16.79% (less severe than peers)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "TON",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "TON shows strong 1D momentum (+2.80%) and a 1-year return of -41% (better than SOL/ADA). The 1M decline of -17.07% is relatively mild, and the Telegram ecosystem integration provides a unique adoption catalyst.",
+      "drivers": [
+        "+2.80% 1D momentum",
+        "1-year return -41% (outperforming SOL/ADA)",
+        "Telegram ecosystem integration",
+        "1M decline -17.07% (mild)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "POL",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "POL has a 1-year return of -24% (best in infra category) and +1.10% 1D momentum. The 1M decline of -17.38% is moderate, and the Polygon ecosystem's continued development provides a catalyst for recovery.",
+      "drivers": [
+        "1-year return -24% (best in infra)",
+        "+1.10% 1D momentum",
+        "Polygon ecosystem development",
+        "1M decline -17.38% (moderate)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ALGO",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "ALGO has a 1-year return of -30% (best in emerging category) and a small market cap of $0.705B offering high beta potential. The 1D momentum of +0.12% is flat but the 1W decline of -0.43% is minimal, suggesting stabilization.",
+      "drivers": [
+        "1-year return -30% (best in emerging)",
+        "market cap $0.705B (high beta potential)",
+        "minimal 1W decline -0.43%",
+        "stabilization signal"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "GRT",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "GRT shows +2.78% 1D momentum and +0.24% 1W momentum, with a 1-year return of -51% (in line with AI peers). The small market cap of $0.181B provides high beta exposure to the AI narrative.",
+      "drivers": [
+        "+2.78% 1D momentum",
+        "+0.24% 1W momentum",
+        "AI narrative catalyst",
+        "small market cap $0.181B (high beta)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AIOZ",
+      "signal": "buy",
+      "confidence": 0.35,
+      "rationale": "AIOZ has the strongest 1D momentum in the AI category at +7.12%, with a 1-year return of -14% (second best in AI after TAO). The small market cap of $0.096B offers high beta potential, though liquidity risk is elevated.",
+      "drivers": [
+        "+7.12% 1D momentum (best in AI)",
+        "1-year return -14% (second best in AI)",
+        "small market cap $0.096B (high beta)",
+        "AI narrative catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LINK",
@@ -161,171 +334,6 @@
         "1d +3.43%",
         "1w +2.24%",
         "news sentiment 0.153"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRX",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Only asset with positive YTD (+8.43%) and stable weekly momentum (-0.42%), supported by positive news sentiment (0.181) and $29.3B market cap.",
-      "drivers": [
-        "+8.43% YTD",
-        "stable weekly -0.42%",
-        "positive news sentiment 0.181",
-        "large market cap $29.3B"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "PEPE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Relatively mild YTD decline (-13.75%) and whale accumulation of $10.5M signal dip-buying interest, with $1.44B market cap.",
-      "drivers": [
-        "-13.75% YTD (mild)",
-        "whale buying $10.5M dip",
-        "moderate market cap $1.44B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "ALGO",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Weekly momentum nearly flat (-1.45%) suggests stabilization, with YTD -28.93% less severe than peers and $0.71B market cap.",
-      "drivers": [
-        "weekly -1.45% (stable)",
-        "YTD -28.93% moderate",
-        "small market cap $0.71B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "POL",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Monthly decline of -14.91% is relatively mild, YTD -25.15% moderate, and positive news sentiment (0.088) with $0.8B market cap.",
-      "drivers": [
-        "-14.91% 1m (mild)",
-        "YTD -25.15% moderate",
-        "positive news sentiment 0.088"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "LINK",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Despite -28.29% YTD and negative sentiment (-0.201), Fidelity listing and CustodySync launch ([coinstats.app](https://coinstats.app/ai/a/latest-news-for-chainlink)) provide institutional catalysts, with $6.7B market cap.",
-      "drivers": [
-        "Fidelity listing catalyst",
-        "CustodySync launch",
-        "large market cap $6.7B",
-        "YTD -28.29% moderate"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "ICP",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "ChatGPT deployment integration and Pakistan sovereign beta ([coinmarketcap.com](https://coinmarketcap.com/cmc-ai/internet-computer/latest-updates/)) offer real-world use cases, with YTD -30.68% and $1.1B market cap.",
-      "drivers": [
-        "ChatGPT integration catalyst",
-        "Pakistan sovereign beta",
-        "YTD -30.68% moderate"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "RNDR",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "Near-flat YTD (-2.6%) is best after TRX/NEAR, though recent monthly decline (-25.9%) is sharp; $0.7B market cap.",
-      "drivers": [
-        "-2.6% YTD (near flat)",
-        "monthly decline -25.9%",
-        "moderate market cap $0.7B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "NMR",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "YTD -24.4% is moderate but very small market cap ($0.055B) limits upside; recent momentum in line with broader market.",
-      "drivers": [
-        "YTD -24.4% moderate",
-        "very small market cap $0.055B",
-        "recent momentum -24.83% 1m"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "AIOZ",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "YTD -18.16% is relatively strong among AI tokens, but small market cap ($0.092B) and recent decline limit appeal.",
-      "drivers": [
-        "YTD -18.16% strong",
-        "small market cap $0.092B",
-        "monthly decline -26.48%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "TAO",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "YTD -19.44% is moderate with $2.07B market cap, but recent monthly decline (-29.19%) is steep.",
-      "drivers": [
-        "YTD -19.44% moderate",
-        "market cap $2.07B",
-        "monthly decline -29.19%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

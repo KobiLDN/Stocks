@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "9ed05f9e4441",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "SAN.PA",
+      "signal": "strong_buy",
+      "confidence": 0.95,
+      "rationale": "Sanofi is acquiring Insmed for $41B, a transformative deal expected to be EPS accretive by end of 2028; stock surged +29.32% in 1M and +14.99% in 1W, with a 4.22% dividend yield and P/E of 27.82.",
+      "drivers": [
+        "+29.32% 1M momentum",
+        "acquisition catalyst",
+        "4.22% dividend yield",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IDXX",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "IDEXX reported Q3 revenue growth of 10% and raised 2026 EPS guidance to $14.96-$15.16; stock rallied +27.77% in 1M and has strong recurring revenue momentum.",
+      "drivers": [
+        "+27.77% 1M momentum",
+        "raised EPS guidance",
+        "10% revenue growth",
+        "strong commercial execution"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "REGN",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Regeneron presented positive Phase 1/2 CIDEB siRNA data at AASLD showing up to 80% liver fat reduction in MASLD patients; stock gained +22.12% in 1M and has a P/E of 21.71.",
+      "drivers": [
+        "+22.12% 1M momentum",
+        "positive CIDEB siRNA data",
+        "P/E 21.71",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BMRN",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "BioMarin surged +21.34% in 1M and +10.63% in 1W, with a buy analyst consensus and no P/E overhang; strong momentum suggests pipeline optimism.",
+      "drivers": [
+        "+21.34% 1M momentum",
+        "+10.63% 1W momentum",
+        "buy analyst consensus",
+        "no P/E overhang"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CAH",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Cardinal Health gained +15.57% in 1M and +38.45% YTD, with a buy analyst consensus and P/E of 36.59; strong distribution momentum.",
+      "drivers": [
+        "+15.57% 1M momentum",
+        "+38.45% YTD return",
+        "buy analyst consensus",
+        "P/E 36.59"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EW",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Edwards Lifesciences rose +15.49% in 1M and +24.22% YTD, with a buy analyst consensus; strong TAVR and structural heart momentum.",
+      "drivers": [
+        "+15.49% 1M momentum",
+        "+24.22% YTD return",
+        "buy analyst consensus",
+        "P/E 61.63"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BAYN.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Bayer rallied +14.84% in 1M and +39.50% YTD, with a buy analyst consensus; strong momentum despite no P/E, driven by legal and pipeline progress.",
+      "drivers": [
+        "+14.84% 1M momentum",
+        "+39.50% YTD return",
+        "buy analyst consensus",
+        "low dividend yield 0.21%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "FRE.DE",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Fresenius gained +14.60% in 1M and +14.35% YTD, with a strong_buy analyst consensus and P/E of 18.70; attractive valuation and momentum.",
+      "drivers": [
+        "+14.60% 1M momentum",
+        "strong_buy analyst consensus",
+        "P/E 18.70",
+        "1.98% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ZBH",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Zimmer Biomet rose +14.57% in 1M and +23.66% YTD, with a buy analyst consensus and P/E of 27.89; strong orthopedic recovery momentum.",
+      "drivers": [
+        "+14.57% 1M momentum",
+        "+23.66% YTD return",
+        "buy analyst consensus",
+        "P/E 27.89"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "STE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Steris gained +14.47% in 1M and +5.64% YTD, with a P/E of 30.98 and low short interest of 2.0%; steady healthcare services demand.",
+      "drivers": [
+        "+14.47% 1M momentum",
+        "P/E 30.98",
+        "low short interest 2.0%",
+        "1.06% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "MRNA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": "+640.89%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +640.89% YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD +640.89% \u2265 256.5% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "REGN",
@@ -175,191 +360,6 @@ window.SIGNALS_DATA = {
         "YTD +5.63%",
         "an_score 1.62",
         "P/E 30.98"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MRNA",
-      "signal": "strong_buy",
-      "confidence": 1.0,
-      "ytd": "+615.62%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +615.62% YTD exceeds strong buy threshold.",
-      "drivers": [
-        "YTD +615.62% \u2265 256.5% SB"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "REGN",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "FDA approval for Livsayis in gMG and Q3 revenue up 36% to $5.1B drive momentum; YTD +27.77%, 1M +22.34%, P/E 20.8, beta 0.095.",
-      "drivers": [
-        "FDA approval Livsayis",
-        "Q3 revenue +36%",
-        "YTD +27.77%",
-        "low beta 0.095"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IDXX",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Q3 EPS $4.01 (+18%) and raised 2026 guidance; 1M +24.88%, YTD +6.28%, P/E 46.3.",
-      "drivers": [
-        "Q3 EPS beat",
-        "raised guidance",
-        "1M +24.88%",
-        "strong volume growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "COAG",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy analyst with exceptional recent momentum: 1M +20.18%, 1W +10.83%, 1D +9.46%, YTD +27.32%.",
-      "drivers": [
-        "strong_buy analyst",
-        "1M +20.18%",
-        "1W +10.83%",
-        "small cap high potential"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MRNA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Q3 EPS $0.38 vs expected -$1.25, raised 2026 growth outlook to 15-25%; YTD +636.81%, 1M +14.35%.",
-      "drivers": [
-        "Q3 earnings beat",
-        "raised outlook",
-        "YTD +636.81%",
-        "new vaccine traction"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "strong_buy",
-      "momentum_score": 1.0
-    },
-    {
-      "rank": 5,
-      "ticker": "DXCM",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy analyst, YTD +27.20%, 1M +7.73%, P/E 32.45, beta 1.44.",
-      "drivers": [
-        "strong_buy analyst",
-        "YTD +27.20%",
-        "P/E 32.45",
-        "solid fundamentals"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "ARGX.BR",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy analyst, YTD +21.06%, 1M +12.30%, P/E 35.85, beta -0.064.",
-      "drivers": [
-        "strong_buy analyst",
-        "YTD +21.06%",
-        "1M +12.30%",
-        "negative beta defensive"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy analyst, 1M +9.80%, 1W +6.41%, YTD +12.30%, P/E 54.24.",
-      "drivers": [
-        "strong_buy analyst",
-        "1M +9.80%",
-        "1W +6.41%",
-        "P/E 54.24"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LH",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +50.85%, 1M +14.23%, analyst buy, P/E 30.54, beta 0.83.",
-      "drivers": [
-        "YTD +50.85%",
-        "1M +14.23%",
-        "analyst buy",
-        "P/E 30.54"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "BMRN",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1M +19.03%, 1W +13.42%, 1D +6.04%, analyst buy, YTD +11.62%.",
-      "drivers": [
-        "1M +19.03%",
-        "1W +13.42%",
-        "analyst buy",
-        "strong recent momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SAN.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Collaboration with Regeneron adds $1B upfront; 1M +14.32%, YTD +9.36%, P/E 26.96, beta 0.26.",
-      "drivers": [
-        "Regeneron collaboration",
-        "1M +14.32%",
-        "low beta 0.26",
-        "P/E 26.96"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "deab76e93e7e",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TTWO",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (an_score 1.21) with +17.89% 1M momentum and +10.34% weekly gain; average price target $285.48 implies 24% upside per [metacap.si](https://metacap.si/stocks/ttwo/forecast/).",
+      "drivers": [
+        "strong_buy consensus",
+        "lowest an_score 1.21",
+        "+17.89% 1M return",
+        "24% upside to target"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy consensus (an_score 1.41) with +11.40% 1M and +6.74% weekly momentum; low beta 0.65 and P/E 51.93 reflect premium growth valuation.",
+      "drivers": [
+        "strong_buy consensus",
+        "low beta 0.65",
+        "+11.40% 1M return",
+        "low an_score 1.41"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy consensus (an_score 1.56) with +16.69% 1M and +24% 1Y returns; strong subscriber growth and content pipeline support momentum per [quantisnow.com](https://www.quantisnow.com/sector-performance/communication-services).",
+      "drivers": [
+        "+16.69% 1M return",
+        "+24% 1Y return",
+        "buy consensus",
+        "low short 1.28%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "APP",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy consensus (an_score 1.55) with explosive +53.56% 1M and +5.35% daily gain; high beta 2.5 but P/E 25.5 is reasonable for ad-tech growth.",
+      "drivers": [
+        "+53.56% 1M return",
+        "buy consensus",
+        "P/E 25.5",
+        "high momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Hold consensus but compelling value with P/E 8.15, 5.06% dividend yield, and +20.91% 1M rebound; recent investor conference participation signals confidence per [cmcsa.com](https://www.cmcsa.com/investor-news).",
+      "drivers": [
+        "P/E 8.15",
+        "5.06% dividend yield",
+        "+20.91% 1M return",
+        "low beta 0.707"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "T",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy consensus (an_score 2.12) with +12.13% 1M and 4.78% dividend yield; low beta 0.494 and P/E 12.28 offer defensive telecom exposure.",
+      "drivers": [
+        "4.78% dividend yield",
+        "P/E 12.28",
+        "low beta 0.494",
+        "+12.13% 1M return"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SPOT",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy consensus (an_score 1.71) with +15.23% 1M and +7.89% YTD; premium P/E 37.58 reflects market leadership in audio streaming.",
+      "drivers": [
+        "+15.23% 1M return",
+        "+7.89% YTD",
+        "buy consensus",
+        "low short 2.09%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "TMUS",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy consensus (an_score 1.61) with +15.74% 1M and low beta 0.378; P/E 16.41 and 2.75% dividend yield balance growth and income.",
+      "drivers": [
+        "+15.74% 1M return",
+        "low beta 0.378",
+        "P/E 16.41",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Hold consensus but massive +46% 1M and +15.54% weekly rebound; P/E 14.46 is cheap, though short interest 39.79% signals high risk.",
+      "drivers": [
+        "+46.00% 1M return",
+        "P/E 14.46",
+        "low beta 0.731",
+        "high short 39.79%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "OMC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy consensus (an_score 2.08) with +18.59% 1M and +34% 1Y return; 3.47% dividend yield and low beta 0.737, though P/E 91.3 is elevated.",
+      "drivers": [
+        "+18.59% 1M return",
+        "+34% 1Y return",
+        "3.47% dividend yield",
+        "low beta 0.737"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "DIS",
@@ -171,179 +344,6 @@ window.SIGNALS_DATA = {
         "Strong YTD and 1M returns",
         "Dividend yield 3.53%",
         "High P/E risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TTWO",
-      "signal": "strong_buy",
-      "confidence": 0.95,
-      "rationale": "Strong buy analyst (score 1.21) with robust momentum: +5.28% 1D, +8.08% 1W, +8.39% 1M, despite -12.40% YTD; beta 0.92.",
-      "drivers": [
-        "strong_buy analyst",
-        "+5.28% 1D",
-        "+8.08% 1W",
-        "low beta 0.92"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Strong buy rating (score 1.41) and solid momentum: +10.64% 1M, +2.33% 1D, YTD -7.35%; low beta 0.65.",
-      "drivers": [
-        "strong_buy analyst",
-        "+10.64% 1M",
-        "low beta 0.65",
-        "+2.33% 1D"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Buy analyst (score 1.56) with consistent positive momentum: YTD +10.37%, 1M +10.97%, 1W +4.76%; P/E 21.36.",
-      "drivers": [
-        "+10.37% YTD",
-        "+10.97% 1M",
-        "buy analyst",
-        "P/E 21.36"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Excellent fundamentals: YTD +24.13%, P/E 11.85, beta 0.26, dividend 6.09%, with 1M +9.42%.",
-      "drivers": [
-        "+24.13% YTD",
-        "low beta 0.26",
-        "high dividend 6.09%",
-        "P/E 11.85"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "TMUS",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Buy analyst (score 1.61) with Q3 earnings catalyst: net income +27% YoY, raised guidance [T-Mobile Newsroom](https://www.t-mobile.com/news/business/t-mobile-q3-2026-earnings); 1M +13.86%, beta 0.38.",
-      "drivers": [
-        "Q3 earnings beat",
-        "+13.86% 1M",
-        "low beta 0.38",
-        "buy analyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Buy analyst (score 2.08) with solid fundamentals: P/E 11.93, beta 0.49, dividend 4.98%, 1M +9.74%.",
-      "drivers": [
-        "+9.74% 1M",
-        "low beta 0.49",
-        "high dividend 4.98%",
-        "buy analyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Despite hold analyst, massive surge: 1M +32.97%, 1D +6.21%, driven by restructuring and $2B cost savings plan [Charter Communications Inc.](https://ir.charter.com/news-releases/news-release-details/charter-announces-third-quarter-2026-results-and-launches-new/); P/E 12.02.",
-      "drivers": [
-        "+32.97% 1M",
-        "+6.21% 1D",
-        "restructuring catalyst",
-        "P/E 12.02"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CMCSA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Hold analyst but strong momentum: 1M +15.10%, 1D +2.67%, low P/E 7.82, high dividend 5.34%.",
-      "drivers": [
-        "+15.10% 1M",
-        "low P/E 7.82",
-        "high dividend 5.34%",
-        "positive 1D"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "OMC",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy analyst (score 2.08) with strong YTD +13.16% and 1M +11.78%, but high P/E 88.2.",
-      "drivers": [
-        "+13.16% YTD",
-        "+11.78% 1M",
-        "buy analyst",
-        "dividend 3.66%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "LYV",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy analyst (score 1.64) with impressive YTD +26.37% and 1M +6.40%, 1W +4.16%.",
-      "drivers": [
-        "+26.37% YTD",
-        "+6.40% 1M",
-        "buy analyst",
-        "beta 1.16"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

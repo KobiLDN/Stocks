@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "113ef2be8a9c",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "WEC",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "WEC raised 2026 EPS guidance to $5.60-$5.64 after strong Q3 results ($1.18 vs $0.83 YoY) and received a constructive ICC rate order for its gas utilities, supporting a 5-7% long-term growth profile. YTD +15.68%, P/E 21.65, dividend yield 3.2%.",
+      "drivers": [
+        "raised guidance",
+        "constructive rate case",
+        "strong Q3 beat",
+        "5-7% EPS growth target"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "ES",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Eversource updated 2026 non-GAAP EPS guidance to $4.62-$4.70 (midpoint $4.66) and reaffirmed 5-7% long-term EPS growth, with a constructive PURA storm cost securitization decision. YTD +11%, P/E 19.27, dividend yield 4.31%.",
+      "drivers": [
+        "raised guidance midpoint",
+        "constructive regulatory decision",
+        "5-7% EPS growth",
+        "4.31% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "AEE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Ameren beat Q3 estimates ($2.42 vs $2.29 consensus) with revenue up 6.8% YoY, and Morgan Stanley raised its price target to $119 (5.85% upside). YTD +16.27%, P/E 19.97, dividend yield 2.61%.",
+      "drivers": [
+        "Q3 earnings beat",
+        "price target upgrade",
+        "revenue growth 6.8%",
+        "low beta 0.42"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DUK",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Duke Energy shows strong momentum with YTD +16.24%, 1-month +7.66%, and a reasonable P/E of 19.2 with a 3.29% dividend yield. Analyst consensus is Buy (score 2.13).",
+      "drivers": [
+        "strong YTD momentum",
+        "low P/E 19.2",
+        "3.29% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "EIX",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Edison International offers a compelling value with a P/E of 6.75, a high dividend yield of 5.52%, and YTD +10.13% with 1-month +7.99% momentum. Analyst consensus is Hold but the valuation is attractive.",
+      "drivers": [
+        "low P/E 6.75",
+        "high dividend yield 5.52%",
+        "strong 1-month momentum",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "LNT",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Alliant Energy has solid YTD +15.12% and 1-month +6.35% momentum, with a P/E of 20.4 and a 2.92% dividend yield. Analyst consensus is Buy (score 2.0).",
+      "drivers": [
+        "solid YTD return",
+        "buy consensus",
+        "low beta 0.5",
+        "2.92% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Brookfield Renewable has strong momentum with YTD +16.26%, 1-month +8.25%, and a high dividend yield of 5.0%. Analyst consensus is Buy (score 2.18).",
+      "drivers": [
+        "strong YTD momentum",
+        "high dividend yield 5.0%",
+        "buy consensus",
+        "renewables tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Engie offers a low P/E of 15.35, a high dividend yield of 5.4%, and strong YTD +14.42% with 1-month +6.65% momentum. Analyst consensus is Strong Buy (score 1.53).",
+      "drivers": [
+        "low P/E 15.35",
+        "high dividend yield 5.4%",
+        "strong buy consensus",
+        "strong 1-month momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PCG",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "PG&E shows a strong 1-month rebound of +9.73% and a low P/E of 10.53, with YTD -10.43% offering a potential value entry. Analyst consensus is Buy (score 2.06).",
+      "drivers": [
+        "low P/E 10.53",
+        "strong 1-month rebound",
+        "buy consensus",
+        "low beta 0.177"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AWK",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "American Water Works has strong YTD +21.16% and 1-month +10.66% momentum, but UBS downgraded to Neutral on valuation after a 21% rally. P/E 26.46 is elevated, and short interest is high at 11.84%.",
+      "drivers": [
+        "strong YTD momentum",
+        "valuation downgrade",
+        "high P/E 26.46",
+        "high short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AEE",
@@ -173,179 +346,6 @@
         "dividend yield 5.15%",
         "analyst buy",
         "low short interest 0.69%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "SSE.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "SSE.L has +17.64% YTD, +23% 1-year return, P/E 22.91, and a buy consensus (an_score 1.88). Recent news confirms a record \u00a32.6bn H1 investment, a \u00a333bn plan accelerating, and an \u00a38.7bn SSEN Distribution network plan, all supporting strong regulated earnings growth.",
-      "drivers": [
-        "+17.64% YTD",
-        "record \u00a32.6bn H1 investment",
-        "\u00a333bn infrastructure plan",
-        "buy consensus (1.88)"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WEC",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "WEC has +14.75% YTD, +7.17% 1-month, P/E 21.32, and a buy consensus. Q3 net income rose to $1.18/share from $0.83, guidance raised to $5.60-$5.64, driven by weather, capital execution, and operating efficiency.",
-      "drivers": [
-        "+14.75% YTD",
-        "Q3 EPS beat ($1.18 vs $0.83)",
-        "raised guidance",
-        "buy consensus (2.4)"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DUK",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "Duke Energy has +15.40% YTD, +6.14% 1-month, P/E 18.85, and a buy consensus (an_score 2.13). Strong regulated utility with 3.35% dividend yield and low beta 0.308, benefiting from data centre demand and rate case outcomes.",
-      "drivers": [
-        "+15.40% YTD",
-        "P/E 18.85",
-        "low beta 0.308",
-        "buy consensus (2.13)"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ES",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Eversource has +10.45% YTD, +7.56% 1-month, P/E 18.85, and a hold consensus (an_score 2.76). Q3 non-GAAP EPS $0.92, guidance raised to $4.62-$4.70, with constructive PURA storm cost decision and 5-7% long-term EPS growth target.",
-      "drivers": [
-        "+10.45% YTD",
-        "raised guidance $4.62-$4.70",
-        "P/E 18.85",
-        "constructive regulatory decision"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "EIX",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Edison International has +7.86% YTD, +7.68% 1-month, P/E 6.63, and a hold consensus (an_score 3.19). Very low P/E and high dividend yield 5.62% offer value, though short interest 5.62% and regulatory risks in California warrant caution.",
-      "drivers": [
-        "P/E 6.63",
-        "high dividend yield 5.62%",
-        "+7.68% 1-month",
-        "value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LNT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Alliant Energy has +14.11% YTD, +5.23% 1-month, P/E 20.19, and a buy consensus (an_score 2.0). Steady regulated utility with 2.95% dividend yield, though short interest is elevated at 12.59%.",
-      "drivers": [
-        "+14.11% YTD",
-        "P/E 20.19",
-        "buy consensus (2.0)",
-        "regulated utility stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "AWK",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "American Water Works has +18.51% YTD, +6.78% 1-month, P/E 25.48, and a hold consensus (an_score 2.83). Strong YTD performance and water utility defensive growth, but high short interest 10.46% and elevated P/E.",
-      "drivers": [
-        "+18.51% YTD",
-        "+6.78% 1-month",
-        "defensive water utility",
-        "hold consensus (2.83)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Brookfield Renewable has +12.18% YTD, +5.92% 1-month, dividend yield 5.29%, and a buy consensus (an_score 2.18). Attractive yield and renewable momentum, though P/E is not available and beta 0.955 is higher.",
-      "drivers": [
-        "+12.18% YTD",
-        "dividend yield 5.29%",
-        "buy consensus (2.18)",
-        "renewable energy growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PCG",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "PG&E has -11.73% YTD but +10.66% 1-month, P/E 10.43, and a buy consensus (an_score 2.06). Low P/E and strong recent momentum, but negative YTD and regulatory overhang from California wildfire liabilities.",
-      "drivers": [
-        "P/E 10.43",
-        "+10.66% 1-month",
-        "buy consensus (2.06)",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Engie has +11.91% YTD, +4.98% 1-month, P/E 15.12, dividend yield 5.56%, and a strong buy consensus (an_score 1.53). Attractive yield and low P/E, but negative 1-week (-2.39%) and European regulatory risks.",
-      "drivers": [
-        "P/E 15.12",
-        "dividend yield 5.56%",
-        "strong buy consensus (1.53)",
-        "+11.91% YTD"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

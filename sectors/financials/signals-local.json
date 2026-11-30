@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-27 08:04",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "3a26eb4c1789",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ICE",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "ICE reported record Q3 2026 with net revenues +15% y/y to $2.8B and adj. EPS +18% to $2.02, while returning $2.5B to shareholders YTD; the stock has strong momentum (+14.45% 1M, +12.71% YTD) and a buy consensus with an_score 1.88.",
+      "drivers": [
+        "record Q3 earnings +15% y/y",
+        "strong 1M momentum +14.45%",
+        "buy analyst consensus",
+        "capital returns $2.5B YTD"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CPAY",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Corpay has exceptional momentum (+52.47% YTD, +15.77% 1M, +5.53% 1W) and a buy consensus (an_score 1.69), with a reasonable P/E of 25.2 for a high-growth payments processor.",
+      "drivers": [
+        "strong YTD return +52.47%",
+        "robust 1M momentum +15.77%",
+        "favorable analyst consensus",
+        "attractive growth valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "LSEG recently launched RepoAgent with Tradeweb to modernize repo post-trade, boosting efficiency ahead of T+1; the stock shows strong momentum (+18.94% YTD, +13.98% 1M, +8.36% 1W) and benefits from growing data & analytics demand.",
+      "drivers": [
+        "RepoAgent launch catalyst",
+        "strong 1M momentum +13.98%",
+        "solid YTD return +18.94%",
+        "data & analytics growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AIZ",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "Assurant has outstanding momentum (+39.52% YTD, +15.15% 1M) with a strong_buy consensus (an_score 1.43) and a reasonable P/E of 15.36, reflecting solid underwriting and capital returns.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "exceptional YTD return +39.52%",
+        "strong 1M momentum +15.15%",
+        "attractive P/E 15.36"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "JKHY",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "Jack Henry has strong 1M momentum (+15.14%) and a buy consensus (an_score 1.76), with a P/E of 25.0 reflecting its stable recurring revenue from core banking systems.",
+      "drivers": [
+        "strong 1M momentum +15.14%",
+        "buy analyst consensus",
+        "stable recurring revenue model",
+        "reasonable P/E 25.0"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "III.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "3i has explosive short-term momentum (+19.51% 1M, +11.68% 1W) and a low P/E of 7.84, with a buy consensus (an_score 2.08) and strong capital returns via dividends.",
+      "drivers": [
+        "strong 1M momentum +19.51%",
+        "low P/E 7.84",
+        "buy analyst consensus",
+        "attractive dividend yield 3.21%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "GPN",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Global Payments has exceptional momentum (+29.76% YTD, +16.15% 1M, +16.19% 1W) and a buy consensus (an_score 2.22), though the P/E of 173.29 is elevated; near-term catalysts from payment volume growth.",
+      "drivers": [
+        "strong YTD return +29.76%",
+        "exceptional 1M momentum +16.15%",
+        "buy analyst consensus",
+        "payment volume growth catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BRO",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Brown & Brown shows strong momentum (+19.28% 1M, +8.33% 1W) with a buy consensus (an_score 2.48) and a P/E of 24.8, benefiting from insurance brokerage growth and rate hardening.",
+      "drivers": [
+        "strong 1M momentum +19.28%",
+        "buy analyst consensus",
+        "insurance brokerage growth",
+        "rate hardening tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ERIE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Erie Indemnity has strong momentum (+13.78% 1M, +4.24% 1W) and a P/E of 25.42, with a dividend yield of 2.09% and low beta of 0.22, offering defensive growth in insurance.",
+      "drivers": [
+        "strong 1M momentum +13.78%",
+        "low beta 0.22",
+        "attractive dividend yield 2.09%",
+        "defensive insurance growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "FISV",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Fiserv has strong momentum (+28.48% 1M, +8.60% 1W) and recently beat Q3 EPS estimates ($1.75 vs $1.72); despite a hold consensus (an_score 2.77), the recent Baird upgrade to $85 target and strong 1M move signal upside.",
+      "drivers": [
+        "strong 1M momentum +28.48%",
+        "Q3 EPS beat",
+        "Baird upgrade to $85 target",
+        "positive short-term momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CPAY",
@@ -175,179 +348,6 @@
         "beta 0.22",
         "dividend yield 2.09%",
         "momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CPAY",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Corpay has surged +53% over 1Y and +49% YTD, with a +12% 1M gain, P/E 24.17, and a strong buy consensus (an_score 1.69).",
-      "drivers": [
-        "+53% 1Y return",
-        "+49% YTD",
-        "strong_buy consensus",
-        "low P/E 24.17"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AON",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Aon completed the $17B USI acquisition on Nov 16, 2026, boosting its middle-market platform; KBW raised its price target to $376 on the deal, and the stock rallied +13.8% in 1M with a buy consensus.",
-      "drivers": [
-        "+13.8% 1M",
-        "USI acquisition catalyst",
-        "KBW $376 PT",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AIZ",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Assurant delivered +43% 1Y and +37% YTD returns, with a +12.4% 1M gain, P/E 15.05, and a strong_buy consensus (an_score 1.43).",
-      "drivers": [
-        "+43% 1Y",
-        "+37% YTD",
-        "strong_buy consensus",
-        "low P/E 15.05"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MRSH",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Marsh McLennan gained +20% 1Y and +19.4% YTD, with a +9.5% 1M move, P/E 24.77, and a buy consensus; strong organic growth and insurance brokerage tailwinds.",
-      "drivers": [
-        "+20% 1Y",
-        "+19.4% YTD",
-        "+9.5% 1M",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ICE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Intercontinental Exchange rose +14% 1Y and +10.4% YTD, with a +9.3% 1M gain, P/E 23.46, and a buy consensus; benefits from trading volumes and data services.",
-      "drivers": [
-        "+9.3% 1M",
-        "+14% 1Y",
-        "buy consensus",
-        "P/E 23.46"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "GPN",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Global Payments rallied +29% 1Y and +26% YTD, with a +15.2% 1M and +10.5% 1W surge, P/E 163.34 (elevated), but strong momentum and buy consensus.",
-      "drivers": [
-        "+29% 1Y",
-        "+26% YTD",
-        "+15.2% 1M",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "JKHY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Jack Henry & Associates gained +4% 1Y and +0.6% YTD, with a +9.2% 1M rebound, P/E 23.57, and a buy consensus; steady payment processing demand.",
-      "drivers": [
-        "+9.2% 1M",
-        "buy consensus",
-        "P/E 23.57",
-        "stable fundamentals"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "FISV",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Fiserv surged +21.3% in 1M despite a -4% 1Y return; Tigress Financial reiterated Buy with a $95 PT (62% upside), and Q3 EPS beat estimates at $1.75 vs $1.72.",
-      "drivers": [
-        "+21.3% 1M",
-        "Tigress $95 PT",
-        "EPS beat",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "3i Group gained +11.8% in 1M, with a low P/E of 7.38 and a buy consensus; attractive valuation and recent momentum in private equity.",
-      "drivers": [
-        "+11.8% 1M",
-        "P/E 7.38",
-        "buy consensus",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ERIE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Erie Indemnity rose +9.8% in 1M and +1.7% YTD, with a P/E of 24.4; no analyst coverage but strong property-casualty niche and low beta of 0.22.",
-      "drivers": [
-        "+9.8% 1M",
-        "low beta 0.22",
-        "P/E 24.4",
-        "niche insurer"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

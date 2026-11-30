@@ -1,13 +1,242 @@
 {
-  "updated": "2026-11-27 08:01",
+  "updated": "2026-11-30 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "c3dc41ba267d",
-  "code_commit": "4cd9431a7ce1",
+  "code_commit": "26686589dd51",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "AWS revenue surged 39% YoY to $46B in Q3, the fastest growth in nearly five years, and JPMorgan sees Amazon capturing a larger share of enterprise AI spending. With a P/E of 20.54, strong_buy consensus, and positive news sentiment of 0.192, AMZN offers a compelling risk/reward.",
+      "drivers": [
+        "+39% AWS revenue growth",
+        "P/E 20.54",
+        "strong_buy analyst consensus",
+        "positive news sentiment 0.192"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Despite Morgan Stanley cutting its price target to $720 on higher cloud spending, META trades at a P/E of 21.46 with a PEG of 0.64, and JPMorgan highlighted its AI-driven ad revenue beat. The 1W momentum is +5.49% and news sentiment is 0.182, with strong_buy consensus.",
+      "drivers": [
+        "P/E 21.46, PEG 0.64",
+        "1W momentum +5.49%",
+        "strong_buy consensus",
+        "AI ad revenue growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "BEP has strong 1M momentum of +8.25% and a 5% dividend yield, with news sentiment of 0.296. The proposed corporate simplification is nearing completion with over 99% of votes cast in favour, which could unlock value. Beta is low at 0.955.",
+      "drivers": [
+        "1M momentum +8.25%",
+        "dividend yield 5%",
+        "corporate simplification catalyst",
+        "low beta 0.955"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RR.",
+      "signal": "strong_buy",
+      "confidence": 0.78,
+      "rationale": "Rolls-Royce shows consistent positive momentum with 1M +5.44%, 1W +2.94%, and 1D +1.35%, supported by strong_buy analyst consensus and high news sentiment of 0.308. Its P/E of 36.39 is reasonable for a nuclear-ops play with growing AI energy demand.",
+      "drivers": [
+        "1M momentum +5.44%",
+        "news sentiment 0.308",
+        "strong_buy consensus",
+        "AI energy demand tailwind"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.76,
+      "rationale": "American Tower offers a defensive profile with a 3.87% dividend yield, low beta of 0.842, and P/E of 26.01. It has positive 1M momentum of +0.64% and 1W of +2.09%, with strong_buy analyst consensus, making it a stable infrastructure pick.",
+      "drivers": [
+        "dividend yield 3.87%",
+        "low beta 0.842",
+        "P/E 26.01",
+        "strong_buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "GEV",
+      "signal": "strong_buy",
+      "confidence": 0.74,
+      "rationale": "GEV trades at a reasonable P/E of 19.3 with a beta of 1.058 and strong_buy consensus. Its 1D momentum is +2.41% and YTD return is +8.47%, reflecting steady demand in the SMR space. News sentiment is positive at 0.118.",
+      "drivers": [
+        "P/E 19.3",
+        "beta 1.058",
+        "strong_buy consensus",
+        "SMR growth catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.72,
+      "rationale": "Equinix has strong YTD return of +31.51% and 1Y return of +34%, with a low beta of 0.966 and strong_buy consensus. Despite a slight 1M dip of -1.77%, its 2.1% dividend yield and data center leadership support a buy thesis.",
+      "drivers": [
+        "YTD +31.51%",
+        "1Y return +34%",
+        "low beta 0.966",
+        "strong_buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Powell Industries has a strong YTD return of +35.20% and 1Y return of +49%, with a P/E of 25.66. Its 1D momentum is +2.14% and news sentiment is 0.114, though high short interest of 11.8% adds risk. Analyst consensus is buy.",
+      "drivers": [
+        "YTD +35.20%",
+        "1Y return +49%",
+        "P/E 25.66",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Talen Energy shows positive 1M momentum of +3.42% and 1W of +1.05%, with strong_buy consensus and high news sentiment of 0.257. Despite a high short interest of 12.4%, its nuclear-ops focus aligns with AI energy demand.",
+      "drivers": [
+        "1M momentum +3.42%",
+        "news sentiment 0.257",
+        "strong_buy consensus",
+        "AI energy demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "BEPC has strong 1M momentum of +7.06% and 1W of +4.01%, with a 4.95% dividend yield and news sentiment of 0.258. The corporate simplification vote is a near-term catalyst, though analyst consensus is hold. Beta is moderate at 1.126.",
+      "drivers": [
+        "1M momentum +7.06%",
+        "dividend yield 4.95%",
+        "corporate simplification catalyst",
+        "news sentiment 0.258"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.685,
+      "ytd": "+151.42%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +151.42% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +151.42% \u2265 110.5% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.682,
+      "ytd": "+150.63%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +150.63% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +150.63% \u2265 110.5% B"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.67,
+      "ytd": "+148.10%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +148.10% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +148.10% \u2265 110.5% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.643,
+      "ytd": "+142.19%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +142.19% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +142.19% \u2265 110.5% B"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "buy",
+      "confidence": 0.529,
+      "ytd": "+117.00%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +117.00% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +117.00% \u2265 110.5% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EQIX",
@@ -172,224 +401,6 @@
         "positive news sentiment 0.258",
         "+5.25% 1-month",
         "hold consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.61,
-      "ytd": "+134.89%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +134.89% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +134.89% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.576,
-      "ytd": "+127.17%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +127.17% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +127.17% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.56,
-      "ytd": "+123.73%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +123.73% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +123.73% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.516,
-      "ytd": "+113.95%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +113.95% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +113.95% \u2265 110.5% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Amazon shows strong momentum (+1.28% 1M, +11.39% YTD) with a P/E of 20.4, positive news sentiment of 0.326, and a strong_buy analyst consensus (score 1.32). Recent analyst upgrades from Oppenheimer and Goldman Sachs, citing AWS and retail growth, reinforce the bullish outlook [marketbeat.com](https://www.marketbeat.com/instant-alerts/price-amazoncom-nasdaq-amzn-stock-jumps-35-after-analyst-upgrade-2026-11-23/).",
-      "drivers": [
-        "+11.39% YTD",
-        "P/E 20.4",
-        "news_s 0.326",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Equinix has strong YTD performance (+31.23%) and a 1M gain of +2.07%, with a strong_buy analyst consensus (score 1.47) and a 2.1% dividend yield. Despite a slightly negative news sentiment, the stock rose 3.28% on Monday, snapping a two-day losing streak [marketwatch.com](https://www.marketwatch.com/data-news/equinix-inc-stock-rises-monday-still-underperforms-market-f10c3a4f-bed1e078b2aa).",
-      "drivers": [
-        "+31.23% YTD",
-        "+2.07% 1M",
-        "strong_buy consensus",
-        "div_yield 2.1%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "POWL",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Powell Industries has strong YTD return (+31.20%) and positive 1W momentum (+2.06%), with a P/E of 25.48 and a buy analyst consensus. The company reported a 33% revenue increase and a 162% surge in new orders, with a record $2.7 billion backlog, driven by data center and LNG demand [powellindustriesinc.gcs-web.com](https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-fourth-quarter-and-full-year-1).",
-      "drivers": [
-        "+31.20% YTD",
-        "+2.06% 1W",
-        "P/E 25.48",
-        "record backlog $2.7B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BEPC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Brookfield Renewable Corporation shows positive 1M momentum (+4.88%) and a 1D gain of +1.82%, with a high dividend yield of 5.1% and positive news sentiment of 0.258. Recent strong Q3 results and shareholder approval for corporate simplification support the outlook [groowe.com](https://www.groowe.com/ticker/BEPC).",
-      "drivers": [
-        "+4.88% 1M",
-        "div_yield 5.1%",
-        "news_s 0.258",
-        "positive Q3 results"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "BEP has positive 1M momentum (+5.92%) and a 1D gain of +1.17%, with a low beta of 0.955, a high dividend yield of 5.18%, and very low short interest at 0.71%. News sentiment is positive at 0.296, with reports highlighting the value of its power assets [groowe.com](https://www.groowe.com/ticker/BEP).",
-      "drivers": [
-        "+5.92% 1M",
-        "div_yield 5.18%",
-        "short_interest 0.71%",
-        "news_s 0.296"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "American Tower has a strong_buy analyst consensus (score 1.50), a low beta of 0.842, a high dividend yield of 3.92%, and positive news sentiment of 0.103. The stock is up +1.96% on the day and +7.80% YTD, offering defensive growth.",
-      "drivers": [
-        "strong_buy consensus",
-        "div_yield 3.92%",
-        "beta 0.842",
-        "+7.80% YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Digital Realty Trust has a strong_buy analyst consensus (score 1.41), a low beta of 1.002, a dividend yield of 2.95%, and minimal short interest at 0.01%. The stock is up +8.82% YTD and recently moved over 3% higher on Monday, reflecting data center demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "div_yield 2.95%",
-        "short_interest 0.01%",
-        "+8.82% YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "TLN has positive 1M momentum (+2.93%) and a strong_buy analyst consensus (score 1.50), with positive news sentiment of 0.113. The stock is down -12.36% YTD, but recent news about a Doosan deal to shorten reactor delivery times provides a catalyst.",
-      "drivers": [
-        "+2.93% 1M",
-        "strong_buy consensus",
-        "news_s 0.113",
-        "Doosan deal catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "RR.",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Rolls-Royce has positive 1M momentum (+5.47%) and a strong_buy analyst consensus (score 1.50), with a beta of 1.291 and a dividend yield of 0.92%. The stock is up +8.81% YTD and +28% over 1 year, supported by nuclear operations demand.",
-      "drivers": [
-        "+5.47% 1M",
-        "strong_buy consensus",
-        "+8.81% YTD",
-        "beta 1.291"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Constellation Energy has a buy analyst consensus (score 1.64), a low beta of 1.127, a P/E of 19.68, and a dividend yield of 0.7%. Despite negative YTD performance (-32.75%), the stock has positive news sentiment of 0.08 and may benefit from data center clarity.",
-      "drivers": [
-        "buy consensus",
-        "P/E 19.68",
-        "beta 1.127",
-        "news_s 0.08"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
