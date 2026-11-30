@@ -988,5 +988,16 @@
 "p_up": 0.8,
 "expected_move": 2.4,
 "lean": "up"
+},
+{
+"id": "APP:takeover",
+"date": "2026-11-30",
+"ticker": "APP",
+"type": "takeover",
+"price_usd": 404.09,
+"p_big": 0.8,
+"p_up": 0.45,
+"expected_move": 2.2,
+"lean": "either way"
 }
 ]

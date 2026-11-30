@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 15:42",
+ "updated": "2026-11-30 20:38",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,41 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 29,
+ "count": 30,
  "situations": [
-  {
-   "ticker": "SPCX",
-   "type": "takeover",
-   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
-   "title": "Tesla-SpaceX merger talks",
-   "summary": "WSJ reports Tesla and SpaceX are haggling over merger price, with deal possible before year-end. Outcome would reshape both companies' valuations and capital structures.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Talks collapse, no deal",
-     "probability": 0.5,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Merger agreed on favorable terms",
-     "probability": 0.25,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Merger agreed on diluted terms",
-     "probability": 0.25,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.25,
-   "expected_move": -10.0,
-   "lean": "down",
-   "id": "SPCX:takeover",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 135.66
-  },
   {
    "ticker": "CORZ",
    "type": "regulatory",
@@ -216,39 +183,6 @@
    "price_at_flag": 85.36
   },
   {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry?",
-   "title": "Vertex drug approval delay",
-   "summary": "FDA decision on Vertex's next big drug has been pushed back. The delay raises uncertainty about approval timeline and potential revenue impact.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Approval within 3 months",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Further delay, no new date",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "FDA rejection or CRL",
-     "probability": 0.2,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -3.0,
-   "lean": "down",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 527.8
-  },
-  {
    "ticker": "CRWD",
    "type": "takeover",
    "source": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
@@ -315,37 +249,70 @@
    "price_at_flag": 259.71
   },
   {
-   "ticker": "TSLA",
+   "ticker": "IMB.L",
    "type": "takeover",
-   "source": "SpaceX and Tesla near all-stock merger deal, WSJ reports",
-   "title": "SpaceX-Tesla all-stock merger near, per WSJ",
-   "summary": "The Wall Street Journal reports SpaceX and Tesla are close to an all-stock merger. The deal would combine Tesla's auto/AI with SpaceX's space/Starlink. Approval and terms are uncertain; a collapse could reverse recent gains.",
+   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+   "title": "Japan Tobacco eyes Imperial's US business",
+   "summary": "Japan Tobacco reportedly interested in acquiring Imperial Brands' US business to replace lost Russian profits. Deal structure, price, and likelihood are unresolved.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Merger announced, positive market reaction",
+     "label": "Acquisition announced",
      "probability": 0.4,
-     "move_pct": 20.0
+     "move_pct": 12.0
     },
     {
-     "label": "Talks collapse or no deal",
+     "label": "No deal materializes",
      "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Merger announced, negative market reaction",
-     "probability": 0.2,
      "move_pct": -10.0
+    },
+    {
+     "label": "Bidding war or higher offer",
+     "probability": 0.2,
+     "move_pct": 8.0
     }
    ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "TSLA:takeover",
-   "first_flagged": "2026-11-25",
+   "p_big": 0.8,
+   "p_up": 0.6,
+   "expected_move": 2.4,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
    "last_seen": "2026-11-30",
-   "price_at_flag": 384.68
+   "price_at_flag": 45.27
+  },
+  {
+   "ticker": "APP",
+   "type": "takeover",
+   "source": null,
+   "title": "AppLovin in talks to acquire Criteo",
+   "summary": "Reports indicate AppLovin is in acquisition talks with ad-tech firm Criteo. The outcome is uncertain and could significantly impact AppLovin's strategy and valuation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Talks collapse",
+     "probability": 0.45,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Acquisition completed",
+     "probability": 0.35,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Extended negotiations",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.45,
+   "expected_move": 2.2,
+   "lean": "either way",
+   "id": "APP:takeover",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 404.09
   },
   {
    "ticker": "ASML",
@@ -414,39 +381,6 @@
    "price_at_flag": 408.08
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Imperial Brands US business bid talks",
-   "summary": "Japan Tobacco and Altria are reportedly eyeing Imperial Brands' US business. A deal is not yet agreed; the outcome could reshape the company's structure and valuation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No deal, talks collapse",
-     "probability": 0.45,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Takeover agreed at premium",
-     "probability": 0.35,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Partial sale or spin-off",
-     "probability": 0.2,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.55,
-   "expected_move": 1.2,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 45.27
-  },
-  {
    "ticker": "INTC",
    "type": "regulatory",
    "source": "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push",
@@ -511,6 +445,39 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-11-28",
    "price_at_flag": 10.99
+  },
+  {
+   "ticker": "CBK.DE",
+   "type": "takeover",
+   "source": "Commerzbank Raises 2026 Profit Outlook as AI Savings Emerge and UniCredit Integration Nears",
+   "title": "UniCredit integration with Commerzbank nearing",
+   "summary": "Commerzbank raised 2026 profit outlook as UniCredit integration nears. Terms and regulatory approval for a potential merger or deeper integration are pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Merger or integration deal announced",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Integration talks continue without deal",
+     "probability": 0.3,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Talks collapse",
+     "probability": 0.2,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.5,
+   "expected_move": 1.7,
+   "lean": "either way",
+   "id": "CBK.DE:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 36.35
   },
   {
    "ticker": "MRVL",
@@ -645,6 +612,39 @@
    "price_at_flag": 110.79
   },
   {
+   "ticker": "SPCX",
+   "type": "takeover",
+   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+   "title": "Tesla-SpaceX merger talks reported",
+   "summary": "WSJ reports Tesla and SpaceX are in merger talks that could close before year-end. Deal structure and valuation are unresolved; would combine two Elon Musk companies.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Talks continue without deal",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Merger announced and agreed",
+     "probability": 0.35,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Talks break down",
+     "probability": 0.25,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.35,
+   "expected_move": 0.2,
+   "lean": "down",
+   "id": "SPCX:takeover",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 135.66
+  },
+  {
    "ticker": "WULF",
    "type": "activist",
    "source": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
@@ -744,37 +744,37 @@
    "price_at_flag": 89.46
   },
   {
-   "ticker": "TRGP",
+   "ticker": "TSLA",
    "type": "takeover",
-   "source": null,
-   "title": "Targa in advanced talks to acquire Kinetik",
-   "summary": "Targa Resources is reportedly in advanced talks to buy Kinetik Holdings, a Permian midstream operator. A deal could be announced as soon as next week. The outcome will affect Targa's leverage, growth profile, and valuation.",
-   "key_date": null,
+   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
+   "title": "Tesla-SpaceX merger talks reported",
+   "summary": "WSJ reports Tesla and SpaceX are in merger talks that could close before year-end. Deal structure and valuation are unresolved; would combine two Elon Musk companies.",
+   "key_date": "2026-12-31",
    "outcomes": [
     {
-     "label": "No deal or talks collapse",
-     "probability": 0.5,
-     "move_pct": -5.0
+     "label": "Talks continue without deal",
+     "probability": 0.4,
+     "move_pct": -3.0
     },
     {
-     "label": "Deal announced, accretive terms",
-     "probability": 0.3,
+     "label": "Merger announced and agreed",
+     "probability": 0.35,
      "move_pct": 10.0
     },
     {
-     "label": "Deal announced, dilutive terms",
-     "probability": 0.2,
-     "move_pct": -10.0
+     "label": "Talks break down",
+     "probability": 0.25,
+     "move_pct": -8.0
     }
    ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -1.5,
+   "p_big": 0.35,
+   "p_up": 0.35,
+   "expected_move": 0.3,
    "lean": "down",
-   "id": "TRGP:takeover",
-   "first_flagged": "2026-11-28",
+   "id": "TSLA:takeover",
+   "first_flagged": "2026-11-25",
    "last_seen": "2026-11-30",
-   "price_at_flag": 280.55
+   "price_at_flag": 384.68
   },
   {
    "ticker": "GSK",
@@ -932,37 +932,70 @@
    "price_at_flag": 30.3
   },
   {
-   "ticker": "CBK.DE",
-   "type": "takeover",
-   "source": "UniCredit Seeks Commerzbank Chair Role for CEO Orcel After Takeover Clears Final Hurdle",
-   "title": "UniCredit Seeks Commerzbank Board Control",
-   "summary": "UniCredit has cleared all regulatory hurdles for its Commerzbank takeover and now seeks to replace 9 of 10 shareholder representatives on the supervisory board, with CEO Orcel as chair. The EGM vote is expected in January 2027.",
-   "key_date": "2027-01-31",
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": "Vertex's Next Big Drug Approval Just Got Pushed Back — Should Investors Worry?",
+   "title": "FDA decision on povetacicept for IgA nephropathy delayed",
+   "summary": "FDA pushed back PDUFA date for Vertex's kidney disease drug povetacicept to Feb 28, 2027, due to a major amendment. Approval is not certain; analysts debate hypogammaglobulinemia risk.",
+   "key_date": "2027-02-28",
    "outcomes": [
     {
-     "label": "UniCredit nominees approved",
-     "probability": 0.7,
-     "move_pct": 5.0
+     "label": "Approved with standard label",
+     "probability": 0.6,
+     "move_pct": 8.0
     },
     {
-     "label": "Partial approval, some nominees rejected",
+     "label": "Approved with boxed warning or restrictions",
+     "probability": 0.25,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Complete response letter (rejected)",
+     "probability": 0.15,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.85,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 527.8
+  },
+  {
+   "ticker": "TRGP",
+   "type": "takeover",
+   "source": "Targa Resources to Acquire Kinetik in $13.3 Billion Deal",
+   "title": "Targa Resources to acquire Kinetik in $13.3B deal",
+   "summary": "Targa announced acquisition of Kinetik Holdings for $13.3B. Deal pending shareholder and regulatory approvals; integration risks and potential competing bids remain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes as announced",
+     "probability": 0.7,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Revised terms or delay",
      "probability": 0.2,
      "move_pct": -5.0
     },
     {
-     "label": "EGM delayed or blocked",
+     "label": "Deal blocked or terminated",
      "probability": 0.1,
-     "move_pct": -15.0
+     "move_pct": -10.0
     }
    ],
    "p_big": 0.1,
    "p_up": 0.7,
-   "expected_move": 1.0,
+   "expected_move": 0.1,
    "lean": "up",
-   "id": "CBK.DE:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 36.35
+   "id": "TRGP:takeover",
+   "first_flagged": "2026-11-28",
+   "last_seen": "2026-11-30",
+   "price_at_flag": 280.55
   }
  ]
 }
