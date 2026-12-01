@@ -1065,5 +1065,49 @@
 "p_up": 0.8,
 "expected_move": 2.8,
 "lean": "up"
+},
+{
+"id": "BIIB:results",
+"date": "2026-12-01",
+"ticker": "BIIB",
+"type": "results",
+"price_usd": 260.89,
+"p_big": 0.7,
+"p_up": 0.55,
+"expected_move": -1.2,
+"lean": "either way"
+},
+{
+"id": "NOVN.SW:results",
+"date": "2026-12-01",
+"ticker": "NOVN.SW",
+"type": "results",
+"price_usd": 149.64,
+"p_big": 0.5,
+"p_up": 0.5,
+"expected_move": -2.5,
+"lean": "either way"
+},
+{
+"id": "RXRX:results",
+"date": "2026-12-01",
+"ticker": "RXRX",
+"type": "results",
+"price_usd": 3.04,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": 0.0,
+"lean": "down"
+},
+{
+"id": "T:regulatory",
+"date": "2026-12-01",
+"ticker": "T",
+"type": "regulatory",
+"price_usd": 23.1,
+"p_big": 0.5,
+"p_up": 0.5,
+"expected_move": -3.5,
+"lean": "either way"
 }
 ]
