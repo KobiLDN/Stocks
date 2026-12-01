@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 21:39",
+ "updated": "2026-12-01 07:27",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 32,
+ "count": 29,
  "situations": [
   {
    "ticker": "CORZ",
@@ -51,39 +51,6 @@
    "price_at_flag": 11.1
   },
   {
-   "ticker": "RCAT",
-   "type": "regulatory",
-   "source": "Red Cat Sinks 9%, Unusual Machines Slides 7%, Ondas Drops 4%: Is the Pentagon’s Reported Push to Bring In General Motors and Ford a Threat to Drone Stocks?",
-   "title": "Pentagon drone procurement shift threatens Red Cat",
-   "summary": "Red Cat has fallen 62% in a month after reports that the Pentagon may bring in GM and Ford for drone production, potentially displacing smaller suppliers. The outcome of defense procurement decisions is unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Pentagon favors traditional automakers, RCAT loses share",
-     "probability": 0.5,
-     "move_pct": -25.0
-    },
-    {
-     "label": "RCAT retains contracts, niche drone role preserved",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Compromise: RCAT partners with automakers",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -4.5,
-   "lean": "either way",
-   "id": "RCAT:regulatory",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 1.73
-  },
-  {
    "ticker": "NBIS",
    "type": "financing",
    "source": null,
@@ -115,72 +82,6 @@
    "first_flagged": "2026-11-30",
    "last_seen": "2026-11-30",
    "price_at_flag": 95.09
-  },
-  {
-   "ticker": "BEAM",
-   "type": "regulatory",
-   "source": null,
-   "title": "Beam Therapeutics Targets Sickle Cell Filing in December",
-   "summary": "Beam plans to file for regulatory approval of gene-editing therapy for sickle cell disease as early as December; filing is a key catalyst.",
-   "key_date": "2026-12-01",
-   "outcomes": [
-    {
-     "label": "Filing on schedule",
-     "probability": 0.6,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Filing delayed",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Negative data or setback",
-     "probability": 0.1,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "BEAM:regulatory",
-   "first_flagged": "2026-11-27",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 23.48
-  },
-  {
-   "ticker": "SNDK",
-   "type": "other",
-   "source": "Sandisk, Bloom, Marvell, AMD, Nvidia, HP, and More Stocks That Explain Today’s Market",
-   "title": "SanDisk's AI infrastructure bet and market positioning",
-   "summary": "SanDisk has dropped 51% in a month amid AI infrastructure stock rout. The company's role in AI data storage and potential for recovery hinges on broader AI capex sentiment and any company-specific updates.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Continued weakness in AI hardware spending",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "AI infrastructure rebound, storage demand strong",
-     "probability": 0.35,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Company-specific positive catalyst (e.g., new contract)",
-     "probability": 0.25,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "SNDK:other",
-   "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 85.36
   },
   {
    "ticker": "CRWD",
@@ -216,6 +117,39 @@
    "price_at_flag": 217.2
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+   "title": "Japan Tobacco Eyes Imperial's US Business",
+   "summary": "Japan Tobacco is reportedly interested in acquiring Imperial Brands' US operations, potentially leading to a bid. The situation is unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid materializes",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Bid made and accepted",
+     "probability": 0.3,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Bid made but rejected",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -1.5,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 45.27
+  },
+  {
    "ticker": "TPL",
    "type": "takeover",
    "source": "Texas Pacific Land to acquire EagleRock in $3bn transaction",
@@ -249,6 +183,34 @@
    "price_at_flag": 259.71
   },
   {
+   "ticker": "BIIB",
+   "type": "trial",
+   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "title": "Biogen awaits key lupus trial results",
+   "summary": "Biogen is awaiting results from a pivotal lupus trial that could determine the drug's approval and significantly impact revenue. The outcome is uncertain and could move the stock by over 10%.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Negative trial results",
+     "probability": 0.55,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Positive trial results",
+     "probability": 0.45,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.45,
+   "expected_move": 0.2,
+   "lean": "either way",
+   "id": "BIIB:trial",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 260.89
+  },
+  {
    "ticker": "IREN",
    "type": "financing",
    "source": "IREN Sinks 50% in a Month, Nebius Down 47%, as Capital Markets Turn “More Selective”",
@@ -280,44 +242,6 @@
    "first_flagged": "2026-11-30",
    "last_seen": "2026-11-30",
    "price_at_flag": 14.87
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Japan Tobacco eyes Imperial's US business",
-   "summary": "Japan Tobacco reportedly interested in Imperial Brands' US business to replace lost Russian profits. Altria also in bid talks. No formal offer yet.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Acquisition bid announced at premium",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Bid talks collapse, no deal",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Multiple bidders emerge",
-     "probability": 0.15,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Regulatory concerns block deal",
-     "probability": 0.05,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.95,
-   "p_up": 0.55,
-   "expected_move": 4.8,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 45.27
   },
   {
    "ticker": "APP",
@@ -386,77 +310,6 @@
    "price_at_flag": 408.08
   },
   {
-   "ticker": "INTC",
-   "type": "regulatory",
-   "source": "Intel Stocks Climb 2.86% as Court Filings Detail Washington's 10% Stake Push",
-   "title": "Washington's 10% stake push in Intel",
-   "summary": "Court filings detail that the U.S. government is pushing for a 10% stake in Intel. This unresolved regulatory intervention could reshape Intel's strategy and valuation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Stake push fails, Intel remains independent",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Government takes stake, funding secured",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Partial deal, conditions attached",
-     "probability": 0.2,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": 0.5,
-   "lean": "either way",
-   "id": "INTC:regulatory",
-   "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 57.4
-  },
-  {
-   "ticker": "SPCX",
-   "type": "takeover",
-   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
-   "title": "Tesla-SpaceX merger talks advance",
-   "summary": "WSJ reports Tesla-SpaceX merger could happen before year-end. SpaceX shares slipped while Tesla rose on talks. Deal structure and regulatory approval remain unresolved.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Talks break down, no deal",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Merger announced on favorable terms for SpaceX",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Merger announced on less favorable terms",
-     "probability": 0.2,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Regulatory block or extended delay",
-     "probability": 0.1,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": 0.0,
-   "lean": "either way",
-   "id": "SPCX:takeover",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 135.66
-  },
-  {
    "ticker": "VRTX",
    "type": "regulatory",
    "source": null,
@@ -495,37 +348,37 @@
    "price_at_flag": 527.8
   },
   {
-   "ticker": "CORZ",
-   "type": "other",
-   "source": "CoreWeave’s Default Odds Hit a Record. Core Scientific Has a Big Problem",
-   "title": "Core Scientific's AI/HPC pivot and CoreWeave default risk",
-   "summary": "Core Scientific is down 24% in a month as CoreWeave's default odds hit a record, threatening a key customer. The company's pivot to HPC leasing is under scrutiny, with uncertainty about revenue stability.",
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
+   "title": "Jensen Huang's Congressional testimony and export control decision",
+   "summary": "Nvidia CEO Jensen Huang is testifying before Congress amid ongoing export control expansions. The hearing could lead to new restrictions or clarity, significantly affecting Nvidia's AI chip sales.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "CoreWeave defaults, CORZ loses major customer",
+     "label": "New export controls imposed",
      "probability": 0.4,
-     "move_pct": -30.0
+     "move_pct": -25.0
     },
     {
-     "label": "CoreWeave avoids default, HPC demand holds",
+     "label": "Favorable resolution, no new restrictions",
      "probability": 0.3,
-     "move_pct": 25.0
+     "move_pct": 20.0
     },
     {
-     "label": "Partial restructuring, new contracts offset losses",
+     "label": "Mixed outcome, status quo",
      "probability": 0.3,
-     "move_pct": -5.0
+     "move_pct": 5.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -6.0,
-   "lean": "down",
-   "id": "CORZ:other",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 10.99
+   "p_up": 0.6,
+   "expected_move": -2.5,
+   "lean": "up",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 152.55
   },
   {
    "ticker": "CBK.DE",
@@ -594,37 +447,37 @@
    "price_at_flag": 132.32
   },
   {
-   "ticker": "TSLA",
-   "type": "regulatory",
-   "source": null,
-   "title": "EU FSD approval vote on Dec 15",
-   "summary": "EU member states will vote on Dec 15 on approving Tesla's assisted-driving system for use in Europe; approval requires 15 of 27 states. The outcome could significantly impact Tesla's European expansion and revenue.",
-   "key_date": "2026-12-15",
+   "ticker": "SMTC",
+   "type": "results",
+   "source": "Is Semtech (SMTC) Trading At A Discount After Record Earnings?",
+   "title": "Semtech post-earnings reaction and guidance",
+   "summary": "Semtech beat Q3 estimates and issued strong Q4 guidance, but shares fell. The market is reassessing valuation after the drop; next catalyst is unclear.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Approved",
+     "label": "Positive sentiment returns",
      "probability": 0.4,
-     "move_pct": 15.0
+     "move_pct": 10.0
     },
     {
-     "label": "Rejected",
-     "probability": 0.3,
-     "move_pct": -12.0
+     "label": "Stock stabilizes near current level",
+     "probability": 0.4,
+     "move_pct": 2.0
     },
     {
-     "label": "Delayed",
-     "probability": 0.3,
-     "move_pct": -5.0
+     "label": "Further sell-off on macro concerns",
+     "probability": 0.2,
+     "move_pct": -10.0
     }
    ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": 0.9,
-   "lean": "down",
-   "id": "TSLA:regulatory",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 380.14
+   "p_big": 0.6,
+   "p_up": 0.8,
+   "expected_move": 2.8,
+   "lean": "up",
+   "id": "SMTC:results",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 102.66
   },
   {
    "ticker": "ALNY",
@@ -759,37 +612,70 @@
    "price_at_flag": 301.08
   },
   {
-   "ticker": "NBIS",
-   "type": "regulatory",
-   "source": "Nvidia, CoreWeave Face New U.S. Restrictions on China AI Chip Access",
-   "title": "U.S. AI Chip Export Restrictions on Neocloud",
-   "summary": "New U.S. restrictions on AI chip exports to China are pending, which could severely limit Nebius' GPU supply and affect its business. Decision timing unknown.",
+   "ticker": "SPCX",
+   "type": "takeover",
+   "source": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
+   "title": "SpaceX-Tesla Merger Proposal",
+   "summary": "A potential merger between SpaceX and Tesla is under consideration with a team appointed, but faces significant hurdles. The outcome is unresolved.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Moderate restrictions as feared",
+     "label": "Merger talks extended",
      "probability": 0.5,
-     "move_pct": -5.0
+     "move_pct": 5.0
     },
     {
-     "label": "Less severe restrictions",
-     "probability": 0.3,
-     "move_pct": 20.0
+     "label": "Merger approved",
+     "probability": 0.25,
+     "move_pct": 30.0
     },
     {
-     "label": "More severe restrictions",
-     "probability": 0.2,
-     "move_pct": -25.0
+     "label": "Merger blocked",
+     "probability": 0.25,
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -1.5,
-   "lean": "down",
-   "id": "NBIS:regulatory",
-   "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-28",
-   "price_at_flag": 89.46
+   "p_up": 0.75,
+   "expected_move": 5.0,
+   "lean": "up",
+   "id": "SPCX:takeover",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 135.66
+  },
+  {
+   "ticker": "TSLA",
+   "type": "takeover",
+   "source": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
+   "title": "SpaceX-Tesla Merger Proposal",
+   "summary": "Tesla is involved in a potential merger with SpaceX, which could significantly impact its stock. The proposal is pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Merger talks extended",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Merger approved",
+     "probability": 0.25,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Merger blocked",
+     "probability": 0.25,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.75,
+   "expected_move": 2.2,
+   "lean": "up",
+   "id": "TSLA:takeover",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 384.68
   },
   {
    "ticker": "ASML",
@@ -823,39 +709,6 @@
    "first_flagged": "2026-11-26",
    "last_seen": "2026-11-30",
    "price_at_flag": 1303.08
-  },
-  {
-   "ticker": "TSLA",
-   "type": "takeover",
-   "source": "Tesla–SpaceX merger could happen before the end of the year: WSJ",
-   "title": "Tesla-SpaceX merger talks reported",
-   "summary": "WSJ reports Tesla and SpaceX are in merger talks that could close before year-end. Deal structure and valuation are unresolved; would combine two Elon Musk companies.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Talks continue without deal",
-     "probability": 0.4,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Merger announced and agreed",
-     "probability": 0.35,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Talks break down",
-     "probability": 0.25,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0.35,
-   "p_up": 0.35,
-   "expected_move": 0.3,
-   "lean": "down",
-   "id": "TSLA:takeover",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 384.68
   },
   {
    "ticker": "GSK",
@@ -1015,39 +868,34 @@
   {
    "ticker": "TRGP",
    "type": "takeover",
-   "source": "Targa Resources to Acquire Kinetik in $13.3 Billion Deal",
-   "title": "Targa to acquire Kinetik in $13.3B deal",
-   "summary": "Targa Resources announced acquisition of Kinetik Holdings for $13.3 billion. Deal is pending shareholder and regulatory approvals. Kinetik shares dropped on the news.",
+   "source": "Targa to Buy Kinetik for $13.3 Billion in Permian Gas Megadeal",
+   "title": "Targa to Acquire Kinetik for $13.3B",
+   "summary": "Targa Resources announced a $13.3 billion deal to buy Kinetik, pending regulatory and shareholder approvals. The deal's fate is unresolved.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Deal closes as announced",
+     "label": "Deal completed",
      "probability": 0.7,
      "move_pct": 5.0
     },
     {
-     "label": "Deal renegotiated at lower price",
+     "label": "Deal blocked by regulators",
+     "probability": 0.15,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Deal renegotiated",
      "probability": 0.15,
      "move_pct": -5.0
-    },
-    {
-     "label": "Deal blocked by regulators",
-     "probability": 0.1,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid emerges",
-     "probability": 0.05,
-     "move_pct": 10.0
     }
    ],
    "p_big": 0.15,
-   "p_up": 0.75,
-   "expected_move": 2.2,
+   "p_up": 0.7,
+   "expected_move": 0.5,
    "lean": "up",
    "id": "TRGP:takeover",
    "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "price_at_flag": 280.55
   },
   {
@@ -1082,6 +930,39 @@
    "first_flagged": "2026-11-30",
    "last_seen": "2026-11-30",
    "price_at_flag": 65.89
+  },
+  {
+   "ticker": "SAN.MC",
+   "type": "regulatory",
+   "source": "Spain’s benchmark stock index rises as right-wing parties win election majority",
+   "title": "Spanish election outcome impact on banks",
+   "summary": "Right-wing parties won a majority in Spain's election, which could lead to policy changes affecting banks like Santander. The specific policies and their implementation are pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Pro-business policies boost bank",
+     "probability": 0.5,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Policy uncertainty limits gains",
+     "probability": 0.3,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Negative regulatory surprise",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.8,
+   "expected_move": 3.6,
+   "lean": "up",
+   "id": "SAN.MC:regulatory",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 11.88
   }
  ]
 }

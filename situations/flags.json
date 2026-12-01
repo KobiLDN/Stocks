@@ -1021,5 +1021,49 @@
 "p_up": 0.4,
 "expected_move": 0.0,
 "lean": "down"
+},
+{
+"id": "BIIB:trial",
+"date": "2026-12-01",
+"ticker": "BIIB",
+"type": "trial",
+"price_usd": 260.89,
+"p_big": 1.0,
+"p_up": 0.45,
+"expected_move": 0.2,
+"lean": "either way"
+},
+{
+"id": "NVDA:regulatory",
+"date": "2026-12-01",
+"ticker": "NVDA",
+"type": "regulatory",
+"price_usd": 152.55,
+"p_big": 0.7,
+"p_up": 0.6,
+"expected_move": -2.5,
+"lean": "up"
+},
+{
+"id": "SAN.MC:regulatory",
+"date": "2026-12-01",
+"ticker": "SAN.MC",
+"type": "regulatory",
+"price_usd": 11.88,
+"p_big": 0,
+"p_up": 0.8,
+"expected_move": 3.6,
+"lean": "up"
+},
+{
+"id": "SMTC:results",
+"date": "2026-12-01",
+"ticker": "SMTC",
+"type": "results",
+"price_usd": 102.66,
+"p_big": 0.6,
+"p_up": 0.8,
+"expected_move": 2.8,
+"lean": "up"
 }
 ]
