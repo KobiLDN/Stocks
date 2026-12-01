@@ -1142,5 +1142,16 @@
 "p_up": 0.65,
 "expected_move": -0.1,
 "lean": "up"
+},
+{
+"id": "NOVN.SW:regulatory",
+"date": "2026-12-01",
+"ticker": "NOVN.SW",
+"type": "regulatory",
+"price_usd": 150.37,
+"p_big": 0.25,
+"p_up": 0.25,
+"expected_move": -1.1,
+"lean": "down"
 }
 ]
