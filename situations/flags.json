@@ -1109,5 +1109,38 @@
 "p_up": 0.5,
 "expected_move": -3.5,
 "lean": "either way"
+},
+{
+"id": "NVDA:legal",
+"date": "2026-12-01",
+"ticker": "NVDA",
+"type": "legal",
+"price_usd": 157.93,
+"p_big": 0.4,
+"p_up": 0.6,
+"expected_move": -2.5,
+"lean": "up"
+},
+{
+"id": "EQNR:takeover",
+"date": "2026-12-01",
+"ticker": "EQNR",
+"type": "takeover",
+"price_usd": 40.42,
+"p_big": 0,
+"p_up": 0.65,
+"expected_move": -0.1,
+"lean": "up"
+},
+{
+"id": "CNA.L:takeover",
+"date": "2026-12-01",
+"ticker": "CNA.L",
+"type": "takeover",
+"price_usd": 2.0,
+"p_big": 0,
+"p_up": 0.65,
+"expected_move": -0.1,
+"lean": "up"
 }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 10:06",
+ "updated": "2026-12-01 15:41",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 33,
+ "count": 36,
  "situations": [
   {
    "ticker": "CORZ",
@@ -153,29 +153,29 @@
    "ticker": "IMB.L",
    "type": "takeover",
    "source": null,
-   "title": "Potential Acquisition by Japan Tobacco",
-   "summary": "Japan Tobacco is eyeing Imperial Brands' US business, and a takeover bid could materialize, but the outcome is uncertain.",
+   "title": "Imperial Brands in M&A play from Altria or Japan Tobacco",
+   "summary": "Altria and Japan Tobacco are reportedly eyeing Imperial Brands' US business. A bid or rejection could move shares sharply.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No bid materializes",
+     "label": "No bid or bid rejected",
      "probability": 0.5,
      "move_pct": -15.0
     },
     {
-     "label": "Bid accepted",
+     "label": "Bid accepted at premium",
      "probability": 0.3,
-     "move_pct": 20.0
+     "move_pct": 10.0
     },
     {
      "label": "Competing bid emerges",
      "probability": 0.2,
-     "move_pct": 10.0
+     "move_pct": 20.0
     }
    ],
    "p_big": 1.0,
    "p_up": 0.5,
-   "expected_move": 0.5,
+   "expected_move": -0.5,
    "lean": "either way",
    "id": "IMB.L:takeover",
    "first_flagged": "2026-11-26",
@@ -277,25 +277,58 @@
    "price_at_flag": 3.04
   },
   {
-   "ticker": "BIIB",
-   "type": "results",
+   "ticker": "VRTX",
+   "type": "regulatory",
    "source": null,
-   "title": "Key Lupus Trial Results Awaited",
-   "summary": "Biogen is awaiting results from a pivotal lupus trial that could determine the fate of a key pipeline drug, with potential for 2028 launches if successful.",
+   "title": "Vertex kidney drug FDA decision delayed",
+   "summary": "FDA review delay for Vertex's kidney disease drug. The eventual decision is pending and could significantly impact stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Trial succeeds",
-     "probability": 0.4,
-     "move_pct": 25.0
+     "label": "FDA approval",
+     "probability": 0.7,
+     "move_pct": 10.0
     },
     {
-     "label": "Trial fails",
-     "probability": 0.4,
-     "move_pct": -30.0
+     "label": "FDA rejection",
+     "probability": 0.2,
+     "move_pct": -20.0
     },
     {
-     "label": "Mixed results",
+     "label": "Further delay",
+     "probability": 0.1,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.9,
+   "p_up": 0.7,
+   "expected_move": 2.5,
+   "lean": "up",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 527.8
+  },
+  {
+   "ticker": "BIIB",
+   "type": "results",
+   "source": null,
+   "title": "Biogen awaits key lupus trial readout",
+   "summary": "Biogen is awaiting results from a pivotal lupus trial. Outcome could significantly impact pipeline value and stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Positive trial results",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Negative trial results",
+     "probability": 0.4,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Mixed/ambiguous results",
      "probability": 0.2,
      "move_pct": -5.0
     }
@@ -673,39 +706,6 @@
    "price_at_flag": 301.08
   },
   {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
-   "title": "FDA review delay for kidney drug",
-   "summary": "FDA delayed review of Vertex's kidney drug; decision pending and could significantly impact stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FDA further delays decision",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "FDA approves kidney drug",
-     "probability": 0.25,
-     "move_pct": 15.0
-    },
-    {
-     "label": "FDA rejects kidney drug",
-     "probability": 0.25,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.25,
-   "expected_move": -3.8,
-   "lean": "down",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 527.8
-  },
-  {
    "ticker": "T",
    "type": "regulatory",
    "source": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
@@ -833,6 +833,39 @@
    "price_at_flag": 384.68
   },
   {
+   "ticker": "NVDA",
+   "type": "legal",
+   "source": null,
+   "title": "Nvidia CEO testifies over alleged China spy ties",
+   "summary": "Jensen Huang is testifying before Congress regarding sharing sensitive info with a Chinese spy. Outcome could affect Nvidia's regulatory standing.",
+   "key_date": "2026-12-01",
+   "outcomes": [
+    {
+     "label": "Cleared of wrongdoing",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Further investigation ordered",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Charges or sanctions",
+     "probability": 0.1,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.6,
+   "expected_move": -2.5,
+   "lean": "up",
+   "id": "NVDA:legal",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 157.93
+  },
+  {
    "ticker": "GSK",
    "type": "regulatory",
    "source": "FDA Accepts GSK's sNDA for Jideytro in First-Line ROS1-positive NSCLC",
@@ -863,10 +896,10 @@
   {
    "ticker": "CRM",
    "type": "results",
-   "source": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
-   "title": "Salesforce earnings report this week",
-   "summary": "Salesforce reports quarterly earnings this week. The stock is down 18% in a month amid AI spending shifts. Results and guidance will determine if the selloff is overdone or justified.",
-   "key_date": null,
+   "source": null,
+   "title": "Salesforce Q3 earnings due Dec 2",
+   "summary": "Salesforce reports quarterly earnings tomorrow. Guidance and revenue will determine near-term direction after a 14% monthly drop.",
+   "key_date": "2026-12-02",
    "outcomes": [
     {
      "label": "Beat and raise guidance",
@@ -879,18 +912,18 @@
      "move_pct": 2.0
     },
     {
-     "label": "Miss and cut guidance",
+     "label": "Miss and lower guidance",
      "probability": 0.3,
-     "move_pct": -10.0
+     "move_pct": -12.0
     }
    ],
    "p_big": 0.3,
    "p_up": 0.7,
-   "expected_move": 0.8,
+   "expected_move": 0.2,
    "lean": "up",
    "id": "CRM:results",
    "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-30",
+   "last_seen": "2026-12-01",
    "price_at_flag": 197.21
   },
   {
@@ -1085,6 +1118,72 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 11.88
+  },
+  {
+   "ticker": "CNA.L",
+   "type": "takeover",
+   "source": "Germany delays €12B Uniper IPO to April to allow final stake bids - Bloomberg",
+   "title": "Centrica's bid for Uniper stake faces February deadline",
+   "summary": "Centrica is one of three bidders for a 75% stake in Uniper, with binding offers due by February. The outcome will determine Centrica's strategic expansion in European energy and its capital allocation, impacting its stock.",
+   "key_date": "2027-02-28",
+   "outcomes": [
+    {
+     "label": "Centrica wins Uniper stake",
+     "probability": 0.35,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Centrica loses to another bidder",
+     "probability": 0.35,
+     "move_pct": 3.0
+    },
+    {
+     "label": "IPO proceeds instead of sale",
+     "probability": 0.3,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.65,
+   "expected_move": -0.1,
+   "lean": "up",
+   "id": "CNA.L:takeover",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 2.0
+  },
+  {
+   "ticker": "EQNR",
+   "type": "takeover",
+   "source": "Germany delays €12B Uniper IPO to April to allow final stake bids - Bloomberg",
+   "title": "Equinor's bid for Uniper stake faces February deadline",
+   "summary": "Equinor is one of three bidders for a 75% stake in Uniper, with binding offers due by February. The outcome will determine Equinor's strategic expansion in European energy and its capital allocation, impacting its stock.",
+   "key_date": "2027-02-28",
+   "outcomes": [
+    {
+     "label": "Equinor wins Uniper stake",
+     "probability": 0.35,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Equinor loses to another bidder",
+     "probability": 0.35,
+     "move_pct": 3.0
+    },
+    {
+     "label": "IPO proceeds instead of sale",
+     "probability": 0.3,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.65,
+   "expected_move": -0.1,
+   "lean": "up",
+   "id": "EQNR:takeover",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 40.42
   }
  ]
 }
