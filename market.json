@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01 07:17",
+  "updated": "2026-12-01 07:36",
   "spy": {
     "price": 732.92,
     "change_1d": 0.22,
@@ -19,12 +19,12 @@
   "vix": {
     "level": 21.96,
     "change_1d": -7.77,
-    "regime": "crisis",
+    "regime": "normal",
     "signal": "normal"
   },
-  "market_regime": "crisis",
+  "market_regime": "normal",
   "raw_regime": "normal",
   "spread_1w": 1.92,
-  "pending_regime": "normal",
-  "consecutive_count": 1
+  "pending_regime": null,
+  "consecutive_count": 0
 }
