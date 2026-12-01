@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01 07:38",
+ "updated": "2026-12-01 10:06",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -84,39 +84,6 @@
    "price_at_flag": 95.09
   },
   {
-   "ticker": "TSLA",
-   "type": "takeover",
-   "source": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
-   "title": "Tesla-SpaceX merger negotiations pending",
-   "summary": "A five-director team is overseeing merger talks between Tesla and SpaceX, with a potential all-stock deal that could be finalized by year-end. The outcome is unresolved and could significantly move TSLA shares.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Merger announced with premium",
-     "probability": 0.5,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Merger delayed or fails",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No deal, talks collapse",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 4.0,
-   "lean": "either way",
-   "id": "TSLA:takeover",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 384.68
-  },
-  {
    "ticker": "CRWD",
    "type": "takeover",
    "source": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
@@ -181,6 +148,39 @@
    "first_flagged": "2026-11-23",
    "last_seen": "2026-11-30",
    "price_at_flag": 259.71
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Potential Acquisition by Japan Tobacco",
+   "summary": "Japan Tobacco is eyeing Imperial Brands' US business, and a takeover bid could materialize, but the outcome is uncertain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid materializes",
+     "probability": 0.5,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Bid accepted",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Competing bid emerges",
+     "probability": 0.2,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 0.5,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 45.27
   },
   {
    "ticker": "BIIB",
@@ -277,6 +277,39 @@
    "price_at_flag": 3.04
   },
   {
+   "ticker": "BIIB",
+   "type": "results",
+   "source": null,
+   "title": "Key Lupus Trial Results Awaited",
+   "summary": "Biogen is awaiting results from a pivotal lupus trial that could determine the fate of a key pipeline drug, with potential for 2028 launches if successful.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Trial succeeds",
+     "probability": 0.4,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Trial fails",
+     "probability": 0.4,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Mixed results",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.4,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "BIIB:results",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 260.89
+  },
+  {
    "ticker": "APP",
    "type": "takeover",
    "source": null,
@@ -345,31 +378,31 @@
   {
    "ticker": "NVDA",
    "type": "regulatory",
-   "source": "Nvidia CEO Jensen Huang heads to D.C. to face lawmakers. AMD's Lisa Su posts her Thanksgiving turkey.",
-   "title": "Jensen Huang's Congressional testimony and export control decision",
-   "summary": "Nvidia CEO Jensen Huang is testifying before Congress amid ongoing export control expansions. The hearing could lead to new restrictions or clarity, significantly affecting Nvidia's AI chip sales.",
-   "key_date": null,
+   "source": null,
+   "title": "CEO Testimony in Washington",
+   "summary": "Nvidia CEO Jensen Huang is testifying before lawmakers this week, which could lead to new AI regulations or export controls affecting the company's business.",
+   "key_date": "2026-12-01",
    "outcomes": [
     {
-     "label": "New export controls imposed",
+     "label": "Favorable outcome",
      "probability": 0.4,
-     "move_pct": -25.0
+     "move_pct": 12.0
     },
     {
-     "label": "Favorable resolution, no new restrictions",
+     "label": "Unfavorable outcome",
      "probability": 0.3,
-     "move_pct": 20.0
+     "move_pct": -20.0
     },
     {
-     "label": "Mixed outcome, status quo",
+     "label": "Neutral outcome",
      "probability": 0.3,
-     "move_pct": 5.0
+     "move_pct": -3.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.6,
-   "expected_move": -2.5,
-   "lean": "up",
+   "p_up": 0.4,
+   "expected_move": -2.1,
+   "lean": "down",
    "id": "NVDA:regulatory",
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
@@ -442,103 +475,37 @@
    "price_at_flag": 132.32
   },
   {
-   "ticker": "BIIB",
-   "type": "results",
-   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-   "title": "Biogen lupus drug litifilimab Phase 3 readout due December 2026",
-   "summary": "Biogen expects to announce top-line data from two Phase 3 lupus studies (TOPAZ-1 and TOPAZ-2) in the first half of December 2026. Lupus is a high-risk area with high placebo response; success could unlock a large market, while failure would be a major setback.",
-   "key_date": "2026-12-15",
-   "outcomes": [
-    {
-     "label": "Both miss",
-     "probability": 0.45,
-     "move_pct": -20.0
-    },
-    {
-     "label": "One positive, one miss",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Both studies positive",
-     "probability": 0.25,
-     "move_pct": 25.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.55,
-   "expected_move": -1.2,
-   "lean": "either way",
-   "id": "BIIB:results",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 260.89
-  },
-  {
-   "ticker": "VRTX",
+   "ticker": "ASML",
    "type": "regulatory",
-   "source": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
-   "title": "FDA review delay for kidney drug",
-   "summary": "Vertex's kidney drug (VX-147) faces an FDA review delay, with Canaccord calling it 'incrementally negative'. The unresolved regulatory timeline could impact near-term stock performance.",
+   "source": "ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns",
+   "title": "Potential US export curbs on ASML",
+   "summary": "US considering new export controls that could reduce ASML's 2028 revenue by 10%; decision pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Further delays or CRL",
+     "label": "Moderate curbs imposed",
      "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "FDA approves on resubmission",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "No news, stock stabilizes",
-     "probability": 0.3,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.6,
-   "expected_move": -0.4,
-   "lean": "up",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 527.8
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Altria/Japan Tobacco bid for Imperial Brands' US business",
-   "summary": "Reports indicate Altria and Japan Tobacco are in talks to acquire Imperial Brands' US business. A deal could unlock significant value for Imperial shareholders, but negotiations may fail or be delayed.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal agreed at premium",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Talks continue without deal",
-     "probability": 0.35,
      "move_pct": -5.0
     },
     {
-     "label": "Talks collapse",
-     "probability": 0.25,
+     "label": "Strict curbs imposed",
+     "probability": 0.3,
      "move_pct": -15.0
+    },
+    {
+     "label": "No new curbs",
+     "probability": 0.3,
+     "move_pct": 10.0
     }
    ],
-   "p_big": 0.65,
-   "p_up": 0.4,
-   "expected_move": 0.5,
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": -3.5,
    "lean": "down",
-   "id": "IMB.L:takeover",
+   "id": "ASML:regulatory",
    "first_flagged": "2026-11-26",
    "last_seen": "2026-12-01",
-   "price_at_flag": 45.27
+   "price_at_flag": 1303.08
   },
   {
    "ticker": "SMTC",
@@ -605,39 +572,6 @@
    "first_flagged": "2026-11-30",
    "last_seen": "2026-11-30",
    "price_at_flag": 159.32
-  },
-  {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns",
-   "title": "Potential US export curbs on ASML",
-   "summary": "JPMorgan warns ASML could lose 10% of projected 2028 revenue under new US export restrictions. The pending policy decision is unresolved and could materially impact the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "New curbs imposed",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Curbs less severe than feared",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "No new restrictions",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.6,
-   "expected_move": -2.0,
-   "lean": "up",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 1303.08
   },
   {
    "ticker": "CRDO",
@@ -739,37 +673,37 @@
    "price_at_flag": 301.08
   },
   {
-   "ticker": "SPCX",
-   "type": "takeover",
-   "source": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
-   "title": "SpaceX-Tesla Merger Proposal",
-   "summary": "A potential merger between SpaceX and Tesla is under consideration with a team appointed, but faces significant hurdles. The outcome is unresolved.",
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": "VRTX Stock Continues To Slide On FDA Review Delay For Kidney Drug: Canaccord Terms It ‘Incrementally Negative’",
+   "title": "FDA review delay for kidney drug",
+   "summary": "FDA delayed review of Vertex's kidney drug; decision pending and could significantly impact stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Merger talks extended",
+     "label": "FDA further delays decision",
      "probability": 0.5,
-     "move_pct": 5.0
+     "move_pct": -5.0
     },
     {
-     "label": "Merger approved",
+     "label": "FDA approves kidney drug",
      "probability": 0.25,
-     "move_pct": 30.0
+     "move_pct": 15.0
     },
     {
-     "label": "Merger blocked",
+     "label": "FDA rejects kidney drug",
      "probability": 0.25,
      "move_pct": -20.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.75,
-   "expected_move": 5.0,
-   "lean": "up",
-   "id": "SPCX:takeover",
+   "p_up": 0.25,
+   "expected_move": -3.8,
+   "lean": "down",
+   "id": "VRTX:regulatory",
    "first_flagged": "2026-11-30",
    "last_seen": "2026-12-01",
-   "price_at_flag": 135.66
+   "price_at_flag": 527.8
   },
   {
    "ticker": "T",
@@ -831,6 +765,72 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 149.64
+  },
+  {
+   "ticker": "SPCX",
+   "type": "takeover",
+   "source": null,
+   "title": "Potential Tesla-SpaceX Merger",
+   "summary": "Reports indicate a possible merger between SpaceX and Tesla, led by Elon Musk, but the deal faces significant hurdles and is not yet decided.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Talks extended",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Merger blocked",
+     "probability": 0.3,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Merger completed",
+     "probability": 0.2,
+     "move_pct": 35.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 2.0,
+   "lean": "up",
+   "id": "SPCX:takeover",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 135.66
+  },
+  {
+   "ticker": "TSLA",
+   "type": "takeover",
+   "source": "Elon Musk's $3.5 Trillion SpaceX-Tesla Merger Gets a Five-Director Team — But They Face a Tough Test: Report",
+   "title": "Potential SpaceX-Tesla merger",
+   "summary": "Reports of a possible merger between SpaceX and Tesla, with a team formed but facing tests.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No decision, speculation fades",
+     "probability": 0.6,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Merger ruled out",
+     "probability": 0.25,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Merger announced",
+     "probability": 0.15,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.15,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "TSLA:takeover",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-01",
+   "price_at_flag": 384.68
   },
   {
    "ticker": "GSK",
