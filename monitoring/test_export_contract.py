@@ -10,6 +10,7 @@ import copy
 import glob
 import json
 import os
+import re
 import shutil
 import subprocess
 import sys
@@ -77,6 +78,8 @@ def check_export(payload, manifest):
     elif picks:
         errors += check_rows(picks, CONTRACT["momentum_picks[]"], "momentum_picks")
     errors += check_macro(payload.get("macro"), CONTRACT["macro (keys in any case)"])
+    if not isinstance(payload.get("schema_version"), int) or isinstance(payload.get("schema_version"), bool):
+        errors.append("schema_version: missing or not a whole number")
     runs = payload.get("signal_runs")
     if not isinstance(runs, dict) or not runs:
         errors.append("signal_runs: missing")
@@ -177,6 +180,16 @@ class ExportContract(unittest.TestCase):
         equities = [s for s in self.payload["stocks"] if s["sector"] != "Crypto"]
         self.assertGreater(len(isins) / len(equities), 0.95)       # portfolio matches holdings on it
 
+    def test_numbers_mean_what_they_say(self):          # #129
+        self.assertEqual(check_meaning(self.payload["stocks"]), [])
+        self.assertEqual(self.payload["schema_version"], 2)
+        bad = copy.deepcopy(self.payload["stocks"][:3])
+        bad[0]["pct_1d"] = (bad[0]["pct_1d"] or 0) + 5                   # disagrees with change_1d
+        bad[1]["pct_1w"] = -150.0                                          # can't fall more than 100%
+        bad[2]["price_as_of"] = "yesterday"
+        errors = check_meaning(bad)
+        self.assertEqual(len(errors), 4 if bad[1]["change_1w"] is not None else 3, errors)
+
     def test_sector_is_official(self):
         self.assertLessEqual({s["sector"] for s in self.payload["stocks"]}, OFFICIAL_SECTORS)
 
@@ -200,6 +213,42 @@ OFFICIAL_SECTORS = {"Communication Services", "Consumer Discretionary", "Consume
                     "Unclassified"}
 
 
+# #129: what each number means, not just that it is there
+PCT_PAIRS = [("pct_1d", "change_1d"), ("pct_1w", "change_1w"), ("pct_1m", "change_1m"),
+             ("pct_ytd", "change_ytd"), ("pct_1y", "change_1y")]
+PCT_MAX = {"pct_1d": 500, "pct_1w": 1000, "pct_1m": 2000, "pct_ytd": 10000, "pct_1y": 10000}   # % up, at most
+
+
+def pct_text(v):
+    """'+1.23%' / '-4%*' -> 1.23 / -4.0; None stays None."""
+    if v is None:
+        return None
+    try:
+        return float(re.sub(r"[%*+,\s]", "", str(v)))
+    except ValueError:
+        return float("nan")
+
+
+def check_meaning(stocks):
+    """Each stock's numbers agree with each other and are possible (#129)."""
+    errors = []
+    for s in stocks:
+        t = s.get("ticker")
+        for num, text in PCT_PAIRS:
+            a, b = s.get(num), pct_text(s.get(text))
+            if (a is None) != (b is None) or (a is not None and not abs(a - b) <= 0.011):
+                errors.append(f"stocks[{t}]: {num}={a} disagrees with {text}={s.get(text)!r}")
+            if a is not None and not (-100 < a <= PCT_MAX[num]):
+                errors.append(f"stocks[{t}]: {num}={a} is not a possible move")
+        p = s.get("price_usd")
+        if p is not None and not p > 0:
+            errors.append(f"stocks[{t}]: price_usd={p}")
+        d = s.get("price_as_of")
+        if d is not None and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", str(d)):
+            errors.append(f"stocks[{t}]: price_as_of={d!r} is not a date")
+    return errors
+
+
 def check_written(payload, manifest):
     """The contract plus the export's basic shape, for a file the nightly job has just written (#128).
     The same rules as the tests above, as a list of problems (empty = fine)."""
@@ -207,6 +256,7 @@ def check_written(payload, manifest):
     from universe import isin_ok
     errors = check_export(payload, manifest)
     stocks = payload.get("stocks") or []
+    errors += check_meaning(stocks)
     tickers = [s.get("ticker") for s in stocks]
     if len(tickers) != len(set(tickers)):
         errors.append("stocks: a ticker appears more than once")

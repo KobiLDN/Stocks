@@ -13,8 +13,6 @@ on:
         type: choice
         options:
           - all
-          - AI
-          - Defence
           - Crypto
           - groups
 
@@ -44,16 +42,16 @@ jobs:
           python-version: '3.12'
           cache: pip
 
-      - name: Run price updaters
+      # Crypto is the one price feed of its own (CoinMarketCap). Every stock, the AI and Defence pages
+      # included, comes from update_group_prices.py below (#129: one pipeline, one set of definitions).
+      - name: Run crypto price updater
         env:
           CMC_API_KEY: ${{ secrets.CMC_API_KEY }}
           COINGECKO_API_KEY: ${{ secrets.COINGECKO_API_KEY }}
           COINSTATS_API_KEY: ${{ secrets.COINSTATS_API_KEY }}
         run: |
           SECTOR="${{ inputs.sector }}"
-          # Theme folders with their own price script. Biotech, Energy, Mega-Cap and Tech were retired (#88):
-          # their stocks are priced by update_group_prices.py and shown on the All pages with a theme filter.
-          for s in AI Defence Crypto; do
+          for s in Crypto; do
             if [[ "$SECTOR" == "all" || "$SECTOR" == "$s" ]]; then
               pip install -q -r $s/requirements.txt
               (cd $s && python ${s}_update_prices.py)
@@ -66,8 +64,8 @@ jobs:
           pip install -q yfinance
           python update_market.py
 
-      # Market + sector groups (#88): ~700 stocks in batched downloads, fundamentals once a day.
-      # A failure here must not stop the theme prices above from being published.
+      # Market + sector groups (#88) and the AI and Defence pages (#129): ~800 stocks in batched
+      # downloads, fundamentals once a day. A failure here must not stop the crypto prices above.
       - name: Run group price updater (markets + sectors)
         if: inputs.sector == 'all' || inputs.sector == 'groups'
         continue-on-error: true
@@ -93,11 +91,11 @@ jobs:
           # main pushes to main; a branch run commits its output to its own branch (WORKFLOW.md
           # "Bot-code changes"). It used to push every run to main, branch code included.
           TARGET="${{ github.ref_name }}"
-          if git diff --quiet -- AI/index.html AI/prices.json AI/prices-data.js Defence/index.html Defence/prices.json Defence/prices-data.js Crypto/prices.json Crypto/prices-data.js Crypto/ytd_cache.json market.json market-data.js && [ -z "$(git status --porcelain -- groups/ markets/ sectors/ All/all-data.js All/news-data.js)" ]; then
+          if git diff --quiet -- AI/prices.json AI/prices-data.js Defence/prices.json Defence/prices-data.js Crypto/prices.json Crypto/prices-data.js Crypto/ytd_cache.json market.json market-data.js && [ -z "$(git status --porcelain -- groups/ markets/ sectors/ All/all-data.js All/news-data.js)" ]; then
             echo "No price changes."
           else
-            git add AI/index.html AI/prices.json AI/prices-data.js
-            git add Defence/index.html Defence/prices.json Defence/prices-data.js
+            git add AI/prices.json AI/prices-data.js
+            git add Defence/prices.json Defence/prices-data.js
             git add Crypto/prices.json Crypto/prices-data.js Crypto/ytd_cache.json
             git add market.json market-data.js
             git add groups/ markets/*/prices-data.js sectors/*/prices-data.js All/all-data.js All/news-data.js

@@ -32,15 +32,15 @@ class Stats(unittest.TestCase):
         last = 359
         self.assertEqual(s["price"], last)
         self.assertAlmostEqual(s["change_1d"], round((last - 358) / 358 * 100, 2))
-        self.assertAlmostEqual(s["change_1w"], round((last - 354) / 354 * 100, 2))   # 5 sessions back
-        self.assertEqual(s["return_1yr"], round((last - 100) / 100 * 100))
+        self.assertAlmostEqual(s["change_1w"], round((last - 354) / 354 * 100, 2))   # a week back = 5 sessions
+        self.assertIsNone(s["return_1yr"])               # under a year of history: unknown (#129), not since-listing
         self.assertEqual(s["vol_1w"], 5000)
         self.assertEqual(s["high"], last * 1.01)
         self.assertEqual(s["low"], 100 * 0.99)
 
-    def test_ytd_uses_first_bar_of_this_year(self):
+    def test_ytd_from_last_years_close(self):           # #129: vs 31 Dec's close, not 2 Jan's
         b = bars([50, 60], start=date(2025, 12, 30)) + bars([80, 88], start=date(2026, 1, 2))
-        self.assertAlmostEqual(gp.stats(b, b[-1][0])["change_ytd"], 10.0)
+        self.assertAlmostEqual(gp.stats(b, b[-1][0])["change_ytd"], round((88 - 60) / 60 * 100, 2))
 
     def test_empty_days_skipped(self):
         # another market's holiday shows up as a NaN row in a batched download
@@ -282,3 +282,33 @@ class Categories(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ThemeFiles(unittest.TestCase):
+    """#129: AI and Defence come from this script, in their pages' format, with the same numbers."""
+    def test_write_theme(self):
+        import json, tempfile, os
+        assets = {"MU": {"name": "Micron", "exchange": "NASDAQ", "yahoo": "MU", "currency": "USD", "sector": "Technology"},
+                  "RR.": {"name": "Rolls-Royce", "exchange": "LSE", "yahoo": "RR.L", "currency": "GBp", "speculative": True},
+                  "GONE": {"name": "Gone", "exchange": "NYSE", "yahoo": "GONE", "currency": "USD"}}
+        b = bars([100 + i for i in range(30)])
+        prices = {"MU": gp.stats(b, b[-1][0]), "RR.L": gp.stats(b, b[-1][0])}
+        members = [("MU", "memory"), ("RR.", "engines"), ("GONE", "other")]
+        with tempfile.TemporaryDirectory() as d, unittest.mock.patch.object(gp, "ROOT", d):
+            os.makedirs(os.path.join(d, "AI"))
+            with open(os.path.join(d, "AI", "prices-data.js"), "w") as f:      # last run's file: GONE's good row
+                f.write('window.PRICES_DATA = {"stocks":[{"ticker":"GONE","price_usd":5}]};\n')
+            n, kept = gp.write_theme("AI", members, assets, prices, {}, {}, FX, {"MU": ["AI"]},
+                                     gp.datetime(2026, 2, 13, tzinfo=gp.timezone.utc), "2026-02-13 18:00")
+            data = json.load(open(os.path.join(d, "AI", "prices.json")))
+            js = open(os.path.join(d, "AI", "prices-data.js")).read()
+        self.assertEqual((n, kept), (3, ["GONE"]))
+        self.assertEqual(set(data), {"updated", "fx_gbp_usd", "stocks"})
+        self.assertTrue(js.startswith("window.PRICES_DATA = "))
+        mu, rr, gone = data["stocks"]
+        self.assertEqual((mu["ticker"], mu["category"]), ("MU", "memory"))
+        group_row = gp.make_row("MU", assets["MU"], prices["MU"], {}, FX, {"MU": ["AI"]}, "technology")
+        for k in ("price_usd", "change_1d", "change_1w", "change_1m", "change_ytd", "return_1yr", "high_usd", "low_usd"):
+            self.assertEqual(mu[k], group_row[k], k)                     # the same numbers as the sector page
+        self.assertEqual(rr["return_1yr"], None)                          # under a year: unknown, no '*' on nothing
+        self.assertEqual(gone, {"ticker": "GONE", "price_usd": 5})

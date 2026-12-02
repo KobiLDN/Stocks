@@ -6,18 +6,20 @@ market-data.js + market.json for the Market overview page.
 Run: python update_market.py
 Requires: pip install yfinance
 
-Mirrors the conventions in the per-sector *_update_prices.py scripts:
-yfinance + fast_info, .iloc index-based lookbacks (-6 for 1-week), and a
-London-timezone "updated" timestamp. Percent changes are stored as signed
-strings ("+1.23%") to match the rest of the site's data format.
+Moves follow price_stats.py, the one set of definitions the whole site uses (#129):
+1D vs the previous close, 1W/1M vs the close 7/30 days back, YTD vs last year's
+final close, 1Y vs the close 365 days back. Stored as numbers (1.23), with a
+London-timezone "updated" timestamp.
 """
 
 import yfinance as yf
 import json
 import contextlib
 import io
-from datetime import datetime
+from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
+
+import price_stats
 
 JSON_FILE = "market.json"
 JS_FILE   = "market-data.js"
@@ -28,21 +30,6 @@ INDICES = {
     "qqq": "QQQ",
     "vix": "^VIX",
 }
-
-
-def fmt_pct(current, ref):
-    """Signed percent-change string e.g. '+1.23%', or None when not computable."""
-    if current is None or ref is None or ref == 0:
-        return None
-    val = (current - ref) / ref * 100
-    return f"{'+' if val >= 0 else ''}{val:.2f}%"
-
-
-def pct_val(current, ref):
-    """Raw percent change (float) or None — used for regime comparison."""
-    if current is None or ref is None or ref == 0:
-        return None
-    return (current - ref) / ref * 100
 
 
 def vix_signal(level):
@@ -59,62 +46,29 @@ def vix_signal(level):
 
 
 def get_index(yahoo_symbol, include_long=False):
-    """Return dict with price/level + 1d/1w/1m changes (+ ytd/1y when include_long=True)."""
+    """Price/level + 1d/1w/1m changes (+ ytd/1y when include_long=True), by price_stats.py's
+    definitions: the same ones every stock on the site uses (#129)."""
     t = yf.Ticker(yahoo_symbol)
-    fi = t.fast_info
-
+    start = (datetime.now(timezone.utc).date() - timedelta(days=price_stats.HISTORY_DAYS)).isoformat()
+    bars = []
     try:
-        price = float(fi.last_price)
-    except Exception:
-        price = None
-    try:
-        prev_close = float(fi.previous_close)
-    except Exception:
-        prev_close = None
-
-    price_1w = price_1m = price_ytd = price_1y = None
-    try:
-        period = "1y" if include_long else "1mo"
         with contextlib.redirect_stderr(io.StringIO()):
-            hist = t.history(period=period)
-        if len(hist) >= 6:
-            price_1w = float(hist["Close"].iloc[-6])    # ~5 trading days back
-        if include_long:
-            if len(hist) >= 23:
-                price_1m = float(hist["Close"].iloc[-23])   # ~22 trading days back
-            elif len(hist) >= 1:
-                price_1m = float(hist["Close"].iloc[0])
-            if len(hist) >= 1:
-                price_1y = float(hist["Close"].iloc[0])     # oldest row ≈ 1 year ago
-            # YTD: first trading day of current calendar year
-            year = datetime.now().year
-            ytd_rows = hist[hist.index.year == year]
-            if not ytd_rows.empty:
-                price_ytd = float(ytd_rows["Close"].iloc[0])
-        else:
-            if len(hist) >= 1:
-                price_1m = float(hist["Close"].iloc[0])
-        # Fall back to history if fast_info was unavailable.
-        if price is None and len(hist) >= 1:
-            price = float(hist["Close"].iloc[-1])
-        if prev_close is None and len(hist) >= 2:
-            prev_close = float(hist["Close"].iloc[-2])
-    except Exception:
-        pass
-
-    def rnd(v):
-        return round(v, 2) if v is not None else None
-
+            hist = t.history(start=start, auto_adjust=False)
+        bars = [(ts.date(), float(r["High"]), float(r["Low"]), float(r["Close"]), float(r["Volume"] or 0))
+                for ts, r in hist.iterrows()]
+    except Exception as e:
+        print(f"  {yahoo_symbol}: history failed ({e})")
+    m = price_stats.moves(bars) or {}
     result = {
-        "price":     round(price, 2) if price is not None else None,
-        "change_1d": rnd(pct_val(price, prev_close)),
-        "change_1w": rnd(pct_val(price, price_1w)),
-        "change_1m": rnd(pct_val(price, price_1m)),
-        "_v1w":      pct_val(price, price_1w),
+        "price":     round(m["price"], 2) if m.get("price") is not None else None,
+        "change_1d": m.get("change_1d"),
+        "change_1w": m.get("change_1w"),
+        "change_1m": m.get("change_1m"),
+        "_v1w":      m.get("change_1w"),
     }
     if include_long:
-        result["change_ytd"] = rnd(pct_val(price, price_ytd))
-        result["change_1y"]  = rnd(pct_val(price, price_1y))
+        result["change_ytd"] = m.get("change_ytd")
+        result["change_1y"]  = m.get("change_1y")
     return result
 
 

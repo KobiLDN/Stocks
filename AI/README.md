@@ -46,11 +46,7 @@ All AI pages load `../shared.css` for shared styles (reset, body, ticker tape, h
 
 Everything runs in the cloud (branch + PR, merge = live). See [../AGENTS.md](../AGENTS.md) and [../WORKFLOW.md](../WORKFLOW.md).
 
-To run the price updater locally:
-```
-cd AI
-python AI_update_prices.py
-```
+Prices come from `update_group_prices.py` at the repo root (#129), the same script and definitions as every other page.
 
 To run signal generation locally (requires `key.txt` with your OpenRouter key in the `AI/` folder):
 ```

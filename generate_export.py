@@ -16,6 +16,10 @@ from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
 BASE    = os.path.dirname(os.path.abspath(__file__))
+# Export format version (#129). 2: adds schema_version and each stock's price_as_of; every stock's moves
+# follow price_stats.py (YTD from last year's final close; AI/Defence priced like everything else).
+# Raise it whenever a field's meaning changes, with a FROM_STOCKS.md note first.
+SCHEMA_VERSION = 2
 # Themes that still have their own signal run (#88 retired Biotech, Energy, Mega-Cap and Tech)
 THEME_RUNS = ["AI", "Defence", "Crypto"]
 # Theme price files: extra news headlines, and Crypto's rows (coins are in no sector group)
@@ -177,6 +181,11 @@ for name, path in sources:
         row["t212"]     = None if crypto else s.get("t212")
         row["isin"]     = None if crypto else s.get("isin")       # portfolio request, 24 Nov 2026
         row["change_1y"] = s.get("return_1yr")  # alias expected by portfolio session
+        # #129: the date of the stock's price (its newest daily bar); coins: the day of the crypto run
+        if crypto:
+            row["price_as_of"] = str(prices.get("updated") or "")[:10] or None
+        else:
+            row["price_as_of"] = s.get("price_as_of")
 
         for label, field in PERIODS:
             pct = to_pct(s.get(field))
@@ -236,7 +245,7 @@ for label, _ in PERIODS:
     for amt in AMOUNTS:
         whatsit_fields += [f"val_{amt}_{label}", f"profit_{amt}_{label}"]
 
-csv_fields = PRICE_FIELDS + ["industry", "currency", "themes", "markets", "t212", "isin"] + whatsit_fields + [
+csv_fields = PRICE_FIELDS + ["industry", "currency", "themes", "markets", "t212", "isin", "price_as_of"] + whatsit_fields + [
     "news1_title", "news1_publisher", "news1_date", "news1_sentiment",
     "news2_title", "news2_publisher", "news2_date", "news2_sentiment",
     "news3_title", "news3_publisher", "news3_date", "news3_sentiment",
@@ -298,6 +307,7 @@ as_of = {
 
 # ── Write JSON ────────────────────────────────────────────────────────────────
 payload = {
+    "schema_version":   SCHEMA_VERSION,
     "generated":        gen_str,
     "as_of":            as_of,
     "total":            len(all_stocks),
