@@ -472,10 +472,28 @@ def write_theme(theme, members, assets, prices, cache, news, fx, themes, now, up
             kept.append(t)
     data = {"updated": updated, "fx_gbp_usd": round(fx["USD"], 4), "stocks": rows}
     with open(os.path.join(ROOT, theme, "prices.json"), "w", encoding="utf-8") as f:
-        json.dump(data, f, indent=2)
-    with open(os.path.join(ROOT, theme, "prices-data.js"), "w", encoding="utf-8") as f:
-        f.write(f"window.PRICES_DATA = {json.dumps(data, indent=2)};\n")
+        json.dump(data, f, indent=2)                  # the theme's signal run reads headlines from here
+    write_page_files(theme, data)
     return len(rows), kept
+
+
+# ── page files (#130): headlines in their own file, loaded only by the News page ─────
+NEWS_PAGE_FIELDS = ("ticker", "company_name", "category")
+
+
+def write_page_files(folder, data):
+    """<folder>/prices-data.js without headlines (every page loads it) and <folder>/news-data.js with
+    them (only the News page loads it): window.NEWS_DATA = {updated, stocks: [{ticker, company_name,
+    category, news}]}, stocks with headlines only. Half of a big group's price file was headlines."""
+    os.makedirs(os.path.join(ROOT, folder), exist_ok=True)
+    prices = {**data, "stocks": [{k: v for k, v in r.items() if k != "news"} for r in data["stocks"]]}
+    news = {"updated": data["updated"],
+            "stocks": [{**{k: r.get(k) for k in NEWS_PAGE_FIELDS}, "news": r["news"]}
+                       for r in data["stocks"] if r.get("news")]}
+    with open(os.path.join(ROOT, folder, "prices-data.js"), "w", encoding="utf-8") as f:
+        f.write(f"window.PRICES_DATA = {json.dumps(prices, separators=(',', ':'))};\n")
+    with open(os.path.join(ROOT, folder, "news-data.js"), "w", encoding="utf-8") as f:
+        f.write(f"window.NEWS_DATA = {json.dumps(news, separators=(',', ':'))};\n")
 
 
 def previous_stats(group):
@@ -491,7 +509,9 @@ def previous_stats(group):
 
 # ── All pages: every stock in one file (#88 PR 7) ────────────────────────────────
 ALL_PATH = "All/all-data.js"
-NEWS_ALL_PATH = "All/news-data.js"      # only the stocks with headlines, for All News
+NEWS_ALL_PATH = "All/news-data.js"
+TAPE_PATH = "All/tape-data.js"          # #130: small file for the All News page's ticker tape
+TAPE_STOCKS = 80      # only the stocks with headlines, for All News
 # universe.yaml theme names -> the keys the All pages use (and sector-data.js's notes)
 THEME_KEYS = {"AI": "ai", "Biotech": "biotech", "Crypto": "crypto", "Defence": "defence",
               "Energy": "energy", "MegaCap": "megacap", "Tech": "tech"}
@@ -529,6 +549,11 @@ def write_all(gs, all_rows, updated, fx):
     with open(os.path.join(ROOT, ALL_PATH), "w", encoding="utf-8") as f:
         f.write(f"window.ALL_DATA = {json.dumps(data, separators=(',', ':'))};\n")
     write_all_news(all_rows, updated)
+    # #130: the 80 biggest stocks for the ticker tape of pages that need nothing else from all-data.js
+    big = sorted(rows, key=lambda r: -(r.get("market_cap_usd_b") or 0))[:TAPE_STOCKS]
+    tape = {"updated": updated, "stocks": [{k: r.get(k) for k in ("ticker", "price_usd", "change_1d")} for r in big]}
+    with open(os.path.join(ROOT, TAPE_PATH), "w", encoding="utf-8") as f:
+        f.write(f"window.TAPE_DATA = {json.dumps(tape, separators=(',', ':'))};\n")
 
 
 NEWS_KEEP_FIELDS = ("ticker", "company_name", "sector", "markets", "themes", "t212")
@@ -629,9 +654,7 @@ def main(argv=None):
         data = {"updated": updated, "group": gid, "name": g["name"], "kind": g["kind"],
                 "fx_gbp_usd": round(fx["USD"], 4), "fx": {k: round(v, 4) for k, v in fx.items()},
                 "stocks": rows}
-        os.makedirs(os.path.join(ROOT, g["path"]), exist_ok=True)
-        with open(os.path.join(ROOT, g["path"], "prices-data.js"), "w", encoding="utf-8") as f:
-            f.write(f"window.PRICES_DATA = {json.dumps(data, separators=(',', ':'))};\n")
+        write_page_files(g["path"], data)
         status["groups"][gid] = {"name": g["name"], "kind": g["kind"], "path": g["path"],
                                  "stocks": len(rows), "members": len(g["tickers"])}
     status["themes"] = {}

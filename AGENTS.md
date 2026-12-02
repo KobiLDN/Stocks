@@ -108,6 +108,18 @@ Stocks/
 
 Every folder's `prices-data.js` is the source of its pages' live data. `update_group_prices.py` writes all of them (the market and sector groups, `All/all-data.js`, `All/news-data.js`, and since #129 the AI and Defence folders' `prices.json` + `prices-data.js`). Crypto is the one exception: `Crypto/Crypto_update_prices.py` (CoinMarketCap and CoinGecko).
 
+| Page | Data source | Notes |
+|---|---|---|
+| `index.html` | `prices-data.js` | Table built dynamically via `buildTable()` |
+| `metrics.html` | `prices-data.js` | Fully dynamic |
+| `news.html` | `news-data.js` (+ `prices-data.js` for the tape) | Headlines live only here (#130) |
+| `calculator.html` | `prices-data.js` | Fully dynamic |
+| `heatmap.html` | `prices-data.js` | Fully dynamic |
+| `charts.html` | `prices-data.js` | Sidebar built via `buildSidebar()` |
+| `signals.html` | `signals-local.json` | Separate AI-generated file |
+
+**Headlines (#130):** each folder's headlines are in its own `news-data.js` (`window.NEWS_DATA = {updated, stocks: [{ticker, company_name, category, news}]}`), loaded only by that folder's News page. `prices-data.js`, which every page loads, has no `news` (it was half the S&P 500 file). The AI/Defence `prices.json` keep headlines for their signal runs; Crypto's price files keep them too (the export and All read them there). `All/tape-data.js` holds the 80 biggest stocks for pages whose only need from `all-data.js` was the ticker tape (All → News).
+
 ### Price moves: one definition (#129)
 
 Every stock, ETF and index on the site, and in the export, uses `price_stats.py` (Crypto excepted: its moves are CoinMarketCap's 24h/7d/30d). From daily closes, the newest bar possibly today's, still trading:
@@ -122,16 +134,6 @@ Every stock, ETF and index on the site, and in the export, uses `price_stats.py`
 | 52-week range | the highest daily high and lowest daily low within those 365 days |
 
 A move whose reference close doesn't exist (a listing under a year old has no 1Y) is empty (`null`, shown as —), never 0. Change a definition only in `price_stats.py` (tests in `test_price_stats.py`) and this table.
-
-| Page | Data source | Notes |
-|---|---|---|
-| `index.html` | `prices-data.js` | Table built dynamically via `buildTable()` |
-| `metrics.html` | `prices-data.js` | Fully dynamic |
-| `news.html` | `prices-data.js` | Fully dynamic |
-| `calculator.html` | `prices-data.js` | Fully dynamic |
-| `heatmap.html` | `prices-data.js` | Fully dynamic |
-| `charts.html` | `prices-data.js` | Sidebar built via `buildSidebar()` |
-| `signals.html` | `signals-local.json` | Separate AI-generated file |
 
 ### Market and sector groups (#88)
 

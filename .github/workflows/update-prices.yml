@@ -91,14 +91,15 @@ jobs:
           # main pushes to main; a branch run commits its output to its own branch (WORKFLOW.md
           # "Bot-code changes"). It used to push every run to main, branch code included.
           TARGET="${{ github.ref_name }}"
-          if git diff --quiet -- AI/prices.json AI/prices-data.js Defence/prices.json Defence/prices-data.js Crypto/prices.json Crypto/prices-data.js Crypto/ytd_cache.json market.json market-data.js && [ -z "$(git status --porcelain -- groups/ markets/ sectors/ All/all-data.js All/news-data.js)" ]; then
+          if git diff --quiet -- market.json market-data.js Crypto/ytd_cache.json && [ -z "$(git status --porcelain -- AI/prices.json AI/prices-data.js AI/news-data.js Defence/prices.json Defence/prices-data.js Defence/news-data.js Crypto/prices.json Crypto/prices-data.js Crypto/news-data.js groups/ markets/ sectors/ All/all-data.js All/news-data.js All/tape-data.js)" ]; then
             echo "No price changes."
           else
-            git add AI/prices.json AI/prices-data.js
-            git add Defence/prices.json Defence/prices-data.js
-            git add Crypto/prices.json Crypto/prices-data.js Crypto/ytd_cache.json
+            git add AI/prices.json AI/prices-data.js AI/news-data.js
+            git add Defence/prices.json Defence/prices-data.js Defence/news-data.js
+            git add Crypto/prices.json Crypto/prices-data.js Crypto/news-data.js Crypto/ytd_cache.json
             git add market.json market-data.js
-            git add groups/ markets/*/prices-data.js sectors/*/prices-data.js All/all-data.js All/news-data.js
+            git add groups/ markets/*/prices-data.js markets/*/news-data.js sectors/*/prices-data.js sectors/*/news-data.js
+            git add All/all-data.js All/news-data.js All/tape-data.js
             git commit -m "Update prices — ${LABEL} ($(date -u '+%Y-%m-%d %H:%M UTC'))"
             for i in 1 2 3; do
               git fetch origin "$TARGET"

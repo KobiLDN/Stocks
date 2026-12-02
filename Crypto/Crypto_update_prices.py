@@ -27,6 +27,7 @@ except ImportError:
     _VADER_OK = False
 
 JSON_FILE      = "prices.json"
+NEWS_JS_FILE   = "news-data.js"
 JS_FILE        = "prices-data.js"
 YTD_CACHE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "ytd_cache.json")
 
@@ -482,6 +483,13 @@ def write_json(results, gbp_usd, today_str):
 
     with open(JS_FILE, "w", encoding="utf-8") as f:
         f.write(f"window.PRICES_DATA = {json.dumps(data, indent=2)};\n")
+
+    # #130: the News page reads headlines from news-data.js, like every other folder's News page
+    news = {"updated": today_str,
+            "stocks": [{"ticker": s["ticker"], "company_name": s["company_name"], "category": s["category"],
+                        "news": s["news"]} for s in stocks if s.get("news")]}
+    with open(NEWS_JS_FILE, "w", encoding="utf-8") as f:
+        f.write(f"window.NEWS_DATA = {json.dumps(news, separators=(',', ':'))};\n")
 
 
 def main():
