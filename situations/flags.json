@@ -1153,5 +1153,93 @@
 "p_up": 0.25,
 "expected_move": -1.1,
 "lean": "down"
+},
+{
+"id": "NVDA:leadership",
+"date": "2026-12-02",
+"ticker": "NVDA",
+"type": "leadership",
+"price_usd": 156.67,
+"p_big": 0.55,
+"p_up": 0.45,
+"expected_move": -4.9,
+"lean": "either way"
+},
+{
+"id": "LITE:takeover",
+"date": "2026-12-02",
+"ticker": "LITE",
+"type": "takeover",
+"price_usd": 580.35,
+"p_big": 1.0,
+"p_up": 0.7,
+"expected_move": -0.5,
+"lean": "up"
+},
+{
+"id": "MT.AS:activist",
+"date": "2026-12-02",
+"ticker": "MT.AS",
+"type": "activist",
+"price_usd": 59.65,
+"p_big": 0.3,
+"p_up": 1.0,
+"expected_move": 5.7,
+"lean": "up"
+},
+{
+"id": "NNE:results",
+"date": "2026-12-02",
+"ticker": "NNE",
+"type": "results",
+"price_usd": 10.55,
+"p_big": 1.0,
+"p_up": 0.35,
+"expected_move": -6.5,
+"lean": "down"
+},
+{
+"id": "SAN.PA:financing",
+"date": "2026-12-02",
+"ticker": "SAN.PA",
+"type": "financing",
+"price_usd": 106.43,
+"p_big": 0.25,
+"p_up": 0.75,
+"expected_move": 1.2,
+"lean": "up"
+},
+{
+"id": "SMCI:legal",
+"date": "2026-12-02",
+"ticker": "SMCI",
+"type": "legal",
+"price_usd": 25.63,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -6.0,
+"lean": "down"
+},
+{
+"id": "BE:product",
+"date": "2026-12-02",
+"ticker": "BE",
+"type": "product",
+"price_usd": 227.22,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -5.5,
+"lean": "down"
+},
+{
+"id": "CASY:results",
+"date": "2026-12-02",
+"ticker": "CASY",
+"type": "results",
+"price_usd": 691.55,
+"p_big": 0,
+"p_up": 0.75,
+"expected_move": 1.0,
+"lean": "up"
 }
 ]
