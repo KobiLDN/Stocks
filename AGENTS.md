@@ -106,7 +106,22 @@ Stocks/
 
 ## Data architecture — how pages get their data
 
-Every folder's `prices-data.js` is the source of its pages' live data. The market and sector groups' files (and `All/all-data.js`, `All/news-data.js`) are written by `update_group_prices.py`; the AI, Defence and Crypto theme folders still have their own `[Theme]_update_prices.py`.
+Every folder's `prices-data.js` is the source of its pages' live data. `update_group_prices.py` writes all of them (the market and sector groups, `All/all-data.js`, `All/news-data.js`, and since #129 the AI and Defence folders' `prices.json` + `prices-data.js`). Crypto is the one exception: `Crypto/Crypto_update_prices.py` (CoinMarketCap and CoinGecko).
+
+### Price moves: one definition (#129)
+
+Every stock, ETF and index on the site, and in the export, uses `price_stats.py` (Crypto excepted: its moves are CoinMarketCap's 24h/7d/30d). From daily closes, the newest bar possibly today's, still trading:
+
+| Move | Compared with |
+|---|---|
+| 1D | the close before the newest one |
+| 1W | the last close on or before 7 calendar days before the newest bar |
+| 1M | the last close on or before 30 calendar days before |
+| YTD | **the last close of the previous calendar year** |
+| 1Y | the last close on or before 365 calendar days before |
+| 52-week range | the highest daily high and lowest daily low within those 365 days |
+
+A move whose reference close doesn't exist (a listing under a year old has no 1Y) is empty (`null`, shown as —), never 0. Change a definition only in `price_stats.py` (tests in `test_price_stats.py`) and this table.
 
 | Page | Data source | Notes |
 |---|---|---|
@@ -156,7 +171,7 @@ Every folder's `prices-data.js` is the source of its pages' live data. The marke
 3. **Company names and counts** — come from `universe.yaml` automatically (every page type), including the stock counts in page descriptions. Nothing to edit.
 3b. **Charts** — in `site/sectors.yaml` → `charts:` → the sector → `tv_map_js:`, add `'TICKER': 'EXCHANGE:SYMBOL'` **only if** the TradingView symbol differs from `EXCHANGE:TICKER` (e.g. `'BA.L': 'LSE:BA.'`). The header count updates itself from `universe.yaml`.
 3c. Run `python site/build.py` and commit the regenerated pages; CI fails if you forget.
-4. Run `[Sector]_update_prices.py` — `prices-data.js` regenerates and all pages update automatically
+4. The next price run (`update_group_prices.py`; Crypto: `Crypto_update_prices.py`) regenerates `prices-data.js` and every page picks it up
 
 Everything else (metrics, news, heatmap, calculator, signals) picks up the new stock automatically from `prices-data.js`.
 

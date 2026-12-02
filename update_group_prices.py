@@ -39,6 +39,7 @@ from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import data_gate
+import price_stats
 import groups_config
 import universe
 
@@ -101,37 +102,29 @@ def get_fx():
 # ── prices (pure part tested in test_group_prices.py) ──────────────────────────
 def stats(bars, today):
     """bars: [(date, high, low, close, volume)] oldest first, one stock, no gaps filled.
-    Returns the price fields in the stock's own currency, or None if there is no recent bar."""
+    Returns the price fields in the stock's own currency, or None if there is no recent bar.
+    The moves follow price_stats.py, the one definition the whole site uses (#129)."""
     bars = [b for b in bars if b[3] is not None and b[3] == b[3]]     # drop empty (NaN) days
     if len(bars) < 2 or today - bars[-1][0] > STALE_AFTER:
         return None
-    dates = [b[0] for b in bars]
-    close = [b[3] for b in bars]
-    last, last_date = close[-1], dates[-1]
-
-    def pct(old):
-        return round((last - old) / old * 100, 2) if old else None      # no reference: unknown, not 0
-
-    month_ago = last_date - timedelta(days=30)
-    in_month = [i for i, d in enumerate(dates) if d >= month_ago]
-    in_year = [i for i, d in enumerate(dates) if d.year == last_date.year]
+    m = price_stats.moves(bars)
+    last_date = bars[-1][0]
     vols = [b[4] or 0 for b in bars]
-    highs = [b[1] for b in bars if b[1] == b[1] and b[1] is not None]
-    lows = [b[2] for b in bars if b[2] == b[2] and b[2] is not None]
+    in_month = [i for i, b in enumerate(bars) if b[0] > last_date - timedelta(days=30)]
     return {
-        "price": last,
-        "price_as_of": last_date.isoformat(),
-        "change_1d": pct(close[-2]),
-        "change_1w": pct(close[-6]) if len(close) >= 6 else None,
-        "change_1m": pct(close[in_month[0]]) if in_month else None,
-        "change_ytd": pct(close[in_year[0]]) if in_year else None,
-        "return_1yr": round((last - close[0]) / close[0] * 100) if close[0] else None,
-        "high": max(highs) if highs else last,
-        "low": min(lows) if lows else last,
+        "price": m["price"],
+        "price_as_of": m["price_as_of"],
+        "change_1d": m["change_1d"],
+        "change_1w": m["change_1w"],
+        "change_1m": m["change_1m"],
+        "change_ytd": m["change_ytd"],
+        "return_1yr": round(m["change_1y"]) if m["change_1y"] is not None else None,
+        "high": m["high_52w"],
+        "low": m["low_52w"],
         "vol_1d": int(vols[-1]),
         "vol_1w": int(sum(vols[-5:])),
         "vol_1m": int(sum(vols[i] for i in in_month)),
-        "checks": data_gate.series_checks(close),      # for the data gate (#128); not shown on pages
+        "checks": data_gate.series_checks([b[3] for b in bars]),   # for the data gate (#128); not shown on pages
     }
 
 
@@ -172,15 +165,16 @@ def fetch_prices(symbols, today, exchange_of):
     missing from a batch or a day behind their exchange are fetched again on their own."""
     import yfinance as yf
     out = {}
-    for start in range(0, len(symbols), BATCH):
-        chunk = symbols[start:start + BATCH]
+    start = (today - timedelta(days=price_stats.HISTORY_DAYS)).isoformat()   # 1Y and YTD need older closes
+    for first in range(0, len(symbols), BATCH):
+        chunk = symbols[first:first + BATCH]
         for attempt in range(4):
             try:
-                df = yf.download(chunk, period="1y", interval="1d", group_by="ticker",
+                df = yf.download(chunk, start=start, interval="1d", group_by="ticker",
                                  auto_adjust=False, progress=False, threads=True)
                 break
             except Exception as e:
-                print(f"  batch {start // BATCH + 1}: {str(e)[:80]} — retrying")
+                print(f"  batch {first // BATCH + 1}: {str(e)[:80]} — retrying")
                 time.sleep(2 ** attempt + random.random())
         else:
             continue
@@ -193,13 +187,13 @@ def fetch_prices(symbols, today, exchange_of):
             s = stats(bars, today)
             if s:
                 out[y] = s
-        print(f"  prices {min(start + BATCH, len(symbols))}/{len(symbols)}: {len(out)} ok so far")
+        print(f"  prices {min(first + BATCH, len(symbols))}/{len(symbols)}: {len(out)} ok so far")
         time.sleep(1 + random.random())
     again = sorted(set(symbols) - set(out)) + laggards(out, exchange_of)
     for y in again:
         try:
             tk = yf.Ticker(y)
-            bars = fill_last_close(_bars(tk.history(period="1y", auto_adjust=False)), tk.fast_info.last_price)
+            bars = fill_last_close(_bars(tk.history(start=start, auto_adjust=False)), tk.fast_info.last_price)
             s = stats(bars, today)
         except Exception:
             s = None
@@ -382,6 +376,8 @@ def news_for(cache, yahoo, now):
 
 # ── rows ───────────────────────────────────────────────────────────────────────
 def fmt_gbp(v):
+    if v is None:
+        return None
     return str(round(v)) if v >= 10 else (f"{v:.2f}" if v >= 1 else f"{v:.3f}")
 
 
@@ -393,14 +389,16 @@ def fmt_pct(v, digits=2):
 def bar_pct(price, low, high):
     if low is not None and high is not None and high > low:
         return min(99, max(1, round((price - low) / (high - low) * 100)))
-    return 50
+    return None         # no 52-week range: unknown, not the middle (#128)
 
 
 def make_row(t, a, s, f, fx, themes, category):
     """One stock in the sector pages' format. s: stats (own currency), f: fundamentals or {}."""
     k = to_gbp_factor(a["currency"], fx)
     usd = fx["USD"]
-    p, lo, hi = s["price"] * k, s["low"] * k, s["high"] * k
+    p = s["price"] * k
+    lo = s["low"] * k if s["low"] is not None else None       # no 52-week range: leave it empty
+    hi = s["high"] * k if s["high"] is not None else None
     mc = f.get("market_cap")
     mk = to_gbp_factor(f.get("market_cap_currency"), fx) if mc else None
     mc_gbp_b = round(mc * mk / 1e9, 3) if mc and mk else None
@@ -410,8 +408,8 @@ def make_row(t, a, s, f, fx, themes, category):
         "change_1d": fmt_pct(s["change_1d"]), "change_1w": fmt_pct(s["change_1w"]),
         "change_1m": fmt_pct(s["change_1m"]), "change_ytd": fmt_pct(s["change_ytd"]),
         "return_1yr": fmt_pct(s["return_1yr"], 0),
-        "low_gbp": fmt_gbp(lo), "low_usd": round(lo * usd, 2),
-        "high_gbp": fmt_gbp(hi), "high_usd": round(hi * usd, 2),
+        "low_gbp": fmt_gbp(lo), "low_usd": round(lo * usd, 2) if lo is not None else None,
+        "high_gbp": fmt_gbp(hi), "high_usd": round(hi * usd, 2) if hi is not None else None,
         "bar_pct": bar_pct(p, lo, hi),
         "market_cap_gbp_b": mc_gbp_b, "market_cap_usd_b": round(mc_gbp_b * usd, 3) if mc_gbp_b else None,
         "beta": f.get("beta"), "pe_ratio": f.get("pe_ratio"), "avg_volume_m": f.get("avg_volume_m"),
@@ -441,6 +439,43 @@ def gate_diag(prices, cache, currency_of):
         if q and currency_of.get(y) and q != currency_of[y]:
             currency[y] = f"universe.yaml says {currency_of[y]}, Yahoo says {q}"
     return {"priced": sorted(prices), "series": series, "flat": flat, "currency": currency}
+
+
+# ── theme pages (#129): AI and Defence from this script, in their pages' format ─────
+THEME_FOLDERS = ["AI", "Defence"]
+
+
+def theme_row(t, a, s, f, fx, themes, category, speculative):
+    """A theme page row: the group row, with the theme's own category and the speculative mark."""
+    row = make_row(t, a, s, f, fx, themes, category)
+    if speculative and row["return_1yr"] is not None:
+        row["return_1yr"] += "*"
+    return row
+
+
+def write_theme(theme, members, assets, prices, cache, news, fx, themes, now, updated):
+    """<theme>/prices.json + prices-data.js: {updated, fx_gbp_usd, stocks}, members in universe order.
+    A stock Yahoo missed keeps its last good row. Returns (rows written, tickers kept)."""
+    kept_rows = previous_stats({"path": theme})
+    rows, kept = [], []
+    for t, category in members:
+        a = assets.get(t)
+        if not a:
+            continue
+        s = prices.get(a["yahoo"])
+        if s:
+            row = theme_row(t, a, s, cache.get(a["yahoo"]) or {}, fx, themes, category, a.get("speculative"))
+            row["news"], row["news_sentiment"] = news_for(news, a["yahoo"], now)
+            rows.append(row)
+        elif t in kept_rows:
+            rows.append(kept_rows[t])
+            kept.append(t)
+    data = {"updated": updated, "fx_gbp_usd": round(fx["USD"], 4), "stocks": rows}
+    with open(os.path.join(ROOT, theme, "prices.json"), "w", encoding="utf-8") as f:
+        json.dump(data, f, indent=2)
+    with open(os.path.join(ROOT, theme, "prices-data.js"), "w", encoding="utf-8") as f:
+        f.write(f"window.PRICES_DATA = {json.dumps(data, indent=2)};\n")
+    return len(rows), kept
 
 
 def previous_stats(group):
@@ -534,7 +569,9 @@ def main(argv=None):
     themes = {t: by_yahoo.get(a["yahoo"], []) for t, a in u["assets"].items()}
     gs = groups(assets)
     in_groups = sorted({t for g in gs.values() for t in g["tickers"]})
-    symbols = sorted({assets[t]["yahoo"] for t in in_groups})
+    theme_members = {th: u["sectors"][th] for th in THEME_FOLDERS}      # #129: AI and Defence priced here too
+    in_themes = {t for m in theme_members.values() for t, _ in m}
+    symbols = sorted({assets[t]["yahoo"] for t in set(in_groups) | in_themes})
     now = datetime.now(timezone.utc)
     print(f"{len(gs)} groups, {len(in_groups)} stocks, {len(symbols)} Yahoo symbols")
 
@@ -597,6 +634,11 @@ def main(argv=None):
             f.write(f"window.PRICES_DATA = {json.dumps(data, separators=(',', ':'))};\n")
         status["groups"][gid] = {"name": g["name"], "kind": g["kind"], "path": g["path"],
                                  "stocks": len(rows), "members": len(g["tickers"])}
+    status["themes"] = {}
+    for th, members in theme_members.items():
+        n, kept = write_theme(th, members, assets, prices, cache, news, fx, themes, now, updated)
+        status["themes"][th] = {"path": f"{th}/prices-data.js", "stocks": n, "members": len(members)}
+        status["missing"] += kept
     status["missing"] = sorted(set(status["missing"]))
     status["diag"] = gate_diag(prices, cache, {a["yahoo"]: a["currency"] for a in assets.values()})
     write_all(gs, all_rows, updated, fx)

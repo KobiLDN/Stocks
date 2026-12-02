@@ -2,6 +2,8 @@
 
 This file is for any AI or human contributor working in this repo.
 
+> **Since #129 (Dec 2026) the AI prices come from `update_group_prices.py` at the repo root.** `AI_update_prices.py` is gone; the notes below that mention it are history. Stocks are listed in `universe.yaml`.
+
 ## Read order before editing
 
 1. `AGENTS.md` (this file)

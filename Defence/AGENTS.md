@@ -62,7 +62,7 @@ All Defence pages load `../shared.css` for shared styles (reset, body, ticker ta
 
 ```
 cd Defence
-python Defence_update_prices.py  # refresh prices
+# prices: update_group_prices.py at the repo root writes Defence/prices*.json (#129)
 python Defence_generate_signals_local.py # refresh signals (requires key.txt)
 ```
 
