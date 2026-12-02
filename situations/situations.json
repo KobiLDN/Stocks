@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 14:13",
+ "updated": "2026-12-02 15:38",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 49,
+ "count": 50,
  "situations": [
   {
    "ticker": "CORZ",
@@ -239,39 +239,6 @@
    "price_at_flag": 45.27
   },
   {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": "Vertex Pharmaceuticals (VRTX) Fell On An FDA Delay, Is It Still 12% Below Fair Value?",
-   "title": "FDA decision on povetacicept for IgA nephropathy extended",
-   "summary": "FDA extended PDUFA date for povetacicept BLA to Feb 28, 2027 after a major amendment request. Approval would open a new kidney franchise; rejection or further delay would hurt pipeline hopes.",
-   "key_date": "2027-02-28",
-   "outcomes": [
-    {
-     "label": "Approval by Feb 28",
-     "probability": 0.6,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Complete response letter / rejection",
-     "probability": 0.25,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Further delay beyond Feb 28",
-     "probability": 0.15,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 2.5,
-   "lean": "up",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 527.8
-  },
-  {
    "ticker": "CRWD",
    "type": "takeover",
    "source": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
@@ -338,34 +305,6 @@
    "price_at_flag": 259.71
   },
   {
-   "ticker": "LITE",
-   "type": "takeover",
-   "source": "Marvell CEO Calls ‘Scale-Up And Scale-In’ Key To Lumentum Deal — Sees $11B In Additional Sales By 2031",
-   "title": "Marvell's Acquisition of Lumentum Pending Approval",
-   "summary": "Marvell's $11.5B acquisition of Lumentum is pending regulatory and shareholder approvals. The outcome determines Lumentum's path.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal closes successfully",
-     "probability": 0.7,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Deal blocked or renegotiated",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": -0.5,
-   "lean": "up",
-   "id": "LITE:takeover",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 580.35
-  },
-  {
    "ticker": "RXRX",
    "type": "results",
    "source": "Recursion Pharmaceuticals Targets 2027 Phase 3 Trial After FDA Alignment on Key Endpoint",
@@ -397,6 +336,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 3.04
+  },
+  {
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": null,
+   "title": "FDA decision on povetacicept for IgA nephropathy delayed to Feb 2027",
+   "summary": "FDA extended review for Vertex's kidney disease drug by 3 months, decision now due Feb 28, 2027. Analysts remain bullish but approval is uncertain.",
+   "key_date": "2027-02-28",
+   "outcomes": [
+    {
+     "label": "Approval",
+     "probability": 0.7,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Denial",
+     "probability": 0.15,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Further delay",
+     "probability": 0.15,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.85,
+   "p_up": 0.7,
+   "expected_move": 5.2,
+   "lean": "up",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 527.8
   },
   {
    "ticker": "TSLA",
@@ -597,39 +569,6 @@
    "price_at_flag": 2.01
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
-   "title": "Congressional hearing on AI chip diversion to China",
-   "summary": "CEO Jensen Huang testified that AI chips were diverted to China despite export controls. Lawmakers expressed dissatisfaction, raising risk of tighter restrictions or penalties that could impact revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No new restrictions",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Moderate new export controls",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Severe penalties or broad ban",
-     "probability": 0.2,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": -7.0,
-   "lean": "down",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 152.55
-  },
-  {
    "ticker": "ASML",
    "type": "regulatory",
    "source": "ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns",
@@ -795,6 +734,39 @@
    "price_at_flag": 159.32
   },
   {
+   "ticker": "AVGO",
+   "type": "results",
+   "source": "Broadcom Could Lift Its AI Revenue Guide to “$120 Billion,” Says Stephanie Link. Its Next Report Is the Test",
+   "title": "Broadcom upcoming earnings report with AI revenue guide in focus",
+   "summary": "Broadcom's next earnings report is seen as a test for AI revenue guidance, with potential for large moves given stock is 29% off highs.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In-line results",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss and lower guidance",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 0.8,
+   "lean": "up",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 301.08
+  },
+  {
    "ticker": "CRDO",
    "type": "results",
    "source": "Credo Is Still Down 15% in 2026: Will Its Dec. 1 Report Mark the Bottom?",
@@ -861,39 +833,6 @@
    "price_at_flag": 260.89
   },
   {
-   "ticker": "CRM",
-   "type": "results",
-   "source": "Salesforce Is “Way Too Low,” Says Jim Cramer. Its December 2 Guidance Has to Prove It",
-   "title": "Salesforce guidance due Dec 2 must prove AI growth",
-   "summary": "Jim Cramer says CRM is 'way too low' but guidance must prove AI momentum. Stock is down 14% in a month; a weak outlook could extend losses, while strong AI uptake could reverse.",
-   "key_date": "2026-12-02",
-   "outcomes": [
-    {
-     "label": "In-line guidance",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Strong guidance beat",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Weak guidance miss",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.2,
-   "lean": "up",
-   "id": "CRM:results",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 197.21
-  },
-  {
    "ticker": "WULF",
    "type": "activist",
    "source": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
@@ -958,39 +897,6 @@
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-02",
    "price_at_flag": 156.67
-  },
-  {
-   "ticker": "AVGO",
-   "type": "results",
-   "source": "Broadcom Is the Real Winner as TPUs Beat Nvidia on Performance per Dollar",
-   "title": "Broadcom Q4 earnings and FY2027 AI revenue outlook",
-   "summary": "Broadcom reports Dec 9; key is whether it maintains its $115B FY2027 AI revenue guide after Google reportedly cut TPU 8i orders. The stock has sold off on the report and trades at 18x forward earnings.",
-   "key_date": "2026-12-09",
-   "outcomes": [
-    {
-     "label": "Guide cut moderately (10-20%)",
-     "probability": 0.45,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Guide maintained or raised",
-     "probability": 0.35,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Guide cut sharply (>20%)",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.55,
-   "p_up": 0.35,
-   "expected_move": -3.4,
-   "lean": "down",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 301.08
   },
   {
    "ticker": "T",
@@ -1209,6 +1115,39 @@
    "price_at_flag": 59.65
   },
   {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
+   "title": "Congressional hearing on AI chip diversion to China; potential new export controls",
+   "summary": "Lawmakers dissatisfied with Huang's testimony; new restrictions on AI chip exports to China are under consideration, which could impact NVIDIA's revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No new restrictions",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "New strict export controls",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Moderate restrictions",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.5,
+   "expected_move": -3.0,
+   "lean": "either way",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 152.55
+  },
+  {
    "ticker": "SAN.PA",
    "type": "financing",
    "source": "Sanofi weighs $35 billion bond sale to refinance Insmed buyout loan - Bloomberg",
@@ -1268,6 +1207,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
    "price_at_flag": 150.37
+  },
+  {
+   "ticker": "CRM",
+   "type": "results",
+   "source": null,
+   "title": "Salesforce guidance update on December 2",
+   "summary": "Salesforce providing guidance update today; analysts split on AI strategy and Braze acquisition impact, with Cramer calling stock 'way too low'.",
+   "key_date": "2026-12-02",
+   "outcomes": [
+    {
+     "label": "In-line guidance",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Positive guidance raise",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Negative guidance cut",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.8,
+   "expected_move": 1.4,
+   "lean": "up",
+   "id": "CRM:results",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 197.21
   },
   {
    "ticker": "UBER",
@@ -1331,36 +1303,97 @@
    "price_at_flag": 30.3
   },
   {
-   "ticker": "TRGP",
+   "ticker": "LITE",
    "type": "takeover",
-   "source": "Targa Resources to buy Kinetik in $13.3bn cash-and-stock deal",
-   "title": "Targa Resources' $13.3B Kinetik buyout pending shareholder votes",
-   "summary": "Targa announced a $13.3B cash-and-stock deal to buy Kinetik. The deal is not yet closed; shareholder approval and regulatory clearance are pending. If blocked or renegotiated, shares could move.",
+   "source": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
+   "title": "Lumentum pending acquisition by Marvell",
+   "summary": "Marvell's acquisition of Lumentum is under regulatory review; analysts split on deal value and stock fair value trimmed.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Deal closes as announced",
-     "probability": 0.7,
-     "move_pct": 3.0
+     "label": "Approval and close",
+     "probability": 0.8,
+     "move_pct": 5.0
     },
     {
-     "label": "Deal blocked or delayed",
-     "probability": 0.2,
+     "label": "Regulatory delay",
+     "probability": 0.1,
      "move_pct": -10.0
     },
     {
-     "label": "Improved terms for Targa",
+     "label": "Blocked",
      "probability": 0.1,
-     "move_pct": 8.0
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.2,
    "p_up": 0.8,
-   "expected_move": 0.9,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 580.35
+  },
+  {
+   "ticker": "TSLA",
+   "type": "regulatory",
+   "source": null,
+   "title": "Tesla Chair Robyn Denholm shareholder vote",
+   "summary": "Shareholders vote on whether Chair Robyn Denholm serves another three-year term. Outcome could signal board stability or trigger governance changes.",
+   "key_date": "2026-12-03",
+   "outcomes": [
+    {
+     "label": "Denholm reelected",
+     "probability": 0.85,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Denholm voted out",
+     "probability": 0.15,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.85,
+   "expected_move": 0.2,
+   "lean": "up",
+   "id": "TSLA:regulatory",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 423.91
+  },
+  {
+   "ticker": "TRGP",
+   "type": "takeover",
+   "source": "Targa Resources to buy Kinetik in $13.3bn cash-and-stock deal",
+   "title": "Targa Resources pending $13.3B acquisition of Kinetik",
+   "summary": "Targa announced cash-and-stock deal for Kinetik; pending shareholder and regulatory approvals, could boost Permian growth profile.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Completion",
+     "probability": 0.85,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Regulatory delay",
+     "probability": 0.1,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Blocked",
+     "probability": 0.05,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.05,
+   "p_up": 0.85,
+   "expected_move": 3.0,
    "lean": "up",
    "id": "TRGP:takeover",
    "first_flagged": "2026-11-28",
-   "last_seen": "2026-12-01",
+   "last_seen": "2026-12-02",
    "price_at_flag": 280.55
   },
   {

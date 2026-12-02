@@ -1285,5 +1285,16 @@
 "p_up": 0.8,
 "expected_move": 0.0,
 "lean": "up"
+},
+{
+"id": "TSLA:regulatory",
+"date": "2026-12-02",
+"ticker": "TSLA",
+"type": "regulatory",
+"price_usd": 423.91,
+"p_big": 0.15,
+"p_up": 0.85,
+"expected_move": 0.2,
+"lean": "up"
 }
 ]
