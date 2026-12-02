@@ -1,11 +1,11 @@
 window.MARKET_DATA = {
-  "updated": "2026-12-02 21:04",
+  "updated": "2026-12-02 21:24",
   "spy": {
-    "price": 738.82,
+    "price": 738.86,
     "change_1d": -0.03,
     "change_1w": 3.09,
-    "change_1m": -1.77,
-    "change_ytd": 8.34,
+    "change_1m": -1.76,
+    "change_ytd": 8.35,
     "change_1y": 8.41
   },
   "qqq": {
@@ -17,8 +17,8 @@ window.MARKET_DATA = {
     "change_1y": 7.12
   },
   "vix": {
-    "level": 18.21,
-    "change_1d": -5.45,
+    "level": 18.39,
+    "change_1d": -4.52,
     "regime": "rotation",
     "signal": "normal"
   },
