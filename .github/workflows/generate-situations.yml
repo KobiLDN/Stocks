@@ -2,7 +2,9 @@ name: Generate Situations
 
 # Stocks with an unresolved event that could move the price a lot, with the AI's odds
 # (generate_situations.py -> situations/, read by situations.html). Runs after every price update
-# on main (07:30, 15:30, 20:30 London), so news shows up within the hour.
+# on main (07:30, 15:30, 20:30 London), so news shows up within the hour. Only when that run really
+# published prices (#128): a run that changed nothing, or was held back whole by the data gate, would
+# only ask the AI again about the same data.
 on:
   workflow_run:
     workflows: ["Update Prices"]
@@ -19,20 +21,37 @@ concurrency:
 
 jobs:
   generate:
-    # workflow_run fires for price runs on any branch; only main's results feed the live page
-    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.head_branch == 'main' && github.event.workflow_run.conclusion == 'success')
+    # workflow_run fires for price runs on any branch; only main's results feed the live page.
+    # "failure" too: a run whose data gate held back one file still published the others.
+    if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.head_branch == 'main' && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
         with:
           ref: ${{ github.ref }}
+          fetch-depth: 50
+
+      # #128: did the price run that triggered this publish anything? Its commit says "Update prices".
+      - name: Did the price run publish?
+        id: published
+        run: |
+          if [ "${{ github.event_name }}" != "workflow_run" ]; then echo "yes=true" >> "$GITHUB_OUTPUT"; exit 0; fi
+          SINCE="${{ github.event.workflow_run.run_started_at }}"
+          if [ -n "$(git log --since="$SINCE" --grep='^Update prices' --format=%h)" ]; then
+            echo "yes=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "The price run started at $SINCE published nothing: no new situations run."
+            echo "yes=false" >> "$GITHUB_OUTPUT"
+          fi
 
       - uses: actions/setup-python@v5
+        if: steps.published.outputs.yes == 'true'
         with:
           python-version: '3.12'
           cache: pip
 
       - name: Find situations
+        if: steps.published.outputs.yes == 'true'
         env:
           OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
         run: |
@@ -40,6 +59,7 @@ jobs:
           python generate_situations.py
 
       - name: Commit and push if changed
+        if: steps.published.outputs.yes == 'true'
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

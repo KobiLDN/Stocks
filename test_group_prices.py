@@ -116,10 +116,12 @@ class Money(unittest.TestCase):
 class Schedule(unittest.TestCase):
     def test_due_once_a_day_oldest_first(self):
         now = datetime(2026, 11, 23, 8, 0, tzinfo=timezone.utc)
-        cache = {"A": {"fetched": (now - timedelta(hours=2)).isoformat()},
-                 "B": {"fetched": (now - timedelta(hours=30)).isoformat()},
-                 "C": {"fetched": (now - timedelta(days=3)).isoformat()}}
+        cache = {"A": {"fetched": (now - timedelta(hours=2)).isoformat(), "quote_currency": "USD"},
+                 "B": {"fetched": (now - timedelta(hours=30)).isoformat(), "quote_currency": "USD"},
+                 "C": {"fetched": (now - timedelta(days=3)).isoformat(), "quote_currency": "USD"}}
         self.assertEqual(gp.due(cache, ["A", "B", "C", "D"], now), ["D", "C", "B"])
+        cache["A"].pop("quote_currency")                 # cached before #128: fetch again for the gate
+        self.assertEqual(gp.due(cache, ["A", "B", "C", "D"], now)[:2], ["A", "D"])
 
 
 class News(unittest.TestCase):

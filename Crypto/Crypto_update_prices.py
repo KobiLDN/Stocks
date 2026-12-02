@@ -101,9 +101,9 @@ def fetch_cmc_quotes():
         q = entry["quote"]["USD"]
         quotes[cmc_sym] = {
             "price_usd":  q["price"],
-            "change_1d":  q.get("percent_change_24h") or 0.0,
-            "change_1w":  q.get("percent_change_7d")  or 0.0,
-            "change_1m":  q.get("percent_change_30d") or 0.0,
+            "change_1d":  q.get("percent_change_24h"),   # none = unknown, not +0.00% (#128)
+            "change_1w":  q.get("percent_change_7d"),   # none = unknown, not +0.00% (#128)
+            "change_1m":  q.get("percent_change_30d"),   # none = unknown, not +0.00% (#128)
             # note: percent_change_90d NOT stored — it's not YTD, CoinGecko provides true YTD
             "market_cap": q.get("market_cap"),
             "volume_24h": q.get("volume_24h"),
@@ -139,9 +139,9 @@ def _cmc_quotes_by_symbol(symbols):
         q = entry["quote"]["USD"]
         quotes[sym] = {
             "price_usd":  q["price"],
-            "change_1d":  q.get("percent_change_24h") or 0.0,
-            "change_1w":  q.get("percent_change_7d")  or 0.0,
-            "change_1m":  q.get("percent_change_30d") or 0.0,
+            "change_1d":  q.get("percent_change_24h"),   # none = unknown, not +0.00% (#128)
+            "change_1w":  q.get("percent_change_7d"),   # none = unknown, not +0.00% (#128)
+            "change_1m":  q.get("percent_change_30d"),   # none = unknown, not +0.00% (#128)
             "market_cap": q.get("market_cap"),
             "volume_24h": q.get("volume_24h"),
             "cmc_rank":   entry.get("cmc_rank"),
@@ -395,6 +395,8 @@ def to_gbp(price_usd, gbp_usd):
 
 
 def fmt_gbp(val):
+    if val is None:
+        return None
     if val >= 10:
         return str(round(val))
     elif val >= 1:
@@ -411,7 +413,7 @@ def bar_pct(current, low, high):
     if low and high and high > low:
         pct = (current - low) / (high - low) * 100
         return min(99, max(1, round(pct)))
-    return 50
+    return None         # no 52-week range: unknown, not the middle
 
 
 def write_json(results, gbp_usd, today_str):
@@ -440,15 +442,15 @@ def write_json(results, gbp_usd, today_str):
             "exchange":         exchange,
             "price_gbp":        fmt_gbp(r["price_gbp"]),
             "price_usd":        round(r["price_usd"], 6),
-            "change_1d":        f"{r['change_1d']:+.2f}%",
-            "change_1w":        f"{r['change_1w']:+.2f}%",
-            "change_1m":        f"{r['change_1m']:+.2f}%",
+            "change_1d":        (f"{r['change_1d']:+.2f}%" if r['change_1d'] is not None else None),
+            "change_1w":        (f"{r['change_1w']:+.2f}%" if r['change_1w'] is not None else None),
+            "change_1m":        (f"{r['change_1m']:+.2f}%" if r['change_1m'] is not None else None),
             "change_ytd":       f"{r['change_ytd']:+.2f}%" if r['change_ytd'] is not None else None,
             "return_1yr":       f"{r['change_ytd']:+.0f}%" if r['change_ytd'] is not None else None,
             "low_gbp":          fmt_gbp(r["low_gbp"]),
-            "low_usd":          round(r["low_usd"], 6),
+            "low_usd":          round(r["low_usd"], 6) if r["low_usd"] is not None else None,
             "high_gbp":         fmt_gbp(r["high_gbp"]),
-            "high_usd":         round(r["high_usd"], 6),
+            "high_usd":         round(r["high_usd"], 6) if r["high_usd"] is not None else None,
             "bar_pct":          r["bar_pct"],
             "market_cap_gbp_b": mc_gbp_b,
             "market_cap_usd_b": mc_usd_b,
@@ -547,10 +549,11 @@ def main():
             # 52-week range from CoinGecko (min/max of 365-day price series)
             low_raw  = low_map.get(ticker)
             high_raw = high_map.get(ticker)
-            low_gbp  = to_gbp(low_raw,  gbp_usd) if low_raw  else price_gbp * 0.5
-            high_gbp = to_gbp(high_raw, gbp_usd) if high_raw else price_gbp * 1.5
-            low_usd  = low_raw  if low_raw  else price_usd * 0.5
-            high_usd = high_raw if high_raw else price_usd * 1.5
+            # no range from CoinGecko: leave it empty (#128), never a made-up one
+            low_gbp  = to_gbp(low_raw,  gbp_usd) if low_raw  else None
+            high_gbp = to_gbp(high_raw, gbp_usd) if high_raw else None
+            low_usd  = low_raw  if low_raw  else None
+            high_usd = high_raw if high_raw else None
             bp = bar_pct(price_gbp, low_gbp, high_gbp)
 
             # YTD: true Jan 1 → today via CoinGecko. No CMC fallback — CMC's
@@ -574,9 +577,9 @@ def main():
             results[ticker] = {
                 "price_usd":      price_usd,
                 "price_gbp":      price_gbp,
-                "change_1d":      round(q["change_1d"], 2),
-                "change_1w":      round(q["change_1w"], 2),
-                "change_1m":      round(q["change_1m"], 2),
+                "change_1d":      round(q["change_1d"], 2) if q["change_1d"] is not None else None,
+                "change_1w":      round(q["change_1w"], 2) if q["change_1w"] is not None else None,
+                "change_1m":      round(q["change_1m"], 2) if q["change_1m"] is not None else None,
                 "change_ytd":     change_ytd,
                 "low_gbp":        low_gbp,
                 "low_usd":        low_usd,
@@ -600,9 +603,9 @@ def main():
             ytd_str = f"(ytd: {change_ytd:+.2f}%)" if change_ytd is not None else "(ytd: N/A)"
             print(
                 f"£{fmt_gbp(price_gbp)}  "
-                f"(1d: {q['change_1d']:+.2f}%)  "
-                f"(1w: {q['change_1w']:+.2f}%)  "
-                f"(1m: {q['change_1m']:+.2f}%)  "
+                f"(1d: {q['change_1d']}%)  "
+                f"(1w: {q['change_1w']}%)  "
+                f"(1m: {q['change_1m']}%)  "
                 + ytd_str + news_note
             )
 

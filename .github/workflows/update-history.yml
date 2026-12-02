@@ -137,13 +137,18 @@ jobs:
       - name: Build track record
         run: python -m history.track_record --out track-record.json
 
+      # #128: the nightly bars run's data flags (split-like / x100 jumps, currency mismatches) for /health
+      - name: Publish recent data flags
+        run: python -m history.flags --out data-flags.json
+
       - name: Commit and push if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add track-record.json
-          if git diff --cached --quiet -- track-record.json; then
-            echo "Track record unchanged."
+          if [ -f data-flags.json ]; then git add data-flags.json; fi
+          if git diff --cached --quiet -- track-record.json data-flags.json; then
+            echo "Track record and data flags unchanged."
           else
             git commit -m "Update track record — $(date -u '+%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3 4; do

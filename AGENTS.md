@@ -90,14 +90,12 @@ Stocks/
 └── monitoring/           ← page check, export contract test, freshness rules
 ```
 
-## Leaf pages (Market + RSS)
+## Leaf pages (News, Glossary, Situations, Track Record)
 
-`market.html` and `rss.html` are leaf pages — they have a **left-rail only**, no nav-panel or bottom-tabs. Key rules when editing:
+`news.html`, `glossary.html`, `situations.html` and `track-record.html` are leaf pages: they have a **left-rail only**, no nav-panel or bottom-tabs. (`market.html` is now only a redirect, and the old `rss.html` is gone: the RSS headlines are on `news.html`, from `rss-data.js`.) Key rules when editing:
 
-- `body[data-layout="rail"]` — same as sector pages, but no `<div class="nav-panel">` block
-- All hrefs are **root-relative** (`market.html`, `AI/index.html`, not `../AI/...`)
-- Data loaded via `<script src="market-data.js">` (market) or `<script src="rss-data.js">` (RSS)
-- Left-rail active pill: `market.html` → `href="market.html"` active, RSS → `href="rss.html"` active
+- `body[data-layout="rail"]`: same as sector pages, but no `<div class="nav-panel">` block
+- All hrefs are **root-relative** (`news.html`, `AI/index.html`, not `../AI/...`)
 - Cross-sector JS fetches use root-relative paths: `'AI/prices-data.js'` not `'../AI/prices-data.js'`
 
 **`glossary.html`** (left-rail leaf page, 📖 below Technology): every definition is one entry in the `GROUPS` array in the page; entries have an `id` for deep links (`glossary.html#conf`). **When you add a column, metric or signal type to the site, add its glossary entry in the same PR**, and write it from how the code really computes it.

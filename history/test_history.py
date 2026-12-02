@@ -701,3 +701,14 @@ def subprocess_shallow():
     import subprocess
     out = subprocess.run(["git", "rev-parse", "--is-shallow-repository"], capture_output=True, text=True, cwd=db.ROOT)
     return out.stdout.strip() != "false"
+
+
+class RecentFlags(unittest.TestCase):          # #128: data-flags.json for /health
+    def test_recent_newest_first(self):
+        from history import flags
+        rows = [{"symbol": "A", "date": "2026-11-20", "kind": "unit_jump", "detail": "x0.01"},
+                {"symbol": "B", "date": "2026-12-01", "kind": "split_like_jump", "detail": "~4:1"},
+                {"symbol": "C", "date": "2026-10-01", "kind": "coarse_prices", "detail": "old"}]
+        out, since = flags.recent(rows, _dt.date(2026, 12, 2), 14)
+        self.assertEqual(since, "2026-11-18")
+        self.assertEqual([r["symbol"] for r in out], ["B", "A"])

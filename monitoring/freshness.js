@@ -66,8 +66,32 @@ export function lastDueSlot(stream, nowMs) {
   return best;
 }
 
+// Data checks (#128): the data gate's result (groups/status.json "gate", written by data_gate.py on
+// every price run) and the nightly history flags (data-flags.json, history/flags.py).
+// Hard failures make /health unhealthy; soft ones and flags are listed but keep it 200.
+export function dataChecks(status, flags) {
+  const gate = status && status.gate;
+  const soft = (gate && gate.soft) || [];
+  const counts = {};
+  for (const i of soft) counts[i.check] = (counts[i.check] || 0) + 1;
+  const flagList = (flags && flags.flags) || [];
+  const flagKinds = {};
+  for (const f of flagList) flagKinds[f.kind] = (flagKinds[f.kind] || 0) + 1;
+  const hard = (gate && gate.hard) || [];
+  return {
+    // no gate result yet (before #128's first run) counts as passing, not as a failure
+    ok: hard.length === 0,
+    checked_at: (gate && gate.checked_at) || null,
+    hard,
+    kept_files: (gate && gate.kept_files) || [],
+    soft_counts: counts,
+    soft: soft.slice(0, 100),
+    flags: { since: (flags && flags.since) || null, count: flagList.length, kinds: flagKinds, recent: flagList.slice(0, 50) },
+  };
+}
+
 // asOf: { streamKey: epoch ms | null }. Returns the /health payload.
-export function evaluate(nowMs, asOf, streams = STREAMS) {
+export function evaluate(nowMs, asOf, streams = STREAMS, data = null) {
   const iso = ms => (ms === null || ms === undefined ? null : new Date(ms).toISOString());
   const out = {};
   for (const [key, stream] of Object.entries(streams)) {
@@ -76,6 +100,10 @@ export function evaluate(nowMs, asOf, streams = STREAMS) {
     const stale = due !== null && (as === null || as < due);
     out[key] = { label: stream.label, as_of: iso(as), last_due_run: iso(due), grace_min: stream.graceMin, stale };
   }
-  const ok = Object.values(out).every(s => !s.stale);
-  return { ok, status: ok ? 'ok' : 'stale', checked_at: iso(nowMs), streams: out };
+  const fresh = Object.values(out).every(s => !s.stale);
+  const dataOk = !data || data.ok;
+  const status = !fresh ? 'stale' : !dataOk ? 'bad_data' : 'ok';
+  const result = { ok: fresh && dataOk, status, checked_at: iso(nowMs), streams: out };
+  if (data) result.data = data;
+  return result;
 }

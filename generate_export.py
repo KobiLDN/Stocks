@@ -2,7 +2,7 @@
 generate_export.py — every stock on the site in one dated snapshot + updates manifest
 Run: python generate_export.py  (from repo root)
 Also called by .github/workflows/generate-export.yml after each evening price update.
-If T212_API_KEY env var is set, portfolio positions are fetched and merged in.
+Account data never goes in here: the portfolio repo owns its holdings (the Trading 212 fetch was removed, #128).
 
 Since #88 (Nov 2026): one row per stock, read from the 11 sector groups' price files plus Crypto.
 `sector` is the stock's official sector ("Crypto" for coins); `themes`, `markets` and `t212` say
@@ -14,64 +14,12 @@ runs and the FTSE 100 run); a stock picked by several runs appears once, with al
 import json, re, csv, os, glob
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
-from pathlib import Path
 
 BASE    = os.path.dirname(os.path.abspath(__file__))
 # Themes that still have their own signal run (#88 retired Biotech, Energy, Mega-Cap and Tech)
 THEME_RUNS = ["AI", "Defence", "Crypto"]
 # Theme price files: extra news headlines, and Crypto's rows (coins are in no sector group)
 THEMES = ["AI", "Crypto", "Defence"]
-
-# T212 ticker → canonical universe ticker (OTC / ADR aliases)
-TICKER_ALIASES = {
-    "KXIAY": "285A",   # Kioxia Holdings US OTC = TSE 285A
-}
-
-# ── T212 portfolio fetch (optional) ──────────────────────────────────────────
-def fetch_t212_portfolio():
-    key_file = Path(BASE) / "t212_mcp" / ".key"
-    raw_key  = key_file.read_text().strip() if key_file.exists() else os.getenv("T212_API_KEY", "")
-    if not raw_key or ":" not in raw_key:
-        return None, None
-    key_id, secret = raw_key.split(":", 1)
-    auth = (key_id, secret)
-    try:
-        import httpx
-        base   = "https://live.trading212.com/api/v0"
-        pos_r  = httpx.get(f"{base}/equity/portfolio",    auth=auth, timeout=15)
-        cash_r = httpx.get(f"{base}/equity/account/cash", auth=auth, timeout=15)
-        pos_r.raise_for_status(); cash_r.raise_for_status()
-
-        def clean(t): return re.split(r'_', t)[0]
-
-        positions = []
-        held_set  = set()
-        for p in pos_r.json():
-            ticker = clean(p.get("ticker", ""))
-            ticker = TICKER_ALIASES.get(ticker, ticker)  # resolve OTC/ADR aliases
-            held_set.add(ticker)
-            positions.append({
-                "ticker":      ticker,
-                "t212_ticker": p.get("ticker"),
-                "quantity":    p.get("quantity"),
-                "avg_price":   p.get("averagePrice"),
-                "ppl":         p.get("ppl"),
-                "total_value": round((p.get("quantity") or 0) * (p.get("currentPrice") or 0), 2),
-            })
-        positions.sort(key=lambda x: x["total_value"] or 0, reverse=True)
-
-        c = cash_r.json()
-        summary = {
-            "total_value": c.get("total"),
-            "invested":    c.get("invested"),
-            "free_cash":   c.get("free"),
-            "total_ppl":   c.get("result"),
-        }
-        print(f"  T212: fetched {len(positions)} positions, total £{summary['total_value']}")
-        return {"summary": summary, "positions": positions}, held_set
-    except Exception as e:
-        print(f"  T212: fetch failed — {e}")
-        return None, None
 
 def parse_prices(path):
     raw = open(path, encoding="utf-8").read()
@@ -306,34 +254,15 @@ tz_label = now_uk.tzname()                         # "GMT" or "BST" on the real 
 date_str = now_utc.strftime("%Y-%m-%d")           # file names stay UTC date
 gen_str  = now_uk.strftime(f"%Y-%m-%d %H:%M {tz_label}")
 
-# ── Optional T212 portfolio fetch ─────────────────────────────────────────────
-t212_data, held_tickers = fetch_t212_portfolio()
+# ── Portfolio columns ─────────────────────────────────────────────────────────
+# Kept in the export's format (always empty) so its fields don't change; holdings live in the private
+# portfolio repo, never here (#128 removed the old Trading 212 fetch).
+for row in all_stocks:
+    row["portfolio_held"] = row["portfolio_quantity"] = None
+    row["portfolio_avg_price"] = row["portfolio_ppl"] = row["portfolio_total_value"] = None
 
-# Annotate each stock row with portfolio position if held
-if t212_data:
-    held_map = {p["ticker"]: p for p in t212_data["positions"]}
-    for row in all_stocks:
-        pos = held_map.get(row["ticker"])
-        row["portfolio_held"]        = True if pos else False
-        row["portfolio_quantity"]    = pos["quantity"]    if pos else None
-        row["portfolio_avg_price"]   = pos["avg_price"]   if pos else None
-        row["portfolio_ppl"]         = pos["ppl"]         if pos else None
-        row["portfolio_total_value"] = pos["total_value"] if pos else None
-else:
-    for row in all_stocks:
-        row["portfolio_held"] = row["portfolio_quantity"] = None
-        row["portfolio_avg_price"] = row["portfolio_ppl"] = row["portfolio_total_value"] = None
-
-# ── Output filenames ──────────────────────────────────────────────────────────
-# Local runs with T212 key → separate portfolio-enriched file, never committed
-if t212_data:
-    out_json = os.path.join(BASE, "exports", f"{date_str}-portfolio.json")
-    out_csv  = os.path.join(BASE, "exports", f"{date_str}-portfolio.csv")
-    update_manifest = False
-else:
-    out_json = os.path.join(BASE, "exports", f"{date_str}.json")
-    out_csv  = os.path.join(BASE, "exports", f"{date_str}.csv")
-    update_manifest = True
+out_json = os.path.join(BASE, "exports", f"{date_str}.json")
+out_csv  = os.path.join(BASE, "exports", f"{date_str}.csv")
 
 # ── Macro block (SPY / QQQ / VIX / regime) ────────────────────────────────────
 # Produced by update_market.py during the price workflow. Optional — null if the
@@ -372,16 +301,13 @@ payload = {
     "generated":        gen_str,
     "as_of":            as_of,
     "total":            len(all_stocks),
-    "has_portfolio":    t212_data is not None,
+    "has_portfolio":    False,
     "sectors":          meta,          # price files: the 11 sector groups + Crypto
     "signal_runs":      runs_meta,     # every live signal run (#88)
     "macro":            macro_block,
     "momentum_picks":   compute_export_momentum(all_stocks),
     "stocks":           all_stocks,
 }
-if t212_data:
-    payload["portfolio"] = t212_data
-
 with open(out_json, "w", encoding="utf-8") as f:
     json.dump(payload, f, separators=(",", ":"))   # compact: ~720 rows (#88)
 
@@ -399,31 +325,27 @@ with open(out_csv, "w", newline="", encoding="utf-8") as f:
         w.writerow({**row, "themes": "|".join(row["themes"]), "markets": "|".join(row["markets"]),
                     "picked_by": "|".join(f"{p['run']} #{p['rank']}" for p in row["picked_by"])})
 
-# ── Update manifest (market-data snapshots only, not portfolio runs) ──────────
-if update_manifest:
-    manifest_path = os.path.join(BASE, "exports", "manifest.json")
-    try:
-        manifest = json.load(open(manifest_path, encoding="utf-8"))
-    except Exception:
-        manifest = {"snapshots": []}
+# ── Update manifest ───────────────────────────────────────────────────────────
+manifest_path = os.path.join(BASE, "exports", "manifest.json")
+try:
+    manifest = json.load(open(manifest_path, encoding="utf-8"))
+except Exception:
+    manifest = {"snapshots": []}
 
-    entry = {
-        "date":      date_str,
-        "generated": gen_str,
-        "total":     len(all_stocks),
-        "json":      f"{date_str}.json",
-        "csv":       f"{date_str}.csv",
-    }
-    snapshots = [s for s in manifest["snapshots"] if s["date"] != date_str]
-    snapshots.insert(0, entry)
-    manifest["snapshots"] = snapshots
+entry = {
+    "date":      date_str,
+    "generated": gen_str,
+    "total":     len(all_stocks),
+    "json":      f"{date_str}.json",
+    "csv":       f"{date_str}.csv",
+}
+snapshots = [s for s in manifest["snapshots"] if s["date"] != date_str]
+snapshots.insert(0, entry)
+manifest["snapshots"] = snapshots
 
-    with open(manifest_path, "w", encoding="utf-8") as f:
-        json.dump(manifest, f, indent=2)
+with open(manifest_path, "w", encoding="utf-8") as f:
+    json.dump(manifest, f, indent=2)
 
-    print(f"Manifest updated — {len(snapshots)} snapshot(s)")
+print(f"Manifest updated — {len(snapshots)} snapshot(s)")
 
-suffix = "-portfolio" if t212_data else ""
-print(f"Exported {len(all_stocks)} stocks → {date_str}{suffix}.json ({os.path.getsize(out_json)//1024} KB)  {date_str}{suffix}.csv ({os.path.getsize(out_csv)//1024} KB)")
-if t212_data:
-    print(f"Portfolio: {len(t212_data['positions'])} positions · total £{t212_data['summary']['total_value']}")
+print(f"Exported {len(all_stocks)} stocks → {date_str}.json ({os.path.getsize(out_json)//1024} KB)  {date_str}.csv ({os.path.getsize(out_csv)//1024} KB)")

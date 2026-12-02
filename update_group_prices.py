@@ -38,6 +38,7 @@ import time
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+import data_gate
 import groups_config
 import universe
 
@@ -109,7 +110,7 @@ def stats(bars, today):
     last, last_date = close[-1], dates[-1]
 
     def pct(old):
-        return round((last - old) / old * 100, 2) if old else 0.0
+        return round((last - old) / old * 100, 2) if old else None      # no reference: unknown, not 0
 
     month_ago = last_date - timedelta(days=30)
     in_month = [i for i, d in enumerate(dates) if d >= month_ago]
@@ -121,15 +122,16 @@ def stats(bars, today):
         "price": last,
         "price_as_of": last_date.isoformat(),
         "change_1d": pct(close[-2]),
-        "change_1w": pct(close[-6]) if len(close) >= 6 else 0.0,
-        "change_1m": pct(close[in_month[0]]) if in_month else 0.0,
-        "change_ytd": pct(close[in_year[0]]) if in_year else 0.0,
-        "return_1yr": round((last - close[0]) / close[0] * 100) if close[0] else 0,
+        "change_1w": pct(close[-6]) if len(close) >= 6 else None,
+        "change_1m": pct(close[in_month[0]]) if in_month else None,
+        "change_ytd": pct(close[in_year[0]]) if in_year else None,
+        "return_1yr": round((last - close[0]) / close[0] * 100) if close[0] else None,
         "high": max(highs) if highs else last,
         "low": min(lows) if lows else last,
         "vol_1d": int(vols[-1]),
         "vol_1w": int(sum(vols[-5:])),
         "vol_1m": int(sum(vols[i] for i in in_month)),
+        "checks": data_gate.series_checks(close),      # for the data gate (#128); not shown on pages
     }
 
 
@@ -233,13 +235,16 @@ def fundamentals_from_info(info, currency):
         "short_pct": num("shortPercentOfFloat", 100, 2),
         "analyst": analyst.lower() if isinstance(analyst, str) and analyst != "none" else None,
         "analyst_score": num("recommendationMean", digits=2),
+        "quote_currency": info.get("currency") if isinstance(info.get("currency"), str) else None,
     }
 
 
 def due(cache, symbols, now):
-    """Symbols whose fundamentals are missing or older than FUND_MAX_AGE, oldest first."""
+    """Symbols whose fundamentals are missing or older than FUND_MAX_AGE, oldest first. An entry
+    without Yahoo's quote currency (cached before #128) counts as missing: the data gate needs it."""
     def age(y):
-        f = (cache.get(y) or {}).get("fetched")
+        c = cache.get(y) or {}
+        f = c.get("fetched") if "quote_currency" in c else None
         return datetime.fromisoformat(f) if f else datetime.min.replace(tzinfo=timezone.utc)
     return sorted((y for y in symbols if now - age(y) > FUND_MAX_AGE), key=age)
 
@@ -380,6 +385,11 @@ def fmt_gbp(v):
     return str(round(v)) if v >= 10 else (f"{v:.2f}" if v >= 1 else f"{v:.3f}")
 
 
+def fmt_pct(v, digits=2):
+    """1.234 -> '+1.23%'; None (no reference price) -> None, never a made-up '+0.00%'."""
+    return None if v is None else f"{v:+.{digits}f}%"
+
+
 def bar_pct(price, low, high):
     if low is not None and high is not None and high > low:
         return min(99, max(1, round((price - low) / (high - low) * 100)))
@@ -397,9 +407,9 @@ def make_row(t, a, s, f, fx, themes, category):
     return {
         "ticker": t, "company_name": a["name"], "category": category, "exchange": a["exchange"],
         "price_gbp": fmt_gbp(p), "price_usd": round(p * usd, 2),
-        "change_1d": f"{s['change_1d']:+.2f}%", "change_1w": f"{s['change_1w']:+.2f}%",
-        "change_1m": f"{s['change_1m']:+.2f}%", "change_ytd": f"{s['change_ytd']:+.2f}%",
-        "return_1yr": f"{s['return_1yr']:+}%",
+        "change_1d": fmt_pct(s["change_1d"]), "change_1w": fmt_pct(s["change_1w"]),
+        "change_1m": fmt_pct(s["change_1m"]), "change_ytd": fmt_pct(s["change_ytd"]),
+        "return_1yr": fmt_pct(s["return_1yr"], 0),
         "low_gbp": fmt_gbp(lo), "low_usd": round(lo * usd, 2),
         "high_gbp": fmt_gbp(hi), "high_usd": round(hi * usd, 2),
         "bar_pct": bar_pct(p, lo, hi),
@@ -413,6 +423,24 @@ def make_row(t, a, s, f, fx, themes, category):
         "themes": themes.get(t, []), "t212": a.get("t212"), "isin": a.get("isin"), "currency": a["currency"],
         "price_as_of": s["price_as_of"],
     }
+
+
+def gate_diag(prices, cache, currency_of):
+    """What only this script can see, for data_gate.py (#128), keyed by Yahoo symbol:
+    priced: every symbol whose daily series was checked; series: symbols whose last bars have a
+    split- or x100-sized step; flat: same close for days; currency: Yahoo's quote currency differs
+    from universe.yaml's."""
+    series, flat, currency = {}, {}, {}
+    for y, s in prices.items():
+        c = s.get("checks") or {}
+        if c.get("recent_jump"):
+            series[y] = {"recent_jump": c["recent_jump"], "newest_jump": c.get("newest_jump")}
+        if c.get("flat_days", 0) >= data_gate.FLAT_DAYS:
+            flat[y] = c["flat_days"]
+        q = (cache.get(y) or {}).get("quote_currency")
+        if q and currency_of.get(y) and q != currency_of[y]:
+            currency[y] = f"universe.yaml says {currency_of[y]}, Yahoo says {q}"
+    return {"priced": sorted(prices), "series": series, "flat": flat, "currency": currency}
 
 
 def previous_stats(group):
@@ -570,6 +598,7 @@ def main(argv=None):
         status["groups"][gid] = {"name": g["name"], "kind": g["kind"], "path": g["path"],
                                  "stocks": len(rows), "members": len(g["tickers"])}
     status["missing"] = sorted(set(status["missing"]))
+    status["diag"] = gate_diag(prices, cache, {a["yahoo"]: a["currency"] for a in assets.values()})
     write_all(gs, all_rows, updated, fx)
     status["all"] = {"path": ALL_PATH, "stocks": len(all_rows)}
     with open(os.path.join(OUT, "status.json"), "w", encoding="utf-8") as f:

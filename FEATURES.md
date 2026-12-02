@@ -13,6 +13,8 @@
 
 ## Done
 
+- **Data gate, bad-data alerts, no duplicate runs (#128, phase A of the #127 audit)**: hard checks hold back a bad price file and fail the run; soft ones are listed on `/health`; export checked before commit; GitHub fallback schedule removed
+
 - **Docs refresh (25 Nov 2026)** — README rewritten for the current site; AGENTS.md site map, AI signal runs and branch-run rules; WORKFLOW.md schedule (Situations, History) and benchmarks; glossary: Situations, Run review, Europe, new exchanges
 
 - **AI runs retry replies cut off at the length limit** — 3 tries, log shows thinking tokens and why a reply stopped

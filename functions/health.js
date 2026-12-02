@@ -1,7 +1,8 @@
-// GET /health — data freshness per stream. 200 when everything is fresh, 503 when
-// any stream missed its last scheduled run (rules in monitoring/freshness.js).
+// GET /health — data freshness per stream, and the data checks (#128). 200 when everything is
+// fresh and no price file failed a hard data check; 503 when a stream missed its last scheduled
+// run or the data gate held a file back (rules in monitoring/freshness.js).
 // An external uptime monitor polls this and emails when it returns 503.
-import { evaluate, parseAsOf } from '../monitoring/freshness.js';
+import { dataChecks, evaluate, parseAsOf } from '../monitoring/freshness.js';
 
 // Theme folders that still have their own prices and signal run (#88 retired Biotech, Energy, Mega-Cap and Tech)
 const SECTORS = ['AI', 'Defence', 'Crypto'];
@@ -24,7 +25,7 @@ export async function onRequestGet({ request, env }) {
     return ms.some(v => v === null) ? null : Math.min(...ms);
   };
 
-  const [prices, signals, market, news, manifest, situations] = await Promise.all([
+  const [prices, signals, market, news, manifest, situations, status, flags] = await Promise.all([
     // the theme groups' price files, plus the market + sector groups' (#88: groups/status.json)
     Promise.all([...SECTORS.map(s => `/${s}/prices.json`), '/groups/status.json'].map(getJson)),
     Promise.all([...THEME_SIGNALS, ...GROUP_SIGNALS].map(s => getJson(`/${s}/signals-local.json`))),
@@ -32,6 +33,8 @@ export async function onRequestGet({ request, env }) {
     getJson('/News/news-feed.json'),
     getJson('/exports/manifest.json'),
     getJson('/situations/situations.json'),
+    getJson('/groups/status.json'),     // data gate result (#128)
+    getJson('/data-flags.json'),        // nightly history flags (#128)
   ]);
 
   const result = evaluate(Date.now(), {
@@ -41,7 +44,7 @@ export async function onRequestGet({ request, env }) {
     news:    parseAsOf(news && news.generated_utc),
     export:  parseAsOf(manifest && manifest.snapshots && manifest.snapshots[0] && manifest.snapshots[0].generated),
     situations: parseAsOf(situations && situations.updated),
-  });
+  }, undefined, dataChecks(status, flags));
 
   return new Response(JSON.stringify(result, null, 2), {
     status: result.ok ? 200 : 503,
