@@ -1263,5 +1263,27 @@
 "p_up": 0.4,
 "expected_move": -1.0,
 "lean": "down"
+},
+{
+"id": "IREN:regulatory",
+"date": "2026-12-02",
+"ticker": "IREN",
+"type": "regulatory",
+"price_usd": 15.78,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -8.5,
+"lean": "down"
+},
+{
+"id": "TSLA:activist",
+"date": "2026-12-02",
+"ticker": "TSLA",
+"type": "activist",
+"price_usd": 424.46,
+"p_big": 0,
+"p_up": 0.8,
+"expected_move": 0.0,
+"lean": "up"
 }
 ]
