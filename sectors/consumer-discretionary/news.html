@@ -173,6 +173,7 @@
 <div class="container">
 <div class="news-feed" id="news-feed"></div>
 <script src="prices-data.js"></script>
+<script src="news-data.js"></script>  <!-- #130: headlines live in their own file; only this page loads it -->
 <script>
   /* ---- DATA ---- */
   const NAMES = {
@@ -467,16 +468,11 @@
     renderFeed();
   }
 
-  if (window.PRICES_DATA) {
-    buildNews(window.PRICES_DATA.stocks);
+  if (window.NEWS_DATA) {
+    buildNews(window.NEWS_DATA.stocks);
   } else {
-    fetch('prices.json')
-      .then(r => r.json())
-      .then(data => buildNews(data.stocks))
-      .catch(() => {
-        document.getElementById('news-feed').innerHTML =
-          '<div class="empty-state">No data available — run the price/news bot first.</div>';
-      });
+    document.getElementById('news-feed').innerHTML =
+      '<div class="empty-state">No headlines yet — the next price run writes them.</div>';
   }
 
 </script>

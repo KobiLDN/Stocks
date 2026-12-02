@@ -93,11 +93,12 @@ def build_export(workdir):
     shutil.copy(os.path.join(ROOT, "generate_export.py"), workdir)
     for theme in THEMES:
         os.makedirs(os.path.join(workdir, theme))
-        for name in ("prices-data.js", "signals-local.json"):
-            shutil.copy(os.path.join(ROOT, theme, name), os.path.join(workdir, theme))
+        for name in ("prices-data.js", "news-data.js", "signals-local.json"):
+            if os.path.exists(os.path.join(ROOT, theme, name)):          # Crypto keeps headlines in its price file
+                shutil.copy(os.path.join(ROOT, theme, name), os.path.join(workdir, theme))
     # #88: the market and sector groups' price and signal files
     for path in glob.glob(os.path.join(ROOT, "markets", "*", "*")) + glob.glob(os.path.join(ROOT, "sectors", "*", "*")):
-        if os.path.basename(path) in ("prices-data.js", "signals-local.json"):
+        if os.path.basename(path) in ("prices-data.js", "news-data.js", "signals-local.json"):
             rel = os.path.relpath(path, ROOT)
             os.makedirs(os.path.join(workdir, os.path.dirname(rel)), exist_ok=True)
             shutil.copy(path, os.path.join(workdir, rel))

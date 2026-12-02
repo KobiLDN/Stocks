@@ -17,8 +17,8 @@ import path from 'node:path';
 const ROOT = path.resolve(process.argv[2] || '.');
 const EXTERNAL_GLOBALS = ['TradingView', 'd3'];
 const FUNCTION_URLS = new Set(['/health']);   // Cloudflare Pages Functions: no file for a plain server to return
-// shared.js tries prices.json first and falls back to the page's own table when it's missing (All, exports)
-const OPTIONAL = [/\/prices\.json$/];
+// #130: nothing is optional any more: shared.js no longer guesses at a prices.json, so any 404 is a bug
+const OPTIONAL = [];
 const SKIP_DIRS = new Set(['.git', 'node_modules', '.wrangler', 'functions']);
 const SKIP_FILES = new Set(['market.html']); // market.html is a redirect
 

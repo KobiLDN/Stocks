@@ -142,20 +142,17 @@ document.addEventListener('DOMContentLoaded', () => {
   buildDataBar();
 
   // Populate ticker tape
-  if (window.PRICES_DATA) {
-    buildTape(window.PRICES_DATA.stocks);
+  // #130: no more guessing at a prices.json that most folders don't have (a 404 on every All page)
+  const tapeData = window.PRICES_DATA || window.TAPE_DATA || window.ALL_DATA;
+  if (tapeData) {
+    buildTape(tapeData.stocks.slice(0, window.PRICES_DATA ? undefined : 80));
   } else {
-    fetch('prices.json')
-      .then(r => r.json())
-      .then(data => buildTape(data.stocks))
-      .catch(() => {
-        const rows = Array.from(document.querySelectorAll('tbody tr[data-ticker]'));
-        if (rows.length) buildTape(rows.map(row => ({
-          ticker:    row.dataset.ticker,
-          price_usd: row.dataset.priceUsd || '0',
-          change_1d: row.dataset['change-1d'] || '+0.00%',
-        })));
-      });
+    const rows = Array.from(document.querySelectorAll('tbody tr[data-ticker]'));
+    if (rows.length) buildTape(rows.map(row => ({
+      ticker:    row.dataset.ticker,
+      price_usd: row.dataset.priceUsd || '0',
+      change_1d: row.dataset['change-1d'] || null,
+    })));
   }
 });
 

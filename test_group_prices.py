@@ -312,3 +312,22 @@ class ThemeFiles(unittest.TestCase):
             self.assertEqual(mu[k], group_row[k], k)                     # the same numbers as the sector page
         self.assertEqual(rr["return_1yr"], None)                          # under a year: unknown, no '*' on nothing
         self.assertEqual(gone, {"ticker": "GONE", "price_usd": 5})
+
+
+class PageFiles(unittest.TestCase):
+    """#130: headlines in news-data.js; prices-data.js (loaded by every page) without them."""
+    def test_split(self):
+        import json, re, tempfile, os
+        data = {"updated": "2026-12-02 18:00", "group": "x", "stocks": [
+            {"ticker": "A", "company_name": "Aa", "category": "c", "price_usd": 1, "news": [{"title": "t"}], "news_sentiment": 0.2},
+            {"ticker": "B", "company_name": "Bb", "category": "c", "price_usd": 2, "news": []}]}
+        with tempfile.TemporaryDirectory() as d, unittest.mock.patch.object(gp, "ROOT", d):
+            gp.write_page_files("markets/x", data)
+            load = lambda f: json.loads(re.sub(r"^window\.\w+ = ", "", open(os.path.join(d, "markets/x", f)).read()).rstrip().rstrip(";"))
+            prices, news = load("prices-data.js"), load("news-data.js")
+        self.assertTrue(all("news" not in r for r in prices["stocks"]))
+        self.assertEqual(prices["stocks"][0]["news_sentiment"], 0.2)
+        self.assertEqual(prices["group"], "x")
+        self.assertEqual(news, {"updated": "2026-12-02 18:00",
+                                "stocks": [{"ticker": "A", "company_name": "Aa", "category": "c", "news": [{"title": "t"}]}]})
+        self.assertEqual(len(data["stocks"][0]["news"]), 1)        # the caller's rows are untouched

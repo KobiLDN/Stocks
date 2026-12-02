@@ -27,7 +27,7 @@ THEMES = ["AI", "Crypto", "Defence"]
 
 def parse_prices(path):
     raw = open(path, encoding="utf-8").read()
-    json_str = re.sub(r'^\s*window\.PRICES_DATA\s*=\s*', '', raw).rstrip().rstrip(';')
+    json_str = re.sub(r'^\s*window\.\w+\s*=\s*', '', raw).rstrip().rstrip(';')   # PRICES_DATA or NEWS_DATA
     return json.loads(json_str)
 
 def read_json(path):
@@ -155,9 +155,11 @@ all_stocks, meta = [], {}
 # ── Rows: one per stock ───────────────────────────────────────────────────────
 sources = [(os.path.basename(os.path.dirname(p)), p) for p in sorted(glob.glob(os.path.join(BASE, "sectors", "*", "prices-data.js")))]
 sources.append(("Crypto", os.path.join(BASE, "Crypto", "prices-data.js")))
+# Headlines (#130): each folder's news-data.js (the price files no longer carry them), sector files
+# first, then the themes; a price row that still has its own (Crypto) wins below.
 news = {}
-for theme in THEMES:
-    path = os.path.join(BASE, theme, "prices-data.js")
+for path in sorted(glob.glob(os.path.join(BASE, "sectors", "*", "news-data.js"))) + \
+        [os.path.join(BASE, t, "news-data.js") for t in THEMES]:
     if os.path.exists(path):
         for s in parse_prices(path).get("stocks", []):
             if s.get("news") and s["ticker"] not in news:

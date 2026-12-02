@@ -274,7 +274,7 @@
     })));
     const sc = document.getElementById('all-stock-count');
     if (sc) sc.textContent = data.stocks.length;
-    if (typeof buildTape === 'function' && window.ALL_DATA) buildTape(window.ALL_DATA.stocks.slice(0, 80));
+    if (typeof buildTape === 'function' && window.TAPE_DATA) buildTape(window.TAPE_DATA.stocks);
     afBuildBar(document.getElementById('af-bar'), applyFilters);
     applyFilters();
   });
@@ -303,7 +303,7 @@
 </div>
 </div>
 
-  <script src="all-data.js"></script>
+  <script src="tape-data.js"></script>  <!-- #130: the tape only; all-data.js (500 KB+) isn't needed here -->
   <script src="news-data.js"></script>
   <script src="../nav.js"></script>
 </body>

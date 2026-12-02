@@ -13,6 +13,8 @@
 
 ## Done
 
+- **Headlines in their own files (#130 part 1)**: price files half the size; hub and All News lighter; no prices.json 404
+
 - **One price pipeline and one set of move definitions; export v2 (#129, phase B of the #127 audit)**: AI/Defence priced with everything else; YTD from last year's close; `schema_version` + `price_as_of` in the export
 
 - **Data gate, bad-data alerts, no duplicate runs (#128, phase A of the #127 audit)**: hard checks hold back a bad price file and fail the run; soft ones are listed on `/health`; export checked before commit; GitHub fallback schedule removed

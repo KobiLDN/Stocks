@@ -1426,13 +1426,25 @@
       } catch(e) { return { map: {}, updated: null }; }
     }
 
+    // #130: every stock is already in All/all-data.js (loaded by this page), so the retired themes'
+    // cards and their replacement runs look prices up there instead of fetching whole group files.
+    let _allMap = null;
+    function allPriceMap() {
+      if (!_allMap) _allMap = (async () => {
+        const data = window.ALL_DATA || JSON.parse((await fetch('All/all-data.js').then(r => r.text()))
+          .replace(/^\s*window\.ALL_DATA\s*=\s*/, '').replace(/;\s*$/, ''));
+        return priceMapFromData(data);
+      })().catch(() => ({ map: {}, updated: null }));
+      return _allMap;
+    }
+
     async function fetchSector(s) {
       if (s.from) {
-        const [sigData, own, theirs] = await Promise.all([
+        const [sigData, all] = await Promise.all([
           fetch(s.from.path + '/signals-local.json').then(r => r.json()).catch(() => ({})),
-          fetchPriceMap(s.id, s.prices),
-          fetchPriceMap('', s.from.path + '/prices-data.js'),
+          allPriceMap(),
         ]);
+        const own = all, theirs = all;
         const head = document.querySelector('#picks-' + s.id)?.closest('.picks-section');
         if (head) {
           head.querySelector('.picks-header').textContent = '// Top Signals · ' + s.from.name;
