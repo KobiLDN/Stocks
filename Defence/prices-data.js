@@ -1,36 +1,36 @@
 window.PRICES_DATA = {
-  "updated": "2026-12-02 17:07",
-  "fx_gbp_usd": 1.3009,
+  "updated": "2026-12-02 20:27",
+  "fx_gbp_usd": 1.3016,
   "stocks": [
     {
       "ticker": "LMT",
       "company_name": "Lockheed Martin",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "466",
-      "price_usd": 606.28,
-      "change_1d": "+1.17%",
-      "change_1w": "+3.96%",
-      "change_1m": "-5.17%",
-      "change_ytd": "+24.92%",
-      "return_1yr": "+34%",
-      "low_gbp": "338",
+      "price_gbp": "464",
+      "price_usd": 604.27,
+      "change_1d": "+0.84%",
+      "change_1w": "+1.44%",
+      "change_1m": "-5.49%",
+      "change_ytd": "+27.95%",
+      "return_1yr": "+40%",
+      "low_gbp": "337",
       "low_usd": 439.05,
       "high_gbp": "532",
       "high_usd": 692.0,
-      "bar_pct": 66,
-      "market_cap_gbp_b": 107.661,
-      "market_cap_usd_b": 140.054,
+      "bar_pct": 65,
+      "market_cap_gbp_b": 107.617,
+      "market_cap_usd_b": 140.072,
       "beta": 0.081,
-      "pe_ratio": 21.94,
+      "pe_ratio": 21.95,
       "avg_volume_m": 1.35,
       "div_yield_pct": 2.4,
       "short_pct": 1.46,
       "analyst": "buy",
       "analyst_score": 2.12,
-      "vol_1d": 257162,
-      "vol_1w": 6143462,
-      "vol_1m": 27915762,
+      "vol_1d": 572024,
+      "vol_1w": 6458324,
+      "vol_1m": 26672624,
       "news": [
         {
           "title": "Is GE Aerospace Priced Right Against Its Peers?",
@@ -54,51 +54,63 @@ window.PRICES_DATA = {
           "sentiment": 0.382
         },
         {
+          "title": "How Is Lockheed Martin's Stock Performance Compared to Other Aerospace & Defense Stocks?",
+          "publisher": "Barchart",
+          "url": "https://www.barchart.com/story/news/9096122/how-is-lockheed-martin-s-stock-performance-compared-to-other-aerospace-defense-stocks",
+          "published": 1796210805,
+          "sentiment": 0.128
+        },
+        {
           "title": "Lockheed Martin Targets $500 Billion Backlog as Missile Production Ramps Up",
           "publisher": "MarketBeat",
           "url": "https://www.marketbeat.com/instant-alerts/event-lockheed-martin-targets-500-billion-backlog-as-missile-production-ramps-up-2026-12-02/?utm_source=yahoofinance&utm_medium=yahoofinance",
           "published": 1796195537,
           "sentiment": 0.0
-        },
-        {
-          "title": "LMT Stock In Focus: Lockheed Martin CEO Says US Defense Needs A Tech Makeover, And Nvidia Is Already In The Picture",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/lmt-stock-lockheed-martin-ceo-us-defense-tech-makeover-nvidia-microsoft/cN5TJB7R9Yt",
-          "published": 1796194282,
-          "sentiment": 0.128
         }
       ],
-      "news_sentiment": 0.222
+      "news_sentiment": 0.222,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US5398301094",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "RTX",
       "company_name": "RTX Corporation",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "156",
-      "price_usd": 202.82,
-      "change_1d": "+1.30%",
+      "price_gbp": "157",
+      "price_usd": 203.71,
+      "change_1d": "+1.75%",
       "change_1w": "+3.83%",
-      "change_1m": "+0.39%",
-      "change_ytd": "+9.90%",
-      "return_1yr": "+19%",
+      "change_1m": "+0.83%",
+      "change_ytd": "+12.70%",
+      "return_1yr": "+22%",
       "low_gbp": "128",
       "low_usd": 166.74,
       "high_gbp": "174",
       "high_usd": 226.88,
-      "bar_pct": 60,
-      "market_cap_gbp_b": 210.391,
-      "market_cap_usd_b": 273.694,
+      "bar_pct": 61,
+      "market_cap_gbp_b": 210.014,
+      "market_cap_usd_b": 273.349,
       "beta": 0.282,
-      "pe_ratio": 32.77,
+      "pe_ratio": 32.72,
       "avg_volume_m": 4.69,
       "div_yield_pct": 1.46,
       "short_pct": 1.14,
       "analyst": "buy",
       "analyst_score": 1.96,
-      "vol_1d": 761798,
-      "vol_1w": 14916798,
-      "vol_1m": 96525198,
+      "vol_1d": 1761334,
+      "vol_1w": 15916334,
+      "vol_1m": 93195234,
       "news": [
         {
           "title": "Did Contract Wins Just Shift RTX's (RTX) Investment Narrative?",
@@ -136,27 +148,40 @@ window.PRICES_DATA = {
           "sentiment": 0.226
         }
       ],
-      "news_sentiment": 0.388
+      "news_sentiment": 0.388,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence",
+        "MegaCap"
+      ],
+      "t212": "yes",
+      "isin": "US75513E1010",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "NOC",
       "company_name": "Northrop Grumman",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "434",
-      "price_usd": 565.21,
-      "change_1d": "+1.85%",
-      "change_1w": "+3.06%",
-      "change_1m": "+2.23%",
-      "change_ytd": "-1.88%",
-      "return_1yr": "+0%",
+      "price_gbp": "435",
+      "price_usd": 566.4,
+      "change_1d": "+2.06%",
+      "change_1w": "+2.36%",
+      "change_1m": "+2.45%",
+      "change_ytd": "+0.99%",
+      "return_1yr": "+5%",
       "low_gbp": "361",
       "low_usd": 470.06,
       "high_gbp": "595",
       "high_usd": 774.0,
-      "bar_pct": 31,
-      "market_cap_gbp_b": 61.725,
-      "market_cap_usd_b": 80.297,
+      "bar_pct": 32,
+      "market_cap_gbp_b": 61.687,
+      "market_cap_usd_b": 80.29,
       "beta": -0.136,
       "pe_ratio": 17.84,
       "avg_volume_m": 0.94,
@@ -164,9 +189,9 @@ window.PRICES_DATA = {
       "short_pct": 1.55,
       "analyst": "buy",
       "analyst_score": 1.89,
-      "vol_1d": 145450,
-      "vol_1w": 2916650,
-      "vol_1m": 17908650,
+      "vol_1d": 300661,
+      "vol_1w": 3071861,
+      "vol_1m": 17284261,
       "news": [
         {
           "title": "Lockheed Martin Has Gained 37% While Northrop Grumman Has Barely Moved. Here\u2019s How Their Dividends Compare",
@@ -204,26 +229,38 @@ window.PRICES_DATA = {
           "sentiment": 0.128
         }
       ],
-      "news_sentiment": 0.296
+      "news_sentiment": 0.296,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US6668071029",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "GD",
       "company_name": "General Dynamics",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "287",
-      "price_usd": 372.95,
-      "change_1d": "+1.28%",
-      "change_1w": "+6.09%",
-      "change_1m": "-0.14%",
-      "change_ytd": "+10.57%",
-      "return_1yr": "+9%",
+      "price_gbp": "286",
+      "price_usd": 371.66,
+      "change_1d": "+0.93%",
+      "change_1w": "+3.16%",
+      "change_1m": "-0.48%",
+      "change_ytd": "+12.39%",
+      "return_1yr": "+13%",
       "low_gbp": "236",
       "low_usd": 306.77,
       "high_gbp": "307",
       "high_usd": 400.0,
-      "bar_pct": 71,
-      "market_cap_gbp_b": 77.472,
+      "bar_pct": 70,
+      "market_cap_gbp_b": 77.431,
       "market_cap_usd_b": 100.782,
       "beta": 0.296,
       "pe_ratio": 21.76,
@@ -232,9 +269,9 @@ window.PRICES_DATA = {
       "short_pct": 1.02,
       "analyst": "buy",
       "analyst_score": 2.12,
-      "vol_1d": 237029,
-      "vol_1w": 4264329,
-      "vol_1m": 24415529,
+      "vol_1d": 475461,
+      "vol_1w": 4502761,
+      "vol_1m": 23133461,
       "news": [
         {
           "title": "GD or GE: Which Is the Better Value Stock Right Now?",
@@ -272,7 +309,19 @@ window.PRICES_DATA = {
           "sentiment": 0.273
         }
       ],
-      "news_sentiment": 0.413
+      "news_sentiment": 0.413,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US3695501086",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "HII",
@@ -280,29 +329,29 @@ window.PRICES_DATA = {
       "category": "us-primes",
       "exchange": "NYSE",
       "price_gbp": "236",
-      "price_usd": 306.95,
-      "change_1d": "+1.38%",
-      "change_1w": "+5.33%",
-      "change_1m": "-1.69%",
-      "change_ytd": "-10.75%",
-      "return_1yr": "-2%",
+      "price_usd": 307.4,
+      "change_1d": "+1.59%",
+      "change_1w": "+3.18%",
+      "change_1m": "-1.54%",
+      "change_ytd": "-8.07%",
+      "return_1yr": "+2%",
       "low_gbp": "196",
       "low_usd": 255.36,
-      "high_gbp": "354",
+      "high_gbp": "353",
       "high_usd": 460.0,
       "bar_pct": 25,
-      "market_cap_gbp_b": 9.298,
-      "market_cap_usd_b": 12.096,
+      "market_cap_gbp_b": 9.282,
+      "market_cap_usd_b": 12.081,
       "beta": 0.147,
-      "pe_ratio": 16.63,
+      "pe_ratio": 16.61,
       "avg_volume_m": 0.51,
       "div_yield_pct": 1.86,
       "short_pct": 4.16,
       "analyst": "buy",
       "analyst_score": 2.08,
-      "vol_1d": 82209,
-      "vol_1w": 1214409,
-      "vol_1m": 9086709,
+      "vol_1d": 187088,
+      "vol_1w": 1319288,
+      "vol_1m": 8518988,
       "news": [
         {
           "title": "3 Maritime Security Stocks Retail Investors Are Watching After Strait Of Hormuz Mine Attacks",
@@ -340,38 +389,57 @@ window.PRICES_DATA = {
           "sentiment": 0.026
         }
       ],
-      "news_sentiment": 0.128
+      "news_sentiment": 0.128,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US4464131063",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "LHX",
       "company_name": "L3Harris Technologies",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "206",
-      "price_usd": 268.23,
-      "change_1d": "+0.12%",
-      "change_1w": "+3.93%",
-      "change_1m": "-3.85%",
-      "change_ytd": "-10.82%",
-      "return_1yr": "-4%",
+      "price_gbp": "204",
+      "price_usd": 265.97,
+      "change_1d": "-0.73%",
+      "change_1w": "+1.56%",
+      "change_1m": "-4.66%",
+      "change_ytd": "-8.28%",
+      "return_1yr": "-2%",
       "low_gbp": "179",
       "low_usd": 232.34,
-      "high_gbp": "292",
+      "high_gbp": "291",
       "high_usd": 379.23,
-      "bar_pct": 24,
-      "market_cap_gbp_b": 38.393,
-      "market_cap_usd_b": 49.945,
+      "bar_pct": 23,
+      "market_cap_gbp_b": 38.34,
+      "market_cap_usd_b": 49.902,
       "beta": 0.455,
-      "pe_ratio": 24.93,
+      "pe_ratio": 24.91,
       "avg_volume_m": 1.66,
       "div_yield_pct": 1.87,
       "short_pct": 2.54,
       "analyst": "buy",
       "analyst_score": 1.88,
-      "vol_1d": 265789,
-      "vol_1w": 4492289,
-      "vol_1m": 32743189,
+      "vol_1d": 707512,
+      "vol_1w": 4934012,
+      "vol_1m": 31655812,
       "news": [
+        {
+          "title": "L3Harris says router incompatibility issue caused FAA shutdown",
+          "publisher": "Florida Today",
+          "url": "https://www.floridatoday.com/videos/money/business/2026/12/02/l3harris-says-router-incompatibility-issue-caused-faa-shutdown/93052263007/",
+          "published": 1796231118,
+          "sentiment": 0.0
+        },
         {
           "title": "Can LHX's $462M Netherlands Order Boost Its European Defense Business?",
           "publisher": "Zacks",
@@ -399,47 +467,59 @@ window.PRICES_DATA = {
           "url": "https://www.fool.com/investing/2026/11/28/disney-s-beat-expectations-home-depot-s-new-ceo-and-the-defense-company-behind-the-grounding/",
           "published": 1795890002,
           "sentiment": 0.128
-        },
-        {
-          "title": "Can L3Harris' Australian Defense Award Expand Its All-Domain Reach?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/l3harris-australian-defense-award-expand-104100244.html",
-          "published": 1795776060,
-          "sentiment": 0.751
         }
       ],
-      "news_sentiment": 0.396
+      "news_sentiment": 0.246,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US5024311095",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "BA",
       "company_name": "Boeing",
       "category": "us-primes",
       "exchange": "NYSE",
-      "price_gbp": "134",
-      "price_usd": 174.51,
-      "change_1d": "+0.85%",
-      "change_1w": "+6.68%",
-      "change_1m": "-0.51%",
-      "change_ytd": "-23.38%",
-      "return_1yr": "-14%",
+      "price_gbp": "133",
+      "price_usd": 173.41,
+      "change_1d": "-0.09%",
+      "change_1w": "+5.40%",
+      "change_1m": "-1.13%",
+      "change_ytd": "-20.13%",
+      "return_1yr": "-16%",
       "low_gbp": "120",
       "low_usd": 155.56,
-      "high_gbp": "196",
+      "high_gbp": "195",
       "high_usd": 254.35,
-      "bar_pct": 19,
-      "market_cap_gbp_b": 106.305,
-      "market_cap_usd_b": 138.29,
+      "bar_pct": 18,
+      "market_cap_gbp_b": 106.163,
+      "market_cap_usd_b": 138.179,
       "beta": 1.331,
-      "pe_ratio": 17.75,
+      "pe_ratio": 17.74,
       "avg_volume_m": 8.47,
       "div_yield_pct": null,
       "short_pct": 0.02,
       "analyst": "strong_buy",
       "analyst_score": 1.39,
-      "vol_1d": 2448983,
-      "vol_1w": 26521983,
-      "vol_1m": 154606683,
+      "vol_1d": 3982197,
+      "vol_1w": 28055197,
+      "vol_1m": 146699797,
       "news": [
+        {
+          "title": "A Memo To Boeing's Airplane Team About Its Losses",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/ba/articles/630619/a-memo-to-boeing-s-airplane-team-about-its-losses/2026-12-02",
+          "published": 1796232260,
+          "sentiment": -0.402
+        },
         {
           "title": "Joby Aviation Slides 5% as Air Taxi Stocks Retreat; EHang Drops 5%, Archer Aviation Declines 2% Despite Closing Boeing\u2019s Wisk Deal",
           "publisher": "24/7 Wall St.",
@@ -467,16 +547,22 @@ window.PRICES_DATA = {
           "url": "https://www.barrons.com/articles/ftai-aviation-stock-citi-buy-ai-data-center-power-2250f85f?siteid=yhoof2&yptr=yahoo",
           "published": 1796222460,
           "sentiment": 0.421
-        },
-        {
-          "title": "How Much Could You Lose In Archer Aviation Stock?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/achr/articles/630449/how-much-could-you-lose-in-archer-aviation-stock/2026-12-02",
-          "published": 1796222248,
-          "sentiment": -0.402
         }
       ],
-      "news_sentiment": 0.099
+      "news_sentiment": 0.099,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence",
+        "MegaCap"
+      ],
+      "t212": "yes",
+      "isin": "US0970231058",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "BA.L",
@@ -484,19 +570,19 @@ window.PRICES_DATA = {
       "category": "uk-european",
       "exchange": "LSE",
       "price_gbp": "20",
-      "price_usd": 25.9,
-      "change_1d": "+2.34%",
+      "price_usd": 25.91,
+      "change_1d": "+2.10%",
       "change_1w": "+8.27%",
       "change_1m": "-3.96%",
-      "change_ytd": "+13.53%",
-      "return_1yr": "+19%",
+      "change_ytd": "+16.18%",
+      "return_1yr": "+23%",
       "low_gbp": "15",
-      "low_usd": 19.89,
+      "low_usd": 19.9,
       "high_gbp": "24",
-      "high_usd": 30.7,
+      "high_usd": 30.72,
       "bar_pct": 56,
       "market_cap_gbp_b": 58.171,
-      "market_cap_usd_b": 75.674,
+      "market_cap_usd_b": 75.714,
       "beta": -0.056,
       "pe_ratio": 28.44,
       "avg_volume_m": 4.99,
@@ -506,7 +592,7 @@ window.PRICES_DATA = {
       "analyst_score": 2.25,
       "vol_1d": 6022008,
       "vol_1w": 25130097,
-      "vol_1m": 123286245,
+      "vol_1m": 118339951,
       "news": [
         {
           "title": "Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs",
@@ -544,7 +630,19 @@ window.PRICES_DATA = {
           "sentiment": 0.44
         }
       ],
-      "news_sentiment": 0.312
+      "news_sentiment": 0.312,
+      "markets": [
+        "ftse100"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace and Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "GB0002634946",
+      "currency": "GBp",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "RR.L",
@@ -552,19 +650,19 @@ window.PRICES_DATA = {
       "category": "uk-european",
       "exchange": "LSE",
       "price_gbp": "14",
-      "price_usd": 17.88,
-      "change_1d": "+2.29%",
+      "price_usd": 17.89,
+      "change_1d": "+2.23%",
       "change_1w": "+9.88%",
       "change_1m": "+7.73%",
-      "change_ytd": "+14.86%",
-      "return_1yr": "+27%",
+      "change_ytd": "+19.56%",
+      "return_1yr": "+31%",
       "low_gbp": "9.90",
-      "low_usd": 12.88,
+      "low_usd": 12.89,
       "high_gbp": "16",
-      "high_usd": 20.63,
+      "high_usd": 20.64,
       "bar_pct": 65,
       "market_cap_gbp_b": 112.324,
-      "market_cap_usd_b": 146.12,
+      "market_cap_usd_b": 146.198,
       "beta": 1.291,
       "pe_ratio": 38.19,
       "avg_volume_m": 19.27,
@@ -572,9 +670,9 @@ window.PRICES_DATA = {
       "short_pct": null,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 9674134,
-      "vol_1w": 66709894,
-      "vol_1m": 442482727,
+      "vol_1d": 18565554,
+      "vol_1w": 75601314,
+      "vol_1m": 442080551,
       "news": [
         {
           "title": "Citi sees improving investor sentiment towards European aerospace stocks as defence primes remain crowded longs",
@@ -612,7 +710,20 @@ window.PRICES_DATA = {
           "sentiment": 0.103
         }
       ],
-      "news_sentiment": 0.362
+      "news_sentiment": 0.362,
+      "markets": [
+        "ftse100"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace and Defense",
+      "themes": [
+        "AI",
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "GB00B63H8491",
+      "currency": "GBp",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "QQ.L",
@@ -621,28 +732,28 @@ window.PRICES_DATA = {
       "exchange": "LSE",
       "price_gbp": "4.87",
       "price_usd": 6.34,
-      "change_1d": "+1.84%",
+      "change_1d": "+2.01%",
       "change_1w": "+6.52%",
       "change_1m": "-10.40%",
-      "change_ytd": "+9.61%",
-      "return_1yr": "+17%",
+      "change_ytd": "+10.31%",
+      "return_1yr": "+19%",
       "low_gbp": "4.01",
       "low_usd": 5.22,
       "high_gbp": "5.76",
       "high_usd": 7.5,
       "bar_pct": 49,
       "market_cap_gbp_b": 2.476,
-      "market_cap_usd_b": 3.221,
+      "market_cap_usd_b": 3.223,
       "beta": 0.337,
       "pe_ratio": null,
       "avg_volume_m": 1.45,
       "div_yield_pct": 2.29,
       "short_pct": null,
-      "analyst": "none",
+      "analyst": null,
       "analyst_score": null,
       "vol_1d": 2717295,
       "vol_1w": 12006215,
-      "vol_1m": 37870922,
+      "vol_1m": 36391685,
       "news": [
         {
           "title": "Top 3 Penny Stocks To Watch In November 2026",
@@ -680,38 +791,69 @@ window.PRICES_DATA = {
           "sentiment": 0.382
         }
       ],
-      "news_sentiment": 0.476
+      "news_sentiment": 0.476,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "GB00B0WMWD03",
+      "currency": "GBp",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "PLTR",
       "company_name": "Palantir Technologies",
       "category": "cyber-intel",
       "exchange": "NASDAQ",
-      "price_gbp": "140",
-      "price_usd": 182.16,
-      "change_1d": "+0.64%",
-      "change_1w": "+13.02%",
-      "change_1m": "+2.14%",
-      "change_ytd": "+8.52%",
-      "return_1yr": "+3%",
+      "price_gbp": "141",
+      "price_usd": 183.78,
+      "change_1d": "+1.79%",
+      "change_1w": "+12.34%",
+      "change_1m": "+3.05%",
+      "change_ytd": "+3.39%",
+      "return_1yr": "+8%",
       "low_gbp": "82",
       "low_usd": 106.37,
       "high_gbp": "164",
       "high_usd": 212.94,
-      "bar_pct": 71,
-      "market_cap_gbp_b": 337.398,
-      "market_cap_usd_b": 438.915,
+      "bar_pct": 73,
+      "market_cap_gbp_b": 337.31,
+      "market_cap_usd_b": 439.034,
       "beta": 1.61,
-      "pe_ratio": 128.28,
+      "pe_ratio": 128.32,
       "avg_volume_m": 24.22,
       "div_yield_pct": null,
       "short_pct": 2.5,
       "analyst": "buy",
       "analyst_score": 1.72,
-      "vol_1d": 7153355,
-      "vol_1w": 100865955,
-      "vol_1m": 548792155,
+      "vol_1d": 11316643,
+      "vol_1w": 105096343,
+      "vol_1m": 515838643,
       "news": [
+        {
+          "title": "AI Partnership Altering The Investment Case For Palantir Stock (PLTR)?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ai-partnership-altering-investment-case-191518013.html",
+          "published": 1796238918,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Palantir Stock Nearly Flat Over a Year: Is PLTR Worth Buying Now?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-stock-nearly-flat-over-171300735.html",
+          "published": 1796231580,
+          "sentiment": 0.226
+        },
+        {
+          "title": "Why Did Palantir Stock Jump?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/pltr/articles/630662/why-did-palantir-stock-jump/2026-12-02",
+          "published": 1796230369,
+          "sentiment": 0.0
+        },
         {
           "title": "Why Is Palantir Technologies (PLTR) Up 2.9% Since Last Earnings Report?",
           "publisher": "Zacks",
@@ -725,60 +867,53 @@ window.PRICES_DATA = {
           "url": "https://www.trefis.com/stock/pltr/articles/630475/is-palantir-stock-priced-right-against-its-peers/2026-12-02",
           "published": 1796222907,
           "sentiment": 0.0
-        },
-        {
-          "title": "Nebius Expands Partner Ecosystem: Can Enterprise Demand Fuel Growth?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nebius-expands-partner-ecosystem-enterprise-133500970.html",
-          "published": 1796218500,
-          "sentiment": 0.361
-        },
-        {
-          "title": "Cathie Wood Just Bought $6.1 Million of This Tumbling Crypto Stock",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/cathie-wood-just-bought-6-115010767.html",
-          "published": 1796212210,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Palantir Just Got $15 Million Vote of Confidence From Billionaire Stanley Druckenmiller",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/palantir-just-got-15-million-113445533.html",
-          "published": 1796211285,
-          "sentiment": 0.511
         }
       ],
-      "news_sentiment": 0.174
+      "news_sentiment": 0.045,
+      "markets": [
+        "nasdaq100",
+        "sp500"
+      ],
+      "sector": "Technology",
+      "industry": "Application Software",
+      "themes": [
+        "Defence",
+        "Tech"
+      ],
+      "t212": "yes",
+      "isin": "US69608A1088",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "LDOS",
       "company_name": "Leidos Holdings",
       "category": "cyber-intel",
       "exchange": "NYSE",
-      "price_gbp": "102",
-      "price_usd": 133.07,
-      "change_1d": "+2.57%",
-      "change_1w": "+3.66%",
-      "change_1m": "-7.69%",
-      "change_ytd": "-26.80%",
-      "return_1yr": "-31%",
+      "price_gbp": "101",
+      "price_usd": 132.03,
+      "change_1d": "+1.77%",
+      "change_1w": "+1.08%",
+      "change_1m": "-8.41%",
+      "change_ytd": "-26.13%",
+      "return_1yr": "-29%",
       "low_gbp": "76",
       "low_usd": 98.86,
       "high_gbp": "158",
       "high_usd": 205.0,
-      "bar_pct": 32,
-      "market_cap_gbp_b": 12.479,
-      "market_cap_usd_b": 16.234,
+      "bar_pct": 31,
+      "market_cap_gbp_b": 12.447,
+      "market_cap_usd_b": 16.201,
       "beta": 0.544,
-      "pe_ratio": 11.79,
+      "pe_ratio": 11.76,
       "avg_volume_m": 1.15,
       "div_yield_pct": 1.39,
       "short_pct": 3.36,
       "analyst": "buy",
       "analyst_score": 2.41,
-      "vol_1d": 187453,
-      "vol_1w": 3774053,
-      "vol_1m": 24362453,
+      "vol_1d": 373819,
+      "vol_1w": 3960419,
+      "vol_1m": 23515019,
       "news": [
         {
           "title": "BigBear.ai vs. Palantir: Which Defense AI Stock Is the Safer Bet?",
@@ -816,37 +951,49 @@ window.PRICES_DATA = {
           "sentiment": 0.026
         }
       ],
-      "news_sentiment": 0.107
+      "news_sentiment": 0.107,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Diversified Support Services",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US5253271028",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "CACI",
       "company_name": "CACI International",
       "category": "cyber-intel",
       "exchange": "NYSE",
-      "price_gbp": "517",
-      "price_usd": 672.24,
-      "change_1d": "+6.62%",
-      "change_1w": "+11.50%",
-      "change_1m": "-1.21%",
-      "change_ytd": "+25.09%",
-      "return_1yr": "+6%",
+      "price_gbp": "518",
+      "price_usd": 674.79,
+      "change_1d": "+7.03%",
+      "change_1w": "+8.99%",
+      "change_1m": "-0.84%",
+      "change_ytd": "+26.65%",
+      "return_1yr": "+11%",
       "low_gbp": "334",
       "low_usd": 434.7,
       "high_gbp": "533",
       "high_usd": 694.01,
-      "bar_pct": 92,
-      "market_cap_gbp_b": 11.478,
-      "market_cap_usd_b": 14.932,
+      "bar_pct": 93,
+      "market_cap_gbp_b": 11.483,
+      "market_cap_usd_b": 14.946,
       "beta": 0.535,
-      "pe_ratio": 27.6,
+      "pe_ratio": 27.62,
       "avg_volume_m": 0.23,
       "div_yield_pct": null,
       "short_pct": 4.74,
-      "analyst": "none",
+      "analyst": null,
       "analyst_score": null,
-      "vol_1d": 74238,
-      "vol_1w": 630938,
-      "vol_1m": 4156438,
+      "vol_1d": 150757,
+      "vol_1w": 707457,
+      "vol_1m": 4032957,
       "news": [
         {
           "title": "CACI International (CACI) Benefits From Defense Demand and a Growing Funded Backlog",
@@ -884,37 +1031,47 @@ window.PRICES_DATA = {
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.362
+      "news_sentiment": 0.362,
+      "markets": [],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US1271903049",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "SAIC",
       "company_name": "Science Applications International",
       "category": "cyber-intel",
       "exchange": "NYSE",
-      "price_gbp": "116",
-      "price_usd": 150.77,
-      "change_1d": "+1.98%",
-      "change_1w": "+4.16%",
-      "change_1m": "-1.40%",
-      "change_ytd": "+50.95%",
-      "return_1yr": "+69%",
+      "price_gbp": "115",
+      "price_usd": 149.53,
+      "change_1d": "+1.18%",
+      "change_1w": "+0.76%",
+      "change_1m": "-2.21%",
+      "change_ytd": "+50.54%",
+      "return_1yr": "+73%",
       "low_gbp": "62",
       "low_usd": 81.08,
       "high_gbp": "119",
       "high_usd": 155.11,
-      "bar_pct": 94,
-      "market_cap_gbp_b": 4.856,
-      "market_cap_usd_b": 6.317,
+      "bar_pct": 92,
+      "market_cap_gbp_b": 4.852,
+      "market_cap_usd_b": 6.315,
       "beta": 0.257,
       "pe_ratio": 17.53,
       "avg_volume_m": 0.42,
       "div_yield_pct": 1.0,
       "short_pct": 5.8,
-      "analyst": "none",
+      "analyst": null,
       "analyst_score": null,
-      "vol_1d": 147276,
-      "vol_1w": 1640576,
-      "vol_1m": 8835576,
+      "vol_1d": 352760,
+      "vol_1w": 1846060,
+      "vol_1m": 8682860,
       "news": [
         {
           "title": "Nutanix (NTNX) Q1 Earnings and Revenues Surpass Estimates",
@@ -952,7 +1109,17 @@ window.PRICES_DATA = {
           "sentiment": 0.527
         }
       ],
-      "news_sentiment": 0.075
+      "news_sentiment": 0.075,
+      "markets": [],
+      "sector": "Technology",
+      "industry": "Information Technology Services",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US8086251076",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "BAH",
@@ -960,29 +1127,29 @@ window.PRICES_DATA = {
       "category": "cyber-intel",
       "exchange": "NYSE",
       "price_gbp": "68",
-      "price_usd": 88.34,
-      "change_1d": "+1.47%",
-      "change_1w": "+4.65%",
-      "change_1m": "+1.05%",
-      "change_ytd": "+7.18%",
-      "return_1yr": "+6%",
+      "price_usd": 88.01,
+      "change_1d": "+1.09%",
+      "change_1w": "+0.11%",
+      "change_1m": "+0.67%",
+      "change_ytd": "+7.45%",
+      "return_1yr": "+11%",
       "low_gbp": "46",
       "low_usd": 59.5,
       "high_gbp": "84",
       "high_usd": 109.1,
-      "bar_pct": 58,
-      "market_cap_gbp_b": 8.054,
-      "market_cap_usd_b": 10.477,
+      "bar_pct": 57,
+      "market_cap_gbp_b": 8.06,
+      "market_cap_usd_b": 10.491,
       "beta": 0.282,
-      "pe_ratio": 13.76,
+      "pe_ratio": 13.78,
       "avg_volume_m": 1.83,
       "div_yield_pct": 2.71,
       "short_pct": 6.27,
-      "analyst": "none",
+      "analyst": null,
       "analyst_score": null,
-      "vol_1d": 359313,
-      "vol_1w": 6546113,
-      "vol_1m": 39019313,
+      "vol_1d": 705508,
+      "vol_1w": 6892308,
+      "vol_1m": 37419108,
       "news": [
         {
           "title": "Booz Allen Hamilton (BAH) Stock Declines While Market Improves: Some Information for Investors",
@@ -1020,7 +1187,17 @@ window.PRICES_DATA = {
           "sentiment": 0.34
         }
       ],
-      "news_sentiment": 0.207
+      "news_sentiment": 0.207,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Consulting Services",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US0995021062",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "AVAV",
@@ -1028,19 +1205,19 @@ window.PRICES_DATA = {
       "category": "drones",
       "exchange": "NASDAQ",
       "price_gbp": "79",
-      "price_usd": 102.39,
-      "change_1d": "-0.29%",
-      "change_1w": "+14.54%",
-      "change_1m": "-16.81%",
-      "change_ytd": "-60.03%",
-      "return_1yr": "-62%",
+      "price_usd": 102.94,
+      "change_1d": "+0.01%",
+      "change_1w": "+12.67%",
+      "change_1m": "-16.36%",
+      "change_ytd": "-57.44%",
+      "return_1yr": "-61%",
       "low_gbp": "65",
       "low_usd": 84.27,
       "high_gbp": "314",
       "high_usd": 408.25,
       "bar_pct": 6,
-      "market_cap_gbp_b": 4.0,
-      "market_cap_usd_b": 5.204,
+      "market_cap_gbp_b": 3.991,
+      "market_cap_usd_b": 5.195,
       "beta": 1.403,
       "pe_ratio": null,
       "avg_volume_m": 1.7,
@@ -1048,10 +1225,17 @@ window.PRICES_DATA = {
       "short_pct": 14.54,
       "analyst": "buy",
       "analyst_score": 1.64,
-      "vol_1d": 356861,
-      "vol_1w": 4886761,
-      "vol_1m": 29064961,
+      "vol_1d": 611985,
+      "vol_1w": 5141885,
+      "vol_1m": 28052185,
       "news": [
+        {
+          "title": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
+          "published": 1796237412,
+          "sentiment": 0.382
+        },
         {
           "title": "AeroVironment Wins $99.8M Air Force Space Contract \u2014 Here\u2019s What Investors Need To Know",
           "publisher": "Stocktwits",
@@ -1079,16 +1263,19 @@ window.PRICES_DATA = {
           "url": "https://247wallst.com/investing/2026/12/02/ondas-has-cratered-by-67-in-6-months-this-pro-analyst-predicts-prices-to-quintuple/",
           "published": 1796213733,
           "sentiment": 0.0
-        },
-        {
-          "title": "AeroVironment (AVAV) Beats Stock Market Upswing: What Investors Need to Know",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/aerovironment-avav-beats-stock-market-221502659.html",
-          "published": 1796163302,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.254
+      "news_sentiment": 0.33,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US0080731088",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "KTOS",
@@ -1096,30 +1283,37 @@ window.PRICES_DATA = {
       "category": "drones",
       "exchange": "NASDAQ",
       "price_gbp": "24",
-      "price_usd": 31.3,
-      "change_1d": "+1.28%",
-      "change_1w": "+10.94%",
-      "change_1m": "-22.21%",
-      "change_ytd": "-60.53%",
-      "return_1yr": "-57%",
+      "price_usd": 31.19,
+      "change_1d": "+0.32%",
+      "change_1w": "+7.74%",
+      "change_1m": "-22.47%",
+      "change_ytd": "-58.91%",
+      "return_1yr": "-56%",
       "low_gbp": "20",
       "low_usd": 26.6,
       "high_gbp": "103",
       "high_usd": 134.0,
       "bar_pct": 4,
-      "market_cap_gbp_b": 4.529,
-      "market_cap_usd_b": 5.892,
+      "market_cap_gbp_b": 4.509,
+      "market_cap_usd_b": 5.869,
       "beta": 1.165,
-      "pe_ratio": 260.79,
+      "pe_ratio": 259.75,
       "avg_volume_m": 4.56,
       "div_yield_pct": null,
       "short_pct": 5.78,
       "analyst": "strong_buy",
       "analyst_score": 1.31,
-      "vol_1d": 939082,
-      "vol_1w": 14752082,
-      "vol_1m": 106958882,
+      "vol_1d": 1786111,
+      "vol_1w": 15599111,
+      "vol_1m": 104420811,
       "news": [
+        {
+          "title": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
+          "published": 1796237412,
+          "sentiment": 0.382
+        },
         {
           "title": "Will RDW's Canadian Supplier Status Boost Its Military Drone Business?",
           "publisher": "Zacks",
@@ -1147,16 +1341,19 @@ window.PRICES_DATA = {
           "url": "https://finance.yahoo.com/markets/stocks/articles/axon-vs-kratos-aerospace-defense-154000246.html",
           "published": 1796053200,
           "sentiment": 0.128
-        },
-        {
-          "title": "Ondas vs. Kratos: Which Defense Drone Stock Is the Better Pick Now?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-vs-kratos-defense-drone-123500368.html",
-          "published": 1795782900,
-          "sentiment": 0.527
         }
       ],
-      "news_sentiment": 0.271
+      "news_sentiment": 0.242,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US50077B2079",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "RCAT",
@@ -1165,18 +1362,18 @@ window.PRICES_DATA = {
       "exchange": "NASDAQ",
       "price_gbp": "1.92",
       "price_usd": 2.49,
-      "change_1d": "+0.20%",
-      "change_1w": "+44.64%",
+      "change_1d": "-0.99%",
+      "change_1w": "+41.76%",
       "change_1m": "-43.93%",
-      "change_ytd": "-72.76%",
-      "return_1yr": "-67%",
+      "change_ytd": "-68.54%",
+      "return_1yr": "-64%",
       "low_gbp": "1.20",
       "low_usd": 1.56,
       "high_gbp": "14",
       "high_usd": 18.78,
       "bar_pct": 5,
-      "market_cap_gbp_b": 0.293,
-      "market_cap_usd_b": 0.381,
+      "market_cap_gbp_b": 0.291,
+      "market_cap_usd_b": 0.379,
       "beta": 1.675,
       "pe_ratio": null,
       "avg_volume_m": 8.38,
@@ -1184,10 +1381,31 @@ window.PRICES_DATA = {
       "short_pct": 28.97,
       "analyst": "strong_buy",
       "analyst_score": 1.43,
-      "vol_1d": 3585305,
-      "vol_1w": 46556905,
-      "vol_1m": 211666005,
+      "vol_1d": 5485119,
+      "vol_1w": 48495919,
+      "vol_1m": 208086619,
       "news": [
+        {
+          "title": "Is Red Cat Holdings (RCAT) Undervalued As Its Drone And Maritime Narrative Gains Attention?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/red-cat-holdings-rcat-undervalued-191618907.html",
+          "published": 1796238978,
+          "sentiment": 0.34
+        },
+        {
+          "title": "AeroVironment Just Gained 15% in a Week. Is $100 the \u2018Final Floor\u2019 for AVAV Stock?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/aerovironment-just-gained-15-in-a-week-is-100-the-final-floor-for-avav-stock/",
+          "published": 1796237412,
+          "sentiment": 0.382
+        },
+        {
+          "title": "Is Red Cat Holdings (RCAT) Trading At A Premium To Sales?",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/red-cat-holdings-rcat-trading-181127110.html",
+          "published": 1796235087,
+          "sentiment": 0.0
+        },
         {
           "title": "Unusual Machines Climbs 7% as CEO Buys 100,000 Shares Ahead of Investor Day; Red Cat and Ondas Slide 2%",
           "publisher": "24/7 Wall St.",
@@ -1201,30 +1419,19 @@ window.PRICES_DATA = {
           "url": "https://247wallst.com/investing/2026/12/02/ondas-has-cratered-by-67-in-6-months-this-pro-analyst-predicts-prices-to-quintuple/",
           "published": 1796213733,
           "sentiment": 0.0
-        },
-        {
-          "title": "Red Cat Had a Nasty November, but It\u2019s Up 10% Today. Is $2.50 the \u2018Permanent Floor\u2019 for RCAT Stock?",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/01/red-cat-had-a-nasty-november-but-its-up-10-today-is-2-50-the-permanent-floor-for-rcat-stock/",
-          "published": 1796154884,
-          "sentiment": -0.318
-        },
-        {
-          "title": "Ondas Plans to Moderate Acquisitions: Can Organic Growth Fill the Gap?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ondas-plans-moderate-acquisitions-organic-124500805.html",
-          "published": 1796129100,
-          "sentiment": 0.382
-        },
-        {
-          "title": "Red Cat Soars 18% as Beaten-Down Drone Stocks Rebound; Unusual Machines Rises 5%, AeroVironment Climbs 4%",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/30/red-cat-soars-18-as-beaten-down-drone-stocks-rebound-unusual-machines-rises-5-aerovironment-climbs-4/",
-          "published": 1796064693,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.072
+      "news_sentiment": 0.204,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US75644T1007",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "TXT",
@@ -1232,29 +1439,29 @@ window.PRICES_DATA = {
       "category": "drones",
       "exchange": "NYSE",
       "price_gbp": "64",
-      "price_usd": 83.74,
-      "change_1d": "+0.50%",
-      "change_1w": "+3.05%",
-      "change_1m": "-5.41%",
-      "change_ytd": "-3.74%",
-      "return_1yr": "+0%",
+      "price_usd": 83.43,
+      "change_1d": "+0.13%",
+      "change_1w": "+3.15%",
+      "change_1m": "-5.76%",
+      "change_ytd": "-4.22%",
+      "return_1yr": "+1%",
       "low_gbp": "55",
       "low_usd": 71.87,
       "high_gbp": "78",
       "high_usd": 101.57,
-      "bar_pct": 40,
-      "market_cap_gbp_b": 10.905,
-      "market_cap_usd_b": 14.186,
+      "bar_pct": 39,
+      "market_cap_gbp_b": 10.878,
+      "market_cap_usd_b": 14.159,
       "beta": 0.88,
-      "pe_ratio": 15.03,
+      "pe_ratio": 15.01,
       "avg_volume_m": 2.06,
       "div_yield_pct": 0.1,
       "short_pct": 5.36,
       "analyst": "buy",
       "analyst_score": 2.19,
-      "vol_1d": 377182,
-      "vol_1w": 19178282,
-      "vol_1m": 51226282,
+      "vol_1d": 835540,
+      "vol_1w": 19636640,
+      "vol_1m": 49886540,
       "news": [
         {
           "title": "Can Howmet Sustain Growth as Commercial Aerospace Demand Surges?",
@@ -1292,37 +1499,49 @@ window.PRICES_DATA = {
           "sentiment": 0.383
         }
       ],
-      "news_sentiment": 0.171
+      "news_sentiment": 0.171,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US8832031012",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "SPCX",
       "company_name": "SpaceX",
       "category": "space",
       "exchange": "NASDAQ",
-      "price_gbp": "106",
-      "price_usd": 137.93,
-      "change_1d": "+1.26%",
-      "change_1w": "+9.63%",
-      "change_1m": "+1.14%",
-      "change_ytd": "-14.30%",
-      "return_1yr": "-15%",
+      "price_gbp": "108",
+      "price_usd": 139.96,
+      "change_1d": "+1.79%",
+      "change_1w": "+9.82%",
+      "change_1m": "+2.63%",
+      "change_ytd": null,
+      "return_1yr": null,
       "low_gbp": "81",
       "low_usd": 104.83,
       "high_gbp": "173",
       "high_usd": 225.64,
-      "bar_pct": 27,
-      "market_cap_gbp_b": 1439.975,
-      "market_cap_usd_b": 1873.236,
+      "bar_pct": 29,
+      "market_cap_gbp_b": 1439.312,
+      "market_cap_usd_b": 1873.372,
       "beta": null,
-      "pe_ratio": 599.7,
+      "pe_ratio": 599.74,
       "avg_volume_m": 100.9,
       "div_yield_pct": null,
       "short_pct": 2.0,
       "analyst": "buy",
       "analyst_score": 1.68,
-      "vol_1d": 25438197,
-      "vol_1w": 404594097,
-      "vol_1m": 2187218597,
+      "vol_1d": 45705958,
+      "vol_1w": 425306558,
+      "vol_1m": 2116935658,
       "news": [
         {
           "title": "Tesla discusses having Intel make its AI chips if SpaceX venture falls behind, report says",
@@ -1332,35 +1551,47 @@ window.PRICES_DATA = {
           "sentiment": 0.0
         },
         {
-          "title": "Not Anthropic. Not SpaceX. The Real Winners of the Artificial Intelligence (AI) IPO Wave Are These 3 Stocks.",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/02/not-anthropic-not-spacex-the-real-winners-of-the-artificial-intelligence-ai-ipo-wave-are-these-3-stocks/",
-          "published": 1796229242,
-          "sentiment": 0.735
-        },
-        {
-          "title": "Elon Musk Is Putting SpaceX Shares Into Kids\u2019 Trump Accounts, and Parents Are Rushing to Claim Them. Here\u2019s What a Trump Account Could Be Worth When Today\u2019s Newborn Turns 65",
+          "title": "AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a \u2018Forever Floor\u2019 Out of $30?",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/",
-          "published": 1796228654,
-          "sentiment": 0.477
-        },
-        {
-          "title": "SpaceX, Nvidia Partnership Deepens With Orbit-Ready AI Platform. But What Will It Cost?",
-          "publisher": "Investor's Business Daily",
-          "url": "https://www.investors.com/news/spacex-nvidia-partnership-kyber-galaxy-ai-chips-orbital-data-centers-starmind-costs-ark-invest/?src=A00220&yptr=yahoo",
-          "published": 1796228072,
+          "url": "https://247wallst.com/investing/2026/12/02/ast-spacemobile-just-rallied-28-in-a-week-can-asts-stock-make-a-forever-floor-out-of-30/",
+          "published": 1796241845,
           "sentiment": 0.0
         },
         {
-          "title": "Alphabet Has 95% of Its Investment Portfolio in 1 Incredible AI Stock",
+          "title": "A SpaceX-Tesla Merger Could Be Coming Soon. Here Are the 2 Biggest Hurdles Standing in Its Way",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/02/alphabet-has-95-of-its-investment-portfolio-in-1-incredible-ai-stock/",
-          "published": 1796226122,
+          "url": "https://www.fool.com/investing/2026/12/02/spacex-tesla-merger-coming-soon-biggest-hurdles-standing-in-its-way/",
+          "published": 1796240186,
+          "sentiment": 0.0
+        },
+        {
+          "title": "SpaceX, Anthropic Mega IPOs Usher in Rise of Retail Investors",
+          "publisher": "Bloomberg",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/spacex-anthropic-mega-ipos-usher-192613243.html",
+          "published": 1796239573,
+          "sentiment": 0.0
+        },
+        {
+          "title": "OpenAI's cash burn raises the stakes before its own IPO",
+          "publisher": "TheStreet",
+          "url": "https://www.thestreet.com/investing/openai-cash-burn-ipo-stakes-anthropic",
+          "published": 1796238022,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.242
+      "news_sentiment": 0.0,
+      "markets": [
+        "nasdaq100"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US84615Q1031",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "RKLB",
@@ -1368,19 +1599,19 @@ window.PRICES_DATA = {
       "category": "space",
       "exchange": "NASDAQ",
       "price_gbp": "45",
-      "price_usd": 57.97,
-      "change_1d": "+1.43%",
-      "change_1w": "+26.08%",
-      "change_1m": "+11.33%",
-      "change_ytd": "-23.71%",
-      "return_1yr": "+30%",
+      "price_usd": 58.6,
+      "change_1d": "+0.70%",
+      "change_1w": "+24.62%",
+      "change_1m": "+12.53%",
+      "change_ytd": "-16.00%",
+      "return_1yr": "+40%",
       "low_gbp": "32",
       "low_usd": 41.5,
       "high_gbp": "116",
       "high_usd": 151.0,
-      "bar_pct": 15,
-      "market_cap_gbp_b": 29.989,
-      "market_cap_usd_b": 39.012,
+      "bar_pct": 16,
+      "market_cap_gbp_b": 29.887,
+      "market_cap_usd_b": 38.9,
       "beta": 3.176,
       "pe_ratio": null,
       "avg_volume_m": 19.93,
@@ -1388,67 +1619,79 @@ window.PRICES_DATA = {
       "short_pct": 7.23,
       "analyst": "buy",
       "analyst_score": 1.77,
-      "vol_1d": 5921775,
-      "vol_1w": 68042275,
-      "vol_1m": 404535375,
+      "vol_1d": 8561941,
+      "vol_1w": 70770941,
+      "vol_1m": 390819941,
       "news": [
+        {
+          "title": "AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a \u2018Forever Floor\u2019 Out of $30?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/ast-spacemobile-just-rallied-28-in-a-week-can-asts-stock-make-a-forever-floor-out-of-30/",
+          "published": 1796241845,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Down 66%, Is Rocket Lab Stock a Buy for 2027?",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/02/down-66-is-rocket-lab-stock-a-buy-for-2027/",
+          "published": 1796241692,
+          "sentiment": 0.0
+        },
+        {
+          "title": "If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/02/if-i-could-buy-only-1-beaten-down-space-stock-before-2027-this-would-be-it/",
+          "published": 1796236502,
+          "sentiment": 0.0
+        },
+        {
+          "title": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/this-companys-backlog-could-tell-investors-something-important-about-its-future/",
+          "published": 1796234615,
+          "sentiment": 0.202
+        },
         {
           "title": "Is Rocket Lab Stock Increasing Your Market Risk?",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/rklb/articles/630415/is-rocket-lab-stock-increasing-your-market-risk-2/2026-12-02",
           "published": 1796219064,
           "sentiment": -0.273
-        },
-        {
-          "title": "SpaceX's $24 Billion AI Supercomputer Plan Sends Space Stocks Higher",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/spacexs-24-billion-ai-supercomputer-113759613.html",
-          "published": 1796211479,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Rocket Lab (RKLB) Could Be 36% Undervalued As Valuation Views Split",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rocket-lab-rklb-could-36-111148545.html",
-          "published": 1796209908,
-          "sentiment": 0.0
-        },
-        {
-          "title": "AST SpaceMobile Soars 25% in a Week, but Two Analysts Just Cut Their Targets to $30",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30?ref=yahoofinance&tlnk=yf-261202-8rc37qmg",
-          "published": 1796194900,
-          "sentiment": -0.392
-        },
-        {
-          "title": "Tesla, SpaceX, and Rocket Lab Stock: Only 1 Is a Buy to Me",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/01/tesla-spacex-and-rocket-lab-stock-only-1-is-a-buy-to-me/",
-          "published": 1796182382,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.133
+      "news_sentiment": -0.014,
+      "markets": [
+        "nasdaq100"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US7731211089",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "PL",
       "company_name": "Planet Labs",
       "category": "space",
       "exchange": "NYSE",
-      "price_gbp": "9.31",
-      "price_usd": 12.1,
-      "change_1d": "+0.59%",
-      "change_1w": "+13.77%",
-      "change_1m": "-6.60%",
-      "change_ytd": "-40.69%",
-      "return_1yr": "+0%",
+      "price_gbp": "9.32",
+      "price_usd": 12.14,
+      "change_1d": "+0.62%",
+      "change_1w": "+14.37%",
+      "change_1m": "-6.37%",
+      "change_ytd": "-38.46%",
+      "return_1yr": "+3%",
       "low_gbp": "7.46",
       "low_usd": 9.71,
       "high_gbp": "40",
       "high_usd": 51.76,
       "bar_pct": 6,
-      "market_cap_gbp_b": 3.386,
-      "market_cap_usd_b": 4.405,
+      "market_cap_gbp_b": 3.37,
+      "market_cap_usd_b": 4.386,
       "beta": 2.27,
       "pe_ratio": null,
       "avg_volume_m": 9.99,
@@ -1456,10 +1699,17 @@ window.PRICES_DATA = {
       "short_pct": 11.63,
       "analyst": "buy",
       "analyst_score": 1.85,
-      "vol_1d": 1877032,
-      "vol_1w": 24949532,
-      "vol_1m": 152238732,
+      "vol_1d": 2830168,
+      "vol_1w": 25920168,
+      "vol_1m": 144627068,
       "news": [
+        {
+          "title": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/this-companys-backlog-could-tell-investors-something-important-about-its-future/",
+          "published": 1796234615,
+          "sentiment": 0.202
+        },
         {
           "title": "Own Planet Labs? Its Cash Came Mostly From Investors",
           "publisher": "Trefis",
@@ -1487,16 +1737,19 @@ window.PRICES_DATA = {
           "url": "https://finance.yahoo.com/markets/stocks/articles/did-european-defense-contract-expansion-001419410.html",
           "published": 1796084059,
           "sentiment": 0.128
-        },
-        {
-          "title": "Rocket Lab Surges 8% as Cantor Calls It \u2018Materially Undervalued,\u2019 Keeps $111 Target; Intuitive Machines Jumps 12%, Planet Labs Rallies 6%",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/11/30/rocket-lab-surges-8-as-cantor-calls-it-materially-undervalued-keeps-111-target-intuitive-machines-jumps-12-planet-labs-rallies-6/",
-          "published": 1796060835,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.094
+      "news_sentiment": 0.134,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US72703X1063",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "ASTS",
@@ -1504,19 +1757,19 @@ window.PRICES_DATA = {
       "category": "space",
       "exchange": "NASDAQ",
       "price_gbp": "23",
-      "price_usd": 29.84,
-      "change_1d": "+1.84%",
-      "change_1w": "+26.44%",
-      "change_1m": "-17.86%",
-      "change_ytd": "-64.25%",
-      "return_1yr": "-52%",
+      "price_usd": 30.26,
+      "change_1d": "+2.42%",
+      "change_1w": "+16.31%",
+      "change_1m": "-16.69%",
+      "change_ytd": "-58.33%",
+      "return_1yr": "-47%",
       "low_gbp": "17",
       "low_usd": 22.5,
       "high_gbp": "103",
       "high_usd": 133.86,
       "bar_pct": 7,
-      "market_cap_gbp_b": 9.195,
-      "market_cap_usd_b": 11.962,
+      "market_cap_gbp_b": 9.147,
+      "market_cap_usd_b": 11.906,
       "beta": 2.847,
       "pe_ratio": null,
       "avg_volume_m": 16.23,
@@ -1524,10 +1777,31 @@ window.PRICES_DATA = {
       "short_pct": 23.83,
       "analyst": "buy",
       "analyst_score": 2.46,
-      "vol_1d": 6715136,
-      "vol_1w": 96787036,
-      "vol_1m": 443544136,
+      "vol_1d": 9365215,
+      "vol_1w": 99460615,
+      "vol_1m": 428446515,
       "news": [
+        {
+          "title": "AST SpaceMobile Just Rallied 28% in a Week. Can ASTS Stock Make a \u2018Forever Floor\u2019 Out of $30?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/ast-spacemobile-just-rallied-28-in-a-week-can-asts-stock-make-a-forever-floor-out-of-30/",
+          "published": 1796241845,
+          "sentiment": 0.0
+        },
+        {
+          "title": "If I Could Buy Only 1 Beaten-Down Space Stock Before 2027, This Would Be It",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/02/if-i-could-buy-only-1-beaten-down-space-stock-before-2027-this-would-be-it/",
+          "published": 1796236502,
+          "sentiment": 0.0
+        },
+        {
+          "title": "This Company\u2019s Backlog Could Tell Investors Something Important About Its Future",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/02/this-companys-backlog-could-tell-investors-something-important-about-its-future/",
+          "published": 1796234615,
+          "sentiment": 0.202
+        },
         {
           "title": "Is AST SpaceMobile Stock Riskier Than It Feels?",
           "publisher": "Trefis",
@@ -1541,60 +1815,49 @@ window.PRICES_DATA = {
           "url": "https://www.tikr.com/blog/ast-spacemobile-soars-25-in-a-week-but-two-analysts-just-cut-their-targets-to-30?ref=yahoofinance&tlnk=yf-261202-8rc37qmg",
           "published": 1796194900,
           "sentiment": -0.392
-        },
-        {
-          "title": "AST SpaceMobile (ASTS) Is Featured In A 2030 Satellite D2D Growth Forecast",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-featured-2030-020918269.html",
-          "published": 1796177358,
-          "sentiment": 0.382
-        },
-        {
-          "title": "Dan Loeb Is Betting Big on SpaceX: His Stake Grew 5.4x Last Quarter to $148 Million",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/dan-loeb-is-betting-big-on-spacex-his-stake-grew-5-4x-last-quarter-to-148-million?ref=yahoofinance&tlnk=yf-261201-x8hwjw49",
-          "published": 1796139916,
-          "sentiment": 0.0
-        },
-        {
-          "title": "AST SpaceMobile (ASTS): A Satellite Broadband Bet That Needs Time and Money",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ast-spacemobile-asts-satellite-broadband-120524594.html",
-          "published": 1796126724,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.07
+      "news_sentiment": -0.106,
+      "markets": [],
+      "sector": "Technology",
+      "industry": "Communication Equipment",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US00217D1000",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "TDG",
       "company_name": "TransDigm Group",
       "category": "weapons",
       "exchange": "NYSE",
-      "price_gbp": "928",
-      "price_usd": 1207.74,
-      "change_1d": "+1.14%",
-      "change_1w": "+6.94%",
-      "change_1m": "-0.48%",
-      "change_ytd": "-11.10%",
+      "price_gbp": "924",
+      "price_usd": 1202.28,
+      "change_1d": "+0.69%",
+      "change_1w": "+4.48%",
+      "change_1m": "-0.93%",
+      "change_ytd": "-9.59%",
       "return_1yr": "-11%",
       "low_gbp": "823",
       "low_usd": 1071.25,
-      "high_gbp": "1125",
+      "high_gbp": "1124",
       "high_usd": 1463.03,
-      "bar_pct": 35,
-      "market_cap_gbp_b": 50.681,
-      "market_cap_usd_b": 65.93,
+      "bar_pct": 33,
+      "market_cap_gbp_b": 50.593,
+      "market_cap_usd_b": 65.851,
       "beta": 0.948,
-      "pe_ratio": 33.3,
+      "pe_ratio": 33.26,
       "avg_volume_m": 0.39,
       "div_yield_pct": null,
       "short_pct": 2.81,
       "analyst": "buy",
       "analyst_score": 2.09,
-      "vol_1d": 51438,
-      "vol_1w": 1138738,
-      "vol_1m": 8807838,
+      "vol_1d": 115911,
+      "vol_1w": 1203211,
+      "vol_1m": 8405711,
       "news": [
         {
           "title": "Dan Loeb and 4 Other Big Funds Sold TransDigm Last Quarter, While 9 Bought. Who\u2019s Right?",
@@ -1632,38 +1895,57 @@ window.PRICES_DATA = {
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.016
+      "news_sentiment": 0.016,
+      "markets": [
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US8936411003",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "HEI",
       "company_name": "HEICO Corporation",
       "category": "weapons",
       "exchange": "NYSE",
-      "price_gbp": "272",
-      "price_usd": 353.93,
-      "change_1d": "+3.48%",
-      "change_1w": "+5.84%",
-      "change_1m": "+4.84%",
-      "change_ytd": "+7.55%",
-      "return_1yr": "+11%",
+      "price_gbp": "274",
+      "price_usd": 356.14,
+      "change_1d": "+3.34%",
+      "change_1w": "+5.85%",
+      "change_1m": "+5.49%",
+      "change_ytd": "+10.14%",
+      "return_1yr": "+16%",
       "low_gbp": "197",
       "low_usd": 256.11,
       "high_gbp": "290",
       "high_usd": 376.86,
-      "bar_pct": 81,
-      "market_cap_gbp_b": 38.024,
-      "market_cap_usd_b": 49.465,
+      "bar_pct": 83,
+      "market_cap_gbp_b": 38.021,
+      "market_cap_usd_b": 49.487,
       "beta": 1.089,
-      "pe_ratio": 58.99,
+      "pe_ratio": 59.02,
       "avg_volume_m": 0.45,
       "div_yield_pct": 0.07,
       "short_pct": 2.46,
-      "analyst": "none",
+      "analyst": null,
       "analyst_score": null,
-      "vol_1d": 139242,
-      "vol_1w": 1775342,
-      "vol_1m": 8855442,
+      "vol_1d": 290160,
+      "vol_1w": 1926260,
+      "vol_1m": 8453660,
       "news": [
+        {
+          "title": "Tenax to Sue Air Industries Over Attempt to Stop Merger, Seeks Over $20M in Damages",
+          "publisher": "IPO-Edge.com",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/tenax-sue-air-industries-over-191811019.html",
+          "published": 1796239091,
+          "sentiment": -0.625
+        },
         {
           "title": "Solid Growth Prospectus Position HEICO Corp. (HEI) to Weather Near-Term Industry Headwinds",
           "publisher": "Insider Monkey",
@@ -1691,46 +1973,49 @@ window.PRICES_DATA = {
           "url": "https://finance.yahoo.com/energy/articles/top-3-nuclear-power-stocks-171051569.html",
           "published": 1795713051,
           "sentiment": 0.202
-        },
-        {
-          "title": "RTX vs. HEI: Which Defense Stock Has Greater Upside Potential?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rtx-vs-hei-defense-stock-132900903.html",
-          "published": 1795699740,
-          "sentiment": 0.459
         }
       ],
-      "news_sentiment": 0.29
+      "news_sentiment": 0.073,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US4228061093",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "AXON",
       "company_name": "Axon Enterprise",
       "category": "weapons",
       "exchange": "NASDAQ",
-      "price_gbp": "265",
-      "price_usd": 344.76,
-      "change_1d": "-2.57%",
-      "change_1w": "+7.97%",
-      "change_1m": "-18.96%",
-      "change_ytd": "-38.81%",
-      "return_1yr": "-35%",
+      "price_gbp": "273",
+      "price_usd": 355.08,
+      "change_1d": "+1.04%",
+      "change_1w": "+3.51%",
+      "change_1m": "-16.54%",
+      "change_ytd": "-37.48%",
+      "return_1yr": "-34%",
       "low_gbp": "223",
       "low_usd": 289.69,
       "high_gbp": "511",
       "high_usd": 665.07,
-      "bar_pct": 15,
-      "market_cap_gbp_b": 21.581,
-      "market_cap_usd_b": 28.074,
+      "bar_pct": 17,
+      "market_cap_gbp_b": 21.595,
+      "market_cap_usd_b": 28.108,
       "beta": 1.468,
-      "pe_ratio": 115.69,
+      "pe_ratio": 115.83,
       "avg_volume_m": 1.32,
       "div_yield_pct": null,
       "short_pct": 7.45,
       "analyst": "buy",
       "analyst_score": 1.71,
-      "vol_1d": 304914,
-      "vol_1w": 6622714,
-      "vol_1m": 40268814,
+      "vol_1d": 628843,
+      "vol_1w": 6946643,
+      "vol_1m": 39745243,
       "news": [
         {
           "title": "Axon Enterprise vs. SentinelOne: Which Security Stock Is a Better Buy for 2027?",
@@ -1768,7 +2053,20 @@ window.PRICES_DATA = {
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.251
+      "news_sentiment": 0.251,
+      "markets": [
+        "nasdaq100",
+        "sp500"
+      ],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US05464C1018",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "OLN",
@@ -1776,19 +2074,19 @@ window.PRICES_DATA = {
       "category": "weapons",
       "exchange": "NYSE",
       "price_gbp": "13",
-      "price_usd": 17.06,
-      "change_1d": "+1.61%",
-      "change_1w": "+9.14%",
-      "change_1m": "-4.88%",
-      "change_ytd": "-17.74%",
-      "return_1yr": "-21%",
+      "price_usd": 16.74,
+      "change_1d": "-1.27%",
+      "change_1w": "+0.63%",
+      "change_1m": "-6.69%",
+      "change_ytd": "-16.51%",
+      "return_1yr": "-18%",
       "low_gbp": "11",
       "low_usd": 14.64,
       "high_gbp": "23",
       "high_usd": 30.46,
-      "bar_pct": 15,
-      "market_cap_gbp_b": 1.495,
-      "market_cap_usd_b": 1.945,
+      "bar_pct": 13,
+      "market_cap_gbp_b": 1.487,
+      "market_cap_usd_b": 1.935,
       "beta": 1.135,
       "pe_ratio": null,
       "avg_volume_m": 3.63,
@@ -1796,9 +2094,9 @@ window.PRICES_DATA = {
       "short_pct": 13.78,
       "analyst": "hold",
       "analyst_score": 2.88,
-      "vol_1d": 442416,
-      "vol_1w": 12832616,
-      "vol_1m": 64948816,
+      "vol_1d": 1215535,
+      "vol_1w": 13605735,
+      "vol_1m": 60475635,
       "news": [
         {
           "title": "Olin (OLN) Stock Still Trades At A Discount Despite A 70% Slump",
@@ -1836,7 +2134,17 @@ window.PRICES_DATA = {
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.063
+      "news_sentiment": 0.063,
+      "markets": [],
+      "sector": "Materials",
+      "industry": "Chemicals",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US6806652052",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "MRCY",
@@ -1844,19 +2152,19 @@ window.PRICES_DATA = {
       "category": "weapons",
       "exchange": "NASDAQ",
       "price_gbp": "65",
-      "price_usd": 84.45,
-      "change_1d": "+3.04%",
-      "change_1w": "+17.02%",
-      "change_1m": "+9.15%",
-      "change_ytd": "+11.07%",
-      "return_1yr": "+17%",
+      "price_usd": 85.12,
+      "change_1d": "+3.87%",
+      "change_1w": "+16.50%",
+      "change_1m": "+10.02%",
+      "change_ytd": "+16.59%",
+      "return_1yr": "+26%",
       "low_gbp": "49",
       "low_usd": 64.37,
       "high_gbp": "99",
       "high_usd": 128.45,
-      "bar_pct": 31,
-      "market_cap_gbp_b": 3.955,
-      "market_cap_usd_b": 5.145,
+      "bar_pct": 32,
+      "market_cap_gbp_b": 3.946,
+      "market_cap_usd_b": 5.136,
       "beta": 0.973,
       "pe_ratio": null,
       "avg_volume_m": 0.67,
@@ -1864,10 +2172,17 @@ window.PRICES_DATA = {
       "short_pct": 10.25,
       "analyst": "buy",
       "analyst_score": 1.92,
-      "vol_1d": 144248,
-      "vol_1w": 2117648,
-      "vol_1m": 15902248,
+      "vol_1d": 264783,
+      "vol_1w": 2238183,
+      "vol_1m": 15584683,
       "news": [
+        {
+          "title": "TTMI Broadens Its Portfolio: Can Acquisitions Drive Global Growth?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/ttmi-broadens-portfolio-acquisitions-drive-162400135.html",
+          "published": 1796228640,
+          "sentiment": 0.382
+        },
         {
           "title": "3 Defense Stocks Retail Investors Are Checking After Nvidia National Security Questions",
           "publisher": "Simply Wall St.",
@@ -1895,16 +2210,19 @@ window.PRICES_DATA = {
           "url": "https://finance.yahoo.com/technology/articles/astronics-beta-deal-could-expand-131000400.html",
           "published": 1796044200,
           "sentiment": 0.625
-        },
-        {
-          "title": "Is Astronics Stock Worth Buying as Growth Improves but Risks Persist?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/astronics-stock-worth-buying-growth-130700578.html",
-          "published": 1796044020,
-          "sentiment": 0.128
         }
       ],
-      "news_sentiment": 0.341
+      "news_sentiment": 0.392,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US5893781089",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     },
     {
       "ticker": "DRS",
@@ -1912,29 +2230,29 @@ window.PRICES_DATA = {
       "category": "weapons",
       "exchange": "NYSE",
       "price_gbp": "27",
-      "price_usd": 35.35,
+      "price_usd": 35.38,
       "change_1d": "+1.20%",
-      "change_1w": "+7.94%",
-      "change_1m": "-4.02%",
-      "change_ytd": "+2.50%",
-      "return_1yr": "+3%",
+      "change_1w": "+6.66%",
+      "change_1m": "-3.94%",
+      "change_ytd": "+4.67%",
+      "return_1yr": "+8%",
       "low_gbp": "24",
       "low_usd": 31.06,
       "high_gbp": "39",
       "high_usd": 50.59,
       "bar_pct": 22,
-      "market_cap_gbp_b": 7.245,
-      "market_cap_usd_b": 9.425,
+      "market_cap_gbp_b": 7.237,
+      "market_cap_usd_b": 9.419,
       "beta": 0.16,
-      "pe_ratio": 25.99,
+      "pe_ratio": 25.98,
       "avg_volume_m": 1.15,
       "div_yield_pct": 1.03,
       "short_pct": 1.56,
       "analyst": "strong_buy",
       "analyst_score": 1.42,
-      "vol_1d": 176176,
-      "vol_1w": 3074476,
-      "vol_1m": 25878376,
+      "vol_1d": 353756,
+      "vol_1w": 3252056,
+      "vol_1m": 24362556,
       "news": [
         {
           "title": "Are Aerospace Stocks Lagging  Leonardo DRS, Inc. (DRS) This Year?",
@@ -1972,7 +2290,17 @@ window.PRICES_DATA = {
           "sentiment": 0.511
         }
       ],
-      "news_sentiment": 0.048
+      "news_sentiment": 0.048,
+      "markets": [],
+      "sector": "Industrials",
+      "industry": "Aerospace & Defense",
+      "themes": [
+        "Defence"
+      ],
+      "t212": "yes",
+      "isin": "US52661A1088",
+      "currency": "USD",
+      "price_as_of": "2026-12-02"
     }
   ]
 };
