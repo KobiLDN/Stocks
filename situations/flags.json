@@ -1241,5 +1241,27 @@
 "p_up": 0.75,
 "expected_move": 1.0,
 "lean": "up"
+},
+{
+"id": "CNA.L:regulatory",
+"date": "2026-12-02",
+"ticker": "CNA.L",
+"type": "regulatory",
+"price_usd": 2.01,
+"p_big": 0.65,
+"p_up": 0.4,
+"expected_move": -2.8,
+"lean": "down"
+},
+{
+"id": "BIIB:regulatory",
+"date": "2026-12-02",
+"ticker": "BIIB",
+"type": "regulatory",
+"price_usd": 255.59,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -1.0,
+"lean": "down"
 }
 ]
