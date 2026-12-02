@@ -1,13 +1,253 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "c3dc41ba267d",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "HUT",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "HUT surged +26.38% in the past week after announcing an 18-year, $7.2B AI data center lease, with Compass Point raising its price target to $110. Strong_buy consensus and massive catalyst outweigh high beta and short interest.",
+      "drivers": [
+        "+26.38% 1W momentum",
+        "$7.2B AI lease deal",
+        "strong_buy analyst consensus",
+        "price target raised to $110"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "COHR has exceptional momentum with +32.96% 1M and +23.19% 1W, supported by buy rating and positive news sentiment of 0.217. P/E of 50.26 reflects growth expectations in fibre-optical AI demand.",
+      "drivers": [
+        "+32.96% 1M momentum",
+        "+23.19% 1W momentum",
+        "buy analyst rating",
+        "positive news sentiment 0.217"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "POWL shows strong YTD return of +55.58% and recent 1M gain of +18.56%, with a reasonable P/E of 27.24. Earnings estimates are rising and news sentiment is positive at 0.303.",
+      "drivers": [
+        "+55.58% YTD",
+        "+18.56% 1M momentum",
+        "P/E 27.24",
+        "rising earnings estimates"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "VIAV",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "VIAV has outstanding YTD performance of +80.22% and 1M momentum of +17.66%, with positive news sentiment of 0.312. High P/E of 116.82 is a risk but cash flow growth supports the momentum.",
+      "drivers": [
+        "+80.22% YTD",
+        "+17.66% 1M momentum",
+        "positive news sentiment 0.312",
+        "cash flow growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "WULF",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "WULF has strong 1W momentum of +16.87% and a strong_buy analyst consensus with an excellent score of 1.28. News sentiment is positive at 0.316, and the energy bill catalyst supports AI compute demand.",
+      "drivers": [
+        "+16.87% 1W momentum",
+        "strong_buy consensus (score 1.28)",
+        "positive news sentiment 0.316",
+        "energy bill catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "FN",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "FN rebounded sharply with +15.03% 1M and +10.36% 1D, trading at a reasonable P/E of 27.32. News sentiment is positive at 0.238, and the stock is drawing fresh attention as a fibre-optical play.",
+      "drivers": [
+        "+15.03% 1M momentum",
+        "+10.36% 1D gain",
+        "P/E 27.32",
+        "positive news sentiment 0.238"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "BEP offers a compelling mix of +25.09% YTD, +13.72% 1W momentum, a 4.65% dividend yield, and very low short interest of 0.69%. News sentiment is highly positive at 0.465, and TD Cowen named it a best idea for 2027.",
+      "drivers": [
+        "+25.09% YTD",
+        "+13.72% 1W momentum",
+        "4.65% dividend yield",
+        "news sentiment 0.465"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "GOOGL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "GOOGL trades at a low P/E of 15.56 with strong_buy consensus and positive news sentiment of 0.303. AI search query growth is at a 5-year high, though monetisation is a near-term headwind; long-term value is attractive.",
+      "drivers": [
+        "P/E 15.56",
+        "strong_buy consensus",
+        "news sentiment 0.303",
+        "AI search query growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "TLN has strong_buy analyst consensus and 1M momentum of +14.53%, with news sentiment slightly positive at 0.085. The stock is considered undervalued on its sales base, though high short interest of 12.4% adds risk.",
+      "drivers": [
+        "strong_buy consensus",
+        "+14.53% 1M momentum",
+        "undervalued on sales base",
+        "short interest 12.4%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "BEPC shows strong 1W momentum of +12.78% and a 4.61% dividend yield, with positive news sentiment of 0.131. However, analyst consensus is hold, making this a lower-conviction pick for income-oriented exposure.",
+      "drivers": [
+        "+12.78% 1W momentum",
+        "4.61% dividend yield",
+        "positive news sentiment 0.131",
+        "corporate simplification catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.715,
+      "ytd": "+179.13%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +179.13% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +179.13% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.69,
+      "ytd": "+172.84%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +172.84% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +172.84% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.668,
+      "ytd": "+167.37%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +167.37% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +167.37% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.62,
+      "ytd": "+155.34%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +155.34% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +155.34% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "buy",
+      "confidence": 0.554,
+      "ytd": "+138.84%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +138.84% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +138.84% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.528,
+      "ytd": "+132.11%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +132.11% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +132.11% \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMZN",
@@ -172,235 +412,6 @@ window.SIGNALS_DATA = {
         "dividend yield 4.95%",
         "corporate simplification catalyst",
         "news sentiment 0.258"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.685,
-      "ytd": "+151.42%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +151.42% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +151.42% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.682,
-      "ytd": "+150.63%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +150.63% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +150.63% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.67,
-      "ytd": "+148.10%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +148.10% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +148.10% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.643,
-      "ytd": "+142.19%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +142.19% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +142.19% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "AXTI",
-      "signal": "buy",
-      "confidence": 0.529,
-      "ytd": "+117.00%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +117.00% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +117.00% \u2265 110.5% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "EQIX delivered record annualized gross bookings of $533M (+35% YoY), raised full-year 2026 guidance for the third consecutive quarter, and trades at a P/E of 58.75 with strong_buy consensus and a 2.11% dividend yield. [prnewswire.com](https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026)",
-      "drivers": [
-        "+35% YoY gross bookings",
-        "raised 2026 guidance",
-        "strong_buy consensus",
-        "2.11% dividend yield"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Amazon reported Q3 AWS sales up 39% YoY to $46B (fastest growth in nearly five years) and operating income of $28.1B (highest margin ever at 13.9%), with a P/E of 19.76 and strong_buy analyst consensus. [businesswire.com](https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/)",
-      "drivers": [
-        "AWS +39% YoY",
-        "record operating margin 13.9%",
-        "P/E 19.76",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "POWL",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "POWL reported Q4 revenue up 33% YoY to $397M, net income up 59% to $2.23 per share, and new orders surged 162% to $710M with a book-to-bill of 1.8x, including a $250M LNG order and an $85M data center award. [globenewswire.com](https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-fourth-quarter-and-full-year-1)",
-      "drivers": [
-        "+33% revenue growth",
-        "+59% net income",
-        "1.8x book-to-bill",
-        "data center & LNG orders"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "BEP offers a 5.15% dividend yield with low short interest of 0.69%, positive news sentiment of 0.296, and a +12.92% YTD return, while over 99% of votes cast favor its corporate simplification. [stocktitan.net](https://www.stocktitan.net/sec-filings/BEP/)",
-      "drivers": [
-        "5.15% dividend yield",
-        "low short interest 0.69%",
-        "positive news sentiment 0.296",
-        "simplification vote support"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "META has a P/E of 20.12, strong_buy consensus, positive news sentiment of 0.255, and a +3.87% one-day bounce, offering attractive value among hyperscalers.",
-      "drivers": [
-        "P/E 20.12",
-        "strong_buy consensus",
-        "positive news sentiment 0.255",
-        "1-day +3.87%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "American Tower trades at a P/E of 26.0 with a 3.88% dividend yield, strong_buy consensus, low beta of 0.842, and low short interest of 1.59%, providing defensive income with AI infrastructure exposure.",
-      "drivers": [
-        "3.88% dividend yield",
-        "P/E 26.0",
-        "strong_buy consensus",
-        "low beta 0.842"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Digital Realty has a strong_buy consensus, a 2.93% dividend yield, and a beta near 1.0, with a +9.55% YTD return reflecting steady data center demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "2.93% dividend yield",
-        "beta 1.002",
-        "+9.55% YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RR.",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Rolls-Royce has a strong_buy consensus, a P/E of 35.96, a 0.93% dividend yield, and +4.83% one-month momentum, supported by defence and nuclear catalysts.",
-      "drivers": [
-        "strong_buy consensus",
-        "+4.83% 1-month",
-        "P/E 35.96",
-        "defence & nuclear catalysts"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.55,
-      "rationale": "TLN has a strong_buy consensus, +4.09% one-month momentum, and positive news sentiment of 0.113, though high short interest of 12.4% adds risk.",
-      "drivers": [
-        "strong_buy consensus",
-        "+4.09% 1-month",
-        "positive news sentiment 0.113",
-        "high short interest 12.4%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BEPC",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "BEPC offers a 5.08% dividend yield with positive news sentiment of 0.258 and +5.25% one-month momentum, but hold consensus and -20.20% YTD limit conviction.",
-      "drivers": [
-        "5.08% dividend yield",
-        "positive news sentiment 0.258",
-        "+5.25% 1-month",
-        "hold consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

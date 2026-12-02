@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "87a913ffdecb",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "LSEG.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "LSEG delivered record Q3 with total income +8.8% and raised full-year guidance; +19.7% YTD, P/E 37.9, and strong cash generation supporting \u00a32.6B buybacks and a further \u00a31-1.5B in 2027.",
+      "drivers": [
+        "+8.8% Q3 revenue growth",
+        "raised FY guidance",
+        "\u00a32.6B buybacks YTD",
+        "strong analyst momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Imperial Brands surged +20% in 1M and +25% in 1W, with a low beta of 0.13, P/E 14.8, and a 4.68% dividend yield, offering defensive income with strong near-term momentum.",
+      "drivers": [
+        "+20% 1M momentum",
+        "low beta 0.13",
+        "P/E 14.8",
+        "4.68% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "IAG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "IAG trades at a compelling P/E of 8.05 with +7.9% 1M momentum, +15% 1Y return, and a 1.91% dividend; analyst consensus is strong buy with a score of 1.56.",
+      "drivers": [
+        "P/E 8.05",
+        "+7.9% 1M momentum",
+        "strong buy consensus",
+        "1.91% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Convatec shows strong buy analyst consensus (score 1.4), +12.6% 1M momentum, +15.5% YTD, and a 2.03% dividend yield, with solid healthcare demand.",
+      "drivers": [
+        "strong buy consensus 1.4",
+        "+12.6% 1M momentum",
+        "+15.5% YTD",
+        "2.03% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "HLN.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Haleon rebounded +10.6% in 1M, with a low beta of 0.29, P/E 19.9, and a 2.04% dividend yield; recent weakness offers a buying opportunity in a defensive healthcare name.",
+      "drivers": [
+        "+10.6% 1M rebound",
+        "low beta 0.29",
+        "P/E 19.9",
+        "defensive healthcare"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "III.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "3i trades at a low P/E of 7.58 with +7.7% 1M momentum and a buy analyst consensus (score 2.08), offering value in the financials sector despite -15.2% YTD.",
+      "drivers": [
+        "P/E 7.58",
+        "+7.7% 1M momentum",
+        "buy consensus",
+        "value in financials"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "RTO.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Rentokil Initial gained +7% in 1M, with a buy analyst consensus (score 1.65) and a 2.47% dividend yield; the -13.9% YTD decline may present a turnaround opportunity.",
+      "drivers": [
+        "+7% 1M momentum",
+        "buy consensus 1.65",
+        "2.47% dividend yield",
+        "turnaround potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Croda International surged +42.9% YTD and +6.8% in 1M, with a buy analyst consensus (score 1.71) and a 2.86% dividend yield, though P/E of 68.7 is elevated.",
+      "drivers": [
+        "+42.9% YTD",
+        "+6.8% 1M momentum",
+        "buy consensus 1.71",
+        "2.86% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Babcock International rallied +8.3% in 1M and +8.3% in 1W, with a buy analyst consensus (score 2.08) and P/E 27.9; the -12.3% YTD decline offers a potential entry point.",
+      "drivers": [
+        "+8.3% 1M momentum",
+        "buy consensus 2.08",
+        "P/E 27.9",
+        "recent rally"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BRBY.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Burberry gained +10.6% in 1M with a buy analyst consensus (score 2.32); despite a high P/E of 78.6 and -10.5% YTD, the luxury brand's momentum and analyst support are positive.",
+      "drivers": [
+        "+10.6% 1M momentum",
+        "buy consensus 2.32",
+        "luxury brand",
+        "momentum play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "IMB.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "buy consensus",
         "luxury turnaround",
         "recent weakness"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Altria confirmed a possible cash takeover offer on 26 Nov, sending shares +13% in a day; P/E 14.3, 5.5% yield, and a \u00a31.5B buyback plan for FY27 provide strong downside support [rttnews.com](https://www.rttnews.com/3718468/imperial-brands-stock-up-on-altria-s-confirmation-of-possible-takeover-offer.aspx).",
-      "drivers": [
-        "Takeover offer from Altria",
-        "P/E 14.3, 5.5% yield",
-        "+20% 1M momentum",
-        "\u00a31.5B buyback plan"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Q3 trading update showed +8.8% income growth, raised full-year guidance, and plans to return 10% of market cap via buybacks; strong_buy consensus with an_score 1.5 and +12% 1M momentum [lseg.com](https://www.lseg.com/en/investor-relations/financial-results/trading-update-22-october-2026).",
-      "drivers": [
-        "Raised FY guidance",
-        "Strong_buy consensus (1.5)",
-        "+12% 1M, +7.8% 1W",
-        "\u00a32.6B buybacks YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Shares surged +16.9% in 1M and +9.4% in 1W, with a low P/E of 7.8 and 3.1% yield; analyst consensus is buy at 2.08, supported by strong momentum.",
-      "drivers": [
-        "P/E 7.8, attractive valuation",
-        "+16.9% 1M momentum",
-        "3.1% dividend yield",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RTO.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Shares rebounded +11.7% in 1M and +5.7% in 1W, with a buy consensus (an_score 1.7); P/E 42.7 is elevated but the turnaround momentum is strong.",
-      "drivers": [
-        "+11.7% 1M rebound",
-        "Buy consensus (1.7)",
-        "2.5% dividend yield",
-        "Positive short-term momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RKT.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Shares gained +11.5% in 1M and +4.4% in 1W, with a low P/E of 13.1, 3.7% yield, and a buy consensus (an_score 1.63); attractive value in consumer staples.",
-      "drivers": [
-        "P/E 13.1, cheap",
-        "3.7% dividend yield",
-        "+11.5% 1M momentum",
-        "Buy consensus (1.63)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Diageo rallied +11.3% in 1M and +4.5% in 1W, with a buy consensus (an_score 2.0); P/E 32.9 is above average but the strong brand portfolio and +21% YTD support the pick.",
-      "drivers": [
-        "+11.3% 1M momentum",
-        "Buy consensus (2.0)",
-        "+21% YTD return",
-        "Strong brand portfolio"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Strong_buy consensus (an_score 1.4) with +14.5% 1M and +15% YTD; P/E 55 is high but the healthcare sector and analyst conviction provide a catalyst.",
-      "drivers": [
-        "Strong_buy consensus (1.4)",
-        "+14.5% 1M momentum",
-        "+15% YTD return",
-        "Healthcare sector stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Shares jumped +9.8% in 1M and +6.6% on the day, with a buy consensus (an_score 1.91); P/E 27.2 is moderate, and the defence/industrials sector benefits from geopolitical tailwinds.",
-      "drivers": [
-        "+9.8% 1M momentum",
-        "Buy consensus (1.91)",
-        "Defence sector tailwinds",
-        "+6.6% 1D surge"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "AZN",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "AstraZeneca gained +9.3% in 1M and +5.3% in 1W, with a strong buy consensus (an_score 1.62); P/E 26.4 is reasonable for a pharma giant with a robust pipeline.",
-      "drivers": [
-        "+9.3% 1M momentum",
-        "Buy consensus (1.62)",
-        "P/E 26.4, reasonable",
-        "Healthcare defensive"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BRBY.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Burberry surged +14.7% in 1M and +2.5% in 1W, with a buy consensus (an_score 2.32); P/E 79.9 is very high but the luxury turnaround story and recent momentum are compelling.",
-      "drivers": [
-        "+14.7% 1M momentum",
-        "Buy consensus (2.32)",
-        "Luxury turnaround story",
-        "Positive short-term momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

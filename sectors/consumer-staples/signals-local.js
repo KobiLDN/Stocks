@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "c3e2187306ff",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TGT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Target has surged +96% over 1 year and +76% YTD, with a P/E of 15.9 and a buy consensus, reflecting strong momentum and reasonable valuation.",
+      "drivers": [
+        "+96% 1-year return",
+        "+76% YTD",
+        "P/E 15.9",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Imperial Brands has rallied +20% in the last month and +25% in the last week, with a P/E of 14.8 and a 4.7% dividend yield, signaling strong near-term momentum and value.",
+      "drivers": [
+        "+20% 1-month return",
+        "+25% 1-week return",
+        "P/E 14.8",
+        "dividend 4.7%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CLX",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Clorox beat Q1 estimates with adjusted EPS of $1.55 vs $1.07 consensus, and shares have risen +21% in the past month; the P/E of 19.6 and 4.6% dividend yield offer a balanced risk/reward.",
+      "drivers": [
+        "Q1 EPS beat $0.48",
+        "+21% 1-month return",
+        "P/E 19.6",
+        "dividend 4.6%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AD.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Ahold Delhaize has gained +10.7% in the past month, with a low beta of 0.34, a P/E of 13.7, and a 3.5% dividend yield, offering defensive growth at a reasonable price.",
+      "drivers": [
+        "+10.7% 1-month return",
+        "beta 0.34",
+        "P/E 13.7",
+        "dividend 3.5%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "HEN3.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Henkel has delivered a +31% YTD return and +8.4% in the past month, with a P/E of 18.8 and a 2.3% dividend yield, reflecting strong operational momentum.",
+      "drivers": [
+        "+31% YTD",
+        "+8.4% 1-month return",
+        "P/E 18.8",
+        "dividend 2.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DGE.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Diageo has risen +19.9% YTD and +6.7% in the past month, with a buy consensus and a 2.4% dividend yield, supported by premium brand strength.",
+      "drivers": [
+        "+19.9% YTD",
+        "+6.7% 1-month return",
+        "buy consensus",
+        "dividend 2.4%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "COST",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Costco has gained +30.4% YTD and +6.4% in the past month, with a high P/E of 51.4 but strong membership-driven revenue growth and low short interest of 2.1%.",
+      "drivers": [
+        "+30.4% YTD",
+        "+6.4% 1-month return",
+        "short interest 2.1%",
+        "strong brand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "EL",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Est\u00e9e Lauder has surged +12.6% in the past week and +11.5% in the past month, with a YTD return of +10.6%, though a high P/E of 115.3 warrants caution.",
+      "drivers": [
+        "+12.6% 1-week return",
+        "+11.5% 1-month return",
+        "YTD +10.6%",
+        "short interest 2.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "TSN",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Tyson Foods has rallied +8.9% in the past month and is up +11% over 1 year, with a P/E of 48.9 and a 3.4% dividend yield, benefiting from protein demand.",
+      "drivers": [
+        "+8.9% 1-month return",
+        "+11% 1-year return",
+        "dividend 3.4%",
+        "protein demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CA.PA",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Carrefour has a P/E of just 6.4 and a 7.1% dividend yield, with a +5.4% 1-month return and +10% over 1 year, offering deep value in European retail.",
+      "drivers": [
+        "P/E 6.4",
+        "dividend 7.1%",
+        "+5.4% 1-month return",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "IMB.L",
@@ -175,178 +348,6 @@ window.SIGNALS_DATA = {
         "+20.53% YTD",
         "buy consensus",
         "2.35% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DLTR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Q3 earnings beat with revenue +6.9% and comps +4.6%, raised FY2026 adjusted EPS outlook to $8.05-$8.25; stock surged +21.85% in 1M and P/E 18.43 offers value.",
-      "drivers": [
-        "Earnings beat & raised guidance",
-        "Strong traffic growth +3.8%",
-        "Reasonable P/E 18.43",
-        "1M momentum +21.85%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional 1M +20.10% and 1W +23.87% momentum, low P/E 14.27, high dividend yield 5.5%, and analyst buy consensus.",
-      "drivers": [
-        "1M momentum +20.10%",
-        "P/E 14.27 attractive",
-        "Dividend yield 5.5%",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "TGT",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Remarkable 1Y return +98% and YTD +77.30%, 1M +16.77%, with a reasonable P/E 16.01 and analyst buy rating.",
-      "drivers": [
-        "1Y return +98%",
-        "YTD +77.30%",
-        "P/E 16.01",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RKT.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong 1M +11.50% and 1W +4.41% momentum, low P/E 13.05, dividend yield 3.74%, and analyst strong buy (score 1.63).",
-      "drivers": [
-        "P/E 13.05 value",
-        "Dividend yield 3.74%",
-        "Analyst strong buy",
-        "1M momentum +11.50%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Solid 1M +11.25% and 1W +4.45% momentum, analyst buy consensus, and dividend yield 2.35%.",
-      "drivers": [
-        "1M momentum +11.25%",
-        "Analyst buy",
-        "Dividend yield 2.35%",
-        "YTD +21.21%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BN.PA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Turnaround momentum with 1M +11.52%, P/E 22.84, dividend yield 3.27%, and analyst buy rating.",
-      "drivers": [
-        "1M momentum +11.52%",
-        "Dividend yield 3.27%",
-        "Analyst buy",
-        "Low beta 0.156"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "HEN3.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Strong 1M +11.99% and YTD +30.28%, P/E 18.85, dividend yield 2.38%, though analyst hold.",
-      "drivers": [
-        "1M momentum +11.99%",
-        "YTD +30.28%",
-        "P/E 18.85",
-        "Dividend yield 2.38%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "COST",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Consistent momentum with 1M +11.32% and YTD +31.53%, analyst buy, but high P/E 52.35.",
-      "drivers": [
-        "YTD +31.53%",
-        "1M momentum +11.32%",
-        "Analyst buy",
-        "Market leader"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CLX",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Massive 1M +29.73% on Q1 results with net sales +33%, P/E 19.95, dividend yield 4.51%, but margin pressure and Jefferies Hold.",
-      "drivers": [
-        "1M momentum +29.73%",
-        "Dividend yield 4.51%",
-        "P/E 19.95",
-        "Q1 sales +33%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "TSN",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Decent 1M +12.62% and YTD +12.29%, dividend yield 3.27%, but high P/E 49.62 and analyst hold.",
-      "drivers": [
-        "1M momentum +12.62%",
-        "Dividend yield 3.27%",
-        "YTD +12.29%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

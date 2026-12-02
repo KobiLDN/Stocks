@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "44ecb1fc9975",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "TRGP has the best analyst consensus (strong_buy, an_score 1.27), strong YTD return of +63.96%, and positive 1M momentum of +1.98%.",
+      "drivers": [
+        "strong_buy consensus",
+        "+63.96% YTD",
+        "positive 1M momentum",
+        "low short interest 3.25%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "WMB has a strong_buy analyst consensus (an_score 1.40), solid YTD return of +18.31%, and a very low P/E of 27.41 for a midstream company.",
+      "drivers": [
+        "strong_buy consensus",
+        "low P/E 27.41",
+        "positive 1W momentum +7.66%",
+        "dividend yield 2.98%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "EOG",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "EOG has a low P/E of 9.85, strong YTD return of +46.83%, and recent news of a dividend increase and capacity expansion in the Delaware basin.",
+      "drivers": [
+        "low P/E 9.85",
+        "+46.83% YTD",
+        "dividend increase announced",
+        "Delaware basin expansion"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "2222.SR",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Saudi Aramco has a low P/E of 14.51, a high dividend yield of 5.03%, and strong recent momentum with +4.39% 1M and +18.50% YTD.",
+      "drivers": [
+        "low P/E 14.51",
+        "high dividend yield 5.03%",
+        "+18.50% YTD",
+        "strong 1M momentum +4.39%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "KMI has a solid YTD return of +22.91%, a reasonable P/E of 19.77, and a dividend yield of 3.63% with positive 1M momentum.",
+      "drivers": [
+        "+22.91% YTD",
+        "P/E 19.77",
+        "dividend yield 3.63%",
+        "positive 1M momentum +0.34%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.74,
+      "rationale": "OKE has a low P/E of 13.96, a high dividend yield of 4.76%, and a strong YTD return of +26.96% with positive 1W momentum.",
+      "drivers": [
+        "low P/E 13.96",
+        "high dividend yield 4.76%",
+        "+26.96% YTD",
+        "positive 1W momentum +7.51%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "EQT",
+      "signal": "strong_buy",
+      "confidence": 0.72,
+      "rationale": "EQT has a strong_buy consensus (an_score 1.50), a low P/E of 12.32, and positive 1W momentum of +8.38% despite a flat YTD.",
+      "drivers": [
+        "strong_buy consensus",
+        "low P/E 12.32",
+        "positive 1W momentum +8.38%",
+        "low valuation"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "EXE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "EXE has a very low P/E of 7.52, a buy consensus (an_score 1.57), and strong 1W momentum of +8.65% despite a negative YTD.",
+      "drivers": [
+        "very low P/E 7.52",
+        "buy consensus",
+        "strong 1W momentum +8.65%",
+        "dividend yield 2.62%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "APA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "APA has a very low P/E of 7.64, strong YTD return of +93.07%, and positive 1W momentum of +8.03%, but high short interest of 8.78%.",
+      "drivers": [
+        "very low P/E 7.64",
+        "+93.07% YTD",
+        "positive 1W momentum +8.03%",
+        "high short interest 8.78%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "LEU",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "LEU has a buy consensus (an_score 1.71), strong 1D momentum of +3.84%, and a low market cap of $1.89B, but very high short interest of 28.26%.",
+      "drivers": [
+        "buy consensus",
+        "strong 1D momentum +3.84%",
+        "low market cap $1.89B",
+        "very high short interest 28.26%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "MPC",
+      "signal": "buy",
+      "confidence": 0.532,
+      "ytd": "+133.34%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +133.34% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +133.34% \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "2222.SR",
@@ -175,191 +360,6 @@ window.SIGNALS_DATA = {
         "High dividend yield 4.6%",
         "YTD +31.97%",
         "Diversified energy portfolio"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MPC",
-      "signal": "buy",
-      "confidence": 0.548,
-      "ytd": "+121.02%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +121.02% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +121.02% \u2265 110.5% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.95,
-      "rationale": "Strong buy consensus (score 1.27), YTD +55.76%, 1Y +68%, and a 20% dividend increase catalyst for 2027 [targaresources.com].",
-      "drivers": [
-        "strong_buy consensus 1.27",
-        "+55.76% YTD",
-        "20% dividend increase 2027",
-        "record Permian volumes"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "EQT",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Strong buy (1.50), 1D bounce +4.38%, Range acquisition catalyst creating largest vertically integrated US nat gas producer, Q3 capex beat guidance [ir.eqt.com].",
-      "drivers": [
-        "strong_buy consensus 1.50",
-        "Range acquisition catalyst",
-        "Q3 capex beat guidance",
-        "1D +4.38% bounce"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.88,
-      "rationale": "Buy consensus, record $14.4B project backlog, Q3 EPS +21%, YTD +18.67% [ir.kindermorgan.com].",
-      "drivers": [
-        "record $14.4B backlog",
-        "Q3 EPS +21%",
-        "YTD +18.67%",
-        "dividend increase"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CVX",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Buy consensus (1.62), YTD +40.24%, 1Y +46%, P/E 15.49, strong dividend yield 3.38%.",
-      "drivers": [
-        "+40.24% YTD",
-        "+46% 1Y",
-        "P/E 15.49",
-        "dividend yield 3.38%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SLB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong buy consensus (1.50), 1Y +39%, YTD +22.68%, 1D bounce +3.26%.",
-      "drivers": [
-        "strong_buy consensus 1.50",
-        "+39% 1Y",
-        "+22.68% YTD",
-        "1D +3.26%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "TTE.PA",
-      "signal": "buy",
-      "confidence": 0.82,
-      "rationale": "Buy consensus, YTD +42.59%, 1Y +43%, very low P/E of 9.11, high dividend yield 4.63%.",
-      "drivers": [
-        "+42.59% YTD",
-        "P/E 9.11",
-        "dividend yield 4.63%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong buy consensus (1.40), YTD +11.61%, stable infrastructure play, dividend yield 3.16%.",
-      "drivers": [
-        "strong_buy consensus 1.40",
-        "YTD +11.61%",
-        "dividend yield 3.16%",
-        "stable infrastructure"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "DVN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong buy consensus (1.32), P/E 9.96, YTD +14.22%, 1D bounce +2.71%.",
-      "drivers": [
-        "strong_buy consensus 1.32",
-        "P/E 9.96",
-        "YTD +14.22%",
-        "1D +2.71%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Buy consensus, YTD +31.36%, 1Y +31%, very low P/E of 8.43, dividend yield 3.35%.",
-      "drivers": [
-        "+31.36% YTD",
-        "P/E 8.43",
-        "dividend yield 3.35%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "2222.SR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Buy consensus, Shaheen project catalyst ($7bn), massive dividend yield 5.17%, YTD +15.68% [aramco.com].",
-      "drivers": [
-        "dividend yield 5.17%",
-        "Shaheen project catalyst",
-        "YTD +15.68%",
-        "mega-cap stability"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

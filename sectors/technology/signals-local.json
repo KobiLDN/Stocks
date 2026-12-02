@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,260 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8c04eef4e420",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "COHR",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Q1 revenue surged 50% Y/Y to $2.37B, FY27 growth guidance >60%, and AI datacenter optical transition drives momentum (+36.81% YTD, +32.96% 1M).",
+      "drivers": [
+        "AI optical connectivity demand",
+        "Q1 revenue +50% Y/Y",
+        "raised FY27 guidance >60% growth",
+        "1M +32.96%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "FTNT",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Q3 revenue grew 20% Y/Y to $2.08B with product revenue up 37%, raised billings guidance, and AI security convergence drives +86.83% YTD.",
+      "drivers": [
+        "AI security convergence",
+        "Q3 product revenue +37%",
+        "raised billings guidance",
+        "YTD +86.83%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "WULF",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Secured $19B Anthropic lease with Google credit backstop, Q3 HPC lease revenue $63M (83% of total), and 1GW power expansion; strong_buy consensus.",
+      "drivers": [
+        "$19B Anthropic lease",
+        "Google credit backstop",
+        "HPC lease revenue $63M",
+        "1M +16.54%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ANET",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong_buy analyst consensus, +46.49% YTD, +19.23% 1M, and P/E 49.3 reflects AI networking demand leadership.",
+      "drivers": [
+        "AI networking demand",
+        "strong_buy consensus",
+        "1M +19.23%",
+        "YTD +46.49%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "NET",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Cloud security momentum drives +69.63% YTD and +25.39% 1M, though no P/E; analyst buy rating.",
+      "drivers": [
+        "cloud security momentum",
+        "YTD +69.63%",
+        "1M +25.39%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CDW",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Q3 net sales up 17.7% Y/Y driven by data storage and server demand, P/E 19.71, +32.41% YTD.",
+      "drivers": [
+        "Q3 sales +17.7%",
+        "data storage/server demand",
+        "P/E 19.71",
+        "YTD +32.41%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "HUT",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong_buy analyst, +26.38% 1W and +18.03% 1M momentum on crypto/HPC infrastructure demand.",
+      "drivers": [
+        "crypto/HPC momentum",
+        "1W +26.38%",
+        "1M +18.03%",
+        "strong_buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MPWR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Power management for AI drives +53.04% YTD and +14.62% 1M, though P/E 77.87 is elevated.",
+      "drivers": [
+        "power management for AI",
+        "YTD +53.04%",
+        "1M +14.62%",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VIAV",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Communications equipment demand fuels +80.22% YTD and +17.66% 1M, but P/E 116.82 is high.",
+      "drivers": [
+        "communications equipment demand",
+        "YTD +80.22%",
+        "1M +17.66%",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "FN",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Optical components rebound with +15.03% 1M and +11.02% 1D, P/E 27.32, analyst buy rating.",
+      "drivers": [
+        "optical components rebound",
+        "1M +15.03%",
+        "P/E 27.32",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.715,
+      "ytd": "+179.13%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +179.13% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +179.13% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.69,
+      "ytd": "+172.84%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +172.84% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +172.84% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.668,
+      "ytd": "+167.37%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +167.37% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +167.37% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.62,
+      "ytd": "+155.34%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +155.34% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +155.34% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.585,
+      "ytd": "+146.63%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +146.63% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +146.63% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "buy",
+      "confidence": 0.554,
+      "ytd": "+138.84%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +138.84% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +138.84% \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.528,
+      "ytd": "+132.11%",
+      "ret_1y": "",
+      "rationale": "Momentum screener: +132.11% YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD +132.11% \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "GEN",
@@ -175,246 +426,6 @@
         "P/E 15.62",
         "beta 0.81",
         "2.12% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.685,
-      "ytd": "+151.42%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +151.42% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +151.42% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.682,
-      "ytd": "+150.63%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +150.63% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +150.63% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.67,
-      "ytd": "+148.04%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +148.04% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +148.04% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.67,
-      "ytd": "+148.10%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +148.10% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +148.10% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.643,
-      "ytd": "+142.19%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +142.19% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +142.19% \u2265 110.5% B"
-      ]
-    },
-    {
-      "ticker": "AXTI",
-      "signal": "buy",
-      "confidence": 0.529,
-      "ytd": "+117.00%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +117.00% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +117.00% \u2265 110.5% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "GEN",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "Gen Digital delivered its sixth consecutive double-digit bookings growth quarter and raised FY27 guidance, with +12% revenue and +19% EPS beat, trading at P/E 15.3 with +18% YTD and +24% 1M momentum.",
-      "drivers": [
-        "+24% 1M momentum",
-        "P/E 15.3",
-        "earnings beat & raised guidance",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CDW",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "CDW shows strong momentum with +34% YTD, +7.6% 1M, and a reasonable P/E of 20.4, supported by analyst buy consensus and solid IT spending demand.",
-      "drivers": [
-        "+34% YTD",
-        "P/E 20.4",
-        "analyst buy",
-        "strong 1M momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VRSN",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Verisign has +34% YTD and +3.8% 1M momentum, with a P/E of 34.4 and analyst buy rating, benefiting from stable internet infrastructure demand.",
-      "drivers": [
-        "+34% YTD",
-        "P/E 34.4",
-        "analyst buy",
-        "low beta 0.67"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MSI",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Motorola Solutions raised its quarterly dividend by 11% to $1.34, with +43% YTD, +11.4% 1M, and analyst buy, though P/E of 43.5 is elevated.",
-      "drivers": [
-        "+43% YTD",
-        "dividend increase 11%",
-        "analyst buy",
-        "strong 1M momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ROP",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Roper Technologies offers steady growth with +12% YTD, +9.4% 1M, a low P/E of 19.1, and analyst buy, supported by diversified software and services.",
-      "drivers": [
-        "P/E 19.1",
-        "+9.4% 1M",
-        "analyst buy",
-        "low beta 0.66"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SONY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Sony Group rose 2.52% on Nov 25, outperforming the market, with +10% YTD, +9.5% 1M, and a reasonable P/E of 21.3, supported by analyst buy.",
-      "drivers": [
-        "+9.5% 1M",
-        "P/E 21.3",
-        "analyst buy",
-        "outperformed market"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "REL.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "RELX has +4% YTD, +5.6% 1M, a P/E of 24.9, and analyst buy, with very low beta of 0.27 offering defensive growth in information analytics.",
-      "drivers": [
-        "low beta 0.27",
-        "P/E 24.9",
-        "analyst buy",
-        "steady 1M momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AAPL",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Apple has +31.7% YTD, +3.5% 1M, and a P/E of 39.6 with analyst buy, benefiting from strong iPhone and services ecosystem despite high valuation.",
-      "drivers": [
-        "+31.7% YTD",
-        "P/E 39.6",
-        "analyst buy",
-        "mega-cap stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TYL",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Tyler Technologies has -3.6% YTD but +8.8% 1M momentum, with a P/E of 52.5 and analyst buy, driven by government software demand recovery.",
-      "drivers": [
-        "+8.8% 1M",
-        "analyst buy",
-        "low beta 0.73",
-        "recent momentum reversal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MPWR",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Monolithic Power Systems has +28% YTD, +2.3% 1M, and a high P/E of 65.5, but no analyst rating; strong power management demand in AI and cloud supports growth.",
-      "drivers": [
-        "+28% YTD",
-        "P/E 65.5",
-        "strong YTD",
-        "AI/cloud power demand"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

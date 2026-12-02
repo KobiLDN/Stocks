@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "9ed05f9e4441",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "MRNA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Shares have surged +672.94% YTD and +891% over 1 year, driven by a Q3 earnings beat (EPS $0.38 vs -$1.25 expected) and a raised 2026 revenue growth outlook to 15-25% [cnbc.com](https://www.cnbc.com/2026/11/06/moderna-mrna-earnings-q3-2026.html).",
+      "drivers": [
+        "+672.94% YTD",
+        "Q3 EPS beat $0.38 vs -$1.25",
+        "raised 2026 revenue outlook to 15-25%",
+        "new flu shot and geographic expansion"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 2,
+      "ticker": "SAN.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Strong momentum with +21.48% 1-month and +14.88% 1-week returns, supported by a 4.21% dividend yield and a P/E of 28.62, while analyst consensus is buy.",
+      "drivers": [
+        "+21.48% 1-month return",
+        "4.21% dividend yield",
+        "P/E 28.62",
+        "analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ARGX.BR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Analyst consensus is strong_buy with a top-tier score of 1.47, and the stock shows robust momentum with +14.49% 1-month and +24.01% YTD, supported by a P/E of 36.94.",
+      "drivers": [
+        "strong_buy consensus (score 1.47)",
+        "+14.49% 1-month return",
+        "+24.01% YTD",
+        "P/E 36.94"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BMRN",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Q3 2026 revenues surged 32% Y/Y to $1.025B, driven by the Amicus acquisition and 44% metabolic conditions growth, with a PDUFA date for VOXZOGO in HCH on May 30, 2027 [biomarin.com](https://investors.biomarin.com/news/news-details/2026/BioMarin-Reports-Third-Quarter-2026-Financial-and-Operating-Results/default.aspx).",
+      "drivers": [
+        "Q3 revenue +32% Y/Y to $1.025B",
+        "VOXZOGO PDUFA May 30, 2027",
+        "+12.99% 1-month return",
+        "analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "A",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Fiscal Q4 2026 revenue grew 9.6% Y/Y to $2.04B with core growth of 8.3%, and FY27 guidance implies 6-8% revenue growth, while Baird raised its price target to $208 [investor.agilent.com](https://www.investor.agilent.com/news-and-events/news/news-details/2026/Agilent-Reports-Fourth-Quarter-Fiscal-Year-2026-Financial-Results/default.aspx).",
+      "drivers": [
+        "Q4 revenue +9.6% Y/Y to $2.04B",
+        "FY27 revenue guidance $8.00-8.15B",
+        "Baird PT raised to $208",
+        "+31.32% YTD"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Solid momentum with +11.63% 1-month and +22.01% YTD, backed by a buy analyst consensus and a beta of 0.832, though P/E of 60.53 is elevated.",
+      "drivers": [
+        "+11.63% 1-month return",
+        "+22.01% YTD",
+        "analyst consensus buy",
+        "beta 0.832"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy analyst consensus with a score of 1.4, combined with +12.62% 1-month and +15.47% YTD returns, and a 2.03% dividend yield.",
+      "drivers": [
+        "strong_buy consensus (score 1.4)",
+        "+12.62% 1-month return",
+        "+15.47% YTD",
+        "2.03% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "STE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Strong 1-month momentum of +9.64% and YTD +3.20%, with a reasonable P/E of 30.6 and a 1.08% dividend yield, though no current analyst rating is available.",
+      "drivers": [
+        "+9.64% 1-month return",
+        "P/E 30.6",
+        "1.08% dividend yield",
+        "beta 0.856"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ZBH",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Positive momentum with +8.24% 1-month and +17.99% YTD, supported by a P/E of 26.61 and a buy analyst consensus, though short interest is 5.14%.",
+      "drivers": [
+        "+8.24% 1-month return",
+        "+17.99% YTD",
+        "P/E 26.61",
+        "analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RCUS",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Strong_buy analyst consensus with a top score of 1.33, and strong short-term momentum with +16.63% 1-week and +7.68% 1-month, though the stock is down -17.48% YTD.",
+      "drivers": [
+        "strong_buy consensus (score 1.33)",
+        "+16.63% 1-week return",
+        "+7.68% 1-month return",
+        "beta 1.087"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "SAN.PA",
@@ -175,191 +348,6 @@
         "P/E 30.98",
         "low short interest 2.0%",
         "1.06% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MRNA",
-      "signal": "strong_buy",
-      "confidence": 1.0,
-      "ytd": "+640.89%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +640.89% YTD exceeds strong buy threshold.",
-      "drivers": [
-        "YTD +640.89% \u2265 256.5% SB"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "REGN",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "Q3 revenues up 36% YoY to $5.1B, EPS up 35% to $18.45; YTD +27.10%, P/E 21.7, beta 0.095.",
-      "drivers": [
-        "+27% YTD",
-        "P/E 21.7",
-        "beta 0.095",
-        "Q3 revenue +36%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "SAN.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "1-month surge of +31.62%, YTD +25.91%, P/E 28.62, beta 0.256, dividend yield 4.4%.",
-      "drivers": [
-        "+31.62% 1M",
-        "+25.91% YTD",
-        "P/E 28.62",
-        "div 4.4%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IDXX",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Q3 revenue +10%, EPS +18%, raised 2026 guidance; 1M +24.42%, YTD +5.89%.",
-      "drivers": [
-        "+24.42% 1M",
-        "Q3 EPS +18%",
-        "raised guidance",
-        "beta 1.536"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BMRN",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Target price raised to $64 by Argus; 1M +23.52%, YTD +15.83%, beta 0.226.",
-      "drivers": [
-        "+23.52% 1M",
-        "target raised",
-        "beta 0.226",
-        "YTD +15.83%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "EW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1M +17.45%, YTD +24.65%, analyst buy score 1.53, beta 0.832.",
-      "drivers": [
-        "+17.45% 1M",
-        "+24.65% YTD",
-        "an_score 1.53",
-        "beta 0.832"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "COAG",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strongest analyst consensus (strong_buy, score 1.14); 1M +16.52%, YTD +23.44%.",
-      "drivers": [
-        "strong_buy 1.14",
-        "+16.52% 1M",
-        "+23.44% YTD",
-        "small cap $1.96B"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "GEHC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "FDA AI clearance catalyst; 1M +15.77%, P/E 17.62, beta 0.769.",
-      "drivers": [
-        "FDA AI clearance",
-        "+15.77% 1M",
-        "P/E 17.62",
-        "beta 0.769"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ZBH",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Robotics launch targeting faster growth; 1M +12.95%, YTD +23.24%, P/E 27.79.",
-      "drivers": [
-        "robotics launch",
-        "+12.95% 1M",
-        "+23.24% YTD",
-        "P/E 27.79"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy analyst (score 1.4); 1M +14.53%, YTD +15.14%, dividend yield 2.02%.",
-      "drivers": [
-        "strong_buy 1.4",
-        "+14.53% 1M",
-        "+15.14% YTD",
-        "div 2.02%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "STE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +13.79%, YTD +5.63%, analyst buy score 1.62, P/E 30.98.",
-      "drivers": [
-        "+13.79% 1M",
-        "YTD +5.63%",
-        "an_score 1.62",
-        "P/E 30.98"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

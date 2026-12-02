@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "deab76e93e7e",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "GOOGL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (an_score 1.39), P/E 15.56, and +7.52% 1M momentum; Google Search queries growing at fastest pace in 5 years and AI Mode ads scaling internationally [fool.com](https://www.fool.com/investing/2026/12/01/google-searches-are-growing-at-their-fastest-pace-in-5-years-so-what-s-going-on-with-alphabet-stock/).",
+      "drivers": [
+        "strong_buy consensus",
+        "low P/E 15.56",
+        "record search query growth",
+        "AI Mode ad expansion"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "TTWO",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strongest analyst score in the sector (an_score 1.21), +25.34% 1M momentum, and no P/E overhang; upcoming GTA VI catalyst drives expectations.",
+      "drivers": [
+        "best analyst score 1.21",
+        "strong 1M momentum +25%",
+        "GTA VI release catalyst",
+        "no P/E drag"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong buy consensus (an_score 1.41), +9.50% 1M and 1W momentum, low beta 0.65; live events and WWE/UFC content demand support growth.",
+      "drivers": [
+        "strong_buy consensus",
+        "strong 1M/1W momentum",
+        "low beta 0.65",
+        "live events catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy consensus (an_score 1.56), +15.80% 1M and +18% YTD, P/E 22.86; streaming profitability and theme park demand remain key catalysts.",
+      "drivers": [
+        "buy consensus",
+        "strong 1M momentum +15.8%",
+        "positive YTD +18%",
+        "streaming profitability"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "APP",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy consensus (an_score 1.55), explosive +86.94% 1M and +14.41% 1W momentum, P/E 27.53; ad-tech growth and AI-driven advertising demand are catalysts.",
+      "drivers": [
+        "buy consensus",
+        "explosive 1M momentum +87%",
+        "ad-tech growth",
+        "AI advertising demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "FOXA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy consensus (an_score 1.81), +8.43% 1M and +6.31% 1W momentum, P/E 14.48; Fox completed Roku acquisition, creating a leading streaming platform with $400M cost synergies [foxcorporation.com](https://investor.foxcorporation.com/news/business/2026/fox-corporation-completes-acquisition-of-roku/).",
+      "drivers": [
+        "buy consensus",
+        "Roku acquisition catalyst",
+        "cost synergies $400M",
+        "low P/E 14.48"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Hold consensus but +27.11% 1M and +14.81% 1W momentum, low P/E 13.47; broadband subscriber stabilization and cost discipline are positive drivers.",
+      "drivers": [
+        "strong 1M momentum +27%",
+        "low P/E 13.47",
+        "broadband stabilization",
+        "cost discipline"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "OMC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Buy consensus (an_score 2.08), +9.04% 1M and +16.14% YTD, dividend yield 3.49%; advertising spend recovery and digital transformation support the stock.",
+      "drivers": [
+        "buy consensus",
+        "positive YTD +16%",
+        "dividend yield 3.49%",
+        "advertising recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "RDDT",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "Buy consensus (an_score 2.22), +11.31% 1W and +8.61% 1M momentum, P/E 20.16; user growth and AI-powered ad targeting are catalysts despite high short interest.",
+      "drivers": [
+        "buy consensus",
+        "strong 1W momentum +11%",
+        "user growth",
+        "AI ad targeting"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "FOX",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "No analyst rating but +9.04% 1M and +6.44% 1W momentum, low P/E 12.98; Roku acquisition completion positions Fox for streaming growth and cost synergies [foxcorporation.com](https://investor.foxcorporation.com/news/business/2026/fox-corporation-completes-acquisition-of-roku/).",
+      "drivers": [
+        "Roku acquisition catalyst",
+        "low P/E 12.98",
+        "strong 1M momentum +9%",
+        "streaming growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TTWO",
@@ -175,175 +348,6 @@ window.SIGNALS_DATA = {
         "+34% 1Y return",
         "3.47% dividend yield",
         "low beta 0.737"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DIS",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Beat Q4 estimates with $1.77 adj. EPS vs $1.67 expected, targeting $3B cost savings, YTD +13.15%, P/E 22.31, analyst buy.",
-      "drivers": [
-        "Q4 earnings beat",
-        "$3B cost savings target",
-        "Streaming + parks strength",
-        "Dividend increase to $2/share"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "TMUS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Q3 service revenue grew 6% YoY, raised guidance, P/E 16.03, YTD -14.76% but 1M +13.95%, analyst buy.",
-      "drivers": [
-        "Industry-leading service revenue growth",
-        "ARPA +4% YoY",
-        "Raised EBITDA guidance",
-        "Low beta 0.378"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Cox acquisition synergies $1B+, $2B cost reductions, 1M +44.13%, P/E 13.84, but high short interest 39.79%.",
-      "drivers": [
-        "Cox deal synergies",
-        "$2B cost reduction plan",
-        "1M +44% momentum",
-        "Cheap P/E 13.84"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "P/E 12.28, dividend 4.83%, 1M +10.17%, analyst buy, low beta 0.494.",
-      "drivers": [
-        "Low P/E 12.28",
-        "High dividend yield 4.83%",
-        "1M momentum +10%",
-        "Analyst buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +24.45%, P/E 12.06, dividend 5.99%, low beta 0.26, strong YTD performance.",
-      "drivers": [
-        "Strong YTD +24.45%",
-        "Highest dividend yield 5.99%",
-        "Low beta 0.26",
-        "Cheap P/E 12.06"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CMCSA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P/E 8.14, dividend 5.13%, 1M +16.69%, cheap valuation, but hold rating.",
-      "drivers": [
-        "Very low P/E 8.14",
-        "High dividend 5.13%",
-        "1M momentum +16.69%",
-        "Value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TTWO",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong_buy analyst score 1.21 (best), 1M +11.80%, 1W +4.95%, but no P/E due to negative earnings.",
-      "drivers": [
-        "Strongest analyst consensus",
-        "1M momentum +11.80%",
-        "Upcoming game releases?"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong_buy analyst score 1.41, 1M +11.80%, low beta 0.65, but high P/E 51.32.",
-      "drivers": [
-        "Strong_buy consensus",
-        "1M momentum +11.80%",
-        "Low beta 0.65"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "APP",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1M +45.34% momentum, analyst buy score 1.55, but high beta 2.498 and YTD -38.71%.",
-      "drivers": [
-        "Exceptional 1M momentum +45%",
-        "Analyst buy",
-        "High beta risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "OMC",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "YTD +15.02%, 1M +13.62%, dividend 3.53%, but P/E 91.62 extremely high.",
-      "drivers": [
-        "Strong YTD and 1M returns",
-        "Dividend yield 3.53%",
-        "High P/E risk"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

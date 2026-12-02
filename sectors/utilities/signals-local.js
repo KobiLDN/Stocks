@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "113ef2be8a9c",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "NRG reported Q3 adjusted EPS of $4.68, beating estimates by $1.52, and announced a $4B asset sale, with 1M +7.30% and 1D +5.65% momentum despite -37.99% YTD.",
+      "drivers": [
+        "strong_buy analyst",
+        "earnings beat $1.52",
+        "asset sale $4B",
+        "1M +7.30%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IBE.MC",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Iberdrola added 100k customers via Contigo Energ\u00eda acquisition, with YTD +30.50% and 1M +5.66% momentum, though P/E is 31.62.",
+      "drivers": [
+        "YTD +30.50%",
+        "customer growth 100k",
+        "1M +5.66%",
+        "low beta 0.45"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Engie shows strong buy consensus (an_score 1.53), YTD +15.52%, 1M +7.67%, and high dividend yield of 5.34%.",
+      "drivers": [
+        "an_score 1.53",
+        "YTD +15.52%",
+        "1M +7.67%",
+        "div yield 5.34%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "XEL",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Xcel Energy has strong_buy rating, YTD +11.14%, low beta 0.345, and P/E 18.91, with steady recent momentum.",
+      "drivers": [
+        "strong_buy analyst",
+        "YTD +11.14%",
+        "beta 0.345",
+        "P/E 18.91"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Talen Energy earns strong_buy with explosive 1M +14.53% and 1W +4.53% momentum, though YTD -3.87% and short interest 12.4%.",
+      "drivers": [
+        "strong_buy analyst",
+        "1M +14.53%",
+        "1W +4.53%",
+        "short interest 12.4%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ENEL.MI",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Enel expanded US solar with 317 MW acquisition, YTD +13.00%, 1M +3.57%, and high dividend yield 5.07%.",
+      "drivers": [
+        "solar expansion 317 MW",
+        "YTD +13.00%",
+        "1M +3.57%",
+        "div yield 5.07%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "UU.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "United Utilities leads YTD at +31.46%, with 1M +2.86% and P/E 15.1, supported by buy analyst.",
+      "drivers": [
+        "YTD +31.46%",
+        "1M +2.86%",
+        "P/E 15.1",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "EVRG",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Evergy has YTD +23.62%, 1M +1.80%, P/E 19.37, and buy analyst with an_score 1.81.",
+      "drivers": [
+        "YTD +23.62%",
+        "1M +1.80%",
+        "P/E 19.37",
+        "an_score 1.81"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Brookfield Renewable shows YTD +25.09%, 1M +12.25%, 1W +13.72%, and dividend yield 4.65% with buy analyst.",
+      "drivers": [
+        "YTD +25.09%",
+        "1M +12.25%",
+        "1W +13.72%",
+        "div yield 4.65%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Vistra Corp has the best analyst score (1.32) with strong_buy, recent 1W +5.76% and 1D +3.26% recovery, though YTD -20.36%.",
+      "drivers": [
+        "strong_buy an_score 1.32",
+        "1W +5.76%",
+        "1D +3.26%",
+        "P/E 17.15"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "WEC",
@@ -175,177 +348,6 @@ window.SIGNALS_DATA = {
         "valuation downgrade",
         "high P/E 26.46",
         "high short interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AEE",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "+16.30% YTD, P/E 19.98, Morgan Stanley raised target to $119 [marketbeat.com], strong earnings guidance 8-10% CAGR through 2031 [amereninvestors.com].",
-      "drivers": [
-        "+16.30% YTD",
-        "P/E 19.98",
-        "analyst buy",
-        "price target raised"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "SSE.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "+17.68% YTD, P/E 22.9, record \u00a32.6bn investment, maintained FY27 EPS guidance 168-193p [sse.com].",
-      "drivers": [
-        "+17.68% YTD",
-        "record \u00a32.6bn investment",
-        "analyst buy",
-        "strong EPS guidance"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DUK",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "+16.23% YTD, P/E 19.34, beta 0.308, analyst buy.",
-      "drivers": [
-        "+16.23% YTD",
-        "P/E 19.34",
-        "low beta 0.308",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "WEC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+15.69% YTD, +8.05% 1M, P/E 21.65, analyst buy.",
-      "drivers": [
-        "+15.69% YTD",
-        "+8.05% 1M",
-        "P/E 21.65",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "EVRG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+24.19% YTD, P/E 19.55, analyst buy score 1.81.",
-      "drivers": [
-        "+24.19% YTD",
-        "P/E 19.55",
-        "analyst buy",
-        "strong YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "UU.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+30.38% YTD, P/E 14.97, analyst buy.",
-      "drivers": [
-        "+30.38% YTD",
-        "P/E 14.97",
-        "analyst buy",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+11.13% YTD, P/E 18.91, analyst strong_buy score 1.45.",
-      "drivers": [
-        "+11.13% YTD",
-        "P/E 18.91",
-        "analyst strong_buy",
-        "low beta 0.345"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "NI",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+9.87% YTD, analyst buy score 1.65, low short interest 5.13%.",
-      "drivers": [
-        "+9.87% YTD",
-        "analyst buy score 1.65",
-        "low short interest 5.13%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ETR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+17.12% YTD, analyst buy score 1.71, low beta 0.427.",
-      "drivers": [
-        "+17.12% YTD",
-        "analyst buy score 1.71",
-        "low beta 0.427"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+12.92% YTD, +6.62% 1M, dividend yield 5.15%, analyst buy.",
-      "drivers": [
-        "+12.92% YTD",
-        "dividend yield 5.15%",
-        "analyst buy",
-        "low short interest 0.69%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

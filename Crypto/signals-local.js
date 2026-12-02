@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-11-30 08:01",
+  "updated": "2026-12-02 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "b5edfdd40218",
-  "code_commit": "26686589dd51",
+  "code_commit": "8f23fc465ce8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BNB",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "BNB shows relative strength with +0.67% 1D and +4.41% 1W gains, positive news sentiment of 0.079, and a large market cap of $74.4B providing stability in a down market.",
+      "drivers": [
+        "+4.41% 1W momentum",
+        "positive news sentiment 0.079",
+        "large cap $74.4B",
+        "only L1 with positive 1D return"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DOGE",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "DOGE leads momentum with +8.56% 1W gain and +0.14% 1D, the strongest short-term performance in the meme category, despite negative YTD of -49.45%.",
+      "drivers": [
+        "+8.56% 1W momentum",
+        "strongest 1W in universe",
+        "meme coin leader",
+        "high retail interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SOL",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "SOL has strong +5.64% 1W momentum and positive news sentiment 0.009, with a $42.9B market cap making it a liquid large-cap play despite -23.21% 1M decline.",
+      "drivers": [
+        "+5.64% 1W gain",
+        "positive news sentiment 0.009",
+        "large cap $42.9B",
+        "layer1 ecosystem leader"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TON",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "TON shows +5.23% 1W and +0.35% 1D gains, with a relatively mild -18.47% 1M decline compared to peers, and a $2.8B market cap offering growth potential.",
+      "drivers": [
+        "+5.23% 1W momentum",
+        "resilient -18.47% 1M",
+        "emerging L1 narrative",
+        "Telegram ecosystem"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ALGO",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "ALGO gained ~4% after adding EVM tools and Pera wallet multichain support, with +2.65% 1W and a relatively mild -13.39% 1M decline, per TradingView.",
+      "drivers": [
+        "EVM tool integration catalyst",
+        "+2.65% 1W gain",
+        "mild -13.39% 1M",
+        "positive ecosystem news"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "LINK",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "LINK has a Fidelity ETF filing catalyst and OpenZeppelin CRE migration, with +1.52% 1W gain and a $6.8B market cap, though 1D is -4.92% and news sentiment is -0.01.",
+      "drivers": [
+        "Fidelity ETF filing catalyst",
+        "OpenZeppelin CRE integration",
+        "large cap $6.8B",
+        "infrastructure leader"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "TRX",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "TRX is the only asset with positive YTD at +2.13% and positive 1Y return of +2%, with a $27.6B market cap, though 1W is -5.82% and news sentiment is -0.236.",
+      "drivers": [
+        "+2.13% YTD outperformance",
+        "positive 1Y return +2%",
+        "large cap $27.6B",
+        "stablecoin ecosystem"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "TAO",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "TAO has the best 1Y return in the AI category at -18% and +2.34% 1W gain, with a $2.1B market cap and AI narrative tailwinds, though 1M is -21.66%.",
+      "drivers": [
+        "best 1Y in AI category",
+        "+2.34% 1W gain",
+        "AI narrative",
+        "decentralized ML platform"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "RNDR",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "RNDR has nearly flat YTD at -0.37% and 1Y at -0%, with +2.29% 1W gain and a $0.71B market cap, plus a catalyst from the Year Four emissions vote on RNP-025.",
+      "drivers": [
+        "near-flat YTD -0.37%",
+        "emissions vote catalyst",
+        "AI/rendering narrative",
+        "supply reduction potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "POL",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "POL has a Dec. 10 mainnet hard fork catalyst to recover locked tokens, with a relatively mild -16.61% 1M decline and -25.60% YTD, though 1W is -0.60% and news sentiment is -0.289.",
+      "drivers": [
+        "Dec. 10 hard fork catalyst",
+        "mild -16.61% 1M",
+        "infrastructure play",
+        "token recovery event"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TAO",
@@ -172,168 +345,6 @@ window.SIGNALS_DATA = {
         "1-year return -14% (second best in AI)",
         "small market cap $0.096B (high beta)",
         "AI narrative catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "LINK",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Chainlink leads with +8.13% 1w and +4.57% 1d momentum, YTD -21.59%, and a major catalyst from Fidelity's Chainlink ETF filing, with market cap $7.33B.",
-      "drivers": [
-        "1w +8.13% momentum",
-        "Fidelity Chainlink ETF filing",
-        "YTD -21.59% resilient"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "POL",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Polygon shows +3.47% 1d, YTD -21.84%, boosted by Agglayer v1.0 launch and payment license expansion, market cap $0.84B.",
-      "drivers": [
-        "Agglayer v1.0 launch",
-        "1d +3.47%",
-        "YTD -21.84%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NEAR",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "NEAR has the best YTD at +104.82%, with 1d +1.58% and market cap $4.07B, despite a sharp 1m decline.",
-      "drivers": [
-        "YTD +104.82%",
-        "market cap $4.07B",
-        "1d +1.58%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ALGO",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Algorand posts strong weekly momentum at +7.69% and daily +3.54%, YTD -25.47%, market cap $0.75B.",
-      "drivers": [
-        "1w +7.69%",
-        "1d +3.54%",
-        "YTD -25.47%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HBAR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Hedera gains +4.18% 1d and +3.02% 1w, news sentiment 0.351, fueled by Nvidia rally, market cap $2.46B.",
-      "drivers": [
-        "1d +4.18%",
-        "news sentiment 0.351",
-        "Nvidia rally"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "TRX",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Tron is one of few with positive YTD at +7.38%, market cap $29B, and fee cuts lowering transfer costs, news sentiment 0.145.",
-      "drivers": [
-        "YTD +7.38%",
-        "market cap $29B",
-        "fee cuts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BTC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Bitcoin recovers to $61.5k, first positive week in 8, 1d +2.19%, market cap $1.24T, though ETF outflows persist.",
-      "drivers": [
-        "first positive week in 8",
-        "1d +2.19%",
-        "market cap $1.24T"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BNB",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Binance Coin benefits from resumed withdrawals after hack, 1d +2.00%, news sentiment 0.069, market cap $74B.",
-      "drivers": [
-        "Binance withdrawal resumption",
-        "1d +2.00%",
-        "market cap $74B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "RNDR",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Render Network has positive YTD +5.95% and strong 1d +4.66%, market cap $0.76B.",
-      "drivers": [
-        "YTD +5.95%",
-        "1d +4.66%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ADA",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Cardano shows 1d +3.43% and 1w +2.24%, news sentiment 0.153, market cap $5.63B.",
-      "drivers": [
-        "1d +3.43%",
-        "1w +2.24%",
-        "news sentiment 0.153"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
