@@ -118,6 +118,8 @@ Every folder's `prices-data.js` is the source of its pages' live data. `update_g
 | `charts.html` | `prices-data.js` | Sidebar built via `buildSidebar()` |
 | `signals.html` | `signals-local.json` | Separate AI-generated file |
 
+**Numbers are numbers (#130):** the data files hold numbers: `change_1d` is `1.23` for +1.23% (`null` when unknown), `return_1yr` is `266`, `price_gbp`/`low_gbp`/`high_gbp` are pounds as numbers, and a speculative stock has `"speculative": true` (the page adds the `*`). Pages format them with `format.js` (`pctText`, `pctNum`, loaded before each page's code); Python reads them as they are (`price_stats.as_number`), and the AI prompts and the export turn them back into the same text as before (`price_stats.pct_text`), so neither changed. Only `history/` still parses text, because it reads old files from git. The momentum-screen rules live once, in `momentum_screener.py`.
+
 **Headlines (#130):** each folder's headlines are in its own `news-data.js` (`window.NEWS_DATA = {updated, stocks: [{ticker, company_name, category, news}]}`), loaded only by that folder's News page. `prices-data.js`, which every page loads, has no `news` (it was half the S&P 500 file). The AI/Defence `prices.json` keep headlines for their signal runs; Crypto's price files keep them too (the export and All read them there). `All/tape-data.js` holds the 80 biggest stocks for pages whose only need from `all-data.js` was the ticker tape (All → News).
 
 ### Price moves: one definition (#129)

@@ -8,8 +8,9 @@ Thresholds (never downgrade existing signals):
 Confidence:  min((metric / threshold) / 2, 1.0)  — best qualifying metric wins.
 """
 
-import re
 from datetime import datetime
+
+from price_stats import as_number
 
 SB_1Y = 500.0
 B_1Y  = 200.0
@@ -20,14 +21,9 @@ def get_thresholds():
     return (1.1225 ** m - 1) * 100, (1.07 ** m - 1) * 100
 
 
-def parse_pct(s):
-    try:
-        return float(re.sub(r'[%*+\s]', '', str(s)))
-    except (ValueError, TypeError):
-        return 0.0
-
-
-parse_ytd = parse_pct  # backwards-compat alias
+def parse_pct(v):
+    """A move from the data files (a number since #130); unknown counts as 0 for the screen."""
+    return as_number(v) or 0.0
 
 
 def momentum_signal(ytd_pct, sb_ytd, b_ytd, y1_pct=0.0):

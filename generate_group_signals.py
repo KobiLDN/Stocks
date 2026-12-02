@@ -31,6 +31,7 @@ import requests
 import groups_config
 import universe
 from momentum_screener import compute_momentum_picks
+from price_stats import as_number, pct_text
 from signal_meta import annotate_momentum, run_meta
 
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -118,8 +119,9 @@ def compact_stock(s, cat_labels):
     return {
         "ticker": s.get("ticker"), "name": s.get("company_name"),
         "cat": cat_labels.get(s.get("category"), s.get("category")),
-        "price": s.get("price_usd"), "ret_1y": s.get("return_1yr"), "ytd": s.get("change_ytd"),
-        "ch_1m": s.get("change_1m"), "ch_1w": s.get("change_1w"), "ch_1d": s.get("change_1d"),
+        # moves as the same text the prompt has always had ("+1.23%"); the data holds numbers since #130
+        "price": s.get("price_usd"), "ret_1y": pct_text(s.get("return_1yr"), 0), "ytd": pct_text(s.get("change_ytd")),
+        "ch_1m": pct_text(s.get("change_1m")), "ch_1w": pct_text(s.get("change_1w")), "ch_1d": pct_text(s.get("change_1d")),
         "mc_usd_b": s.get("market_cap_usd_b"), "beta": s.get("beta"), "pe": s.get("pe_ratio"),
         "div_pct": s.get("div_yield_pct"), "short": s.get("short_pct"),
         "analyst": s.get("analyst"), "an_score": s.get("analyst_score"),
@@ -171,12 +173,8 @@ Hard rules:
 
 
 def build_user_prompt(stocks, cat_labels):
-    def pct(v):
-        try:
-            return float(str(v).replace("%", "").replace("+", ""))
-        except (TypeError, ValueError):
-            return 0.0
-    search = ", ".join(s["ticker"] for s in sorted(stocks, key=lambda s: pct(s.get("change_1m")), reverse=True)[:10])
+    search = ", ".join(s["ticker"] for s in sorted(stocks, key=lambda s: as_number(s.get("change_1m")) or 0.0,
+                                                    reverse=True)[:10])
     payload = {"stocks": [compact_stock(s, cat_labels) for s in stocks]}
     return (f"Search for the latest news on these tickers before ranking: {search}.\n\n"
             "Stock snapshot follows as compact JSON. Field keys: cat=sector or industry, ret_1y=1-year return, "

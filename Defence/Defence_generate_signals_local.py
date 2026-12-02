@@ -30,6 +30,7 @@ import requests
 import sys as _sys, os as _os
 _sys.path.insert(0, _os.path.dirname(_os.path.dirname(_os.path.abspath(__file__))))
 from momentum_screener import compute_momentum_picks
+from price_stats import as_number, pct_text
 from signal_meta import annotate_momentum, run_meta
 
 # ---- Configuration --------------------------------------------------------
@@ -120,11 +121,11 @@ def compact_stock(s):
         "ticker":   s.get("ticker"),
         "cat":      s.get("category"),
         "price":    s.get("price_usd"),
-        "ret_1y":   s.get("return_1yr"),
-        "ytd":      s.get("change_ytd"),
-        "ch_1m":    s.get("change_1m"),
-        "ch_1w":    s.get("change_1w"),
-        "ch_1d":    s.get("change_1d"),
+        "ret_1y":   pct_text(s.get("return_1yr"), 0, "*" if s.get("speculative") else ""),
+        "ytd":      pct_text(s.get("change_ytd")),
+        "ch_1m":    pct_text(s.get("change_1m")),
+        "ch_1w":    pct_text(s.get("change_1w")),
+        "ch_1d":    pct_text(s.get("change_1d")),
         "mc_usd_b": s.get("market_cap_usd_b"),
         "beta":     s.get("beta"),
         "pe":       s.get("pe_ratio"),
@@ -179,15 +180,9 @@ Hard rules:
 
 def build_user_prompt(stocks):
     # Identify top 10 by 1M momentum for targeted web search
-    def parse_pct(v):
-        try:
-            return float(str(v).replace('%', '').replace('+', ''))
-        except Exception:
-            return 0.0
-
     top_momentum = sorted(
         stocks,
-        key=lambda s: parse_pct(s.get('change_1m', '0')),
+        key=lambda s: as_number(s.get('change_1m')) or 0.0,   # #130: numbers in the data
         reverse=True
     )[:10]
     search_tickers = ', '.join(s['ticker'] for s in top_momentum)

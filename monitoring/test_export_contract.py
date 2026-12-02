@@ -90,7 +90,8 @@ def check_export(payload, manifest):
 
 def build_export(workdir):
     """Run generate_export.py on a copy of the committed inputs; return (payload, manifest)."""
-    shutil.copy(os.path.join(ROOT, "generate_export.py"), workdir)
+    for script in ("generate_export.py", "price_stats.py", "momentum_screener.py"):   # #130: shared helpers
+        shutil.copy(os.path.join(ROOT, script), workdir)
     for theme in THEMES:
         os.makedirs(os.path.join(workdir, theme))
         for name in ("prices-data.js", "news-data.js", "signals-local.json"):

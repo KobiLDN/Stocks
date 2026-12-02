@@ -33,10 +33,12 @@ function buildTape(stocks) {
   const track = document.getElementById('tape-track');
   if (!track || !stocks || !stocks.length) return;
   const items = stocks.map(s => {
-    const change   = s.change_1d || '—';            // missing: say so, never a made-up +0.00% (#128)
-    const val      = parseFloat(change);
-    const isNeg    = change.startsWith('-');
-    const isFlat   = !(val !== 0 && !isNaN(val));
+    // #130: change_1d is a number (legacy text still reads); missing says so, never a made-up +0.00% (#128)
+    const val      = typeof s.change_1d === 'number' ? s.change_1d : parseFloat(String(s.change_1d ?? '').replace(/[%+\s]/g, ''));
+    const known    = !isNaN(val);
+    const change   = known ? (val >= 0 ? '+' : '') + val.toFixed(2) + '%' : '—';
+    const isNeg    = known && val < 0;
+    const isFlat   = !known || val === 0;
     const cls      = isFlat ? 'flat' : isNeg ? 'neg' : 'pos';
     const arrow    = isFlat ? '—'   : isNeg ? '▼'   : '▲';
     const price    = parseFloat(s.price_usd) || 0;
