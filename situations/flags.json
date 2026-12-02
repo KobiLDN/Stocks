@@ -1296,5 +1296,16 @@
 "p_up": 0.85,
 "expected_move": 0.2,
 "lean": "up"
+},
+{
+"id": "SMCI:regulatory",
+"date": "2026-12-02",
+"ticker": "SMCI",
+"type": "regulatory",
+"price_usd": 25.73,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -8.0,
+"lean": "down"
 }
 ]

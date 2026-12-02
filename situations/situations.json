@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 15:38",
+ "updated": "2026-12-02 20:41",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 50,
+ "count": 51,
  "situations": [
   {
    "ticker": "CORZ",
@@ -82,6 +82,39 @@
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-02",
    "price_at_flag": 15.78
+  },
+  {
+   "ticker": "SMCI",
+   "type": "regulatory",
+   "source": "Forget Nvidia: Super Micro Has More to Lose After Lawmakers Cry “Willful Blindness”",
+   "title": "Super Micro faces congressional probe over China chip diversion",
+   "summary": "Lawmakers accuse Super Micro of willful blindness in Nvidia chip diversion to China. Potential export restrictions or sanctions are pending. Stock already volatile. Outcome could range from no action to severe penalties.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No major action",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Fines or restrictions",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Severe sanctions",
+     "probability": 0.2,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -8.0,
+   "lean": "down",
+   "id": "SMCI:regulatory",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 25.73
   },
   {
    "ticker": "NNE",
@@ -211,34 +244,6 @@
    "price_at_flag": 95.09
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Japan Tobacco eyes Imperial's US business",
-   "summary": "Japan Tobacco is reportedly interested in acquiring Imperial Brands' US business to replace lost Russian profits. A deal could unlock significant value for Imperial shareholders.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No bid or talks collapse",
-     "probability": 0.7,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Takeover bid announced",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -2.5,
-   "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 45.27
-  },
-  {
    "ticker": "CRWD",
    "type": "takeover",
    "source": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
@@ -336,39 +341,6 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 3.04
-  },
-  {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": null,
-   "title": "FDA decision on povetacicept for IgA nephropathy delayed to Feb 2027",
-   "summary": "FDA extended review for Vertex's kidney disease drug by 3 months, decision now due Feb 28, 2027. Analysts remain bullish but approval is uncertain.",
-   "key_date": "2027-02-28",
-   "outcomes": [
-    {
-     "label": "Approval",
-     "probability": 0.7,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Denial",
-     "probability": 0.15,
-     "move_pct": -30.0
-    },
-    {
-     "label": "Further delay",
-     "probability": 0.15,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.85,
-   "p_up": 0.7,
-   "expected_move": 5.2,
-   "lean": "up",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 527.8
   },
   {
    "ticker": "TSLA",
@@ -602,39 +574,6 @@
    "price_at_flag": 1303.08
   },
   {
-   "ticker": "BIIB",
-   "type": "trial",
-   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-   "title": "Biogen awaits key lupus trial results",
-   "summary": "Biogen is awaiting pivotal Phase 3 lupus trial results, which could determine its ability to launch a new drug by 2028. Positive data would open a large market; negative data would be a major setback.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mixed results",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Positive trial results",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Negative trial results",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "BIIB:trial",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 260.89
-  },
-  {
    "ticker": "IREN",
    "type": "financing",
    "source": "Stock Market Today, Dec. 1: IREN Rallies as Investors Return to AI Infrastructure Names",
@@ -734,37 +673,37 @@
    "price_at_flag": 159.32
   },
   {
-   "ticker": "AVGO",
-   "type": "results",
-   "source": "Broadcom Could Lift Its AI Revenue Guide to “$120 Billion,” Says Stephanie Link. Its Next Report Is the Test",
-   "title": "Broadcom upcoming earnings report with AI revenue guide in focus",
-   "summary": "Broadcom's next earnings report is seen as a test for AI revenue guidance, with potential for large moves given stock is 29% off highs.",
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Nvidia subpoenaed by DOJ in chip investigation",
+   "title": "DOJ investigation into Nvidia chip sales",
+   "summary": "Nvidia has been subpoenaed by the DOJ in a chip investigation, with potential outcomes ranging from clearance to restrictions.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "In-line results",
+     "label": "Investigation closed, no action",
      "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
      "move_pct": 10.0
     },
     {
-     "label": "Miss and lower guidance",
-     "probability": 0.3,
-     "move_pct": -10.0
+     "label": "Settlement with fine",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Restrictions imposed",
+     "probability": 0.2,
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.8,
-   "lean": "up",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
-   "price_at_flag": 301.08
+   "price_at_flag": 152.55
   },
   {
    "ticker": "CRDO",
@@ -798,6 +737,39 @@
    "first_flagged": "2026-11-27",
    "last_seen": "2026-12-01",
    "price_at_flag": 110.79
+  },
+  {
+   "ticker": "BIIB",
+   "type": "trial",
+   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "title": "Biogen awaits key lupus trial results",
+   "summary": "Biogen is awaiting results from a pivotal lupus trial that could significantly impact its pipeline and stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed results",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Positive results",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Negative results",
+     "probability": 0.3,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 0.5,
+   "lean": "up",
+   "id": "BIIB:trial",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 260.89
   },
   {
    "ticker": "BIIB",
@@ -899,6 +871,72 @@
    "price_at_flag": 156.67
   },
   {
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": "Vertex Pharmaceuticals (VRTX) Stock May Be A Bargain After FDA Review Delay",
+   "title": "FDA review delay for Vertex drug",
+   "summary": "FDA delayed review of a Vertex drug application, leaving decision pending. Approval could open large market; further delays or rejection would hurt valuation. Stock down 2.1% since last earnings.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Further delay",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "FDA approval",
+     "probability": 0.25,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Rejection",
+     "probability": 0.25,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.25,
+   "expected_move": -3.8,
+   "lean": "down",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 527.8
+  },
+  {
+   "ticker": "CRM",
+   "type": "results",
+   "source": "Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch",
+   "title": "Salesforce earnings today: AI monetization and core growth in focus",
+   "summary": "Salesforce reports Q3 results after close Dec 2. Key unresolved: whether core subscription growth reaccelerates and AI adoption proves it helps rather than hurts. Stock down 22% YTD; beat with strong guidance could drive double-digit rally.",
+   "key_date": "2026-12-02",
+   "outcomes": [
+    {
+     "label": "In-line meet guidance",
+     "probability": 0.5,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Miss and weak guidance",
+     "probability": 0.2,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 3.6,
+   "lean": "up",
+   "id": "CRM:results",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 197.21
+  },
+  {
    "ticker": "T",
    "type": "regulatory",
    "source": "Arete Downgrades AT&T and Verizon on SpaceX Wireless Threat",
@@ -958,6 +996,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 149.64
+  },
+  {
+   "ticker": "AVGO",
+   "type": "results",
+   "source": "What to Watch When Broadcom Reports on Dec. 9",
+   "title": "Broadcom earnings due Dec 9",
+   "summary": "Broadcom reports fiscal Q4 results on Dec 9. Custom chip ramp (Google TPU) seen driving upside. AI revenue growth and guidance key. Stock up 13% last week; beat could push higher, miss could reverse gains.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "In-line meet estimates",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss and weak outlook",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 2.0,
+   "lean": "up",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-02",
+   "price_at_flag": 301.08
   },
   {
    "ticker": "SPCX",
@@ -1115,37 +1186,37 @@
    "price_at_flag": 59.65
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Huang acknowledges AI chips have been diverted to China in congressional hearing",
-   "title": "Congressional hearing on AI chip diversion to China; potential new export controls",
-   "summary": "Lawmakers dissatisfied with Huang's testimony; new restrictions on AI chip exports to China are under consideration, which could impact NVIDIA's revenue.",
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+   "title": "Japan Tobacco eyes Imperial's US business",
+   "summary": "Japan Tobacco is considering acquiring Imperial's US business, which could lead to a takeover bid.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No new restrictions",
-     "probability": 0.5,
-     "move_pct": 5.0
+     "label": "No bid made",
+     "probability": 0.4,
+     "move_pct": -2.0
     },
     {
-     "label": "New strict export controls",
+     "label": "Acquisition agreed",
      "probability": 0.3,
-     "move_pct": -15.0
+     "move_pct": 15.0
     },
     {
-     "label": "Moderate restrictions",
-     "probability": 0.2,
+     "label": "Bid rejected or falls through",
+     "probability": 0.3,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.3,
-   "p_up": 0.5,
-   "expected_move": -3.0,
-   "lean": "either way",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-01",
+   "p_up": 0.3,
+   "expected_move": 2.2,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
    "last_seen": "2026-12-02",
-   "price_at_flag": 152.55
+   "price_at_flag": 45.27
   },
   {
    "ticker": "SAN.PA",
@@ -1207,39 +1278,6 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
    "price_at_flag": 150.37
-  },
-  {
-   "ticker": "CRM",
-   "type": "results",
-   "source": null,
-   "title": "Salesforce guidance update on December 2",
-   "summary": "Salesforce providing guidance update today; analysts split on AI strategy and Braze acquisition impact, with Cramer calling stock 'way too low'.",
-   "key_date": "2026-12-02",
-   "outcomes": [
-    {
-     "label": "In-line guidance",
-     "probability": 0.5,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Positive guidance raise",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Negative guidance cut",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.8,
-   "expected_move": 1.4,
-   "lean": "up",
-   "id": "CRM:results",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 197.21
   },
   {
    "ticker": "UBER",
@@ -1367,29 +1405,29 @@
    "ticker": "TRGP",
    "type": "takeover",
    "source": "Targa Resources to buy Kinetik in $13.3bn cash-and-stock deal",
-   "title": "Targa Resources pending $13.3B acquisition of Kinetik",
-   "summary": "Targa announced cash-and-stock deal for Kinetik; pending shareholder and regulatory approvals, could boost Permian growth profile.",
+   "title": "Targa's $13.3B Kinetik acquisition pending approval",
+   "summary": "The cash-and-stock deal to acquire Kinetik requires antitrust clearance and shareholder vote. Antitrust scrutiny is possible due to combined Permian processing share. Closing expected Q1 2027.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Completion",
-     "probability": 0.85,
+     "label": "Deal closes successfully",
+     "probability": 0.7,
      "move_pct": 5.0
     },
     {
-     "label": "Regulatory delay",
-     "probability": 0.1,
-     "move_pct": -5.0
+     "label": "Antitrust challenge or delay",
+     "probability": 0.2,
+     "move_pct": -8.0
     },
     {
-     "label": "Blocked",
-     "probability": 0.05,
+     "label": "Deal blocked",
+     "probability": 0.1,
      "move_pct": -15.0
     }
    ],
-   "p_big": 0.05,
-   "p_up": 0.85,
-   "expected_move": 3.0,
+   "p_big": 0.1,
+   "p_up": 0.7,
+   "expected_move": 0.4,
    "lean": "up",
    "id": "TRGP:takeover",
    "first_flagged": "2026-11-28",
