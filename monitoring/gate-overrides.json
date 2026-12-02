@@ -1,0 +1,3 @@
+{
+  "_about": "Data gate (#128) overrides: a ticker listed here skips the HARD checks until the date given (inclusive); its findings are shown as soft instead. Use only for a move checked by hand, e.g. {\"SNDK\": {\"until\": \"2026-12-05\", \"reason\": \"8:1 split on 20 Nov, Yahoo late to record it\"}}. Remove the entry once it has expired."
+}

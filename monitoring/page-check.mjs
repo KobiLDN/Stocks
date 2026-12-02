@@ -19,8 +19,8 @@ const EXTERNAL_GLOBALS = ['TradingView', 'd3'];
 const FUNCTION_URLS = new Set(['/health']);   // Cloudflare Pages Functions: no file for a plain server to return
 // shared.js tries prices.json first and falls back to the page's own table when it's missing (All, exports)
 const OPTIONAL = [/\/prices\.json$/];
-const SKIP_DIRS = new Set(['.git', 'node_modules', 'mockups', '.wrangler', 'functions']);
-const SKIP_FILES = new Set(['mockup.html', 'market.html']); // market.html is a redirect
+const SKIP_DIRS = new Set(['.git', 'node_modules', '.wrangler', 'functions']);
+const SKIP_FILES = new Set(['market.html']); // market.html is a redirect
 
 const TYPES = { '.html': 'text/html', '.js': 'text/javascript', '.json': 'application/json', '.css': 'text/css',
   '.csv': 'text/csv', '.svg': 'image/svg+xml', '.png': 'image/png', '.ico': 'image/x-icon' };

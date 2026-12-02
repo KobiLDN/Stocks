@@ -32,11 +32,21 @@ The Cloudflare PR preview only shows committed files. A change to bot-side Pytho
 
 Rule: when a PR changes bot-side code, **run the script on the PR branch and commit its regenerated output** (e.g. `market.json` / `market-data.js`) before review. The preview then shows the real behaviour of the new code on real data. If the container can't reach the data source (proxy blocks Yahoo), feed the bot's own last-committed data through the new logic instead.
 
+## Data gate — are the numbers sane? (#128)
+
+`data_gate.py` runs in `update-prices.yml` after every updater and before the commit. It compares each price file (AI, Defence, Crypto, every market and sector group, All) with the published one:
+
+- **Hard (file not published, run fails, `/health` 503):** too few rows (themes under 90% of their list, groups under 95% of members), a x100 step (pence/pounds), a split-sized step (3:1 and up) that Yahoo's own daily series doesn't explain (no recorded split), a split- or x100-sized newest daily bar, and Yahoo's quote currency disagreeing with `universe.yaml`. The file is put back to its last published version; the other files still go out.
+- **Soft (published, listed in `groups/status.json` `gate` and on `/health`):** a 1-day move of 25%+ (crypto 40%+), a 2:1-sized step, the same close 5 trading days running, a price older than its exchange's newest, and a kept row (Yahoo returned nothing).
+- A real move the owner has checked can be let through until a date in `monitoring/gate-overrides.json`: `{"TICKER": {"until": "YYYY-MM-DD", "reason": "..."}}`.
+- Missing values stay empty (`null`, shown as —): no made-up 52-week range and no +0.00% when a reference price is missing.
+- `generate-export.yml` checks the new export against the portfolio's contract before committing it (`python monitoring/test_export_contract.py --check-latest`); a broken export isn't committed and the run fails.
+
 ## Monitoring — is the data fresh?
 
-- **`/health`** (`functions/health.js`) returns 200 when every data stream (prices, market, news, signals, export, situations) is up to date and 503 when one missed its last scheduled run. The body lists each stream's `as_of` and when it was last due.
+- **`/health`** (`functions/health.js`) returns 200 when every data stream (prices, market, news, signals, export, situations) is up to date and no price file was held back, and 503 when a stream missed its last scheduled run **or the data gate held a file back** (#128). The body lists each stream's `as_of` and when it was last due, and under `data` the gate's hard and soft findings and the history's recent data flags (`data-flags.json`, written nightly by `history/flags.py`).
 - The schedule and grace windows are in `monitoring/freshness.js`. **If a bot's schedule changes (cron-job.org or a workflow `cron:`), update it there too**, or `/health` will raise false alarms or miss real ones. Tests: `node --test monitoring/freshness.test.js` (also run in CI).
-- Every page shows an amber bar at the bottom when `/health` reports something stale.
+- Every page shows an amber bar at the bottom when `/health` reports something stale or held back.
 - Alerts come from an external uptime monitor polling `/health`, so they don't depend on GitHub or Cloudflare cron.
 
 ## Scheduling — cron-job.org starts every bot
@@ -54,7 +64,7 @@ The four scheduled bots are started by cron-job.org (London time) through GitHub
 
 - Each job: `POST https://api.github.com/repos/KobiLDN/Stocks/actions/workflows/<file>/dispatches`, headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, and "notify on failure" switched on.
 - Token: fine-grained, Actions read/write on `Stocks` + `portfolio-private` only, no expiry. It lives only in cron-job.org.
-- Only `update-prices.yml` keeps a GitHub `schedule:`, as a fallback that skips when prices are under 4h old, plus the quarterly `refresh-index-members.yml` (2 Jan/Apr/Jul/Oct, #88), where a late start doesn't matter. The others have none.
+- Only the quarterly `refresh-index-members.yml` (2 Jan/Apr/Jul/Oct, #88) keeps a GitHub `schedule:`, because a late start doesn't matter there. `update-prices.yml` lost its fallback schedule in #128: GitHub ran it 2–9 hours late, so it made about one extra full price run a day. A missed price run now shows only on `/health`.
 - **Changing a time in cron-job.org? Update `monitoring/freshness.js` too.**
 - GitHub marks API version `2022-11-28` deprecated, with a sunset of **10 March 2028**. Before then, update the `X-GitHub-Api-Version` header on every job.
 

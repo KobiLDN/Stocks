@@ -33,10 +33,10 @@ function buildTape(stocks) {
   const track = document.getElementById('tape-track');
   if (!track || !stocks || !stocks.length) return;
   const items = stocks.map(s => {
-    const change   = s.change_1d || '+0.00%';
+    const change   = s.change_1d || '—';            // missing: say so, never a made-up +0.00% (#128)
     const val      = parseFloat(change);
     const isNeg    = change.startsWith('-');
-    const isFlat   = val === 0;
+    const isFlat   = !(val !== 0 && !isNaN(val));
     const cls      = isFlat ? 'flat' : isNeg ? 'neg' : 'pos';
     const arrow    = isFlat ? '—'   : isNeg ? '▼'   : '▲';
     const price    = parseFloat(s.price_usd) || 0;
@@ -173,13 +173,17 @@ function showFreshnessWarning() {
         ? new Date(iso).toLocaleString('en-GB', { timeZone: 'Europe/London', day: '2-digit', month: '2-digit', hour: '2-digit', minute: '2-digit' })
         : 'never';
       const stale = Object.values(h.streams).filter(s => s.stale);
+      // #128: the data gate held back a price file (bad numbers): say which stocks, not just "out of date"
+      const held = h.data && !h.data.ok ? [...new Set((h.data.hard || []).map(i => i.ticker).filter(Boolean))] : [];
       const bar = document.createElement('div');
       bar.id = 'freshness-warning';
       bar.setAttribute('role', 'status');
       bar.style.cssText = 'position:fixed;left:0;right:0;bottom:0;z-index:1000;background:#b45309;color:#fff;' +
         'font:600 12px/1.4 "IBM Plex Mono",monospace;padding:8px 40px 8px 16px;box-shadow:0 -2px 8px rgba(0,0,0,.3)';
-      bar.textContent = '⚠ Data may be out of date — ' +
-        stale.map(s => s.label + ' last updated ' + fmt(s.as_of)).join(' · ');
+      const parts = stale.map(s => s.label + ' last updated ' + fmt(s.as_of));
+      if (h.data && !h.data.ok) parts.push('some prices held back by the data checks' +
+        (held.length ? ' (' + held.slice(0, 6).join(', ') + (held.length > 6 ? ' …' : '') + ')' : ''));
+      bar.textContent = '⚠ Data may be out of date — ' + parts.join(' · ');
       const close = document.createElement('button');
       close.textContent = '×';
       close.setAttribute('aria-label', 'Dismiss');

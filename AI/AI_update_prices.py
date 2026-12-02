@@ -233,6 +233,8 @@ def to_gbp(price, special, gbp_usd, gbp_jpy):
 
 
 def fmt_gbp(val):
+    if val is None:
+        return None
     if val >= 10:
         return str(round(val))
     elif val >= 1:
@@ -241,18 +243,16 @@ def fmt_gbp(val):
         return f"{val:.3f}"
 
 
-def calc_return(current_gbp, low_gbp):
-    if low_gbp and low_gbp > 0:
-        pct = ((current_gbp - low_gbp) / low_gbp) * 100
-        return round(pct)
-    return None
+def pct_str(v, digits=2, suffix=""):
+    """1.234 -> '+1.23%'; None (no reference price) -> None, never a made-up '+0.00%' (#128)."""
+    return None if v is None else f"{v:+.{digits}f}%{suffix}"
 
 
 def bar_pct(current_gbp, low_gbp, high_gbp):
     if low_gbp and high_gbp and high_gbp > low_gbp:
         pct = (current_gbp - low_gbp) / (high_gbp - low_gbp) * 100
         return min(99, max(1, round(pct)))
-    return 50
+    return None         # no 52-week range: unknown, not the middle
 
 
 def return_class(pct, speculative=False):
@@ -281,15 +281,15 @@ def write_json(results, gbp_usd, today_str):
             "exchange":         exchange,
             "price_gbp":        fmt_gbp(r["price_gbp"]),
             "price_usd":        round(r["price_usd"], 2),
-            "change_1d":        f"{r['change_1d']:+.2f}%",
-            "change_1w":        f"{r['change_1w']:+.2f}%",
-            "change_1m":        f"{r['change_1m']:+.2f}%",
-            "change_ytd":       f"{r['change_ytd']:+.2f}%",
-            "return_1yr":       f"{r['return_pct']:+}%{'*' if is_spec else ''}",
+            "change_1d":        pct_str(r["change_1d"]),
+            "change_1w":        pct_str(r["change_1w"]),
+            "change_1m":        pct_str(r["change_1m"]),
+            "change_ytd":       pct_str(r["change_ytd"]),
+            "return_1yr":       pct_str(r["return_pct"], 0, "*" if is_spec else ""),
             "low_gbp":          fmt_gbp(r["low_gbp"]),
-            "low_usd":          round(r["low_usd"], 2),
+            "low_usd":          round(r["low_usd"], 2) if r["low_usd"] is not None else None,
             "high_gbp":         fmt_gbp(r["high_gbp"]),
-            "high_usd":         round(r["high_usd"], 2),
+            "high_usd":         round(r["high_usd"], 2) if r["high_usd"] is not None else None,
             "bar_pct":          r["bar_pct"],
             # Fundamental metrics (None if unavailable)
             "market_cap_gbp_b": r.get("market_cap_gbp_b"),
@@ -346,27 +346,28 @@ def main():
             bp  = bar_pct(price_gbp, low_gbp, high_gbp)
 
             change_1d = round((price_raw - prev_close_raw) / prev_close_raw * 100, 2) \
-                        if prev_close_raw and prev_close_raw > 0 else 0.0
+                        if prev_close_raw and prev_close_raw > 0 else None
             change_1w = round((price_raw - price_1w_raw) / price_1w_raw * 100, 2) \
-                        if price_1w_raw and price_1w_raw > 0 else 0.0
+                        if price_1w_raw and price_1w_raw > 0 else None
             change_1m = round((price_raw - price_1m_raw) / price_1m_raw * 100, 2) \
-                        if price_1m_raw and price_1m_raw > 0 else 0.0
+                        if price_1m_raw and price_1m_raw > 0 else None
             change_ytd = round((price_raw - price_ytd_raw) / price_ytd_raw * 100, 2) \
-                         if price_ytd_raw and price_ytd_raw > 0 else 0.0
+                         if price_ytd_raw and price_ytd_raw > 0 else None
 
             metrics = get_metrics(yahoo_sym, special, gbp_usd, gbp_jpy)
             # Use Yahoo Finance's own 52-week change; fall back to 52wk-low calc for new stocks
             w52 = metrics.get('week52_pct')
-            ret = w52 if w52 is not None else (calc_return(price_gbp, low_gbp) or 0)
+            ret = w52         # Yahoo's 52-week change; none = unknown (#128: no longer guessed from the 52-week low)
             news_items, news_agg = get_news(yahoo_sym, analyzer)
 
             results[ticker] = {
                 "price_usd":  price_gbp * gbp_usd,
                 "price_gbp":  price_gbp,
-                "low_gbp":    low_gbp or price_gbp * 0.7,
-                "low_usd":    (low_gbp or price_gbp * 0.7) * gbp_usd,
-                "high_gbp":   high_gbp or price_gbp * 1.1,
-                "high_usd":   (high_gbp or price_gbp * 1.1) * gbp_usd,
+                # no 52-week range from Yahoo: leave it empty (#128), never a made-up one
+                "low_gbp":    low_gbp,
+                "low_usd":    low_gbp * gbp_usd if low_gbp else None,
+                "high_gbp":   high_gbp,
+                "high_usd":   high_gbp * gbp_usd if high_gbp else None,
                 "return_pct": ret,
                 "bar_pct":    bp,
                 "change_1d":  change_1d,
@@ -381,7 +382,7 @@ def main():
                 **metrics,
             }
             news_note = f"  (news: {len(news_items)}" + (f", sent {news_agg:+.2f})" if news_agg is not None else ")")
-            print(f"£{fmt_gbp(price_gbp)}  (1yr: {ret:+}%)  (1d: {change_1d:+.2f}%)  (1w: {change_1w:+.2f}%)  (1m: {change_1m:+.2f}%)  (ytd: {change_ytd:+.2f}%){news_note}")
+            print(f"£{fmt_gbp(price_gbp)}  (1yr: {pct_str(ret, 0)})  (1d: {pct_str(change_1d)})  (1w: {pct_str(change_1w)})  (1m: {pct_str(change_1m)})  (ytd: {pct_str(change_ytd)}){news_note}")
         except Exception as e:
             print(f"ERROR: {e}")
             errors.append(ticker)

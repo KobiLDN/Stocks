@@ -178,10 +178,16 @@ class ExportContract(unittest.TestCase):
         self.assertGreater(len(isins) / len(equities), 0.95)       # portfolio matches holdings on it
 
     def test_sector_is_official(self):
-        allowed = {"Communication Services", "Consumer Discretionary", "Consumer Staples", "Energy", "Financials",
-                   "Health Care", "Industrials", "Materials", "Real Estate", "Technology", "Utilities", "Crypto",
-                   "Unclassified"}
-        self.assertLessEqual({s["sector"] for s in self.payload["stocks"]}, allowed)
+        self.assertLessEqual({s["sector"] for s in self.payload["stocks"]}, OFFICIAL_SECTORS)
+
+    def test_written_file_check(self):            # #128: what generate-export.yml runs on the new file
+        self.assertEqual(check_written(self.payload, self.manifest), [])
+        broken = copy.deepcopy(self.payload)
+        broken["stocks"] = broken["stocks"][:10]
+        broken["has_portfolio"] = True
+        errors = check_written(broken, self.manifest)
+        self.assertTrue(any("only 10 rows" in e for e in errors))
+        self.assertTrue(any("portfolio" in e for e in errors))
 
     def test_macro_keys_any_case(self):
         upper = copy.deepcopy(self.payload)
@@ -189,5 +195,48 @@ class ExportContract(unittest.TestCase):
         self.assertEqual(check_export(upper, self.manifest), [])
 
 
+OFFICIAL_SECTORS = {"Communication Services", "Consumer Discretionary", "Consumer Staples", "Energy", "Financials",
+                    "Health Care", "Industrials", "Materials", "Real Estate", "Technology", "Utilities", "Crypto",
+                    "Unclassified"}
+
+
+def check_written(payload, manifest):
+    """The contract plus the export's basic shape, for a file the nightly job has just written (#128).
+    The same rules as the tests above, as a list of problems (empty = fine)."""
+    sys.path.insert(0, ROOT)
+    from universe import isin_ok
+    errors = check_export(payload, manifest)
+    stocks = payload.get("stocks") or []
+    tickers = [s.get("ticker") for s in stocks]
+    if len(tickers) != len(set(tickers)):
+        errors.append("stocks: a ticker appears more than once")
+    if len(tickers) <= 600:
+        errors.append(f"stocks: only {len(tickers)} rows (expected over 600)")
+    if payload.get("has_portfolio") or "portfolio" in payload:
+        errors.append("portfolio data in the public export")
+    odd = {s.get("sector") for s in stocks} - OFFICIAL_SECTORS
+    if odd:
+        errors.append(f"stocks: unofficial sector(s) {sorted(map(str, odd))}")
+    bad = [s.get("ticker") for s in stocks if s.get("isin") is not None and not isin_ok(s["isin"])]
+    if bad:
+        errors.append(f"stocks: invalid ISIN for {bad[:10]}")
+    return errors
+
+
+def main(argv):
+    """python monitoring/test_export_contract.py --check-latest [exports dir]: check the newest export
+    in the manifest (generate-export.yml runs this before it commits); exit 1 on any problem."""
+    folder = argv[1] if len(argv) > 1 else os.path.join(ROOT, "exports")
+    manifest = read_json(os.path.join(folder, "manifest.json"))
+    newest = manifest["snapshots"][0]["json"]
+    errors = check_written(read_json(os.path.join(folder, newest)), manifest)
+    for e in errors[:50]:
+        print(f"::error title=Export contract::{newest}: {e}")
+    print(f"{newest}: {len(errors)} contract problem(s)")
+    return 1 if errors else 0
+
+
 if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "--check-latest":
+        sys.exit(main(sys.argv[1:]))
     unittest.main()

@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { STREAMS, zonedToUtc, parseAsOf, lastDueSlot, evaluate } from './freshness.js';
+import { STREAMS, zonedToUtc, parseAsOf, lastDueSlot, evaluate, dataChecks } from './freshness.js';
 
 const Z = s => Date.parse(s);
 
@@ -64,4 +64,28 @@ test('situations: after each price run, 75 min grace; stale when it missed one',
   const stale = evaluate(now, { situations: Z('2026-11-23T20:40:00Z') }, { situations: STREAMS.situations });
   assert.equal(fresh.streams.situations.stale, false);
   assert.equal(stale.streams.situations.stale, true);
+});
+
+test('data checks (#128): a hard gate failure makes /health unhealthy, soft ones and flags do not', () => {
+  const now = Z('2026-11-24T09:00:00Z');
+  const fresh = { situations: Z('2026-11-24T07:48:00Z') };
+  const streams = { situations: STREAMS.situations };
+  const flags = { since: '2026-11-17', flags: [{ symbol: 'X.L', date: '2026-11-20', kind: 'unit_jump', detail: 'x0.01' }] };
+  const soft = { gate: { hard: [], soft: [{ ticker: 'A', check: 'wild_move' }, { ticker: 'B', check: 'behind' }, { ticker: 'C', check: 'behind' }] } };
+  const good = evaluate(now, fresh, streams, dataChecks(soft, flags));
+  assert.equal(good.ok, true);
+  assert.equal(good.status, 'ok');
+  assert.deepEqual(good.data.soft_counts, { wild_move: 1, behind: 2 });
+  assert.deepEqual(good.data.flags.kinds, { unit_jump: 1 });
+
+  const hard = { gate: { hard: [{ ticker: 'AZN', check: 'unit_jump' }], kept_files: ['markets/ftse100/prices-data.js'], soft: [] } };
+  const bad = evaluate(now, fresh, streams, dataChecks(hard, null));
+  assert.equal(bad.ok, false);
+  assert.equal(bad.status, 'bad_data');
+  assert.deepEqual(bad.data.kept_files, ['markets/ftse100/prices-data.js']);
+
+  // no gate result yet (first deploy) and no flags file: not a failure
+  assert.equal(evaluate(now, fresh, streams, dataChecks({}, null)).ok, true);
+  // stale wins the status word, both make it unhealthy
+  assert.equal(evaluate(Z('2026-11-24T09:00:00Z'), { situations: Z('2026-11-23T20:40:00Z') }, streams, dataChecks(hard, null)).status, 'stale');
 });

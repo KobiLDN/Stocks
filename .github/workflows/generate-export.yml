@@ -30,6 +30,13 @@ jobs:
       - name: Generate export
         run: python generate_export.py
 
+      # #128: check the file just written against the portfolio's contract before it is published.
+      # A broken export is not committed and the run fails, so GitHub emails the owner.
+      - name: Check the new export against the contract
+        run: |
+          pip install -q pyyaml
+          python monitoring/test_export_contract.py --check-latest
+
       - name: Prune old exports (keep last 30)
         run: |
           cd exports
