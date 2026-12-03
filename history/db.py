@@ -27,7 +27,7 @@ import uuid
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-SCHEMA_VERSION = "3"
+SCHEMA_VERSION = "4"
 
 # Column additions after v1, applied in order to a database at an older version. schema.sql keeps the
 # v1 shape, so a fresh database goes through exactly the same steps as the live one.
@@ -44,6 +44,16 @@ MIGRATIONS = {
     "3": [  # #88: the stocks each signal run could choose from (point-in-time list for the random baseline)
         "CREATE TABLE IF NOT EXISTS run_universe (signal_run_id TEXT NOT NULL, asset_id TEXT NOT NULL, "
         "source TEXT NOT NULL, PRIMARY KEY (signal_run_id, asset_id)) WITHOUT ROWID",
+    ],
+    "4": [  # #87: quarterly fundamentals, point-in-time. One row per company, quarter and version: a later
+            # filing that changes a figure (restatement) is a new version, never an overwrite. report_date
+            # = the filing date that made this version public; a backtest may only use it from then on.
+        "CREATE TABLE IF NOT EXISTS fundamentals (symbol TEXT NOT NULL, fiscal_period_end TEXT NOT NULL, "
+        "version INTEGER NOT NULL, report_date TEXT NOT NULL, fiscal_year INTEGER, fiscal_period TEXT, "
+        "eps_diluted REAL, revenue REAL, net_income REAL, total_assets REAL, total_liabilities REAL, "
+        "equity REAL, shares_out REAL, derived TEXT, accession TEXT, source TEXT NOT NULL, "
+        "fetched_at TEXT NOT NULL, run_id TEXT, PRIMARY KEY (symbol, fiscal_period_end, version)) WITHOUT ROWID",
+        "CREATE INDEX IF NOT EXISTS fundamentals_report_date ON fundamentals (symbol, report_date)",
     ],
 }
 MAX_STATEMENT_BYTES = 90_000   # D1's limit is 100 KB per statement

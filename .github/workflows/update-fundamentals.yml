@@ -1,0 +1,70 @@
+name: Update Fundamentals
+
+# Quarterly figures (EPS, revenue, net income, balance sheet) from SEC EDGAR into the history
+# database, point-in-time (#87). Weekly: companies file 10-Qs / 10-Ks within ~45 days of a
+# quarter's end, so a week's delay costs nothing. Only new versions are written (a new quarter,
+# or a filing that changed a figure). US companies only: UK stocks have no EDGAR filings.
+on:
+  schedule:
+    - cron: '23 6 * * 0'      # Sundays 06:23 UTC: no price bots run then
+  workflow_dispatch:
+    inputs:
+      only:
+        description: 'Only these Yahoo symbols, comma-separated (blank = every US stock)'
+        default: ''
+      max_companies:
+        description: 'Stop after this many companies (0 = all)'
+        default: '0'
+      budget:
+        description: 'Max new rows this run (D1 free plan allows 100k writes/day; re-run to resume)'
+        default: '60000'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: history                # one writer to the history database at a time
+  cancel-in-progress: false
+
+jobs:
+  fundamentals:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    # D1 secrets live in `production`, which only `main` may use; branch runs write a local file.
+    environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
+    env:
+      CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+      D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
+      D1_API_TOKEN: ${{ secrets.D1_API_TOKEN }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+
+      - name: Install deps
+        run: pip install -q -r history/requirements.txt
+
+      - name: Quarterly fundamentals from EDGAR
+        run: |
+          ARGS="--max-companies ${{ inputs.max_companies || '0' }} --budget ${{ inputs.budget || '60000' }}"
+          if [ -n "${{ inputs.only }}" ]; then ARGS="$ARGS --only ${{ inputs.only }}"; fi
+          python -m history.fundamentals $ARGS
+
+      # Branch runs write a local file: show what landed so a PR can be checked.
+      - name: Show sample (branch runs only)
+        if: github.ref != 'refs/heads/main'
+        run: |
+          python - <<'PY'
+          import sqlite3
+          con = sqlite3.connect("history/history.sqlite")
+          for sql in ("SELECT COUNT(*), COUNT(DISTINCT symbol), MIN(fiscal_period_end), MAX(fiscal_period_end) FROM fundamentals",
+                      "SELECT symbol, COUNT(DISTINCT fiscal_period_end), COUNT(*), SUM(version > 1), SUM(derived IS NOT NULL), MIN(fiscal_period_end) FROM fundamentals WHERE symbol IN ('AAPL','MSFT','NVDA','BRK-B','JPM','WMT','XOM') GROUP BY 1",
+                      "SELECT symbol, fiscal_period_end, version, report_date, fiscal_period, eps_diluted, revenue, net_income, equity, shares_out, derived FROM fundamentals WHERE symbol IN ('AAPL','NVDA','WMT') AND fiscal_period_end >= '2024-01-01' ORDER BY symbol, fiscal_period_end, version",
+                      "SELECT SUM(eps_diluted IS NULL), SUM(revenue IS NULL), SUM(net_income IS NULL), SUM(equity IS NULL), SUM(shares_out IS NULL), COUNT(*) FROM fundamentals",
+                      "SELECT symbol, fiscal_period_end, version, report_date, eps_diluted, revenue FROM fundamentals WHERE version > 1 ORDER BY report_date DESC LIMIT 15",
+                      "SELECT note FROM runs WHERE bot = 'fundamentals'"):
+              print(sql); [print("  ", r) for r in con.execute(sql).fetchall()]
+          PY
