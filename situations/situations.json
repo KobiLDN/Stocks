@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 08:42",
+ "updated": "2026-12-03 15:48",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 42,
+ "count": 44,
  "situations": [
   {
    "ticker": "IREN",
@@ -178,6 +178,39 @@
    "price_at_flag": 227.22
   },
   {
+   "ticker": "NVDA",
+   "type": "leadership",
+   "source": "Nvidia stock falls as Jensen Huang appears before Congress, rest of chip sector rises",
+   "title": "Jensen Huang's Senate testimony and potential export crackdown",
+   "summary": "CEO Jensen Huang testifies before Senate Banking Committee amid scrutiny over chip smuggling and potential new export controls (MATCH Act). Outcome could determine stock direction.",
+   "key_date": "2026-12-03",
+   "outcomes": [
+    {
+     "label": "Testimony goes poorly, no immediate legislation",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Testimony well-received, no harsh legislation",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "MATCH Act passes or Chinese retaliation",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -5.5,
+   "lean": "down",
+   "id": "NVDA:leadership",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 156.67
+  },
+  {
    "ticker": "BIIB",
    "type": "trial",
    "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
@@ -209,6 +242,72 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-03",
    "price_at_flag": 260.89
+  },
+  {
+   "ticker": "IREN",
+   "type": "policy",
+   "source": "How Trump’s GPU ban could impact Nebius, IREN, other neoclouds",
+   "title": "Trump's GPU ban impact on neoclouds",
+   "summary": "Potential US ban on GPU exports could severely impact IREN's business. Policy decision pending, with significant downside risk if implemented.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Ban not implemented or softened",
+     "probability": 0.4,
+     "move_pct": 30.0
+    },
+    {
+     "label": "Ban implemented as feared",
+     "probability": 0.4,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Ban more severe than expected",
+     "probability": 0.2,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "IREN:policy",
+   "first_flagged": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 16.4
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+   "title": "Japan Tobacco eyes Imperial's US business",
+   "summary": "Japan Tobacco is reportedly interested in acquiring Imperial Brands' US business. A bid could drive stock up; no deal or regulatory issues would reverse gains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid at premium",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "No bid or lower bid",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Regulatory issues block",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": 0.0,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 45.27
   },
   {
    "ticker": "RXRX",
@@ -315,6 +414,39 @@
    "price_at_flag": 255.59
   },
   {
+   "ticker": "VRTX",
+   "type": "regulatory",
+   "source": "Vertex Pharmaceuticals Stocks Climb 3.02% as CEO Calls FDA Questions Addressable",
+   "title": "FDA decision on Vertex drug pending",
+   "summary": "Vertex CEO says FDA questions are addressable, implying a regulatory decision is near. Approval could boost stock; rejection or delay would hurt.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "FDA approval",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "FDA rejection",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "FDA delay",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.5,
+   "expected_move": -0.5,
+   "lean": "either way",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 527.8
+  },
+  {
    "ticker": "NVDA",
    "type": "regulatory",
    "source": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
@@ -346,6 +478,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-03",
    "price_at_flag": 152.55
+  },
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
+   "title": "US MATCH Act vote threatens ASML's China business",
+   "summary": "The US MATCH Act, opposed by Dutch lawmakers, could ban ASML from selling and servicing DUV machines in China, affecting ~20% of revenue. A vote in US Congress expected mid-December.",
+   "key_date": "2026-12-15",
+   "outcomes": [
+    {
+     "label": "Strict restrictions passed",
+     "probability": 0.35,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Watered-down or delayed",
+     "probability": 0.35,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Bill fails or blocked",
+     "probability": 0.3,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.65,
+   "p_up": 0.3,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 1303.08
   },
   {
    "ticker": "CNA.L",
@@ -412,6 +577,39 @@
    "first_flagged": "2026-12-03",
    "last_seen": "2026-12-03",
    "price_at_flag": 139.87
+  },
+  {
+   "ticker": "NNE",
+   "type": "product",
+   "source": "NNE Stock Slumps Nearly 4% Overnight On Q4 Revenue Miss: Management Shifts Focus To ‘Execution’ As KRONOS Fuel Tests Approach",
+   "title": "KRONOS fuel tests approaching",
+   "summary": "NANO Nuclear's KRONOS fuel tests are a key catalyst. Success could validate technology and drive stock; failure would be a major setback.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed results",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Test successful",
+     "probability": 0.3,
+     "move_pct": 40.0
+    },
+    {
+     "label": "Test fails",
+     "probability": 0.3,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 5.0,
+   "lean": "up",
+   "id": "NNE:product",
+   "first_flagged": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 9.9
   },
   {
    "ticker": "IREN",
@@ -579,72 +777,6 @@
    "price_at_flag": 260.89
   },
   {
-   "ticker": "NVDA",
-   "type": "leadership",
-   "source": "Is Jensen Huang Nvidia's biggest risk?",
-   "title": "Jensen Huang's future as CEO",
-   "summary": "CEO Jensen Huang faces investigations over alleged spy ties and export control violations; his position is uncertain despite reinstatement, and the outcome could significantly impact Nvidia's stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Huang cleared, stays as CEO",
-     "probability": 0.45,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Huang stays with fines/restrictions",
-     "probability": 0.35,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Huang forced out",
-     "probability": 0.2,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.55,
-   "p_up": 0.45,
-   "expected_move": -4.9,
-   "lean": "either way",
-   "id": "NVDA:leadership",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 156.67
-  },
-  {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": "Vertex Pharmaceuticals (VRTX) Stock May Be A Bargain After FDA Review Delay",
-   "title": "FDA review delay for Vertex drug",
-   "summary": "FDA delayed review of a Vertex drug application, leaving decision pending. Approval could open large market; further delays or rejection would hurt valuation. Stock down 2.1% since last earnings.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Further delay",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "FDA approval",
-     "probability": 0.25,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Rejection",
-     "probability": 0.25,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.25,
-   "expected_move": -3.8,
-   "lean": "down",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 527.8
-  },
-  {
    "ticker": "CRM",
    "type": "results",
    "source": "Salesforce’s Earnings Need to Prove AI Won’t Eat Its Lunch",
@@ -805,39 +937,6 @@
    "price_at_flag": 207.54
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Japan Tobacco eyes Imperial's US business",
-   "summary": "Japan Tobacco is reportedly interested in Imperial Brands' US business to replace lost Russian profits. A potential bid could significantly impact Imperial's valuation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No bid materializes",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Bid announced",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Regulatory or other issues",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": 1.5,
-   "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "price_at_flag": 45.27
-  },
-  {
    "ticker": "NVDA",
    "type": "legal",
    "source": null,
@@ -902,39 +1001,6 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-12-02",
    "price_at_flag": 384.68
-  },
-  {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": null,
-   "title": "U.S. export curbs under MATCH Act threaten ASML revenue",
-   "summary": "Proposed U.S. export restrictions under the MATCH Act could reduce ASML's projected 2028 revenue by about 10%. The restrictions are not yet certain, creating a pending regulatory risk.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Restrictions imposed",
-     "probability": 0.4,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Restrictions weakened or delayed",
-     "probability": 0.35,
-     "move_pct": 8.0
-    },
-    {
-     "label": "No new restrictions",
-     "probability": 0.25,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.6,
-   "expected_move": -0.8,
-   "lean": "up",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-03",
-   "price_at_flag": 1303.08
   },
   {
    "ticker": "GSK",

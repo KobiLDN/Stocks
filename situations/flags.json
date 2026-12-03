@@ -1340,5 +1340,27 @@
 "p_up": 0.6,
 "expected_move": -1.5,
 "lean": "up"
+},
+{
+"id": "IREN:policy",
+"date": "2026-12-03",
+"ticker": "IREN",
+"type": "policy",
+"price_usd": 16.4,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -2.0,
+"lean": "down"
+},
+{
+"id": "NNE:product",
+"date": "2026-12-03",
+"ticker": "NNE",
+"type": "product",
+"price_usd": 9.9,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": 5.0,
+"lean": "up"
 }
 ]
