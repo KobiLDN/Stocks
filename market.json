@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03 08:33",
+  "updated": "2026-12-03 08:40",
   "spy": {
     "price": 738.86,
     "change_1d": -0.03,
@@ -17,8 +17,8 @@
     "change_1y": 7.12
   },
   "vix": {
-    "level": 18.62,
-    "change_1d": 1.31,
+    "level": 18.7,
+    "change_1d": 1.74,
     "regime": "rotation",
     "signal": "normal"
   },
