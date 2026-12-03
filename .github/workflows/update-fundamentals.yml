@@ -7,6 +7,8 @@ name: Update Fundamentals
 on:
   schedule:
     - cron: '23 6 * * 0'      # Sundays 06:23 UTC: no price bots run then
+  push:                       # TEMPORARY: branch run for the PR (workflow not on main yet)
+    branches: [feat/fundamentals-history]
   workflow_dispatch:
     inputs:
       only:
