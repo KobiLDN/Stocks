@@ -146,6 +146,13 @@ class News(unittest.TestCase):
             order = gp.news_wanted({"x": g}, assets, prices, picks={"D", "ZZ"}, themed={"C", "A"})
         self.assertEqual(order, ["D.Y", "A.Y", "G.Y", "C.Y"])   # pick, faller, riser, theme (A already in)
 
+    def test_unknown_1d_is_not_a_mover(self):              # #137: a blank 1D crashed the sort
+        assets = {t: {"yahoo": t + ".Y"} for t in "ABC"}
+        prices = {"A.Y": {"change_1d": 1.0}, "B.Y": {"change_1d": None}, "C.Y": {"change_1d": -2.0}}
+        with unittest.mock.patch.object(gp, "MOVERS_PER_GROUP", 1):
+            order = gp.news_wanted({"x": {"tickers": list("ABC")}}, assets, prices, picks=set(), themed=set())
+        self.assertEqual(order, ["C.Y", "A.Y"])
+
     def test_refresh_due_only_and_keeps_old_on_failure(self):
         fresh = (self.NOW - timedelta(hours=1)).isoformat()
         old = (self.NOW - timedelta(hours=9)).isoformat()

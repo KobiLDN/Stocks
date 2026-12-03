@@ -368,7 +368,9 @@ def news_wanted(gs, assets, prices, picks, themed):
     for t in sorted(picks):
         add(t)
     for g in gs.values():
-        moves = sorted((prices[assets[t]["yahoo"]]["change_1d"], t) for t in g["tickers"] if assets[t]["yahoo"] in prices)
+        # a stock whose 1D is unknown (#137: Yahoo missing days) isn't a mover; None can't be sorted
+        moves = sorted((prices[assets[t]["yahoo"]]["change_1d"], t) for t in g["tickers"]
+                       if assets[t]["yahoo"] in prices and prices[assets[t]["yahoo"]]["change_1d"] is not None)
         for _m, t in moves[:MOVERS_PER_GROUP] + moves[-MOVERS_PER_GROUP:]:
             add(t)
     for t in sorted(themed):
