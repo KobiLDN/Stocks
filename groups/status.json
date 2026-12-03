@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03 20:21",
+ "updated": "2026-12-03 20:47",
  "fx": {
-  "USD": 1.2969664335250854,
+  "USD": 1.2966973781585693,
   "EUR": 1.198799967765808,
-  "JPY": 208.5469970703125,
-  "CHF": 1.1052600145339966,
-  "CAD": 1.8505699634552002,
-  "AUD": 1.9575300216674805,
-  "HKD": 10.156999588012695
+  "JPY": 208.51699829101562,
+  "CHF": 1.1053500175476074,
+  "CAD": 1.850059986114502,
+  "AUD": 1.957509994506836,
+  "HKD": 10.154999732971191
  },
  "groups": {
   "sp500": {
@@ -942,7 +942,7 @@
   "flat": {},
   "currency": {},
   "gap": {
-   "SNDK": "1 of 5 trading days in the last week; previous close is from 2026-11-19 (NASDAQ: 2026-12-02), so 1D is left blank"
+   "SNDK": "1 of 5 trading days in the last week; previous close 2026-11-19 (NASDAQ 2026-12-02): 1D and 1W left blank"
   }
  },
  "all": {
@@ -950,7 +950,7 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-03T20:22:38Z",
+  "checked_at": "2026-12-03T20:49:07Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
@@ -959,7 +959,7 @@
     "file": "AI/prices-data.js",
     "ticker": "SNDK",
     "check": "gap",
-    "detail": "1 of 5 trading days in the last week; previous close is from 2026-11-19 (NASDAQ: 2026-12-02), so 1D is left blank"
+    "detail": "1 of 5 trading days in the last week; previous close 2026-11-19 (NASDAQ 2026-12-02): 1D and 1W left blank"
    },
    {
     "file": "markets/sp500/prices-data.js",
