@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-02 21:04",
+ "updated": "2026-12-03 07:35",
  "fx": {
-  "USD": 1.301371693611145,
-  "EUR": 1.2001999616622925,
-  "JPY": 209.28199768066406,
-  "CHF": 1.1051599979400635,
-  "CAD": 1.8523099422454834,
-  "AUD": 1.9590500593185425,
-  "HKD": 10.192999839782715
+  "USD": 1.2980270385742188,
+  "EUR": 1.1985000371932983,
+  "JPY": 208.79200744628906,
+  "CHF": 1.103909969329834,
+  "CAD": 1.850469946861267,
+  "AUD": 1.9582099914550781,
+  "HKD": 10.168000221252441
  },
  "groups": {
   "sp500": {
@@ -116,7 +116,9 @@
    "members": 47
   }
  },
- "missing": [],
+ "missing": [
+  "AES"
+ ],
  "themes": {
   "AI": {
    "path": "AI/prices-data.js",
@@ -160,7 +162,6 @@
    "ADYEN.AS",
    "AEE",
    "AEP",
-   "AES",
    "AFL",
    "AI.PA",
    "AIG",
@@ -946,7 +947,7 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-02T21:05:54Z",
+  "checked_at": "2026-12-03T07:39:30Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
@@ -958,10 +959,10 @@
     "detail": "price from 2026-12-01, NYSE has 2026-12-02"
    },
    {
-    "file": "markets/sp500/prices-data.js",
-    "ticker": "TECH",
-    "check": "behind",
-    "detail": "price from 2026-12-01, NASDAQ has 2026-12-02"
+    "file": "groups/status.json",
+    "ticker": "AES",
+    "check": "kept_row",
+    "detail": "no price from Yahoo this run; last good row kept"
    }
   ],
   "files_checked": 19
