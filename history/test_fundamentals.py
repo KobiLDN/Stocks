@@ -188,5 +188,39 @@ class Client(unittest.TestCase):
         self.assertEqual(f.us_symbols(u), {"AAPL": "AAPL", "BRK-B": "BRK-B"})
 
 
+class Command(unittest.TestCase):
+    """python -m history.fundamentals, as the owner's PC runs it (#87): D1 or nothing, unless --local."""
+    D1_OFF = {"CLOUDFLARE_ACCOUNT_ID": "", "D1_DATABASE_ID": "", "D1_API_TOKEN": ""}
+
+    class FakeSEC:
+        calls = 0
+
+        def cik_map(self):
+            return {"AAPL": 320193, "MSFT": 789019}
+
+        def get(self, url):
+            return company() if "320193" in url else None              # MSFT: no us-gaap quarters
+
+    def test_refuses_without_d1(self):
+        with mock.patch.dict(os.environ, self.D1_OFF):
+            self.assertEqual(f.main(["update", "--only", "AAPL"]), 2)
+
+    def test_local_run_and_rerun(self):
+        path = os.path.join(tempfile.mkdtemp(), "h.sqlite")
+        universe = {"assets": {"AAPL": {"exchange": "NASDAQ", "yahoo": "AAPL"},
+                               "MSFT": {"exchange": "NASDAQ", "yahoo": "MSFT"}}}
+        env = {**self.D1_OFF, "HISTORY_SQLITE": path}
+        with mock.patch.dict(os.environ, env), mock.patch.object(f, "SEC", self.FakeSEC), \
+                mock.patch.object(f, "load_universe", lambda: universe):
+            self.assertEqual(f.main(["update", "--local"]), 0)
+            h = db.connect(sqlite_path=path)
+            n = h.run("SELECT COUNT(*) AS n FROM fundamentals")[0]["n"]
+            self.assertEqual(n, len(f.versions("AAPL", company(), "x")))
+            self.assertEqual(f.main(["--local"]), 0)                   # weekly re-run: nothing new written
+            self.assertEqual(h.run("SELECT COUNT(*) AS n FROM fundamentals")[0]["n"], n)
+            notes = sorted(r["note"].split("; ")[1] for r in h.run("SELECT note FROM runs WHERE bot = 'fundamentals'"))
+            self.assertEqual(notes, [f"0 new of {n} versions", f"{n} new of {n} versions"])
+
+
 if __name__ == "__main__":
     unittest.main()

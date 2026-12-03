@@ -1,9 +1,16 @@
 """Quarterly fundamentals from SEC EDGAR -> history database, point-in-time (#87).
 
-    python -m history.fundamentals                    # every US-listed stock in universe.yaml (weekly job)
-    python -m history.fundamentals --only AAPL,MSFT   # a few (testing / branch runs)
-    python -m history.fundamentals --max-companies 25
-    python -m history.fundamentals --budget 60000     # first backfill: stop after 60k new rows, re-run to resume
+    python -m history.fundamentals update                    # every US-listed stock in universe.yaml (weekly)
+    python -m history.fundamentals update --only AAPL,MSFT   # a few, to check
+    python -m history.fundamentals update --budget 60000     # first backfill: stops at 60k new rows; re-run
+                                                             # until it prints "complete"
+    python -m history.fundamentals update --local            # into history/history.sqlite instead of D1
+
+WHERE IT RUNS: on the owner's PC (Windows Task Scheduler, weekly), not GitHub Actions. SEC refuses
+GitHub's servers (403 on the first request, 3 Dec 2026), so there is no workflow for it; the owner
+decided to run it from home (Desk #16). Setup: docs/fundamentals-local.md. It writes to D1 when the
+three D1 variables are set, and refuses to run without them unless --local is given, so a scheduled
+run can't quietly fill a local file instead.
 
 One row per company, quarter (`fiscal_period_end`) and **version**:
   report_date   the filing date that made these figures public. A backtest may use a quarter only from
@@ -27,11 +34,13 @@ stays at about 4 a second and backs off on 403/429. The User-Agent is the owner'
 """
 import argparse
 import datetime as dt
-import json
+import os
 import sys
 import time
 
-from history.db import HistoryError, connect_for_bot, iso, load_universe, utc_now
+from history.db import HistoryError, connect, iso, load_universe, utc_now
+
+D1_VARS = ("CLOUDFLARE_ACCOUNT_ID", "D1_DATABASE_ID", "D1_API_TOKEN")
 
 USER_AGENT = "KobiLDN-Stocks/1.0 (https://github.com/KobiLDN/Stocks; KobiLDN@users.noreply.github.com)"
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
@@ -244,15 +253,28 @@ def us_symbols(universe):
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
+    ap.add_argument("mode", nargs="?", default="update", choices=["update"],
+                    help="update (the default): fetch every company, store new quarters and restatements")
     ap.add_argument("--only", help="comma-separated Yahoo symbols (testing)")
     ap.add_argument("--max-companies", type=int, default=0, help="stop after this many companies (0 = all)")
     ap.add_argument("--budget", type=int, default=60000,
                     help="stop after writing this many new rows (D1 free plan: 100k writes/day; re-run to resume)")
+    ap.add_argument("--local", action="store_true",
+                    help="write to a local SQLite file (history/history.sqlite, or HISTORY_SQLITE) instead of D1")
     args = ap.parse_args(argv)
-    h = connect_for_bot()
-    if h is None:
-        return 0
-    print(f"History ← {h.db.name}")
+    # A log file on Windows uses the ANSI code page, which can't encode some characters printed here
+    for stream in (sys.stdout, sys.stderr):
+        try:
+            stream.reconfigure(encoding="utf-8", errors="replace")
+        except (AttributeError, ValueError):
+            pass
+    d1 = all(os.getenv(k, "").strip() for k in D1_VARS)
+    if not d1 and not args.local:
+        print("ERROR: D1 is not configured (set " + ", ".join(D1_VARS) + "), or pass --local for a local file.")
+        return 2
+    h = connect(sqlite_path=None if d1 and not args.local else os.getenv("HISTORY_SQLITE")
+                or os.path.join(os.path.dirname(os.path.abspath(__file__)), "history.sqlite"))
+    print(f"History <- {h.db.name}  ({dt.datetime.now(dt.timezone.utc):%Y-%m-%d %H:%M} UTC)")
     h.ensure_schema()
     universe = load_universe()
     symbols = us_symbols(universe)
@@ -268,11 +290,14 @@ def main(argv=None):
     run_id = h.begin_run("fundamentals")
     fetched_at = iso(utc_now())
     stats = {"companies": 0, "with_data": 0, "no_cik": [], "no_data": [], "rows": 0, "new": 0}
+    finished = True
     try:
         for i, (y, t) in enumerate(sorted(symbols.items()), 1):
             if args.max_companies and stats["companies"] >= args.max_companies:
+                finished = False
                 break
             if stats["new"] >= args.budget:
+                finished = False
                 print(f"::warning::write budget of {args.budget} rows reached after {stats['companies']} companies; "
                       "re-run to continue (stored versions are skipped)")
                 break
@@ -298,7 +323,8 @@ def main(argv=None):
     note = (f"{stats['with_data']}/{stats['companies']} with quarters; {stats['new']} new of {stats['rows']} "
             f"versions; no SEC id: {len(stats['no_cik'])}; no us-gaap quarters: {len(stats['no_data'])}")
     h.finish_run(run_id, note=note)
-    print(f"  {note}; {sec.calls} SEC calls — run {run_id}")
+    print(f"  {note}; {sec.calls} SEC calls - run {run_id}")
+    print("  complete: every company checked" if finished else "  NOT complete: stopped early, run it again to continue")
     if stats["no_cik"]:
         print(f"  no SEC id: {', '.join(stats['no_cik'][:30])}{' …' if len(stats['no_cik']) > 30 else ''}")
     if stats["no_data"]:
