@@ -2,6 +2,13 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-03 20:55 UTC · Gap check, 1W fix after the manager's check (#137, PR #138)
+
+- **Correction to my 20:40 entry:** the 1W was *not* always right. SNDK had no bars from 20 Nov, so its 1W reference (the last close on or before 26 Nov) was the same 19 Nov bar as its 1D, a 14-day move. The manager spotted it.
+- **Done:** every move (1D, 1W, 1M, YTD, 1Y) is now blank when its reference close is older than the one most of its exchange's stocks use (`price_stats.reference_dates`). Branch run 47198868540: SNDK 1D and 1W blank, 1M −28.73% and YTD kept; nothing else flagged.
+- **For the portfolio:** besides `change_1d`, a gap stock's `change_1w` (and, rarely, `change_1m` / `change_ytd` / `return_1yr`) can now be null. Their `pct_*` and the matching `val_*` / `profit_*` fields follow. Nulls are already handled (portfolio PR #52).
+- **Open:** the owner's merge (Desk #14).
+
 ## 2026-12-03 21:10 UTC · Earnings history, blocked (#87)
 
 - **Attempted:** #87. Quarterly earnings and balance-sheet history from SEC EDGAR, point-in-time.
