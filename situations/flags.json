@@ -1362,5 +1362,16 @@
 "p_up": 0.7,
 "expected_move": 5.0,
 "lean": "up"
+},
+{
+"id": "SPCX:activist",
+"date": "2026-12-03",
+"ticker": "SPCX",
+"type": "activist",
+"price_usd": 139.77,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": 1.5,
+"lean": "down"
 }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 15:48",
+ "updated": "2026-12-03 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 44,
+ "count": 45,
  "situations": [
   {
    "ticker": "IREN",
@@ -447,66 +447,33 @@
    "price_at_flag": 527.8
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
-   "title": "Jensen Huang Senate testimony on chip smuggling",
-   "summary": "CEO testifies before Senate Banking Committee on alleged chip diversion to China; outcome could lead to stricter export controls or penalties.",
-   "key_date": "2026-12-03",
-   "outcomes": [
-    {
-     "label": "Testimony positive, no new penalties",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Testimony reveals more issues, penalties likely",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Mixed, uncertainty persists",
-     "probability": 0.3,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 3.6,
-   "lean": "up",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-03",
-   "price_at_flag": 152.55
-  },
-  {
    "ticker": "ASML",
    "type": "regulatory",
-   "source": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
-   "title": "US MATCH Act vote threatens ASML's China business",
-   "summary": "The US MATCH Act, opposed by Dutch lawmakers, could ban ASML from selling and servicing DUV machines in China, affecting ~20% of revenue. A vote in US Congress expected mid-December.",
-   "key_date": "2026-12-15",
+   "source": null,
+   "title": "US MATCH Act threatens ASML China exports",
+   "summary": "Dutch lawmakers oppose US bill that would further restrict ASML's China exports. The bill's fate is uncertain and could significantly impact revenue. [ad-hoc-news.de](https://www.ad-hoc-news.de/boerse/news/corporate-news/asml-holding-stock-dutch-lawmakers-challenge-us-china-bill/70609867)",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Strict restrictions passed",
-     "probability": 0.35,
-     "move_pct": -15.0
+     "label": "Bill fails or is significantly watered down",
+     "probability": 0.45,
+     "move_pct": 10.0
     },
     {
-     "label": "Watered-down or delayed",
-     "probability": 0.35,
+     "label": "Bill passes with moderate restrictions",
+     "probability": 0.3,
      "move_pct": -5.0
     },
     {
-     "label": "Bill fails or blocked",
-     "probability": 0.3,
-     "move_pct": 10.0
+     "label": "Bill passes with strict restrictions",
+     "probability": 0.25,
+     "move_pct": -15.0
     }
    ],
-   "p_big": 0.65,
-   "p_up": 0.3,
-   "expected_move": -4.0,
-   "lean": "down",
+   "p_big": 0.7,
+   "p_up": 0.45,
+   "expected_move": -0.8,
+   "lean": "either way",
    "id": "ASML:regulatory",
    "first_flagged": "2026-11-26",
    "last_seen": "2026-12-03",
@@ -544,6 +511,44 @@
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-02",
    "price_at_flag": 2.01
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": null,
+   "title": "Nvidia CEO faces Senate over China chip diversion scandal",
+   "summary": "Jensen Huang testified publicly before the Senate Banking Committee on Dec 3, facing questions about his affair with an alleged Chinese spy and whether Nvidia chips were diverted to China. The unresolved outcome is whether Congress will impose stricter export controls (MATCH Act) or other penalties,",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Congress imposes mild restrictions, Huang stays",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Congress imposes harsh export controls (MATCH Act passes)",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Huang forced to resign or is removed",
+     "probability": 0.2,
+     "move_pct": -30.0
+    },
+    {
+     "label": "China retaliates with rare earth export ban",
+     "probability": 0.1,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.4,
+   "expected_move": -11.5,
+   "lean": "down",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 152.55
   },
   {
    "ticker": "SPCX",
@@ -1092,32 +1097,37 @@
    "price_at_flag": 424.59
   },
   {
-   "ticker": "LITE",
-   "type": "takeover",
-   "source": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
-   "title": "Marvell's acquisition of Lumentum pending",
-   "summary": "Marvell's $60B AI connectivity opportunity hinges on closing Lumentum deal; regulatory and shareholder approval pending.",
+   "ticker": "SPCX",
+   "type": "activist",
+   "source": null,
+   "title": "Tesla shareholder meeting may discuss SpaceX merger",
+   "summary": "Elon Musk may discuss merging SpaceX with Tesla at upcoming shareholder meeting. If merger announced, it could dramatically change SpaceX's public valuation.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Deal closes as expected",
+     "label": "No merger discussion",
      "probability": 0.7,
-     "move_pct": 5.0
+     "move_pct": -5.0
     },
     {
-     "label": "Deal faces regulatory hurdles or fails",
-     "probability": 0.3,
-     "move_pct": -15.0
+     "label": "Musk hints at future merger",
+     "probability": 0.2,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Merger announced",
+     "probability": 0.1,
+     "move_pct": 30.0
     }
    ],
    "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -1.0,
-   "lean": "up",
-   "id": "LITE:takeover",
-   "first_flagged": "2026-12-02",
+   "p_up": 0.3,
+   "expected_move": 1.5,
+   "lean": "down",
+   "id": "SPCX:activist",
+   "first_flagged": "2026-12-03",
    "last_seen": "2026-12-03",
-   "price_at_flag": 580.35
+   "price_at_flag": 139.77
   },
   {
    "ticker": "SAN.PA",
@@ -1179,6 +1189,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
    "price_at_flag": 150.37
+  },
+  {
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": null,
+   "title": "Marvell's $80B acquisition of Lumentum pending",
+   "summary": "Marvell agreed to acquire Lumentum. Deal faces regulatory scrutiny and shareholder approval. CEO optimistic about closing by 2027.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes successfully",
+     "probability": 0.65,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal fails",
+     "probability": 0.2,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Deal delayed or modified",
+     "probability": 0.15,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.65,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 580.35
   },
   {
    "ticker": "DG",
@@ -1247,6 +1290,39 @@
    "price_at_flag": 691.55
   },
   {
+   "ticker": "TRGP",
+   "type": "takeover",
+   "source": null,
+   "title": "Targa Resources to acquire Kinetik for $13.3B",
+   "summary": "Pending cash-and-stock acquisition of Kinetik. Deal requires regulatory and shareholder approvals. Outcome could boost cash flow or fall through.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes as announced",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal blocked by regulators",
+     "probability": 0.15,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Deal renegotiated at lower price",
+     "probability": 0.15,
+     "move_pct": -3.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.7,
+   "expected_move": 1.6,
+   "lean": "up",
+   "id": "TRGP:takeover",
+   "first_flagged": "2026-11-28",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 280.55
+  },
+  {
    "ticker": "TSLA",
    "type": "regulatory",
    "source": null,
@@ -1273,39 +1349,6 @@
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-02",
    "price_at_flag": 423.91
-  },
-  {
-   "ticker": "TRGP",
-   "type": "takeover",
-   "source": "Targa Resources to buy Kinetik in $13.3bn cash-and-stock deal",
-   "title": "Targa's $13.3B Kinetik acquisition pending approval",
-   "summary": "The cash-and-stock deal to acquire Kinetik requires antitrust clearance and shareholder vote. Antitrust scrutiny is possible due to combined Permian processing share. Closing expected Q1 2027.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal closes successfully",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Antitrust challenge or delay",
-     "probability": 0.2,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.1,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.1,
-   "p_up": 0.7,
-   "expected_move": 0.4,
-   "lean": "up",
-   "id": "TRGP:takeover",
-   "first_flagged": "2026-11-28",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 280.55
   },
   {
    "ticker": "SAN.MC",
