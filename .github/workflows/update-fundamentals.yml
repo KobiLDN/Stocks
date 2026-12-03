@@ -7,8 +7,6 @@ name: Update Fundamentals
 on:
   schedule:
     - cron: '23 6 * * 0'      # Sundays 06:23 UTC: no price bots run then
-  push:                       # TEMPORARY: branch run for the PR (workflow not on main yet)
-    branches: [feat/fundamentals-history]
   workflow_dispatch:
     inputs:
       only:
@@ -48,19 +46,6 @@ jobs:
 
       - name: Install deps
         run: pip install -q -r history/requirements.txt
-
-      - name: TEMP SEC diagnostics (removed before merge)
-        run: |
-          UA="$(python -c 'from history.fundamentals import USER_AGENT; print(USER_AGENT)')"
-          curl -s https://api.ipify.org; echo " = runner IP"
-          for url in https://www.sec.gov/files/company_tickers.json https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json; do
-            for ua in "$UA" "KobiLDN-Stocks KobiLDN@users.noreply.github.com"; do
-              code=$(curl -s -o /tmp/body -w '%{http_code}' --compressed -A "$ua" "$url")
-              echo "$code  [$ua]  $url"
-              sed -e 's/<[^>]*>/ /g' /tmp/body | tr -s ' \n\t' ' ' | head -c 900; echo
-              sleep 1
-            done
-          done
 
       - name: Quarterly fundamentals from EDGAR
         run: |
