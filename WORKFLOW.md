@@ -61,10 +61,11 @@ The four scheduled bots are started by cron-job.org (London time) through GitHub
 | `stocks-export` | `generate-export.yml` | Mon–Fri 21:30 |
 | *(no job: workflow_run)* | `generate-situations.yml` | after each `update-prices.yml` run on `main` |
 | *(no job: workflow_run)* | `update-history.yml` | after each `generate-export.yml` run |
+| *(no job: GitHub schedule)* | `update-fundamentals.yml` | Sundays 06:23 UTC (#87) |
 
 - Each job: `POST https://api.github.com/repos/KobiLDN/Stocks/actions/workflows/<file>/dispatches`, headers `Authorization: Bearer <token>`, `Accept: application/vnd.github+json`, `X-GitHub-Api-Version: 2022-11-28`, and "notify on failure" switched on.
 - Token: fine-grained, Actions read/write on `Stocks` + `portfolio-private` only, no expiry. It lives only in cron-job.org.
-- Only the quarterly `refresh-index-members.yml` (2 Jan/Apr/Jul/Oct, #88) keeps a GitHub `schedule:`, because a late start doesn't matter there. `update-prices.yml` lost its fallback schedule in #128: GitHub ran it 2–9 hours late, so it made about one extra full price run a day. A missed price run now shows only on `/health`.
+- Only the quarterly `refresh-index-members.yml` (2 Jan/Apr/Jul/Oct, #88) and the weekly `update-fundamentals.yml` (#87) keep a GitHub `schedule:`, because a late start doesn't matter there. `update-prices.yml` lost its fallback schedule in #128: GitHub ran it 2–9 hours late, so it made about one extra full price run a day. A missed price run now shows only on `/health`.
 - **Changing a time in cron-job.org? Update `monitoring/freshness.js` too.**
 - GitHub marks API version `2022-11-28` deprecated, with a sunset of **10 March 2028**. Before then, update the `X-GitHub-Api-Version` header on every job.
 
@@ -88,6 +89,7 @@ D1 keeps **history only**; the site never reads it. Every bot still publishes it
 | backup | `update-history.yml` | Fridays → 90-day artifact `history-backup-<run>` |
 | `track-record.json` (published file, not a table) | `update-history.yml` → `publish` job → `python -m history.track_record` | after the nightly bars; pushed to `main` like the other bots |
 | past signals (one-off) | *Update History* run by hand with `import_signals` ticked → `python -m history.import_signals` | every committed `*/signals-local.json` since May 2026, `provenance = live`, `run_id = git:<sha>`; plus each run's `run_universe` from the same commit's `prices.json` (#88) |
+| `fundamentals` (write-once versions) | `update-fundamentals.yml` → `python -m history.fundamentals` | weekly (Sundays); quarterly EPS, revenue, net income, assets, liabilities, equity and shares from SEC EDGAR, US stocks only (#87) |
 | `run_universe` (write-once) | `generate-signals.yml` → `python -m history.snapshot signals` | the stocks each signal run could choose from = its theme's `prices.json` or its group's `prices-data.js` tickers at the time (#88). The track record's random and momentum baselines use it; runs without one fall back to today's list |
 
 - **Secrets** `CLOUDFLARE_ACCOUNT_ID`, `D1_DATABASE_ID`, `D1_API_TOKEN` live only in the GitHub **`production`** environment, limited to the `main` branch. Branch runs get `preview` (no secrets) and write a throwaway local SQLite file, so a branch can never touch production history. On `main` without the secrets, the history steps warn and skip.
@@ -96,6 +98,7 @@ D1 keeps **history only**; the site never reads it. Every bot still publishes it
 - **Backfill** (once): run *Update History* by hand with `days = 400`. It is resumable — if it stops at the budget, run it again the next day (D1 free plan: 100k rows written/day; normal daily use is ~3k).
 - **Restore:** download a backup artifact, then `python -m history.backup restore <folder>` (local SQLite by default; set the three secrets as environment variables to restore into D1).
 - **Point-in-time lists (#88):** a signal run's baseline is scored over `run_universe` (what it could choose from that day), so a stock added to a group later doesn't change how old runs are judged. Index membership history is kept separately as dated snapshots in `index_members/` (git).
+- **Fundamentals, point-in-time (#87):** one row per stock, quarter and **version**. `report_date` is the filing date that made the figures public; a later filing that changes a figure (a restatement) adds a version, nothing is overwritten. Q4 income figures are worked out as the 10-K's full year minus the three quarters (`derived` says which fields). **Backtests must read through `history.fundamentals.as_of()` / `load_as_of()`**, which return only what was public on the day. Source: EDGAR `companyfacts` (us-gaap), User-Agent in `fundamentals.USER_AGENT` only, ~4 requests a second (SEC allows 10). UK and other non-US stocks have no EDGAR quarters and are left out. First fill: run *Update Fundamentals* by hand; it stops at `budget` new rows and resumes on a re-run.
 - **Track record rules** (`history/track_record.py`, agreed in #54): every signal counts; entry = first market open more than 5 min after the signal on the stock's own exchange (crypto: next 00:00 UTC); exits = close on or before entry + 7 / 30 / 91 days; return includes splits and cash dividends, in the stock's own currency; benchmark = SPY over the same window. Unfinished windows are pending; coarse or missing prices are listed but not scored.
 - **Retired assets** (`universe.yaml` → `retired:`): tickers no longer on any page but named by past signals, kept only so those signals can still be priced.
 - **Data flags** (`data_flags`): `split_like_jump`, `unit_jump` (pence/pounds), `currency_mismatch`, `yahoo_symbol` (fetched under a fallback Yahoo symbol — fix `universe.yaml`), `coarse_prices` (Yahoo rounds the coin so hard the bars are useless — PEPE).
