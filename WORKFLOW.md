@@ -18,7 +18,7 @@ All editing happens in the web Claude container. Changes are reviewed via Cloudf
 
 1. **Branch** — create a short-lived branch from `main`: `git checkout -b fix/description`
 2. **Make changes** — commit and push the branch: `git push -u origin fix/description`
-3. **PR** — open a pull request → Cloudflare builds a preview URL automatically → user reviews → merges → live
+3. **PR** — open a pull request → Cloudflare builds a preview URL automatically → the manager checks it (an OK-to-merge comment covering the head commit) → the builder merges once the checks are green (owner decision #14, #139) → live
 
 Feature branches are deleted after the PR merges. Never re-use them.
 

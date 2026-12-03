@@ -17,6 +17,7 @@ Rules that apply to every session in this repo. Read before acting.
 - Bots push data updates directly to `main` — no PR needed
 - Never commit code directly to `main`
 - PR merge = goes live (Cloudflare deploys automatically)
+- **Who merges (owner decision #14, issue #139):** the builder may merge any PR itself once the manager has checked it and the automatic checks are green. The manager's check is a comment on the PR saying OK to merge, covering the current head commit; a later commit (other than the bots' data refresh) needs a new check. Anything risky still goes to the owner first, through the manager, before it is built: export or signal-meaning changes the portfolio hasn't been told about, deleting data, money rules or account data.
 
 ## Agora mode (see WORKFLOW.md for full protocol)
 
