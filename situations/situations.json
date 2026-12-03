@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 07:39",
+ "updated": "2026-12-03 08:42",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 40,
+ "count": 42,
  "situations": [
   {
    "ticker": "IREN",
@@ -178,6 +178,39 @@
    "price_at_flag": 227.22
   },
   {
+   "ticker": "BIIB",
+   "type": "trial",
+   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "title": "Biogen lupus trial results due in December",
+   "summary": "Biogen expects TOPAZ-1 and TOPAZ-2 Phase 3 results for litifilimab in lupus in first half of December. Outcome could determine regulatory filing and 2028 launch potential.",
+   "key_date": "2026-12-15",
+   "outcomes": [
+    {
+     "label": "One positive, one mixed",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Both trials positive",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Both trials negative",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 4.0,
+   "lean": "up",
+   "id": "BIIB:trial",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 260.89
+  },
+  {
    "ticker": "RXRX",
    "type": "results",
    "source": "Recursion Pharmaceuticals Targets 2027 Phase 3 Trial After FDA Alignment on Key Endpoint",
@@ -280,6 +313,39 @@
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-03",
    "price_at_flag": 255.59
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Nvidia CEO Jensen Huang commits to stopping chip smuggling ahead of Senate testimony",
+   "title": "Jensen Huang Senate testimony on chip smuggling",
+   "summary": "CEO testifies before Senate Banking Committee on alleged chip diversion to China; outcome could lead to stricter export controls or penalties.",
+   "key_date": "2026-12-03",
+   "outcomes": [
+    {
+     "label": "Testimony positive, no new penalties",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Testimony reveals more issues, penalties likely",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Mixed, uncertainty persists",
+     "probability": 0.3,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.7,
+   "expected_move": 3.6,
+   "lean": "up",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-01",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 152.55
   },
   {
    "ticker": "CNA.L",
@@ -414,39 +480,6 @@
    "price_at_flag": 102.66
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Nvidia subpoenaed by DOJ in chip investigation",
-   "title": "DOJ investigation into Nvidia chip sales",
-   "summary": "Nvidia has been subpoenaed by the DOJ in a chip investigation, with potential outcomes ranging from clearance to restrictions.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Investigation closed, no action",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Settlement with fine",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Restrictions imposed",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 152.55
-  },
-  {
    "ticker": "AVGO",
    "type": "results",
    "source": null,
@@ -511,39 +544,6 @@
    "first_flagged": "2026-11-27",
    "last_seen": "2026-12-01",
    "price_at_flag": 110.79
-  },
-  {
-   "ticker": "BIIB",
-   "type": "trial",
-   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
-   "title": "Biogen awaits key lupus trial results",
-   "summary": "Biogen is awaiting results from a pivotal lupus trial that could significantly impact its pipeline and stock price.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mixed results",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Positive results",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Negative results",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "BIIB:trial",
-   "first_flagged": "2026-12-01",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 260.89
   },
   {
    "ticker": "BIIB",
@@ -772,6 +772,72 @@
    "price_at_flag": 135.66
   },
   {
+   "ticker": "ALAB",
+   "type": "product",
+   "source": null,
+   "title": "UALink switch market viability in doubt after Marvell CEO comments",
+   "summary": "Marvell CEO said customers shifted to Ethernet, leaving 'no market' for dedicated UALink switches, a product Astera planned to enter. Astera's core business may hold, but the UALink roadmap is at risk.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Astera adapts to Ethernet, limited impact",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "UALink switch market confirmed dead",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Marvell's claim is overstated, UALink survives",
+     "probability": 0.1,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.6,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "ALAB:product",
+   "first_flagged": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 207.54
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
+   "title": "Japan Tobacco eyes Imperial's US business",
+   "summary": "Japan Tobacco is reportedly interested in Imperial Brands' US business to replace lost Russian profits. A potential bid could significantly impact Imperial's valuation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid materializes",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Bid announced",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Regulatory or other issues",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": 1.5,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 45.27
+  },
+  {
    "ticker": "NVDA",
    "type": "legal",
    "source": null,
@@ -927,37 +993,65 @@
    "price_at_flag": 59.65
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco eyes Imperial's US business to replace lost Russian profits",
-   "title": "Japan Tobacco eyes Imperial's US business",
-   "summary": "Japan Tobacco is considering acquiring Imperial's US business, which could lead to a takeover bid.",
+   "ticker": "TSLA",
+   "type": "product",
+   "source": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+   "title": "Tesla chip venture delays and Intel backup plan",
+   "summary": "Tesla's AI chip venture with SpaceX faces delays; Tesla may use Intel as backup, affecting cost and performance. BofA sees 20% premium if SpaceX deal closes.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No bid made",
+     "label": "Tesla switches to Intel, venture fails",
      "probability": 0.4,
-     "move_pct": -2.0
+     "move_pct": -5.0
     },
     {
-     "label": "Acquisition agreed",
+     "label": "SpaceX venture succeeds, deal closes",
      "probability": 0.3,
      "move_pct": 15.0
     },
     {
-     "label": "Bid rejected or falls through",
+     "label": "Delays continue, no decision",
      "probability": 0.3,
-     "move_pct": -5.0
+     "move_pct": 2.0
     }
    ],
    "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": 2.2,
-   "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 45.27
+   "p_up": 0.6,
+   "expected_move": 3.1,
+   "lean": "up",
+   "id": "TSLA:product",
+   "first_flagged": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 424.59
+  },
+  {
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": "Marvell Erases a 6% Premarket Drop as Its Record Quarter Outweighs Doubts About the Lumentum Deal’s Math",
+   "title": "Marvell's acquisition of Lumentum pending",
+   "summary": "Marvell's $60B AI connectivity opportunity hinges on closing Lumentum deal; regulatory and shareholder approval pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes as expected",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal faces regulatory hurdles or fails",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -1.0,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 580.35
   },
   {
    "ticker": "SAN.PA",
@@ -1021,37 +1115,70 @@
    "price_at_flag": 150.37
   },
   {
-   "ticker": "LITE",
-   "type": "takeover",
-   "source": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
-   "title": "Lumentum pending acquisition by Marvell",
-   "summary": "Marvell's acquisition of Lumentum is under regulatory review; analysts split on deal value and stock fair value trimmed.",
+   "ticker": "DG",
+   "type": "results",
+   "source": "Ahead of Dollar General Earnings, Here’s What Barchart Options Data Says Comes Next for DG Stock",
+   "title": "Dollar General earnings ahead",
+   "summary": "Dollar General is set to report quarterly earnings. Analysts expect the company to meet estimates and possibly raise guidance. Results could drive a significant move.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Approval and close",
-     "probability": 0.8,
-     "move_pct": 5.0
+     "label": "In line with estimates",
+     "probability": 0.5,
+     "move_pct": -2.0
     },
     {
-     "label": "Regulatory delay",
-     "probability": 0.1,
-     "move_pct": -10.0
+     "label": "Earnings beat and guidance raise",
+     "probability": 0.3,
+     "move_pct": 8.0
     },
     {
-     "label": "Blocked",
-     "probability": 0.1,
-     "move_pct": -20.0
+     "label": "Earnings miss",
+     "probability": 0.2,
+     "move_pct": -12.0
     }
    ],
    "p_big": 0.2,
-   "p_up": 0.8,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "LITE:takeover",
+   "p_up": 0.3,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "DG:results",
+   "first_flagged": "2026-11-24",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 137.9
+  },
+  {
+   "ticker": "CASY",
+   "type": "results",
+   "source": "Casey's General Stores (CASY) Reports Next Week: Wall Street Expects Earnings Growth",
+   "title": "Casey's earnings report next week",
+   "summary": "Casey's General Stores reports quarterly earnings next week. Wall Street expects earnings growth; results could move stock significantly given recent run.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Earnings beat",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "In line with estimates",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Earnings miss",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.4,
+   "expected_move": -0.8,
+   "lean": "down",
+   "id": "CASY:results",
    "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 580.35
+   "last_seen": "2026-12-03",
+   "price_at_flag": 691.55
   },
   {
    "ticker": "TSLA",
@@ -1146,72 +1273,6 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 11.88
-  },
-  {
-   "ticker": "CASY",
-   "type": "results",
-   "source": "Casey's General Stores (CASY) Reports Next Week: Wall Street Expects Earnings Growth",
-   "title": "Casey's Q2 earnings report due Dec 8",
-   "summary": "Casey's reports fiscal Q2 2027 earnings on Dec 8 after market close. Consensus expects EPS of $5.92, but the Most Accurate Estimate is lower, and fuel margins may be under pressure. Results could swing the stock 5-10%.",
-   "key_date": "2026-12-08",
-   "outcomes": [
-    {
-     "label": "In-line results, cautious outlook",
-     "probability": 0.5,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.25,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Miss and cut guidance",
-     "probability": 0.25,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.75,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "CASY:results",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 691.55
-  },
-  {
-   "ticker": "DG",
-   "type": "results",
-   "source": "Dollar General Likely to Meet Quarterly Estimates, Raise Low End of Full-Year Guidance, Oppenheimer Says",
-   "title": "Dollar General Q3 earnings and guidance",
-   "summary": "Dollar General reports Q3 earnings soon; Oppenheimer expects it to meet estimates and raise low-end of full-year guidance. Outcome could move stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "In-line and maintain guidance",
-     "probability": 0.4,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Miss and cut guidance",
-     "probability": 0.2,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.4,
-   "expected_move": 0.4,
-   "lean": "down",
-   "id": "DG:results",
-   "first_flagged": "2026-11-24",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 137.9
   },
   {
    "ticker": "CNA.L",

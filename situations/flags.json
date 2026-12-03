@@ -1318,5 +1318,27 @@
 "p_up": 0.6,
 "expected_move": 5.5,
 "lean": "up"
+},
+{
+"id": "TSLA:product",
+"date": "2026-12-03",
+"ticker": "TSLA",
+"type": "product",
+"price_usd": 424.59,
+"p_big": 0.3,
+"p_up": 0.6,
+"expected_move": 3.1,
+"lean": "up"
+},
+{
+"id": "ALAB:product",
+"date": "2026-12-03",
+"ticker": "ALAB",
+"type": "product",
+"price_usd": 207.54,
+"p_big": 0.5,
+"p_up": 0.6,
+"expected_move": -1.5,
+"lean": "up"
 }
 ]
