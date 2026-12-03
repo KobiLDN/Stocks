@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03 08:40",
+ "updated": "2026-12-03 15:35",
  "fx": {
-  "USD": 1.2969160079956055,
-  "EUR": 1.1984000205993652,
-  "JPY": 208.468994140625,
-  "CHF": 1.1037100553512573,
-  "CAD": 1.8507000207901,
-  "AUD": 1.9571599960327148,
-  "HKD": 10.156999588012695
+  "USD": 1.2981449365615845,
+  "EUR": 1.1992000341415405,
+  "JPY": 208.50900268554688,
+  "CHF": 1.1035300493240356,
+  "CAD": 1.8513799905776978,
+  "AUD": 1.9594899415969849,
+  "HKD": 10.166000366210938
  },
  "groups": {
   "sp500": {
@@ -947,7 +947,7 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-03T08:42:04Z",
+  "checked_at": "2026-12-03T15:47:17Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
@@ -956,7 +956,13 @@
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
     "check": "behind",
-    "detail": "price from 2026-12-01, NYSE has 2026-12-02"
+    "detail": "price from 2026-12-01, NYSE has 2026-12-03"
+   },
+   {
+    "file": "markets/sp500/prices-data.js",
+    "ticker": "TECH",
+    "check": "behind",
+    "detail": "price from 2026-12-02, NASDAQ has 2026-12-03"
    },
    {
     "file": "groups/status.json",
