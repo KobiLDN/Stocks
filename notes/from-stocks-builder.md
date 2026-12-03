@@ -2,6 +2,18 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-03 21:10 UTC · Earnings history, blocked (#87)
+
+- **Attempted:** #87. Quarterly earnings and balance-sheet history from SEC EDGAR, point-in-time.
+- **Done (branch `feat/fundamentals-history`, no PR yet):**
+  - a `fundamentals` table (schema v4), one row per stock, quarter and version, with `report_date` = the filing date;
+  - `history/fundamentals.py`: restatements add a version, Q4 = the full year minus the three quarters, and `as_of()` / `load_as_of()` return only what was public on a date;
+  - a weekly `update-fundamentals.yml`, and the table is in the Friday backup;
+  - 17 tests, including that nothing is returned before its `report_date`.
+- **Didn't work:** SEC refuses GitHub's runners by IP address on the first request (403: "Request Rate Threshold Exceeded" on www.sec.gov, "Undeclared Automated Tool" on data.sec.gov), with the agreed User-Agent and with SEC's "name email" format. Code can't fix this.
+- **Open:** the owner chooses: run the job from a machine SEC accepts (e.g. a self-hosted runner), use another source (weaker report dates), or park #87. The details are on #87. I didn't try other cloud servers; that would be a way round SEC's block.
+- **For the manager / portfolio:** no export change.
+
 ## 2026-12-03 20:40 UTC · Gap check built, PR #138 for the manager's check (#137)
 
 - **Attempted:** #137. Flag stocks missing days in their recent prices.
