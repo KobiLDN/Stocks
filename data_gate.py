@@ -23,6 +23,8 @@ SOFT checks: published, but listed in groups/status.json ("gate") and on /health
   - unchanged: the same close FLAT_DAYS trading days in a row;
   - behind: a stock's newest price is older than its exchange's newest (a kept or late row);
   - kept_row: Yahoo returned nothing for the stock this run, its last good row was kept.
+  - gap: fewer daily bars in the last 7 days than the stock's exchange has (#137); if the missing days
+    are right before the newest bar, the updater leaves that stock's 1D blank (it would span them all).
 
 A move the owner has checked and accepted can be let through for a while in
 monitoring/gate-overrides.json: {"TICKER": {"until": "YYYY-MM-DD", "reason": "..."}}.
@@ -166,6 +168,8 @@ def check_file(kind, path, new, old, expected, ctx):
         limit = WILD_MOVE_PCT_CRYPTO if crypto else WILD_MOVE_PCT
         if d1 is not None and abs(d1) >= limit:
             add(soft, t, "wild_move", f"1-day move {d1:+.2f}%")
+        if y in (diag.get("gap") or {}):              # #137: Yahoo is missing days in the last week
+            add(soft, t, "gap", diag["gap"][y])
         if flat.get(y, 0) >= FLAT_DAYS:
             add(soft, t, "unchanged", f"same close {flat[y]} trading days in a row")
         e = r.get("exchange")

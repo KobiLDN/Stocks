@@ -109,6 +109,12 @@ class CheckFile(unittest.TestCase):
         self.assertEqual(checks(soft), [("AAA", "wild_move"), ("BBB", "unchanged"), ("CCC", "behind"),
                                         ("CCC", "split_like_2"), ("CCC", "wild_move")])
 
+    def test_gap_is_soft(self):                       # #137
+        c = ctx(diag={"priced": ["AAA"], "gap": {"AAA": "1 of 5 trading days in the last week"}})
+        hard, soft = g.check_file("group", "x", {"stocks": [row("AAA", 100)]}, None, 1, c)
+        self.assertEqual(hard, [])
+        self.assertEqual(checks(soft), [("AAA", "gap")])
+
     def test_crypto_big_move_is_soft(self):
         old, new = {"stocks": [row("BTC", 90000, ex="Crypto")]}, {"stocks": [row("BTC", 45000, d1=-50.0, ex="Crypto")]}
         hard, soft = g.check_file("theme", "Crypto/prices-data.js", new, old, 1, ctx())

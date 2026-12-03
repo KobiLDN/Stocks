@@ -125,7 +125,50 @@ def stats(bars, today):
         "vol_1w": int(sum(vols[-5:])),
         "vol_1m": int(sum(vols[i] for i in in_month)),
         "checks": data_gate.series_checks([b[3] for b in bars]),   # for the data gate (#128); not shown on pages
+        # for the gap check (#137): the date of the close before the newest, and how many daily bars
+        # Yahoo gave in the last 7 calendar days (blank days are dropped above)
+        "prev_date": bars[-2][0].isoformat(),
+        "bars_7d": sum(1 for b in bars if b[0] > today - timedelta(days=7)),
     }
+
+
+def _mode(values):
+    """The most common value (the latest on a tie), or None."""
+    counts = {}
+    for v in values:
+        counts[v] = counts.get(v, 0) + 1
+    return max(counts, key=lambda v: (counts[v], v)) if counts else None
+
+
+def apply_gaps(stats_by_symbol, exchange_of):
+    """The gap check (#137): stocks with fewer daily bars in the last 7 days than their exchange has.
+    Each exchange's normal is its most common count in this run, so a market holiday every stock
+    shares flags nobody. Stocks a day or more behind are left to `laggards`.
+
+    If a stock's close before the newest is older than its exchange's, Yahoo is missing the days in
+    between, so the "1-day" move really spans them all (SanDisk, Dec 2026: its 1D equalled its 1W).
+    That 1D is set to None (pages show it as unknown) rather than shown as a day's move; the 1W
+    reference is still the right close. Returns {yahoo symbol: detail}."""
+    by_ex = {}
+    for y, s in stats_by_symbol.items():
+        by_ex.setdefault(exchange_of.get(y), []).append(y)
+    out = {}
+    for ex, ys in by_ex.items():
+        newest = max(stats_by_symbol[y]["price_as_of"] for y in ys)
+        current = [y for y in ys if stats_by_symbol[y]["price_as_of"] == newest]
+        usual_bars = _mode(stats_by_symbol[y].get("bars_7d") for y in current)
+        usual_prev = _mode(stats_by_symbol[y].get("prev_date") for y in current)
+        for y in current:
+            s = stats_by_symbol[y]
+            notes = []
+            if usual_bars is not None and (s.get("bars_7d") or 0) < usual_bars:
+                notes.append(f"{s.get('bars_7d') or 0} of {usual_bars} trading days in the last week")
+            if usual_prev and s.get("prev_date") and s["prev_date"] < usual_prev:
+                notes.append(f"previous close is from {s['prev_date']} ({ex}: {usual_prev}), so 1D is left blank")
+                s["change_1d"] = None
+            if notes:
+                out[y] = "; ".join(notes)
+    return out
 
 
 def laggards(stats_by_symbol, exchange_of):
@@ -619,6 +662,9 @@ def main(argv=None):
     fx = get_fx()
     print("  FX per £1:", {k: round(v, 4) for k, v in fx.items()})
     prices = fetch_prices(symbols, now.date(), {a["yahoo"]: a["exchange"] for a in assets.values()})
+    gaps = apply_gaps(prices, {a["yahoo"]: a["exchange"] for a in assets.values()})   # #137
+    if gaps:
+        print(f"  gap check: {len(gaps)} stock(s) missing days: " + "; ".join(f"{y}: {d}" for y, d in sorted(gaps.items())[:10]))
     if len(prices) < len(symbols) * 0.5:     # Yahoo down: keep every file as it is, fail the run
         print(f"ERROR: only {len(prices)}/{len(symbols)} prices — nothing written")
         sys.exit(1)
@@ -680,6 +726,7 @@ def main(argv=None):
         status["missing"] += kept
     status["missing"] = sorted(set(status["missing"]))
     status["diag"] = gate_diag(prices, cache, {a["yahoo"]: a["currency"] for a in assets.values()})
+    status["diag"]["gap"] = gaps
     write_all(gs, all_rows, updated, fx)
     status["all"] = {"path": ALL_PATH, "stocks": len(all_rows)}
     with open(os.path.join(OUT, "status.json"), "w", encoding="utf-8") as f:

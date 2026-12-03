@@ -345,3 +345,38 @@ class Numbers(unittest.TestCase):
         self.assertEqual((r["price_gbp"], r["low_gbp"], r["high_gbp"]), (12.0, 0.512, None))
         self.assertIsNone(r["change_1w"])
         self.assertEqual(gp.numberize(r), r)                            # numbers stay as they are
+
+
+class GapCheck(unittest.TestCase):
+    """#137: a stock missing days in its last week is flagged; a holiday the whole exchange shares isn't."""
+    TODAY = date(2026, 12, 2)                                        # Wednesday
+
+    def series(self, skip=()):
+        """Weekday bars 2026-10-01 .. 2026-12-02, leaving out the dates in `skip`."""
+        b = [x for x in bars([100 + i for i in range(45)], start=date(2026, 10, 1)) if x[0] not in skip]
+        return [x for x in b if x[0] <= self.TODAY]
+
+    def test_missing_days_flagged_and_1d_blanked(self):
+        gap_days = {date(2026, 11, 26), date(2026, 11, 27), date(2026, 11, 30), date(2026, 12, 1)}
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B", "C")}
+        prices["SNDK"] = gp.stats(self.series(skip=gap_days), self.TODAY)
+        self.assertEqual(prices["SNDK"]["change_1d"], prices["SNDK"]["change_1w"])     # the bug #137 describes
+        week = prices["SNDK"]["change_1w"]
+        gaps = gp.apply_gaps(prices, {y: "NASDAQ" for y in prices})
+        self.assertEqual(list(gaps), ["SNDK"])
+        self.assertIn("1 of 5 trading days in the last week", gaps["SNDK"])
+        self.assertIn("previous close is from 2026-11-25", gaps["SNDK"])
+        self.assertIsNone(prices["SNDK"]["change_1d"])               # it spanned the missing days: unknown
+        self.assertEqual(prices["SNDK"]["change_1w"], week)         # the week's reference close is right
+        self.assertIsNotNone(prices["A"]["change_1d"])
+
+    def test_shared_holiday_not_flagged(self):
+        holiday = {date(2026, 11, 26)}                               # every NYSE stock misses Thanksgiving
+        prices = {y: gp.stats(self.series(skip=holiday), self.TODAY) for y in ("A", "B", "C")}
+        self.assertEqual(gp.apply_gaps(prices, {y: "NYSE" for y in prices}), {})
+
+    def test_behind_is_left_to_laggards(self):
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B")}
+        prices["OLD"] = gp.stats(self.series(skip={self.TODAY}), self.TODAY)
+        self.assertEqual(gp.apply_gaps(prices, {y: "NYSE" for y in prices}), {})
+        self.assertEqual(gp.laggards(prices, {y: "NYSE" for y in prices}), ["OLD"])
