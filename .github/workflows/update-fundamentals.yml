@@ -52,11 +52,12 @@ jobs:
       - name: TEMP SEC diagnostics (removed before merge)
         run: |
           UA="$(python -c 'from history.fundamentals import USER_AGENT; print(USER_AGENT)')"
-          for url in https://www.sec.gov/files/company_tickers.json https://www.sec.gov/include/ticker.txt \
-                     https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json https://data.sec.gov/submissions/CIK0000320193.json; do
+          curl -s https://api.ipify.org; echo " = runner IP"
+          for url in https://www.sec.gov/files/company_tickers.json https://data.sec.gov/api/xbrl/companyfacts/CIK0000320193.json; do
             for ua in "$UA" "KobiLDN-Stocks KobiLDN@users.noreply.github.com"; do
               code=$(curl -s -o /tmp/body -w '%{http_code}' --compressed -A "$ua" "$url")
-              echo "$code  [$ua]  $url  $(head -c 160 /tmp/body | tr '\n' ' ')"
+              echo "$code  [$ua]  $url"
+              sed -e 's/<[^>]*>/ /g' /tmp/body | tr -s ' \n\t' ' ' | head -c 900; echo
               sleep 1
             done
           done
