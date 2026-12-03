@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 20:41",
+ "updated": "2026-12-03 07:39",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,41 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 51,
+ "count": 40,
  "situations": [
-  {
-   "ticker": "CORZ",
-   "type": "regulatory",
-   "source": "CoreWeave’s Default Odds Hit a Record. Core Scientific Has a Big Problem",
-   "title": "CoreWeave default risk and customer concentration",
-   "summary": "CoreWeave's default odds hit a record, posing a major risk to Core Scientific since 92% of Q3 colocation revenue came from CoreWeave. The AMD contract ramp in H1 2027 could mitigate this, but near-term uncertainty is high.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "CoreWeave avoids default, AMD ramp on track",
-     "probability": 0.5,
-     "move_pct": 15.0
-    },
-    {
-     "label": "CoreWeave defaults or restructures",
-     "probability": 0.3,
-     "move_pct": -40.0
-    },
-    {
-     "label": "AMD ramp delayed or reduced",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -8.5,
-   "lean": "either way",
-   "id": "CORZ:regulatory",
-   "first_flagged": "2026-11-27",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 11.1
-  },
   {
    "ticker": "IREN",
    "type": "regulatory",
@@ -211,105 +178,6 @@
    "price_at_flag": 227.22
   },
   {
-   "ticker": "NBIS",
-   "type": "financing",
-   "source": null,
-   "title": "Nebius funding gap and capex plan",
-   "summary": "Nebius plans $40-45B capex in 2027, with $6-11B still to raise. Prepayments cover 75-85% of capex, but debt and dilution risks remain. Q4 report due Feb will test if revenue can reach $3B in 2026.",
-   "key_date": "2027-02-28",
-   "outcomes": [
-    {
-     "label": "Partial funding, delays announced",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Funding secured, revenue on track",
-     "probability": 0.3,
-     "move_pct": 30.0
-    },
-    {
-     "label": "Funding shortfall, dilution or cutbacks",
-     "probability": 0.3,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -4.0,
-   "lean": "down",
-   "id": "NBIS:financing",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 95.09
-  },
-  {
-   "ticker": "CRWD",
-   "type": "takeover",
-   "source": "CrowdStrike Is Buying Zscaler for $43.9 Billion. Don’t Get Too Comfortable Yet.",
-   "title": "CrowdStrike's Zscaler acquisition pending",
-   "summary": "CrowdStrike announced a $43.9B acquisition of Zscaler. The deal is pending regulatory and shareholder approval, with integration risks and potential for competing bids or regulatory hurdles.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal approved, integration successful",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Deal blocked or delayed by regulators",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Competing bid emerges",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 2.0,
-   "lean": "up",
-   "id": "CRWD:takeover",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 217.2
-  },
-  {
-   "ticker": "TPL",
-   "type": "takeover",
-   "source": "Texas Pacific Land to acquire EagleRock in $3bn transaction",
-   "title": "Texas Pacific Land to acquire EagleRock",
-   "summary": "Texas Pacific Land announced a $3 billion acquisition of EagleRock. The deal is pending shareholder and regulatory approval. Integration risks and financing terms are key uncertainties.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal approved, synergies realized",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Deal delayed or renegotiated",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Deal blocked or terminated",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -1.0,
-   "lean": "either way",
-   "id": "TPL:takeover",
-   "first_flagged": "2026-11-23",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 259.71
-  },
-  {
    "ticker": "RXRX",
    "type": "results",
    "source": "Recursion Pharmaceuticals Targets 2027 Phase 3 Trial After FDA Alignment on Key Endpoint",
@@ -376,135 +244,41 @@
    "price_at_flag": 408.08
   },
   {
-   "ticker": "APP",
-   "type": "takeover",
-   "source": null,
-   "title": "AppLovin in talks to acquire Criteo",
-   "summary": "Reports indicate AppLovin is in acquisition talks with ad-tech firm Criteo. The outcome is uncertain and could significantly impact AppLovin's strategy and valuation.",
-   "key_date": null,
+   "ticker": "BIIB",
+   "type": "regulatory",
+   "source": "Biogen Awaits Key Lupus Trial Results as CEO Sees Potential for 2028 Launches",
+   "title": "Biogen awaits pivotal lupus trial results",
+   "summary": "Biogen expects results from two late-stage litifilimab lupus trials (TOPAZ-1 and TOPAZ-2) in the first half of December. One successful study could support a regulatory filing, but lupus trials are hard to predict due to placebo responses.",
+   "key_date": "2026-12-15",
    "outcomes": [
     {
-     "label": "Talks collapse",
-     "probability": 0.45,
-     "move_pct": 15.0
+     "label": "One succeeds, other trends positive",
+     "probability": 0.3,
+     "move_pct": 10.0
     },
     {
-     "label": "Acquisition completed",
-     "probability": 0.35,
-     "move_pct": -10.0
+     "label": "Both trials succeed",
+     "probability": 0.25,
+     "move_pct": 20.0
     },
     {
-     "label": "Extended negotiations",
+     "label": "Both fail",
+     "probability": 0.25,
+     "move_pct": -20.0
+    },
+    {
+     "label": "One succeeds, other fails",
      "probability": 0.2,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
-   "p_up": 0.45,
-   "expected_move": 2.2,
+   "p_up": 0.55,
+   "expected_move": 2.0,
    "lean": "either way",
-   "id": "APP:takeover",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 404.09
-  },
-  {
-   "ticker": "CBK.DE",
-   "type": "takeover",
-   "source": "Commerzbank Raises 2026 Profit Outlook as AI Savings Emerge and UniCredit Integration Nears",
-   "title": "UniCredit integration with Commerzbank nearing",
-   "summary": "Commerzbank raised 2026 profit outlook as UniCredit integration nears. Terms and regulatory approval for a potential merger or deeper integration are pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Merger or integration deal announced",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Integration talks continue without deal",
-     "probability": 0.3,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Talks collapse",
-     "probability": 0.2,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.5,
-   "expected_move": 1.7,
-   "lean": "either way",
-   "id": "CBK.DE:takeover",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 36.35
-  },
-  {
-   "ticker": "MRVL",
-   "type": "results",
-   "source": "Jensen Huang’s Congress Hearings, Reports From Marvell And Salesforce To Keep AI Investors Busy This Week",
-   "title": "Marvell earnings report this week",
-   "summary": "Marvell reports earnings this week after a 44% monthly drop. The stock is sensitive to AI demand signals and guidance. A strong report could reverse losses, while a miss could deepen the selloff.",
-   "key_date": "2026-12-02",
-   "outcomes": [
-    {
-     "label": "Strong earnings, optimistic guidance",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "In-line results, cautious outlook",
-     "probability": 0.3,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Earnings miss, weak guidance",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": -1.5,
-   "lean": "down",
-   "id": "MRVL:results",
-   "first_flagged": "2026-11-24",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 132.32
-  },
-  {
-   "ticker": "BIIB",
-   "type": "regulatory",
-   "source": null,
-   "title": "Biogen awaits key lupus trial results",
-   "summary": "Biogen is awaiting pivotal trial results for a lupus treatment, with CEO seeing potential for 2028 launches. The outcome could significantly impact the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Positive trial results",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Negative trial results",
-     "probability": 0.3,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Mixed/ambiguous results",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
    "id": "BIIB:regulatory",
    "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-02",
+   "last_seen": "2026-12-03",
    "price_at_flag": 255.59
   },
   {
@@ -541,37 +315,37 @@
    "price_at_flag": 2.01
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "ASML Could Lose 10% of Projected 2028 Revenue Under New U.S. Export Curbs, JPMorgan Warns",
-   "title": "Potential US export curbs on ASML",
-   "summary": "US considering new export controls that could reduce ASML's 2028 revenue by 10%; decision pending.",
+   "ticker": "SPCX",
+   "type": "product",
+   "source": "Tesla Reportedly Axes Car Chip Over Memory Snag And Eyes Intel Backup — BofA Sees 20% SpaceX Deal Premium",
+   "title": "Terafab chip venture delays and Intel backup plan",
+   "summary": "Tesla and SpaceX's Terafab chip venture faces delays; Tesla reportedly axed a car chip over memory issues and may use Intel as backup. BofA sees a 20% premium on a potential SpaceX deal. The venture's success is unresolved.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Moderate curbs imposed",
+     "label": "Terafab continues with delays, no Intel deal",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Strict curbs imposed",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No new curbs",
+     "label": "Terafab delays resolved, Intel backup used",
      "probability": 0.3,
      "move_pct": 10.0
+    },
+    {
+     "label": "Terafab canceled, SpaceX-Tesla merger talks",
+     "probability": 0.3,
+     "move_pct": 15.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-11-26",
-   "last_seen": "2026-12-01",
-   "price_at_flag": 1303.08
+   "p_up": 0.6,
+   "expected_move": 5.5,
+   "lean": "up",
+   "id": "SPCX:product",
+   "first_flagged": "2026-12-03",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 139.87
   },
   {
    "ticker": "IREN",
@@ -640,39 +414,6 @@
    "price_at_flag": 102.66
   },
   {
-   "ticker": "ALNY",
-   "type": "regulatory",
-   "source": "What Alnylam Pharmaceuticals (ALNY)'s FDA Drug Approval Means For Shareholders",
-   "title": "Alnylam's FDA drug approval impact",
-   "summary": "Alnylam received FDA approval for a new drug. Market is assessing sales potential and competitive positioning. Follow-on decisions like pricing or label expansion may be pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Strong launch, sales beat expectations",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Moderate launch, in line with expectations",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Weak launch or competition concerns",
-     "probability": 0.2,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.8,
-   "expected_move": 2.4,
-   "lean": "up",
-   "id": "ALNY:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 159.32
-  },
-  {
    "ticker": "NVDA",
    "type": "regulatory",
    "source": "Nvidia subpoenaed by DOJ in chip investigation",
@@ -704,6 +445,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
    "price_at_flag": 152.55
+  },
+  {
+   "ticker": "AVGO",
+   "type": "results",
+   "source": null,
+   "title": "Broadcom Q4 earnings and AI supply outlook",
+   "summary": "Broadcom reports Q4 FY2026 earnings on Dec. 9. Investors await evidence it can secure enough chip supply to hit $115B FY2027 and $230B FY2028 AI revenue targets, and clarity on Alphabet TPU order cuts.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "In-line results, supply concerns persist",
+     "probability": 0.4,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Strong results and supply confidence",
+     "probability": 0.35,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss and guidance cut",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.35,
+   "expected_move": -1.5,
+   "lean": "down",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 301.08
   },
   {
    "ticker": "CRDO",
@@ -803,39 +577,6 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-01",
    "price_at_flag": 260.89
-  },
-  {
-   "ticker": "WULF",
-   "type": "activist",
-   "source": "TeraWulf (WULF) CEO Sets 1 GW Muskie Leasing Terms To Avoid Dilution",
-   "title": "TeraWulf CEO sets leasing terms to avoid dilution",
-   "summary": "TeraWulf CEO aims to lease 1 GW of capacity to avoid equity dilution. The success of this strategy and demand for leasing are uncertain. If leasing fails, dilution may be needed.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Leasing successful, no dilution",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Partial leasing, some dilution",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Leasing fails, significant dilution",
-     "probability": 0.2,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "WULF:activist",
-   "first_flagged": "2026-11-23",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 11.56
   },
   {
    "ticker": "NVDA",
@@ -998,39 +739,6 @@
    "price_at_flag": 149.64
   },
   {
-   "ticker": "AVGO",
-   "type": "results",
-   "source": "What to Watch When Broadcom Reports on Dec. 9",
-   "title": "Broadcom earnings due Dec 9",
-   "summary": "Broadcom reports fiscal Q4 results on Dec 9. Custom chip ramp (Google TPU) seen driving upside. AI revenue growth and guidance key. Stock up 13% last week; beat could push higher, miss could reverse gains.",
-   "key_date": "2026-12-09",
-   "outcomes": [
-    {
-     "label": "In-line meet estimates",
-     "probability": 0.5,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Miss and weak outlook",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.8,
-   "expected_move": 2.0,
-   "lean": "up",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-12-02",
-   "price_at_flag": 301.08
-  },
-  {
    "ticker": "SPCX",
    "type": "takeover",
    "source": null,
@@ -1128,6 +836,39 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-12-02",
    "price_at_flag": 384.68
+  },
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "U.S. export curbs under MATCH Act threaten ASML revenue",
+   "summary": "Proposed U.S. export restrictions under the MATCH Act could reduce ASML's projected 2028 revenue by about 10%. The restrictions are not yet certain, creating a pending regulatory risk.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Restrictions imposed",
+     "probability": 0.4,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Restrictions weakened or delayed",
+     "probability": 0.35,
+     "move_pct": 8.0
+    },
+    {
+     "label": "No new restrictions",
+     "probability": 0.25,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.6,
+   "expected_move": -0.8,
+   "lean": "up",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-11-26",
+   "last_seen": "2026-12-03",
+   "price_at_flag": 1303.08
   },
   {
    "ticker": "GSK",
@@ -1280,67 +1021,6 @@
    "price_at_flag": 150.37
   },
   {
-   "ticker": "UBER",
-   "type": "takeover",
-   "source": null,
-   "title": "Uber takeover of Delivery Hero",
-   "summary": "Uber secured 87% of Delivery Hero shares in its takeover offer. The remaining shares and regulatory approvals are pending; full control would expand Uber's food delivery footprint.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Full takeover completed",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Regulatory block or delay",
-     "probability": 0.2,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Offer extended or sweetened",
-     "probability": 0.1,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.7,
-   "expected_move": 1.2,
-   "lean": "up",
-   "id": "UBER:takeover",
-   "first_flagged": "2026-11-28",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 66.63
-  },
-  {
-   "ticker": "KTOS",
-   "type": "regulatory",
-   "source": "Kratos Defense & Security Solutions (KTOS) Locks In Offshore Launch Access Starting In 2027",
-   "title": "Kratos locks offshore launch access from 2027",
-   "summary": "Kratos secured offshore launch access starting 2027, a key regulatory milestone for its space business. Final permits or operational details may still be pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Permits finalized, operations on track",
-     "probability": 0.8,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Regulatory or technical delays",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.8,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "KTOS:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 30.3
-  },
-  {
    "ticker": "LITE",
    "type": "takeover",
    "source": "Lumentum (LITE) Stock Gets Fair Value Trim As Marvell Deal Splits Analyst Views",
@@ -1433,39 +1113,6 @@
    "first_flagged": "2026-11-28",
    "last_seen": "2026-12-02",
    "price_at_flag": 280.55
-  },
-  {
-   "ticker": "UBER",
-   "type": "regulatory",
-   "source": null,
-   "title": "Delivery Hero acquisition awaits regulatory clearance",
-   "summary": "Uber secured 87% of Delivery Hero shares at €41.50; deal completion hinges on merger control approvals, expected H2 2027. Block or conditions could move stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Approved without major conditions",
-     "probability": 0.8,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Approved with conditions (e.g., divestitures)",
-     "probability": 0.15,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Blocked by regulators",
-     "probability": 0.05,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.05,
-   "p_up": 0.8,
-   "expected_move": 3.0,
-   "lean": "up",
-   "id": "UBER:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-11-30",
-   "price_at_flag": 65.89
   },
   {
    "ticker": "SAN.MC",
