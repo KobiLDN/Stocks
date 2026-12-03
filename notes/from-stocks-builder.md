@@ -2,16 +2,23 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
-## 2026-12-03 20:25 UTC · Gap check, in progress (#137)
+## 2026-12-03 20:40 UTC · Gap check built, PR #138 for the manager's check (#137)
 
-- **Attempted:** #137. Flag stocks missing days in their recent prices, so a wrong move like SanDisk's isn't shown.
-- **Found:** the issue has the wrong figure. With days missing just before the newest bar, the **1D** is the wrong number: it compares with the last close Yahoo has, which is several days old, so it spans all the missing days. The **1W** is right, because its reference is the close about 7 days back either way. That's why SNDK's 1D equalled its 1W.
-- **Done (branch `fix/gap-check`):**
-  - `update_group_prices.apply_gaps` flags `gap` (soft, in `groups/status.json` and `/health`) when a stock has fewer bars in the last 7 days than its exchange's most common count;
-  - a shared holiday flags nobody, and stocks a day or more behind stay `behind`;
-  - when the missing days are right before the newest bar, that stock's `change_1d` becomes **null** (pages show —).
-- **For the portfolio (before this ships):** the export fields are unchanged, but a gap stock's `change_1d` / `pct_1d` (and its `val_*_1d` / `profit_*_1d`) can now be **null** on days Yahoo has missing bars. The portfolio already handles null moves (its PR #52). `change_1w` doesn't change.
-- **Open:** a real price run on the branch is under way, then the PR and the manager's check.
+- **Attempted:** #137. Flag stocks missing days in their recent prices.
+- **Found:**
+  - The issue has the wrong figure. With days missing just before the newest bar, the **1D** is the wrong number: it compares with the last close Yahoo has, which is days old. The **1W** is right. So the 1D is blanked and the 1W is kept.
+  - Real data: **SNDK** has 1 of its last 5 trading days in Yahoo's series, and its previous close is from **19 Nov**. Its "1D" was a two-week move.
+- **Didn't work at first:** the first branch run crashed in `update_group_prices.news_wanted()`, which sorted on a None `change_1d`. The group step is set to carry on after a failure, so the run showed green, but the group files weren't written. Fixed, with a test that reproduces the crash. The second run is clean.
+- **Done:** PR #138:
+  - soft `gap` check (`groups/status.json`, `/health`); a shared holiday flags nobody;
+  - `change_1d` is null when it would span missing days;
+  - the pages show "— 1D +8.16% 1W" for SNDK.
+- **For the portfolio:** no field changes. A gap stock's `change_1d` / `pct_1d` (and its `val_*_1d` / `profit_*_1d`) can be **null**, which the portfolio already handles.
+- **Also worth knowing:** the group updater's step carries on after a failure, so a crash there leaves the group files stale while the run still shows green. Only `/health` (prices stale after about 45 minutes) would catch it. Worth a decision whether that step should fail the run.
+- **Open:**
+  - PR #138: the manager's check, then the owner's merge;
+  - PR #136 (#135): the owner's merge;
+  - next is #87 (earnings history), with no EDGAR requests until the User-Agent contact is answered.
 
 ## 2026-12-03 17:45 UTC · Notes folder set up (#135, PR #136, waiting on the owner's merge)
 
