@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03 15:35",
+ "updated": "2026-12-03 20:21",
  "fx": {
-  "USD": 1.2981449365615845,
-  "EUR": 1.1992000341415405,
-  "JPY": 208.50900268554688,
-  "CHF": 1.1035300493240356,
-  "CAD": 1.8513799905776978,
-  "AUD": 1.9594899415969849,
-  "HKD": 10.166000366210938
+  "USD": 1.2969664335250854,
+  "EUR": 1.198799967765808,
+  "JPY": 208.5469970703125,
+  "CHF": 1.1052600145339966,
+  "CAD": 1.8505699634552002,
+  "AUD": 1.9575300216674805,
+  "HKD": 10.156999588012695
  },
  "groups": {
   "sp500": {
@@ -940,18 +940,27 @@
   ],
   "series": {},
   "flat": {},
-  "currency": {}
+  "currency": {},
+  "gap": {
+   "SNDK": "1 of 5 trading days in the last week; previous close is from 2026-11-19 (NASDAQ: 2026-12-02), so 1D is left blank"
+  }
  },
  "all": {
   "path": "All/all-data.js",
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-03T20:15:31Z",
+  "checked_at": "2026-12-03T20:22:38Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
+   {
+    "file": "AI/prices-data.js",
+    "ticker": "SNDK",
+    "check": "gap",
+    "detail": "1 of 5 trading days in the last week; previous close is from 2026-11-19 (NASDAQ: 2026-12-02), so 1D is left blank"
+   },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
