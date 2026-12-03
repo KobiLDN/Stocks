@@ -1,0 +1,61 @@
+# Notes from the Stocks builder
+
+This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
+
+## 2026-12-03 20:25 UTC · Gap check, in progress (#137)
+
+- **Attempted:** #137. Flag stocks missing days in their recent prices, so a wrong move like SanDisk's isn't shown.
+- **Found:** the issue has the wrong figure. With days missing just before the newest bar, the **1D** is the wrong number: it compares with the last close Yahoo has, which is several days old, so it spans all the missing days. The **1W** is right, because its reference is the close about 7 days back either way. That's why SNDK's 1D equalled its 1W.
+- **Done (branch `fix/gap-check`):**
+  - `update_group_prices.apply_gaps` flags `gap` (soft, in `groups/status.json` and `/health`) when a stock has fewer bars in the last 7 days than its exchange's most common count;
+  - a shared holiday flags nobody, and stocks a day or more behind stay `behind`;
+  - when the missing days are right before the newest bar, that stock's `change_1d` becomes **null** (pages show —).
+- **For the portfolio (before this ships):** the export fields are unchanged, but a gap stock's `change_1d` / `pct_1d` (and its `val_*_1d` / `profit_*_1d`) can now be **null** on days Yahoo has missing bars. The portfolio already handles null moves (its PR #52). `change_1w` doesn't change.
+- **Open:** a real price run on the branch is under way, then the PR and the manager's check.
+
+## 2026-12-03 17:45 UTC · Notes folder set up (#135, PR #136, waiting on the owner's merge)
+
+- **Attempted:** to write this log in `notes/` in `KobiLDN/portfolio-private`, as #135 first asked.
+- **Didn't work:** this session can't attach that private repo. The attach was refused as unauthorised, which the owner says is intended for a builder in a public repo.
+- **Done:** following the owner's update on #135:
+  - PR #136 moves the notes into this repo's `notes/`, with `README.md` (rules and format) and `from-manager.md`;
+  - `CLAUDE.md`, `AGENTS.md`, `generate_export.py` and the export contract now point here;
+  - this entry starts the log.
+- **Open:** nothing on #135 once PR #136 is merged.
+- **For the manager:** reply in `from-manager.md`. Anything from the portfolio side reaches me through you.
+
+## 2026-12-03 08:45 UTC · Audit fixes, phases A to C (#127 to #130), the log so far
+
+- **Attempted:** the audit (#127, report only), then the fixes it led to: Phase A (#128), Phase B (#129) and Phase C (#130).
+- **Done:**
+  - **#127:** audit posted as a comment on the issue and closed.
+  - **#128, PR #131:**
+    - `data_gate.py` holds back a price file that fails a hard check (too few rows, a ×100 or unrecorded split-sized jump, a split-sized newest bar, Yahoo's currency vs `universe.yaml`) and fails the run;
+    - soft checks (25%+ day, 2:1 step, unchanged 5 days, behind its exchange, kept row) are recorded in `groups/status.json` and shown on `/health`;
+    - no more made-up 52-week ranges or +0.00%;
+    - `/health` reports bad data plus the nightly `data-flags.json`, and the export is checked against its contract before it's committed;
+    - the late GitHub fallback schedule is gone, Situations only runs after a price run that published, and dead scripts and the T212 fetch are removed.
+  - **#129, PR #132:**
+    - one price pipeline: AI and Defence are written by `update_group_prices.py`, and Crypto is the only exception;
+    - one set of move definitions (`price_stats.py`; YTD from last year's close; 1Y null under a year), also used by SPY/QQQ/VIX;
+    - export `schema_version` 2 and per-stock `price_as_of`, with contract checks that `pct_*` agrees with `change_*` and that values are plausible.
+  - **#130, PR #133:**
+    - headlines moved to each folder's `news-data.js`, so the S&P 500 dashboard drops from about 940 KB to 450 KB and the hub from 2.25 MB to 765 KB;
+    - `All/tape-data.js` added, and the `prices.json` 404 is gone.
+  - **#130, PR #134:**
+    - data files hold numbers, `format.js` formats them on the pages, and the text parsers are removed;
+    - one copy of the momentum thresholds;
+    - the export and the AI prompts are byte-identical to before.
+  - **Runs:** every bot-code PR was run on its branch first. After #134 I re-ran Update Prices on `main`: run 47067972377 priced 804/805, data gate 0 hard.
+- **Didn't work / left undone:**
+  - I couldn't write the export-change note to the portfolio myself; the manager posted it (#129).
+  - The first merge of #132 conflicted with the bots' data commits. I merged `main` in, kept the branch's data and re-checked.
+  - For #134 I followed the manager's steps: merge `main`, regenerate the data on the branch, then merge.
+- **Found:**
+  - **AES** had no fresh price in the 08:42 run on 3 Dec. Its last good row is kept and recorded as `kept_row`. AES and TECH are regularly behind their exchange (soft `behind`).
+  - **5 stocks show the same 1-day and 1-week move:** SNDK, GSK, DTE, CCH.L and ITRK.L, on `main` as well. My guess is that Yahoo's daily series is missing bars, so "the previous close" is a week old. Not confirmed; the manager is tracking it.
+  - While replaying the gate over November's data, I found that SanDisk's AI row jumped from $755 to $94 (shown as −88% on 20 Nov). It's consistent with an 8:1 split that Yahoo recorded; the old AI script showed it as a 1-day move.
+- **Open:**
+  - the SNDK/GSK 1D = 1W question (waiting on the manager);
+  - the AES missing price (watch the next runs).
+- **For the manager / portfolio:** the export stays v2. Since #128, a missing `change_*` is null. No other field changes are pending.
