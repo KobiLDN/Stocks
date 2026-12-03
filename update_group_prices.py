@@ -125,9 +125,10 @@ def stats(bars, today):
         "vol_1w": int(sum(vols[-5:])),
         "vol_1m": int(sum(vols[i] for i in in_month)),
         "checks": data_gate.series_checks([b[3] for b in bars]),   # for the data gate (#128); not shown on pages
-        # for the gap check (#137): the date of the close before the newest, and how many daily bars
-        # Yahoo gave in the last 7 calendar days (blank days are dropped above)
+        # for the gap check (#137): the date of the close each move compares with, and how many daily
+        # bars Yahoo gave in the last 7 calendar days (blank days are dropped above)
         "prev_date": bars[-2][0].isoformat(),
+        "refs": price_stats.reference_dates(bars),
         "bars_7d": sum(1 for b in bars if b[0] > today - timedelta(days=7)),
     }
 
@@ -140,15 +141,21 @@ def _mode(values):
     return max(counts, key=lambda v: (counts[v], v)) if counts else None
 
 
+# move -> (stats field, label); the reference dates come from price_stats.reference_dates()
+GAP_MOVES = [("1d", "change_1d", "1D"), ("1w", "change_1w", "1W"), ("1m", "change_1m", "1M"),
+             ("ytd", "change_ytd", "YTD"), ("1y", "return_1yr", "1Y")]
+
+
 def apply_gaps(stats_by_symbol, exchange_of):
     """The gap check (#137): stocks with fewer daily bars in the last 7 days than their exchange has.
     Each exchange's normal is its most common count in this run, so a market holiday every stock
     shares flags nobody. Stocks a day or more behind are left to `laggards`.
 
-    If a stock's close before the newest is older than its exchange's, Yahoo is missing the days in
-    between, so the "1-day" move really spans them all (SanDisk, Dec 2026: its 1D equalled its 1W).
-    That 1D is set to None (pages show it as unknown) rather than shown as a day's move; the 1W
-    reference is still the right close. Returns {yahoo symbol: detail}."""
+    A move is set to None (pages show it as unknown) when the close it compares with is older than
+    the one most of its exchange's stocks use: Yahoo is missing days around that reference, so the
+    move spans more than its window. SanDisk, Dec 2026: no bars from 20 Nov to 2 Dec, so its 1D and
+    its 1W both compared with 19 Nov (a 14-day move each); its 1M (3 Nov) was fine and stays.
+    Returns {yahoo symbol: detail}."""
     by_ex = {}
     for y, s in stats_by_symbol.items():
         by_ex.setdefault(exchange_of.get(y), []).append(y)
@@ -157,15 +164,25 @@ def apply_gaps(stats_by_symbol, exchange_of):
         newest = max(stats_by_symbol[y]["price_as_of"] for y in ys)
         current = [y for y in ys if stats_by_symbol[y]["price_as_of"] == newest]
         usual_bars = _mode(stats_by_symbol[y].get("bars_7d") for y in current)
-        usual_prev = _mode(stats_by_symbol[y].get("prev_date") for y in current)
+        usual_ref = {k: _mode((stats_by_symbol[y].get("refs") or {}).get(k) for y in current
+                              if (stats_by_symbol[y].get("refs") or {}).get(k))
+                     for k, _f, _l in GAP_MOVES}
         for y in current:
             s = stats_by_symbol[y]
+            refs = s.get("refs") or {}
             notes = []
             if usual_bars is not None and (s.get("bars_7d") or 0) < usual_bars:
                 notes.append(f"{s.get('bars_7d') or 0} of {usual_bars} trading days in the last week")
-            if usual_prev and s.get("prev_date") and s["prev_date"] < usual_prev:
-                notes.append(f"previous close is from {s['prev_date']} ({ex}: {usual_prev}), so 1D is left blank")
-                s["change_1d"] = None
+            blank = [(k, field, label) for k, field, label in GAP_MOVES
+                     if refs.get(k) and usual_ref[k] and refs[k] < usual_ref[k]]
+            for k, field, label in blank:
+                s[field] = None
+            if blank:
+                k = blank[0][0]
+                what = "previous close" if k == "1d" else f"{blank[0][2]} reference close"
+                labels = [b[2] for b in blank]
+                labels = labels[0] if len(labels) == 1 else ", ".join(labels[:-1]) + " and " + labels[-1]
+                notes.append(f"{what} {refs[k]} ({ex} {usual_ref[k]}): {labels} left blank")
             if notes:
                 out[y] = "; ".join(notes)
     return out

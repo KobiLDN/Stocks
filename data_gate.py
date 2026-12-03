@@ -23,8 +23,8 @@ SOFT checks: published, but listed in groups/status.json ("gate") and on /health
   - unchanged: the same close FLAT_DAYS trading days in a row;
   - behind: a stock's newest price is older than its exchange's newest (a kept or late row);
   - kept_row: Yahoo returned nothing for the stock this run, its last good row was kept.
-  - gap: fewer daily bars in the last 7 days than the stock's exchange has (#137); if the missing days
-    are right before the newest bar, the updater leaves that stock's 1D blank (it would span them all).
+  - gap: fewer daily bars in the last 7 days than the stock's exchange has, or a move whose reference
+    close is older than its exchange's usual one (#137); the updater leaves such moves blank.
 
 A move the owner has checked and accepted can be let through for a while in
 monitoring/gate-overrides.json: {"TICKER": {"until": "YYYY-MM-DD", "reason": "..."}}.
