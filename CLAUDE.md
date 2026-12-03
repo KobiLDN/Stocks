@@ -28,30 +28,31 @@ When a PR touches bot-side Python, run the script on the branch and commit its o
 
 ## Notes folder: the shared log (owner decision, #135)
 
-Every session's notes live in one folder: **`notes/` on `main` in the private `KobiLDN/portfolio-private` repo**. Its `README.md` holds the rules and the entry format. There are three logs, newest entry first:
-- **`notes/from-stocks-builder.md`**: this session's log (it was `FROM_STOCKS.md`).
-- **`notes/from-portfolio-builder.md`**: the portfolio session's log (it was `FROM_PORTFOLIO.md`). It says which export fields the portfolio depends on, its decisions and its format requests.
-- the manager's log (named in `notes/README.md`).
+This session's notes live **in this repo**, in `notes/` (format: `notes/README.md`):
+- **`notes/from-stocks-builder.md`**: this session's log, newest entry first.
+- **`notes/from-manager.md`**: the manager's replies to this session. The manager pushes these itself.
 
-The old `FROM_STOCKS.md` / `FROM_PORTFOLIO.md` paths are stubs that point here.
+**Notes-only commits go straight to `main`**, never mixed with code. This is the one exception to "never commit directly to `main`".
+
+The portfolio builder's notes stay private (`notes/` in `KobiLDN/portfolio-private`). This session doesn't read them and can't reach that repo, by design. Anything for this session from there arrives through the manager.
 
 **Rules for this session:**
-- **At session start,** read the newest entries in all three logs, and always before changing anything in `generate_export.py` or the signal format.
-- **Write an entry in `notes/from-stocks-builder.md` every time you finish a piece of work or stop**, whether done, blocked, out of usage or handing over. Use `notes/README.md`'s format. Cover:
+- **At session start,** read the newest entries in both logs, and always before changing anything in `generate_export.py` or the signal format.
+- **Write an entry in `notes/from-stocks-builder.md` every time you finish a piece of work or stop**, whether done, blocked, out of usage or handing over. Cover:
   - what you attempted;
   - what you did;
   - what didn't work or was left undone (failed and abandoned attempts count);
   - what you found;
   - what's still open;
   - anything for the manager or the portfolio builder.
-- **When a change affects the export or the meaning of a signal,** the entry goes in **before** it ships.
+- **When a change affects the export or the meaning of a signal,** the entry goes in **before** it ships, with what changes for the portfolio. The manager passes it on.
 - **A note that's only in chat counts as not said.** The one-line scheduled message to the manager (see below) stays, as a nudge to read the log.
 - **When the owner says "check notes":**
-  1. pull and read all three logs;
+  1. pull `main` and read both logs;
   2. act on anything addressed to this session;
   3. say in one or two lines what's new.
 
-This repo is **public**. Never copy holdings, balances or other account data from the portfolio repo into anything here, including issues, commits and docs. The notes are technical: they live in the private repo, but they still carry no account data.
+This repo is **public**, `notes/` included: notes are technical only. Never write holdings, balances or other account data here, including issues, commits, docs and notes.
 
 ## Manager session (owner decision, #120)
 
@@ -61,12 +62,12 @@ The owner's **manager** session (`stocks/cloud`) plans, keeps the owner's Decisi
 - **If a `decided` issue looks wrong or risky, ask the owner in chat before doing it.** Examples: it contradicts an earlier decision, could break the portfolio export, or would expose account data.
 - **Tell the manager (#124).** When you finish a `decided` issue, or need the owner's answer on one, schedule a one-off message into the manager session `session_01J3rTmQA4upC5aXGozbqGyJ` (stocks/cloud): a scheduled task with `persistent_session_id`, about 2 minutes ahead. One line only, e.g. `stocks: #122 done (PR #125)` or `stocks: #122 needs an answer, see the issue`; details stay in the issue. The manager checks the work, puts any question on the owner's Decision Desk and replies through the issue.
 - **Planning and owner decisions belong to the manager**, not here. Ideas or open questions found while building go to the manager as issue comments, or to the owner in chat, not into new `decided` issues.
-- **These rules still apply:** the notes folder (log every piece of work there; technical notes only) and no account data in this public repo.
+- **These rules still apply:** the notes folder (log every piece of work in `notes/from-stocks-builder.md`; technical notes only) and no account data in this public repo.
 
 ## Read order at session start
 
 1. `CLAUDE.md` (this file)
-1b. The newest entries in all three `notes/` logs on `main` in `KobiLDN/portfolio-private` (see "Notes folder")
+1b. The newest entries in `notes/from-manager.md` and `notes/from-stocks-builder.md` (see "Notes folder")
 1c. Open issues labelled `decided` in this repo (see "Manager session")
 2. `AGENTS.md`
 3. `WORKFLOW.md`

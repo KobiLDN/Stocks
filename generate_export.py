@@ -23,7 +23,7 @@ from price_stats import as_number, pct_text
 BASE    = os.path.dirname(os.path.abspath(__file__))
 # Export format version (#129). 2: adds schema_version and each stock's price_as_of; every stock's moves
 # follow price_stats.py (YTD from last year's final close; AI/Defence priced like everything else).
-# Raise it whenever a field's meaning changes, with a note in notes/from-stocks-builder.md (portfolio-private) first.
+# Raise it whenever a field's meaning changes, with a note in notes/from-stocks-builder.md first.
 SCHEMA_VERSION = 2
 # Themes that still have their own signal run (#88 retired Biotech, Energy, Mega-Cap and Tech)
 THEME_RUNS = ["AI", "Defence", "Crypto"]
