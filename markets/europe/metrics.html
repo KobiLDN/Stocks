@@ -10,6 +10,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../../shared.css">
 <script src="../../asset-links.js"></script>
+<script src="../../format.js"></script>
 <script src="../../shared.js" defer></script>
 <style>
   /* Category filter buttons */
@@ -856,10 +857,10 @@
       vol_1m:           (s.vol_1m !== undefined && s.vol_1m !== null) ? parseInt(s.vol_1m) : null,
       div_yield_pct:    (s.div_yield_pct !== undefined && s.div_yield_pct !== null) ? parseFloat(s.div_yield_pct) : null,
       short_pct:        (s.short_pct !== undefined && s.short_pct !== null) ? parseFloat(s.short_pct) : null,
-      ytd:              s.change_ytd ? parseFloat(s.change_ytd) : null,
-      change_1d:        s.change_1d && !isNaN(parseFloat(s.change_1d)) ? parseFloat(s.change_1d) : null,
-      change_1w:        s.change_1w && !isNaN(parseFloat(s.change_1w)) ? parseFloat(s.change_1w) : null,
-      change_1m:        s.change_1m && !isNaN(parseFloat(s.change_1m)) ? parseFloat(s.change_1m) : null,
+      ytd:              pctNum(s.change_ytd),          // #130: numbers (a 0.00 move stays 0, not unknown)
+      change_1d:        pctNum(s.change_1d),
+      change_1w:        pctNum(s.change_1w),
+      change_1m:        pctNum(s.change_1m),
       analyst:          s.analyst || null,
       analyst_score:    (s.analyst_score !== undefined && s.analyst_score !== null) ? parseFloat(s.analyst_score) : null,
     }));

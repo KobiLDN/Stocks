@@ -26,6 +26,8 @@ from concurrent.futures import ThreadPoolExecutor
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
+from price_stats import as_number
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 OUT = os.path.join(ROOT, "situations")
 LONDON = ZoneInfo("Europe/London")
@@ -66,11 +68,13 @@ def read_js(path, name):
     return json.loads(raw[m.end():].strip().rstrip(";")) if m else None
 
 
-def pct(v):
-    try:
-        return float(str(v).replace("%", "").replace("+", ""))
-    except (TypeError, ValueError):
-        return None
+pct = as_number          # #130: the data files hold numbers (1.23 = +1.23%)
+
+
+def pct_text(v):
+    """1.234 -> '+1.23%' for the prompt; unknown -> 'n/a'."""
+    v = as_number(v)
+    return "n/a" if v is None else f"{v:+.2f}%"
 
 
 # ── candidates ────────────────────────────────────────────────────────────────
@@ -126,7 +130,8 @@ def user_prompt(batch, stocks, news_by_ticker, now):
     for t in batch:
         s = stocks[t]
         lines.append(f"\n{t} | {s.get('company_name') or t} | {s.get('sector') or 'Crypto'} | price ${s.get('price_usd')} | "
-                     f"1D {s.get('change_1d')} 1W {s.get('change_1w')} 1M {s.get('change_1m')} YTD {s.get('change_ytd')}")
+                     f"1D {pct_text(s.get('change_1d'))} 1W {pct_text(s.get('change_1w'))} 1M {pct_text(s.get('change_1m'))} "
+                     f"YTD {pct_text(s.get('change_ytd'))}")
         for n in sorted(recent(news_by_ticker.get(t), now), key=lambda n: -(n.get("published") or 0))[:6]:
             day = datetime.fromtimestamp(n["published"], timezone.utc).strftime("%d %b")
             lines.append(f"  - {day}: {n['title']}")

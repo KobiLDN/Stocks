@@ -12,7 +12,7 @@ import data_gate as g
 TODAY = date(2026, 12, 2)
 
 
-def row(t, usd, d1="+1.00%", ex="NYSE", as_of="2026-12-01"):
+def row(t, usd, d1=1.0, ex="NYSE", as_of="2026-12-01"):     # #130: moves are numbers
     return {"ticker": t, "price_usd": usd, "change_1d": d1, "exchange": ex, "price_as_of": as_of}
 
 
@@ -102,15 +102,15 @@ class CheckFile(unittest.TestCase):
     def test_soft_checks(self):
         c = ctx(diag={"priced": ["AAA", "BBB"], "flat": {"BBB": 6}})
         old = {"stocks": [row("AAA", 100), row("BBB", 50), row("CCC", 20)]}
-        new = {"stocks": [row("AAA", 60, d1="-40.00%"), row("BBB", 50, d1="+0.00%"),
-                          row("CCC", 10, d1="-50.00%", as_of="2026-11-28")]}
+        new = {"stocks": [row("AAA", 60, d1=-40.0), row("BBB", 50, d1=0.0),
+                          row("CCC", 10, d1=-50.0, as_of="2026-11-28")]}
         hard, soft = g.check_file("group", "sectors/x/prices-data.js", new, old, 3, c)
         self.assertEqual(hard, [])
         self.assertEqual(checks(soft), [("AAA", "wild_move"), ("BBB", "unchanged"), ("CCC", "behind"),
                                         ("CCC", "split_like_2"), ("CCC", "wild_move")])
 
     def test_crypto_big_move_is_soft(self):
-        old, new = {"stocks": [row("BTC", 90000, ex="Crypto")]}, {"stocks": [row("BTC", 45000, d1="-50.00%", ex="Crypto")]}
+        old, new = {"stocks": [row("BTC", 90000, ex="Crypto")]}, {"stocks": [row("BTC", 45000, d1=-50.0, ex="Crypto")]}
         hard, soft = g.check_file("theme", "Crypto/prices-data.js", new, old, 1, ctx())
         self.assertEqual(hard, [])
         self.assertEqual(checks(soft), [("BTC", "wild_move")])

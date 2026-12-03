@@ -11,6 +11,7 @@
 <script src="../asset-links.js"></script>
 <script src="../sector-data.js"></script>
 <script src="../all-filters.js"></script>
+<script src="../format.js"></script>
 <script defer="" src="../shared.js"></script>
 <style>
   .filter-bar {
@@ -479,12 +480,12 @@ function rowHTML(s) {
     '<td>' + (themes || '<span class="af-none">—</span>') + '</td>' +
     '<td><span class="price">$' + fmtUsd(s.price_usd) + '</span>' +
       '<div class="change-pills">' +
-        '<span class="cpill ' + pillClass(s.change_1d) + '">' + esc(s.change_1d ?? '—') + ' 1D</span>' +
-        '<span class="cpill ' + pillClass(s.change_1w) + '">' + esc(s.change_1w ?? '—') + ' 1W</span>' +
-        '<span class="cpill ' + pillClass(s.change_1m) + '">' + esc(s.change_1m ?? '—') + ' 1M</span>' +
+        '<span class="cpill ' + pillClass(s.change_1d) + '">' + pctText(s.change_1d) + ' 1D</span>' +
+        '<span class="cpill ' + pillClass(s.change_1w) + '">' + pctText(s.change_1w) + ' 1W</span>' +
+        '<span class="cpill ' + pillClass(s.change_1m) + '">' + pctText(s.change_1m) + ' 1M</span>' +
       '</div></td>' +
-    '<td><span class="' + returnClass(s.return_1yr) + '">' + esc(s.return_1yr ?? '—') + '</span></td>' +
-    '<td><span class="ytd-return ' + ytdClass(s.change_ytd) + '">' + esc(s.change_ytd ?? '—') + '</span></td>' +
+    '<td><span class="' + returnClass(s.return_1yr) + '">' + (pctText(s.return_1yr, 0) + (s.speculative ? '*' : '')) + '</span></td>' +
+    '<td><span class="ytd-return ' + ytdClass(s.change_ytd) + '">' + pctText(s.change_ytd) + '</span></td>' +
     (s.bar_pct == null ? '<td><span class="range-label">—</span></td>' :   // no 52-week range (#128)
     '<td><div class="range-wrap">' +
       '<span class="range-label">$' + fmtUsd(s.low_usd) + '</span>' +

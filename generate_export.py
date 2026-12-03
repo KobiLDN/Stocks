@@ -15,6 +15,11 @@ import json, re, csv, os, glob
 from datetime import datetime, timezone, timedelta
 from zoneinfo import ZoneInfo
 
+import sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))   # the repo's shared helpers, even under python -I
+from momentum_screener import B_1Y, SB_1Y, get_thresholds, momentum_signal
+from price_stats import as_number, pct_text
+
 BASE    = os.path.dirname(os.path.abspath(__file__))
 # Export format version (#129). 2: adds schema_version and each stock's price_as_of; every stock's moves
 # follow price_stats.py (YTD from last year's final close; AI/Defence priced like everything else).
@@ -64,14 +69,6 @@ def best_pick(picks):
     """The strongest of one stock's picks: highest confidence, then best rank."""
     return min(picks, key=lambda p: (-(p.get("confidence") or 0), p.get("rank") or 99))
 
-def to_pct(val):
-    if val in (None, "", "N/A"):
-        return None
-    try:
-        return float(re.sub(r'[^0-9.\-]', '', str(val)))
-    except ValueError:
-        return None
-
 def whatsit(pct, amount):
     if pct is None:
         return None, None
@@ -98,32 +95,17 @@ PRICE_FIELDS = [
 ]
 
 def compute_export_momentum(stocks):
-    """Cross-sector momentum picks using both YTD and 1Y thresholds."""
-    month  = datetime.now(tz=timezone.utc).month
-    sb_ytd = (1.1225 ** month - 1) * 100
-    b_ytd  = (1.07   ** month - 1) * 100
-    SB_1Y, B_1Y = 500.0, 200.0
+    """Cross-sector momentum picks using both YTD and 1Y thresholds: momentum_screener.py's, the one
+    copy of the rules (#130), also used by every signal run."""
+    sb_ytd, b_ytd = get_thresholds()
 
     picks = []
     for s in stocks:
         ytd = s.get("pct_ytd") or 0.0
         y1  = s.get("pct_1y")  or 0.0
-
-        is_sb = ytd >= sb_ytd or y1 >= SB_1Y
-        is_b  = ytd >= b_ytd  or y1 >= B_1Y
-        if not (is_sb or is_b):
+        signal, conf = momentum_signal(ytd, sb_ytd, b_ytd, y1)
+        if not signal:
             continue
-
-        if is_sb:
-            signal = "strong_buy"
-            confs  = []
-            if ytd >= sb_ytd: confs.append(ytd / sb_ytd / 2)
-            if y1  >= SB_1Y:  confs.append(y1  / SB_1Y  / 2)
-        else:
-            signal = "buy"
-            confs  = []
-            if ytd >= b_ytd: confs.append(ytd / b_ytd / 2)
-            if y1  >= B_1Y:  confs.append(y1  / B_1Y  / 2)
 
         drivers = []
         if ytd >= sb_ytd:
@@ -139,7 +121,7 @@ def compute_export_momentum(stocks):
             "ticker":     s["ticker"],
             "sector":     s["sector"],
             "signal":     signal,
-            "confidence": round(min(max(confs), 1.0), 3),
+            "confidence": round(conf, 3),
             "change_ytd": s.get("change_ytd", ""),
             "change_1y":  s.get("return_1yr", ""),
             "rationale":  "Momentum screener: " + "; ".join(drivers) + ".",
@@ -182,7 +164,11 @@ for name, path in sources:
         row["markets"]  = ["crypto"] if crypto else list(s.get("markets") or [])
         row["t212"]     = None if crypto else s.get("t212")
         row["isin"]     = None if crypto else s.get("isin")       # portfolio request, 24 Nov 2026
-        row["change_1y"] = s.get("return_1yr")  # alias expected by portfolio session
+        # #130: the price files hold numbers; the export keeps its text fields exactly as before
+        for k in ("change_1d", "change_1w", "change_1m", "change_ytd"):
+            row[k] = pct_text(s.get(k))
+        row["return_1yr"] = pct_text(s.get("return_1yr"), 0)
+        row["change_1y"] = row["return_1yr"]    # alias expected by portfolio session
         # #129: the date of the stock's price (its newest daily bar); coins: the day of the crypto run
         if crypto:
             row["price_as_of"] = str(prices.get("updated") or "")[:10] or None
@@ -190,7 +176,7 @@ for name, path in sources:
             row["price_as_of"] = s.get("price_as_of")
 
         for label, field in PERIODS:
-            pct = to_pct(s.get(field))
+            pct = as_number(s.get(field))
             row[f"pct_{label}"] = pct
             for amt in AMOUNTS:
                 val, profit = whatsit(pct, amt)

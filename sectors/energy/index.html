@@ -83,6 +83,7 @@
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&amp;family=IBM+Plex+Sans:wght@400;600;700;800&amp;display=swap" rel="stylesheet"/>
 <link href="../../shared.css" rel="stylesheet"/>
 <script src="../../asset-links.js"></script>
+<script src="../../format.js"></script>
 <script defer="" src="../../shared.js"></script>
 <style>
   .filter-bar {
@@ -653,12 +654,12 @@ function buildTable(stocks) {
       '<td><span class="cat-badge cat-' + s.category + '">' + catLabel + '</span></td>' +
       '<td><span class="price">$' + fmtUsd(s.price_usd) + '</span>' +
         '<div class="change-pills">' +
-          '<span class="cpill ' + pillClass(s.change_1d) + '">' + (s.change_1d ?? '—') + ' 1D</span>' +
-          '<span class="cpill ' + pillClass(s.change_1w) + '">' + (s.change_1w ?? '—') + ' 1W</span>' +
-          '<span class="cpill ' + pillClass(s.change_1m) + '">' + (s.change_1m ?? '—') + ' 1M</span>' +
+          '<span class="cpill ' + pillClass(s.change_1d) + '">' + pctText(s.change_1d) + ' 1D</span>' +
+          '<span class="cpill ' + pillClass(s.change_1w) + '">' + pctText(s.change_1w) + ' 1W</span>' +
+          '<span class="cpill ' + pillClass(s.change_1m) + '">' + pctText(s.change_1m) + ' 1M</span>' +
         '</div></td>' +
-      '<td><span class="' + retCls + '">' + (s.return_1yr ?? '—') + '</span></td>' +
-      '<td><span class="ytd-return ' + ytdClass(s.change_ytd) + '">' + (s.change_ytd ?? '—') + '</span></td>' +
+      '<td><span class="' + retCls + '">' + (pctText(s.return_1yr, 0) + (s.speculative ? '*' : '')) + '</span></td>' +
+      '<td><span class="ytd-return ' + ytdClass(s.change_ytd) + '">' + pctText(s.change_ytd) + '</span></td>' +
       (s.bar_pct == null ? '<td><span class="range-label">—</span></td>' :   // no 52-week range (#128)
       '<td><div class="range-wrap">' +
         '<span class="range-label">$' + fmtUsd(s.low_usd) + '</span>' +

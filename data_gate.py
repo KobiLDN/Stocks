@@ -38,6 +38,8 @@ import subprocess
 import sys
 from datetime import date, datetime, timezone
 
+from price_stats import as_number as pct      # #130: numbers in the data files, no text to parse
+
 ROOT = os.path.dirname(os.path.abspath(__file__))
 STATUS_PATH = "groups/status.json"
 OVERRIDES_PATH = "monitoring/gate-overrides.json"
@@ -97,16 +99,6 @@ def series_checks(closes):
     return out
 
 
-def pct(v):
-    """'+1.23%' / '-4%*' / 1.2 / None -> float or None."""
-    if v is None or isinstance(v, bool):
-        return None
-    if isinstance(v, (int, float)):
-        return float(v)
-    try:
-        return float(re.sub(r"[%*+,\s]", "", str(v)))
-    except ValueError:
-        return None
 
 
 def num(v):

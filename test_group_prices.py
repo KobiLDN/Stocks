@@ -91,7 +91,8 @@ class Money(unittest.TestCase):
         s = gp.stats(bars([4800 + i for i in range(30)]), date(2026, 2, 13))
         f = {"market_cap": 120e9, "market_cap_currency": "GBP", "pe_ratio": 20.0}
         r = gp.make_row("ULVR.L", a, s, f, FX, {}, "consumer-staples")
-        self.assertEqual(r["price_gbp"], "48")                    # 4829p = £48.29
+        self.assertEqual(r["price_gbp"], 48.29)                   # 4829p = £48.29, a number since #130
+        self.assertIsInstance(r["change_1d"], float)                # moves are numbers too: 0.02, not "+0.02%"
         self.assertAlmostEqual(r["price_usd"], 48.29 * 1.25, places=2)
         self.assertEqual(r["market_cap_gbp_b"], 120.0)            # GBP cap: not divided by 100
         self.assertEqual(r["markets"], ["ftse100"])
@@ -331,3 +332,16 @@ class PageFiles(unittest.TestCase):
         self.assertEqual(news, {"updated": "2026-12-02 18:00",
                                 "stocks": [{"ticker": "A", "company_name": "Aa", "category": "c", "news": [{"title": "t"}]}]})
         self.assertEqual(len(data["stocks"][0]["news"]), 1)        # the caller's rows are untouched
+
+
+class Numbers(unittest.TestCase):
+    """#130: rows kept from a file written before the change become numbers once, on load."""
+    def test_numberize_legacy_row(self):
+        old = {"ticker": "X", "change_1d": "+1.23%", "change_ytd": "-4.50%", "return_1yr": "+266%*",
+               "price_gbp": "12", "low_gbp": "0.512", "high_gbp": None, "change_1w": "N/A", "price_usd": 15.0}
+        r = gp.numberize(old)
+        self.assertEqual((r["change_1d"], r["change_ytd"], r["return_1yr"]), (1.23, -4.5, 266.0))
+        self.assertTrue(r["speculative"])
+        self.assertEqual((r["price_gbp"], r["low_gbp"], r["high_gbp"]), (12.0, 0.512, None))
+        self.assertIsNone(r["change_1w"])
+        self.assertEqual(gp.numberize(r), r)                            # numbers stay as they are

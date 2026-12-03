@@ -64,3 +64,18 @@ def moves(bars):
         "high_52w": max(highs) if highs else None,
         "low_52w": min(lows) if lows else None,
     }
+
+
+def as_number(v):
+    """A data-file value as a float, or None. Since #130 the files hold numbers (1.23 for +1.23%), so
+    nothing parses text any more; anything that isn't a number (None, a stray string) counts as unknown."""
+    if isinstance(v, bool) or not isinstance(v, (int, float)) or v != v:
+        return None
+    return float(v)
+
+
+def pct_text(v, digits=2, suffix=""):
+    """A move as the text people (and the AI prompts) read: 1.234 -> '+1.23%' (+ suffix, e.g. '*' for a
+    speculative stock's 1-year return); unknown -> None."""
+    v = as_number(v)
+    return None if v is None else f"{v:+.{digits}f}%{suffix}"

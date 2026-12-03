@@ -410,6 +410,13 @@ def fmt_gbp(val):
         return f"{val:.10f}"
 
 
+def num_gbp(val):
+    """A pound amount as a number, enough digits for sub-penny coins (#130: no more text)."""
+    if val is None:
+        return None
+    return round(val, 2) if val >= 1 else float(f"{val:.4g}")
+
+
 def bar_pct(current, low, high):
     if low and high and high > low:
         pct = (current - low) / (high - low) * 100
@@ -441,16 +448,16 @@ def write_json(results, gbp_usd, today_str):
             "company_name":     company_name,
             "category":         cat,
             "exchange":         exchange,
-            "price_gbp":        fmt_gbp(r["price_gbp"]),
+            "price_gbp":        num_gbp(r["price_gbp"]),          # #130: numbers; pages format them
             "price_usd":        round(r["price_usd"], 6),
-            "change_1d":        (f"{r['change_1d']:+.2f}%" if r['change_1d'] is not None else None),
-            "change_1w":        (f"{r['change_1w']:+.2f}%" if r['change_1w'] is not None else None),
-            "change_1m":        (f"{r['change_1m']:+.2f}%" if r['change_1m'] is not None else None),
-            "change_ytd":       f"{r['change_ytd']:+.2f}%" if r['change_ytd'] is not None else None,
-            "return_1yr":       f"{r['change_ytd']:+.0f}%" if r['change_ytd'] is not None else None,
-            "low_gbp":          fmt_gbp(r["low_gbp"]),
+            "change_1d":        round(r['change_1d'], 2) if r['change_1d'] is not None else None,
+            "change_1w":        round(r['change_1w'], 2) if r['change_1w'] is not None else None,
+            "change_1m":        round(r['change_1m'], 2) if r['change_1m'] is not None else None,
+            "change_ytd":       round(r['change_ytd'], 2) if r['change_ytd'] is not None else None,
+            "return_1yr":       round(r['change_ytd']) if r['change_ytd'] is not None else None,   # as before: YTD (see #129 notes)
+            "low_gbp":          num_gbp(r["low_gbp"]),
             "low_usd":          round(r["low_usd"], 6) if r["low_usd"] is not None else None,
-            "high_gbp":         fmt_gbp(r["high_gbp"]),
+            "high_gbp":         num_gbp(r["high_gbp"]),
             "high_usd":         round(r["high_usd"], 6) if r["high_usd"] is not None else None,
             "bar_pct":          r["bar_pct"],
             "market_cap_gbp_b": mc_gbp_b,

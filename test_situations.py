@@ -21,9 +21,9 @@ def head(title, hours_ago=2):
 
 class Candidates(unittest.TestCase):
     def test_event_words_moves_and_open_ones(self):
-        stocks = {"NVDA": {"change_1d": "+1%", "change_1m": "-22%"}, "KO": {"change_1d": "+0.2%", "change_1m": "+1%"},
-                  "OLD": {"change_1d": "0%", "change_1m": "0%"}, "JUMP": {"change_1d": "+12%", "change_1m": "+3%"},
-                  "QUIET": {"change_1d": "+15%", "change_1m": "+40%"}}
+        stocks = {"NVDA": {"change_1d": 1.0, "change_1m": -22.0}, "KO": {"change_1d": 0.2, "change_1m": 1.0},
+                  "OLD": {"change_1d": 0.0, "change_1m": 0.0}, "JUMP": {"change_1d": 12.0, "change_1m": 3.0},
+                  "QUIET": {"change_1d": 15.0, "change_1m": 40.0}}
         news = {"NVDA": [head("Board weighs CEO succession as Huang ousted")],
                 "KO": [head("Coca-Cola launches a new flavour")],
                 "OLD": [head("Takeover talks", hours_ago=24 * 9)],          # too old to count
@@ -106,8 +106,8 @@ class EndToEnd(unittest.TestCase):
     def test_run_writes_files(self):
         with tempfile.TemporaryDirectory() as d:
             os.makedirs(os.path.join(d, "All"))
-            all_data = {"stocks": [{"ticker": "NVDA", "company_name": "NVIDIA", "price_usd": 168.8, "change_1d": "+34%",
-                                    "change_1m": "-22%"}]}
+            all_data = {"stocks": [{"ticker": "NVDA", "company_name": "NVIDIA", "price_usd": 168.8, "change_1d": 34.0,
+                                    "change_1m": -22.0}]}
             news = {"stocks": [{"ticker": "NVDA", "news": [head("Jensen Huang reinstated as CEO, board review continues")]}]}
             open(os.path.join(d, "All", "all-data.js"), "w").write("window.ALL_DATA = " + json.dumps(all_data) + ";\n")
             open(os.path.join(d, "All", "news-data.js"), "w").write("window.NEWS_DATA = " + json.dumps(news) + ";\n")

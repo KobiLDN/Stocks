@@ -375,15 +375,30 @@ def news_for(cache, yahoo, now):
 
 
 # ── rows ───────────────────────────────────────────────────────────────────────
-def fmt_gbp(v):
+def gbp(v):
+    """A pound amount as a number (#130: data files hold numbers; pages format them)."""
     if v is None:
         return None
-    return str(round(v)) if v >= 10 else (f"{v:.2f}" if v >= 1 else f"{v:.3f}")
+    return round(v, 2) if v >= 1 else round(v, 4)
 
 
-def fmt_pct(v, digits=2):
-    """1.234 -> '+1.23%'; None (no reference price) -> None, never a made-up '+0.00%'."""
-    return None if v is None else f"{v:+.{digits}f}%"
+# Fields that were text before #130 ("+1.23%", "+45%*", "12.34"). Rows kept from an older file
+# (Yahoo missed the stock this run) are turned into numbers once, here, so nothing downstream parses.
+TEXT_NUMBERS = ("change_1d", "change_1w", "change_1m", "change_ytd", "return_1yr", "price_gbp", "low_gbp", "high_gbp")
+
+
+def numberize(row):
+    out = dict(row)
+    for k in TEXT_NUMBERS:
+        v = out.get(k)
+        if isinstance(v, str):
+            if k == "return_1yr" and v.endswith("*"):
+                out["speculative"] = True
+            try:
+                out[k] = float(re.sub(r"[%*+,\s]", "", v))
+            except ValueError:
+                out[k] = None
+    return out
 
 
 def bar_pct(price, low, high):
@@ -404,12 +419,12 @@ def make_row(t, a, s, f, fx, themes, category):
     mc_gbp_b = round(mc * mk / 1e9, 3) if mc and mk else None
     return {
         "ticker": t, "company_name": a["name"], "category": category, "exchange": a["exchange"],
-        "price_gbp": fmt_gbp(p), "price_usd": round(p * usd, 2),
-        "change_1d": fmt_pct(s["change_1d"]), "change_1w": fmt_pct(s["change_1w"]),
-        "change_1m": fmt_pct(s["change_1m"]), "change_ytd": fmt_pct(s["change_ytd"]),
-        "return_1yr": fmt_pct(s["return_1yr"], 0),
-        "low_gbp": fmt_gbp(lo), "low_usd": round(lo * usd, 2) if lo is not None else None,
-        "high_gbp": fmt_gbp(hi), "high_usd": round(hi * usd, 2) if hi is not None else None,
+        "price_gbp": gbp(p), "price_usd": round(p * usd, 2),
+        "change_1d": s["change_1d"], "change_1w": s["change_1w"],          # percent, e.g. 1.23; None = unknown
+        "change_1m": s["change_1m"], "change_ytd": s["change_ytd"],
+        "return_1yr": s["return_1yr"],
+        "low_gbp": gbp(lo), "low_usd": round(lo * usd, 2) if lo is not None else None,
+        "high_gbp": gbp(hi), "high_usd": round(hi * usd, 2) if hi is not None else None,
         "bar_pct": bar_pct(p, lo, hi),
         "market_cap_gbp_b": mc_gbp_b, "market_cap_usd_b": round(mc_gbp_b * usd, 3) if mc_gbp_b else None,
         "beta": f.get("beta"), "pe_ratio": f.get("pe_ratio"), "avg_volume_m": f.get("avg_volume_m"),
@@ -446,10 +461,11 @@ THEME_FOLDERS = ["AI", "Defence"]
 
 
 def theme_row(t, a, s, f, fx, themes, category, speculative):
-    """A theme page row: the group row, with the theme's own category and the speculative mark."""
+    """A theme page row: the group row, with the theme's own category and the speculative flag
+    (pages show it as a * after the 1-year return; before #130 the * was part of the text)."""
     row = make_row(t, a, s, f, fx, themes, category)
-    if speculative and row["return_1yr"] is not None:
-        row["return_1yr"] += "*"
+    if speculative:
+        row["speculative"] = True
     return row
 
 
@@ -502,7 +518,7 @@ def previous_stats(group):
     try:
         raw = open(path, encoding="utf-8").read()
         data = json.loads(re.sub(r"^\s*window\.PRICES_DATA\s*=\s*", "", raw).rstrip().rstrip(";"))
-        return {r["ticker"]: r for r in data.get("stocks", [])}
+        return {r["ticker"]: numberize(r) for r in data.get("stocks", [])}
     except (OSError, ValueError):
         return {}
 
