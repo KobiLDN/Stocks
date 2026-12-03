@@ -1307,5 +1307,16 @@
 "p_up": 0.4,
 "expected_move": -8.0,
 "lean": "down"
+},
+{
+"id": "SPCX:product",
+"date": "2026-12-03",
+"ticker": "SPCX",
+"type": "product",
+"price_usd": 139.87,
+"p_big": 0.6,
+"p_up": 0.6,
+"expected_move": 5.5,
+"lean": "up"
 }
 ]
