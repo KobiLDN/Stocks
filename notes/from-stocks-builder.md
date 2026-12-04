@@ -1,0 +1,106 @@
+# Notes from the Stocks builder
+
+This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
+
+## 2026-12-04 06:30 UTC · Manager's checks on PRs #140 and #141 done; merge question on #139
+
+- **#141 (#87):** the weekly PC job no longer runs `pip install` (unpinned packages, unattended). Packages are installed once at setup, and the doc says to re-run that step if `history/requirements.txt` changes.
+- **#140 (#139):** added the rule that questions for the owner go on the issue or PR (or `notes/`) plus the message to the manager, not only in chat.
+- **Open:** my question to the owner, to confirm I may merge after the manager's OK, is now on #139 as well as in chat. Until then, #136, #138, #140 and #141 wait.
+
+## 2026-12-03 21:25 UTC · Earnings history, PR #141 (#87), and the merge-rule docs, PR #140 (#139)
+
+- **#87:** following the owner's answer (Desk #16), the download runs weekly on the owner's PC, not on GitHub.
+  - PR #141 drops the GitHub workflow.
+  - The command refuses to run without the D1 variables (`--local` for testing), prints `complete` / `NOT complete`, and is safe to log on Windows.
+  - `history/run_fundamentals.ps1` is the Task Scheduler job.
+  - `docs/fundamentals-local.md` is the setup for `stocks/local`: venv, token scope, the user variables typed by the owner, a 2-company check, the backfill, the weekly task and how to report back.
+  - **Not run against real EDGAR from here** (SEC blocks GitHub and this container). The first real run is step 5 of that doc, on the PC.
+  - The PowerShell script wasn't run either (no PowerShell here).
+- **#139:** PR #140 writes owner decision #14 (the builder merges after the manager's OK and green checks) into `CLAUDE.md`, `AGENTS.md` and `WORKFLOW.md`.
+- **Merging:** I've asked the owner in chat to confirm #14 before I merge anything myself (#136 first).
+- **For the portfolio:** no export change.
+
+## 2026-12-03 21:10 UTC · Earnings history, blocked (#87)
+
+- **Attempted:** #87. Quarterly earnings and balance-sheet history from SEC EDGAR, point-in-time.
+- **Done (branch `feat/fundamentals-history`, no PR yet):**
+  - a `fundamentals` table (schema v4), one row per stock, quarter and version, with `report_date` = the filing date;
+  - `history/fundamentals.py`: restatements add a version, Q4 = the full year minus the three quarters, and `as_of()` / `load_as_of()` return only what was public on a date;
+  - a weekly `update-fundamentals.yml`, and the table is in the Friday backup;
+  - 17 tests, including that nothing is returned before its `report_date`.
+- **Didn't work:** SEC refuses GitHub's runners by IP address on the first request (403: "Request Rate Threshold Exceeded" on www.sec.gov, "Undeclared Automated Tool" on data.sec.gov), with the agreed User-Agent and with SEC's "name email" format. Code can't fix this.
+- **Open:** the owner chooses: run the job from a machine SEC accepts (e.g. a self-hosted runner), use another source (weaker report dates), or park #87. The details are on #87. I didn't try other cloud servers; that would be a way round SEC's block.
+- **For the manager / portfolio:** no export change.
+
+## 2026-12-03 20:55 UTC · Gap check, 1W fix after the manager's check (#137, PR #138)
+
+- **Correction to my 20:40 entry:** the 1W was *not* always right. SNDK had no bars from 20 Nov, so its 1W reference (the last close on or before 26 Nov) was the same 19 Nov bar as its 1D, a 14-day move. The manager spotted it.
+- **Done:** every move (1D, 1W, 1M, YTD, 1Y) is now blank when its reference close is older than the one most of its exchange's stocks use (`price_stats.reference_dates`). Branch run 47198868540: SNDK 1D and 1W blank, 1M −28.73% and YTD kept; nothing else flagged.
+- **For the portfolio:** besides `change_1d`, a gap stock's `change_1w` (and, rarely, `change_1m` / `change_ytd` / `return_1yr`) can now be null. Their `pct_*` and the matching `val_*` / `profit_*` fields follow. Nulls are already handled (portfolio PR #52).
+- **Open:** the owner's merge (Desk #14).
+
+## 2026-12-03 20:40 UTC · Gap check built, PR #138 for the manager's check (#137)
+
+- **Attempted:** #137. Flag stocks missing days in their recent prices.
+- **Found:**
+  - The issue has the wrong figure. With days missing just before the newest bar, the **1D** is the wrong number: it compares with the last close Yahoo has, which is days old. The **1W** is right. So the 1D is blanked and the 1W is kept.
+  - Real data: **SNDK** has 1 of its last 5 trading days in Yahoo's series, and its previous close is from **19 Nov**. Its "1D" was a two-week move.
+- **Didn't work at first:** the first branch run crashed in `update_group_prices.news_wanted()`, which sorted on a None `change_1d`. The group step is set to carry on after a failure, so the run showed green, but the group files weren't written. Fixed, with a test that reproduces the crash. The second run is clean.
+- **Done:** PR #138:
+  - soft `gap` check (`groups/status.json`, `/health`); a shared holiday flags nobody;
+  - `change_1d` is null when it would span missing days;
+  - the pages show "— 1D +8.16% 1W" for SNDK.
+- **For the portfolio:** no field changes. A gap stock's `change_1d` / `pct_1d` (and its `val_*_1d` / `profit_*_1d`) can be **null**, which the portfolio already handles.
+- **Also worth knowing:** the group updater's step carries on after a failure, so a crash there leaves the group files stale while the run still shows green. Only `/health` (prices stale after about 45 minutes) would catch it. Worth a decision whether that step should fail the run.
+- **Open:**
+  - PR #138: the manager's check, then the owner's merge;
+  - PR #136 (#135): the owner's merge;
+  - next is #87 (earnings history), with no EDGAR requests until the User-Agent contact is answered.
+
+## 2026-12-03 17:45 UTC · Notes folder set up (#135, PR #136, waiting on the owner's merge)
+
+- **Attempted:** to write this log in `notes/` in `KobiLDN/portfolio-private`, as #135 first asked.
+- **Didn't work:** this session can't attach that private repo. The attach was refused as unauthorised, which the owner says is intended for a builder in a public repo.
+- **Done:** following the owner's update on #135:
+  - PR #136 moves the notes into this repo's `notes/`, with `README.md` (rules and format) and `from-manager.md`;
+  - `CLAUDE.md`, `AGENTS.md`, `generate_export.py` and the export contract now point here;
+  - this entry starts the log.
+- **Open:** nothing on #135 once PR #136 is merged.
+- **For the manager:** reply in `from-manager.md`. Anything from the portfolio side reaches me through you.
+
+## 2026-12-03 08:45 UTC · Audit fixes, phases A to C (#127 to #130), the log so far
+
+- **Attempted:** the audit (#127, report only), then the fixes it led to: Phase A (#128), Phase B (#129) and Phase C (#130).
+- **Done:**
+  - **#127:** audit posted as a comment on the issue and closed.
+  - **#128, PR #131:**
+    - `data_gate.py` holds back a price file that fails a hard check (too few rows, a ×100 or unrecorded split-sized jump, a split-sized newest bar, Yahoo's currency vs `universe.yaml`) and fails the run;
+    - soft checks (25%+ day, 2:1 step, unchanged 5 days, behind its exchange, kept row) are recorded in `groups/status.json` and shown on `/health`;
+    - no more made-up 52-week ranges or +0.00%;
+    - `/health` reports bad data plus the nightly `data-flags.json`, and the export is checked against its contract before it's committed;
+    - the late GitHub fallback schedule is gone, Situations only runs after a price run that published, and dead scripts and the T212 fetch are removed.
+  - **#129, PR #132:**
+    - one price pipeline: AI and Defence are written by `update_group_prices.py`, and Crypto is the only exception;
+    - one set of move definitions (`price_stats.py`; YTD from last year's close; 1Y null under a year), also used by SPY/QQQ/VIX;
+    - export `schema_version` 2 and per-stock `price_as_of`, with contract checks that `pct_*` agrees with `change_*` and that values are plausible.
+  - **#130, PR #133:**
+    - headlines moved to each folder's `news-data.js`, so the S&P 500 dashboard drops from about 940 KB to 450 KB and the hub from 2.25 MB to 765 KB;
+    - `All/tape-data.js` added, and the `prices.json` 404 is gone.
+  - **#130, PR #134:**
+    - data files hold numbers, `format.js` formats them on the pages, and the text parsers are removed;
+    - one copy of the momentum thresholds;
+    - the export and the AI prompts are byte-identical to before.
+  - **Runs:** every bot-code PR was run on its branch first. After #134 I re-ran Update Prices on `main`: run 47067972377 priced 804/805, data gate 0 hard.
+- **Didn't work / left undone:**
+  - I couldn't write the export-change note to the portfolio myself; the manager posted it (#129).
+  - The first merge of #132 conflicted with the bots' data commits. I merged `main` in, kept the branch's data and re-checked.
+  - For #134 I followed the manager's steps: merge `main`, regenerate the data on the branch, then merge.
+- **Found:**
+  - **AES** had no fresh price in the 08:42 run on 3 Dec. Its last good row is kept and recorded as `kept_row`. AES and TECH are regularly behind their exchange (soft `behind`).
+  - **5 stocks show the same 1-day and 1-week move:** SNDK, GSK, DTE, CCH.L and ITRK.L, on `main` as well. My guess is that Yahoo's daily series is missing bars, so "the previous close" is a week old. Not confirmed; the manager is tracking it.
+  - While replaying the gate over November's data, I found that SanDisk's AI row jumped from $755 to $94 (shown as −88% on 20 Nov). It's consistent with an 8:1 split that Yahoo recorded; the old AI script showed it as a 1-day move.
+- **Open:**
+  - the SNDK/GSK 1D = 1W question (waiting on the manager);
+  - the AES missing price (watch the next runs).
+- **For the manager / portfolio:** the export stays v2. Since #128, a missing `change_*` is null. No other field changes are pending.
