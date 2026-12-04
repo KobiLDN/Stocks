@@ -22,7 +22,7 @@ Worktrees are disabled (`"worktree": false` in `.claude/settings.json`).
 - Code changes go via a feature branch + PR. Never commit code directly to `main`.
 - Bots (prices, news, signals, exports) push directly to `main` — no PR needed.
 - Create feature branches from the latest `main`: `git checkout -b fix/description origin/main`
-- Open a PR, let Cloudflare build the preview, user merges → goes live.
+- Open a PR, let Cloudflare build the preview; once the manager's check (an OK-to-merge comment covering the head commit) is on it and the checks are green, the builder merges → goes live (owner decision #14, #139).
 - Delete the branch after the PR merges.
 - Never force-push `main`.
 
@@ -44,7 +44,7 @@ All editing happens in the web Claude container. There are no local clones to ma
 
 1. **Branch** — `git checkout -b fix/description origin/main`
 2. **Make changes** — commit, `git push -u origin fix/description`
-3. **PR** — open a pull request → Cloudflare builds a preview URL → user reviews → merges → live
+3. **PR** — open a pull request → Cloudflare builds a preview URL → the manager checks it → the builder merges once the checks are green (owner decision #14) → live
 
 Merging the PR is going live. Feature branches are deleted after merge.
 
