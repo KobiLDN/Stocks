@@ -11,7 +11,7 @@ This page is for the owner's local Claude session (`stocks/local`). Nothing secr
 `history\run_fundamentals.ps1` does this:
 
 1. `git pull --ff-only` on `main`;
-2. `python -m history.fundamentals update`, from the clone's `.venv`;
+2. `python -m history.fundamentals update`, from the clone's `.venv`. It doesn't install packages: they're installed once in setup step 2, so nothing unpinned is installed unattended;
 3. writes a log to `%LOCALAPPDATA%\Stocks\fundamentals.log`, outside the repo.
 
 The script exits 0 when it's done and non-zero when it fails. Task Scheduler shows that as "Last Run Result".
@@ -31,6 +31,7 @@ It **refuses to run without the three D1 variables** (exit 2), so a scheduled ru
    py -3.12 -m venv .venv
    .venv\Scripts\python -m pip install -r history\requirements.txt
    ```
+   **If `history/requirements.txt` changes, re-run this step.** The weekly job doesn't install anything, and a missing package shows up as a `ModuleNotFoundError` in the log.
 3. **Cloudflare token (the owner, by hand):**
    - In the Cloudflare dashboard, go to *My Profile → API Tokens → Create Token → Custom token*.
    - Permission: *Account · D1 · Edit*, for this account only.
@@ -85,4 +86,5 @@ Write what was done, and anything that failed, on #87 or in `notes/`. Technical 
 | `SEC kept refusing … 403` | SEC is blocking this connection. Wait a day and run it again. If it keeps happening, report it on #87. |
 | `only N of M companies returned quarters` | Fewer than half of the companies had data. SEC's data or our parsing changed; report it on #87. |
 | `the clone is on branch …` / `git pull failed` | Someone changed the clone. Put it back: `git checkout main`, `git reset --hard origin/main`. |
+| `ModuleNotFoundError` | `history/requirements.txt` changed: re-run setup step 2. |
 | `NOT complete` | It hit `--budget` (backfill only). Run it again; stored rows are skipped. |
