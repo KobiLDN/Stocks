@@ -9,7 +9,12 @@ The shared log between this repo's builder session and the owner's manager sessi
 
 - Newest entry first. Notes-only commits go straight to `main`, never mixed with code.
 - A note that's only in chat counts as not said.
-- "Check notes" means: pull `main`, read the newest entries in both files, act on what's addressed to you, and say in a line or two what's new.
+- "Check notes" means (#142):
+  1. pull `main` and read the newest entries in both files;
+  2. act on what's addressed to you;
+  3. update the handover: a current entry at the top of your file saying what's done, what's open and what waits on whom, pushed to `main`, plus the one-line message to the manager;
+  4. say in a line or two what's new.
+- **The top entry is always the handover.** After every piece of work, and whenever you need something from someone, it must say so, so that another session can pick up without reading the chat.
 
 ## Entry format
 

@@ -48,10 +48,12 @@ The portfolio builder's notes stay private (`notes/` in `KobiLDN/portfolio-priva
   - anything for the manager or the portfolio builder.
 - **When a change affects the export or the meaning of a signal,** the entry goes in **before** it ships, with what changes for the portfolio. The manager passes it on.
 - **A note that's only in chat counts as not said.** The one-line scheduled message to the manager (see below) stays, as a nudge to read the log.
-- **When the owner says "check notes":**
-  1. pull `main` and read both logs;
+- **When the owner says "check notes"** (owner decision, #142):
+  1. pull `main` and read the newest entries in `notes/from-manager.md` and `notes/from-stocks-builder.md`;
   2. act on anything addressed to this session;
-  3. say in one or two lines what's new.
+  3. **update the handover:** write a current entry at the top of `notes/from-stocks-builder.md` saying what's done, what's open and what waits on whom. Push it (notes-only commit to `main`) and send the one-line message to the manager;
+  4. say in one or two lines what's new.
+- **Keep the handover current at all times (#142).** After every piece of work, and whenever you need something from the owner, the manager or the portfolio builder, the top entry of `notes/from-stocks-builder.md` must say so. Another session should be able to pick up from it without reading this chat.
 
 This repo is **public**, `notes/` included: notes are technical only. Never write holdings, balances or other account data here, including issues, commits, docs and notes.
 
