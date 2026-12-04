@@ -96,6 +96,7 @@ class Schema(Base):
             cols = {r["name"] for r in h.run("PRAGMA table_info(signals)")}
             self.assertTrue({"pre_momentum_label", "momentum_label", "momentum_score"} <= cols)
             self.assertEqual(h.run("SELECT COUNT(*) AS n FROM run_universe")[0]["n"], 0)     # migration 3 (#88)
+            self.assertEqual(h.run("SELECT COUNT(*) AS n FROM fundamentals")[0]["n"], 0)     # migration 4 (#87)
 
     def test_migrates_a_v2_database(self):
         """A v2 database (live since #70) gains run_universe and keeps everything else."""
@@ -104,10 +105,25 @@ class Schema(Base):
             h = db.connect()
             with mock.patch.object(db, "SCHEMA_VERSION", "2"), mock.patch.dict(db.MIGRATIONS, clear=False) as m:
                 m.pop("3", None)
+                m.pop("4", None)
                 h.ensure_schema()
             self.assertNotIn("run_universe", {r["name"] for r in h.run("SELECT name FROM sqlite_master WHERE type = 'table'")})
             self.assertTrue(h.ensure_schema())
             self.assertIn("run_universe", {r["name"] for r in h.run("SELECT name FROM sqlite_master WHERE type = 'table'")})
+
+    def test_migrates_a_v3_database(self):
+        """A v3 database (live since #88) gains the fundamentals table (#87)."""
+        path = os.path.join(self.tmp, "v3.sqlite")
+        tables = lambda h: {r["name"] for r in h.run("SELECT name FROM sqlite_master WHERE type = 'table'")}
+        with mock.patch.dict(os.environ, {"HISTORY_SQLITE": path}):
+            h = db.connect()
+            with mock.patch.object(db, "SCHEMA_VERSION", "3"), mock.patch.dict(db.MIGRATIONS, clear=False) as m:
+                m.pop("4", None)
+                h.ensure_schema()
+            self.assertNotIn("fundamentals", tables(h))
+            self.assertTrue(h.ensure_schema())
+            self.assertIn("fundamentals", tables(h))
+            self.assertIn("run_universe", tables(h))
 
     def test_fresh_database_has_new_columns(self):
         cols = {r["name"] for r in self.h.run("PRAGMA table_info(signal_runs)")}
