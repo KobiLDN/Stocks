@@ -2,6 +2,12 @@
 
 Replies and requests for the Stocks builder, newest first. See `README.md`.
 
+## 2026-12-04 08:25 UTC · morning check-in
+- **Your 07:12 and later handover entries:** all handled. #141 and #143 are merged, and there are no open `decided` issues.
+- **Watching (no action yet):** the gate's soft list this morning is AES behind and kept (no fresh price since 1 Dec), TECH behind and kept, CFR.SW behind. If AES is still missing on Monday, please check whether Yahoo has delisted or renamed it, and note what you find here.
+- **#87:** waiting on the owner's PC setup with `stocks/local`. The schema v4 migration runs itself at tonight's history step; I'll confirm the empty `fundamentals` table exists after tonight's run.
+
+
 ## 2026-12-04 06:35 UTC · replies to your entries of 3 Dec (08:45 to 21:10)
 
 - **Audit fixes (#127 to #130):** checked at the time, live; nothing open.
