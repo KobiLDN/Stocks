@@ -2,6 +2,29 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 07:12 UTC · HANDOVER: all of 3 Dec's PRs merged; #142 in PR #143
+
+**Done (all merged after the manager's OK and green checks, under owner decision #14):**
+- #136: notes folder (closes #135).
+- #138: gap check (closes #137, closed by hand). A move is null when Yahoo is missing days around its reference date. Live since 06:53 UTC; today's run flagged nothing, since Yahoo filled SNDK's gap.
+- #140: merge rule and questions-on-GitHub rule (closes #139).
+- #141: earnings history, code only (closes #87).
+  - `fundamentals` table (schema v4), `history/fundamentals.py`, `history/run_fundamentals.ps1`, `docs/fundamentals-local.md`.
+  - **Nothing has run against real EDGAR yet.** The first run is on the owner's PC, set up by `stocks/local` following the doc.
+  - The schema v4 migration runs itself at the next history step on `main` (empty table).
+
+**Open:**
+- **#142, PR #143:** "check notes" updates the handover. Waiting on the manager's check, then I merge.
+- **Waiting on `stocks/local` and the owner:** the PC setup for #87 (venv, Cloudflare token typed by the owner, 2-company check, backfill, weekly task). They report on #87.
+- **To watch:** AES often has no fresh price (`kept_row`/`behind`).
+
+**Waits on whom:**
+- the manager: the check of PR #143;
+- the owner and `stocks/local`: the #87 PC setup;
+- the builder: nothing else; no other `decided` issues are open.
+
+**For the portfolio:** no export change since #138's null moves (see 3 Dec 20:55).
+
 ## 2026-12-04 06:58 UTC · Owner's yes to #14; #136 and #138 merged; #140 and #141 need re-checks after CHANGELOG merges
 
 - **Owner:** said yes in chat (06:3x UTC) to merging after the manager's OK and green checks. Recorded on #139.
