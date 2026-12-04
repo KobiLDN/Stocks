@@ -11,7 +11,10 @@ import json
 import time
 import datetime as dt
 import requests
-import yfinance as yf
+try:
+    import yfinance as yf
+except ImportError:
+    yf = None
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import sys
@@ -235,28 +238,67 @@ def compute_ytd(jan1_prices_usd, current_prices_usd):
     return ytd_map
 
 
+MAX_1Y_GAP_DAYS = 7  # earliest CoinGecko point must be within 7 days of the 365-day mark
+
+
+def ref_price_1y(prices, from_ts):
+    """Return the USD price ~365 days ago from CoinGecko's `prices` series
+    ([[timestamp_ms, price], ...]), or None if the coin has less than a year of
+    history (earliest point more than MAX_1Y_GAP_DAYS after from_ts) or data is invalid."""
+    if not prices or len(prices) < 2:
+        return None
+    valid = [
+        (p[0], p[1]) for p in prices
+        if isinstance(p, (list, tuple)) and len(p) >= 2
+        and p[0] is not None and p[1] is not None and p[1] > 0
+    ]
+    if len(valid) < 2:
+        return None
+    valid.sort(key=lambda p: p[0])
+    first_ts_s, first_price = valid[0][0] / 1000.0, valid[0][1]
+    if first_ts_s - from_ts > MAX_1Y_GAP_DAYS * 86400:
+        return None
+    return first_price
+
+
+def compute_return_1yr(ref_prices_usd, current_prices_usd):
+    """Calculate true 1-year return (%) from ~365-day-ago CoinGecko prices and
+    today's CMC prices. Whole-percent int (matching equity return_1yr) or None."""
+    ret_map = {}
+    for ticker in COINGECKO_IDS:
+        ref = ref_prices_usd.get(ticker)
+        current = current_prices_usd.get(ticker)
+        if ref and ref > 0 and current is not None and current > 0:
+            ret_map[ticker] = round((current - ref) / ref * 100)
+        else:
+            ret_map[ticker] = None
+    return ret_map
+
+
 def fetch_coingecko_data():
     """
     Single CoinGecko market_chart/range call per coin (365-day window).
-    Returns: (low_map, high_map, vol_1d_map, vol_1w_map, vol_1m_map, avg_vol_map)
+    Returns: (low_map, high_map, vol_1d_map, vol_1w_map, vol_1m_map, avg_vol_map, price_1y_map)
     All dicts keyed by display ticker.
-    - Low/High: min/max over the full 365-day price range (true 52-week range)
-    - vol_1d:   most recent day's trading volume (USD)
-    - vol_1w:   7-day cumulative volume (USD)
-    - vol_1m:   30-day cumulative volume (USD)
-    - avg_vol:  7-day average daily volume (USD) — used as 'Avg Vol' on metrics page
-    YTD is now handled separately via ytd_cache.json (see compute_ytd).
+    - Low/High:  min/max over the full 365-day price range (true 52-week range)
+    - vol_1d:    most recent day's trading volume (USD)
+    - vol_1w:    7-day cumulative volume (USD)
+    - vol_1m:    30-day cumulative volume (USD)
+    - avg_vol:   7-day average daily volume (USD) — used as 'Avg Vol' on metrics page
+    - price_1y:  USD price ~365 days ago (None if <1yr CoinGecko history) — used for true 1Y return
+    YTD is handled separately via ytd_cache.json (see compute_ytd).
     """
     today   = dt.datetime.utcnow()
     from_ts = int((today - dt.timedelta(days=365)).timestamp())
     to_ts   = int(today.timestamp())
 
-    low_map     = {}
-    high_map    = {}
-    vol_1d_map  = {}
-    vol_1w_map  = {}
-    vol_1m_map  = {}
-    avg_vol_map = {}
+    low_map      = {}
+    high_map     = {}
+    vol_1d_map   = {}
+    vol_1w_map   = {}
+    vol_1m_map   = {}
+    avg_vol_map  = {}
+    price_1y_map = {}
 
     for i, (ticker, cg_id) in enumerate(COINGECKO_IDS.items()):
         if i > 0:
@@ -268,11 +310,12 @@ def fetch_coingecko_data():
             volumes = data.get("total_volumes", []) # [[timestamp_ms, volume_usd], ...]
 
             if len(prices) >= 2:
-                vals             = [p[1] for p in prices]
-                low_map[ticker]  = min(vals)
-                high_map[ticker] = max(vals)
+                vals                 = [p[1] for p in prices]
+                low_map[ticker]      = min(vals)
+                high_map[ticker]     = max(vals)
+                price_1y_map[ticker] = ref_price_1y(prices, from_ts)
             else:
-                low_map[ticker] = high_map[ticker] = None
+                low_map[ticker] = high_map[ticker] = price_1y_map[ticker] = None
 
             if len(volumes) >= 7:
                 vol_1d_map[ticker]  = volumes[-1][1]
@@ -286,12 +329,12 @@ def fetch_coingecko_data():
 
         except Exception as e:
             print(f"    [CoinGecko {ticker}: {e}]", end=" ")
-            low_map[ticker] = high_map[ticker] = None
+            low_map[ticker] = high_map[ticker] = price_1y_map[ticker] = None
             vol_1d_map[ticker] = vol_1w_map[ticker] = vol_1m_map[ticker] = avg_vol_map[ticker] = None
             print(f"    [CoinGecko rate-limit cooldown 60s]", end=" ")
             time.sleep(60)
 
-    return low_map, high_map, vol_1d_map, vol_1w_map, vol_1m_map, avg_vol_map
+    return low_map, high_map, vol_1d_map, vol_1w_map, vol_1m_map, avg_vol_map, price_1y_map
 
 
 
@@ -454,7 +497,7 @@ def write_json(results, gbp_usd, today_str):
             "change_1w":        round(r['change_1w'], 2) if r['change_1w'] is not None else None,
             "change_1m":        round(r['change_1m'], 2) if r['change_1m'] is not None else None,
             "change_ytd":       round(r['change_ytd'], 2) if r['change_ytd'] is not None else None,
-            "return_1yr":       round(r['change_ytd']) if r['change_ytd'] is not None else None,   # as before: YTD (see #129 notes)
+            "return_1yr":       round(r['return_1yr']) if r.get('return_1yr') is not None else None,
             "low_gbp":          num_gbp(r["low_gbp"]),
             "low_usd":          round(r["low_usd"], 6) if r["low_usd"] is not None else None,
             "high_gbp":         num_gbp(r["high_gbp"]),
@@ -533,15 +576,18 @@ def main():
     ytd_map = compute_ytd(jan1_prices, current_prices_usd)
     print(f"  YTD computed for {sum(1 for v in ytd_map.values() if v is not None)}/{len(ytd_map)} coins")
 
-    # ── 52-week range + volume from CoinGecko (365-day chart) ───────────────────
-    print("Fetching 52-week range + volume from CoinGecko (365-day window)...")
+    # ── 52-week range + 1Y reference price + volume from CoinGecko (365-day chart) ──
+    print("Fetching 52-week range + 1Y history + volume from CoinGecko (365-day window)...")
     try:
-        low_map, high_map, vol_1d_cg, vol_1w_cg, vol_1m_cg, avg_vol_cg = fetch_coingecko_data()
+        low_map, high_map, vol_1d_cg, vol_1w_cg, vol_1m_cg, avg_vol_cg, price_1y_cg = fetch_coingecko_data()
         print(f"  Fetched range/volume for {sum(1 for v in low_map.values() if v is not None)}/{len(low_map)} coins")
     except Exception as e:
-        print(f"  CoinGecko unavailable ({e}) — no 52w range / CG volume")
-        low_map, high_map = {}, {}
+        print(f"  CoinGecko unavailable ({e}) — no 52w range / 1Y return / CG volume")
+        low_map, high_map, price_1y_cg = {}, {}, {}
         vol_1d_cg, vol_1w_cg, vol_1m_cg, avg_vol_cg = {}, {}, {}, {}
+
+    return_1yr_map = compute_return_1yr(price_1y_cg, current_prices_usd)
+    print(f"  1Y return computed for {sum(1 for v in return_1yr_map.values() if v is not None)}/{len(return_1yr_map)} coins")
 
     analyzer = SentimentIntensityAnalyzer() if _VADER_OK else None
     if analyzer is None:
@@ -574,6 +620,8 @@ def main():
             # YTD: true Jan 1 → today via CoinGecko. No CMC fallback — CMC's
             # percent_change_90d is a 90-day return, not YTD, and would mislead.
             change_ytd = ytd_map.get(ticker)  # None if CoinGecko failed for this coin
+            # 1Y: true ~365-day return via CoinGecko 365-day history (None if unknown or <1yr history)
+            return_1yr = return_1yr_map.get(ticker)
 
             news_items, news_agg = get_news(yf_sym, analyzer)
             if not news_items:  # yfinance missed — try CoinStats (no key, VADER sentiment)
@@ -596,6 +644,7 @@ def main():
                 "change_1w":      round(q["change_1w"], 2) if q["change_1w"] is not None else None,
                 "change_1m":      round(q["change_1m"], 2) if q["change_1m"] is not None else None,
                 "change_ytd":     change_ytd,
+                "return_1yr":     return_1yr,
                 "low_gbp":        low_gbp,
                 "low_usd":        low_usd,
                 "high_gbp":       high_gbp,
@@ -616,12 +665,13 @@ def main():
             news_note = f"  (news: {len(news_items)}" + (
                 f", sent {news_agg:+.2f})" if news_agg is not None else ")")
             ytd_str = f"(ytd: {change_ytd:+.2f}%)" if change_ytd is not None else "(ytd: N/A)"
+            y1_str  = f"  (1y: {return_1yr:+d}%)" if return_1yr is not None else "  (1y: N/A)"
             print(
                 f"£{fmt_gbp(price_gbp)}  "
                 f"(1d: {q['change_1d']}%)  "
                 f"(1w: {q['change_1w']}%)  "
                 f"(1m: {q['change_1m']}%)  "
-                + ytd_str + news_note
+                + ytd_str + y1_str + news_note
             )
 
         except Exception as e:
