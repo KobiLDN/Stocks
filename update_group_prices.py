@@ -653,7 +653,6 @@ def write_all_news(all_rows, updated):
 
 
 def main(argv=None):
-    raise RuntimeError("TEMPORARY forced crash to test #144 (reverted before merge)")
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
     ap.add_argument("--no-fundamentals", action="store_true")
     ap.add_argument("--fundamentals-minutes", type=float, default=15)
