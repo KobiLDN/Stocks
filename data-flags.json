@@ -1,8 +1,62 @@
 {
- "generated": "2026-12-02T21:39:15Z",
- "since": "2026-11-25",
- "count": 114,
+ "generated": "2026-12-03T21:39:01Z",
+ "since": "2026-11-26",
+ "count": 111,
  "flags": [
+  {
+   "symbol": "VIAV",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "TLN",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "RIOT",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "PEPE24478-USD",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 3 distinct closes in 11 days"
+  },
+  {
+   "symbol": "NBIS",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "MU",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "LITE",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "HUT",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
+  {
+   "symbol": "ANET",
+   "date": "2026-12-03",
+   "kind": "coarse_prices",
+   "detail": "only 8 distinct closes in 8 days"
+  },
   {
    "symbol": "VIAV",
    "date": "2026-12-02",
@@ -612,78 +666,6 @@
   {
    "symbol": "AXTI",
    "date": "2026-11-26",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "UEC",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "SNDK",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 5 distinct closes in 5 days"
-  },
-  {
-   "symbol": "SMR",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "RKLB",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "RCAT",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "PRX.AS",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "PEPE24478-USD",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 3 distinct closes in 11 days"
-  },
-  {
-   "symbol": "NNE",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "IREN",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "HUT",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "CLSK",
-   "date": "2026-11-25",
-   "kind": "coarse_prices",
-   "detail": "only 8 distinct closes in 8 days"
-  },
-  {
-   "symbol": "AXTI",
-   "date": "2026-11-25",
    "kind": "coarse_prices",
    "detail": "only 8 distinct closes in 8 days"
   }

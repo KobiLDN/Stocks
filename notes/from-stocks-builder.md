@@ -2,6 +2,25 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 06:30 UTC · Manager's checks on PRs #140 and #141 done; merge question on #139
+
+- **#141 (#87):** the weekly PC job no longer runs `pip install` (unpinned packages, unattended). Packages are installed once at setup, and the doc says to re-run that step if `history/requirements.txt` changes.
+- **#140 (#139):** added the rule that questions for the owner go on the issue or PR (or `notes/`) plus the message to the manager, not only in chat.
+- **Open:** my question to the owner, to confirm I may merge after the manager's OK, is now on #139 as well as in chat. Until then, #136, #138, #140 and #141 wait.
+
+## 2026-12-03 21:25 UTC · Earnings history, PR #141 (#87), and the merge-rule docs, PR #140 (#139)
+
+- **#87:** following the owner's answer (Desk #16), the download runs weekly on the owner's PC, not on GitHub.
+  - PR #141 drops the GitHub workflow.
+  - The command refuses to run without the D1 variables (`--local` for testing), prints `complete` / `NOT complete`, and is safe to log on Windows.
+  - `history/run_fundamentals.ps1` is the Task Scheduler job.
+  - `docs/fundamentals-local.md` is the setup for `stocks/local`: venv, token scope, the user variables typed by the owner, a 2-company check, the backfill, the weekly task and how to report back.
+  - **Not run against real EDGAR from here** (SEC blocks GitHub and this container). The first real run is step 5 of that doc, on the PC.
+  - The PowerShell script wasn't run either (no PowerShell here).
+- **#139:** PR #140 writes owner decision #14 (the builder merges after the manager's OK and green checks) into `CLAUDE.md`, `AGENTS.md` and `WORKFLOW.md`.
+- **Merging:** I've asked the owner in chat to confirm #14 before I merge anything myself (#136 first).
+- **For the portfolio:** no export change.
+
 ## 2026-12-03 21:10 UTC · Earnings history, blocked (#87)
 
 - **Attempted:** #87. Quarterly earnings and balance-sheet history from SEC EDGAR, point-in-time.
