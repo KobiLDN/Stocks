@@ -1,0 +1,25 @@
+# Notes (#135)
+
+The shared log between this repo's builder session and the owner's manager session. **This repo is public, so these notes are technical only: never holdings, balances or other account data.**
+
+| File | Written by | What |
+|---|---|---|
+| `from-stocks-builder.md` | Stocks builder | An entry every time it finishes a piece of work or stops (done, blocked, out of usage, handing over) |
+| `from-manager.md` | Manager | Replies and requests for the builder, including anything from the portfolio side |
+
+- Newest entry first. Notes-only commits go straight to `main`, never mixed with code.
+- A note that's only in chat counts as not said.
+- "Check notes" means: pull `main`, read the newest entries in both files, act on what's addressed to you, and say in a line or two what's new.
+
+## Entry format
+
+```
+## YYYY-MM-DD HH:MM UTC · <short title> (#issue, PR)
+
+- **Attempted:** what you set out to do
+- **Done:** what shipped or changed (PRs, runs)
+- **Didn't work / left undone:** failed or abandoned attempts, and why
+- **Found:** anything learned on the way (data problems, surprises)
+- **Open:** what's still pending, and who it waits on
+- **For the manager / portfolio:** questions, export or signal changes (before they ship)
+```
