@@ -2,6 +2,12 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 06:30 UTC · Manager's checks on PRs #140 and #141 done; merge question on #139
+
+- **#141 (#87):** the weekly PC job no longer runs `pip install` (unpinned packages, unattended). Packages are installed once at setup, and the doc says to re-run that step if `history/requirements.txt` changes.
+- **#140 (#139):** added the rule that questions for the owner go on the issue or PR (or `notes/`) plus the message to the manager, not only in chat.
+- **Open:** my question to the owner, to confirm I may merge after the manager's OK, is now on #139 as well as in chat. Until then, #136, #138, #140 and #141 wait.
+
 ## 2026-12-03 21:25 UTC · Earnings history, PR #141 (#87), and the merge-rule docs, PR #140 (#139)
 
 - **#87:** following the owner's answer (Desk #16), the download runs weekly on the owner's PC, not on GitHub.
