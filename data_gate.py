@@ -196,11 +196,13 @@ def parse_js(text):
 
 def price_files():
     """[(kind, path, companions)]: companions are put back together with the file."""
-    out = [("theme", f"{t}/prices-data.js", [f"{t}/prices.json"]) for t in THEMES]
+    out = [("theme", f"{t}/prices-data.js", [f"{t}/prices.json", f"{t}/news-data.js"]) for t in THEMES]
     for p in sorted(glob.glob(os.path.join(ROOT, "markets", "*", "prices-data.js")) +
                     glob.glob(os.path.join(ROOT, "sectors", "*", "prices-data.js"))):
-        out.append(("group", os.path.relpath(p, ROOT), []))
-    out.append(("all", "All/all-data.js", []))
+        rel = os.path.relpath(p, ROOT).replace(os.sep, "/")
+        folder = rel.rsplit("/", 1)[0]
+        out.append(("group", rel, [f"{folder}/news-data.js"]))
+    out.append(("all", "All/all-data.js", ["All/tape-data.js", "All/news-data.js"]))
     return out
 
 
