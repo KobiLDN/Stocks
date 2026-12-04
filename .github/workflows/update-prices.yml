@@ -65,8 +65,10 @@ jobs:
           python update_market.py
 
       # Market + sector groups (#88) and the AI and Defence pages (#129): ~800 stocks in batched
-      # downloads, fundamentals once a day. A failure here must not stop the crypto prices above.
+      # downloads, fundamentals once a day. A failure here must not stop the crypto prices above, so the
+      # step carries on; the last step then fails the run (#144) so a crash isn't silent.
       - name: Run group price updater (markets + sectors)
+        id: groups
         if: inputs.sector == 'all' || inputs.sector == 'groups'
         continue-on-error: true
         run: |
@@ -124,4 +126,13 @@ jobs:
         if: steps.gate.outputs.hard == 'true'
         run: |
           echo "::error::The data gate kept the previous version of at least one price file. See the 'Data gate' step and /health."
+          exit 1
+
+      # #144 (owner decision #15): the group updater crashed. Crypto and the market file were still
+      # published above; the stock pages keep their last good prices (a crash writes no group files).
+      # Fail the run so GitHub emails the owner instead of the run showing green.
+      - name: Fail if the group price update crashed
+        if: steps.groups.outcome == 'failure'
+        run: |
+          echo "::error::The group price update (update_group_prices.py) crashed. Crypto and SPY/QQQ/VIX were published; every stock page keeps its previous prices. See the 'Run group price updater' step."
           exit 1
