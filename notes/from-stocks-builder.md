@@ -2,6 +2,18 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 20:39 UTC · Export notice for I3 (crypto 1Y return); PRs #146 (I1) and #147 (I2) open
+
+- **Attempted:** working through the six assigned fixes I1–I6 (Antigravity trial).
+- **Done:**
+  - **I1 (PR #146, branch `fix/coarse-prices-track-record`):** fixed false `coarse_prices` drops in `history/bars.py` and `history/track_record.py` (require 60+ bars, extend nightly ~10-day fetches with stored closes, clear prior `coarse_prices` flags in `data_flags`, judge coarseness in `track_record.py` directly from 60+ daily bars; tests added for volatile normal stocks and PEPE). Production D1 rescore will happen on the first `update-history.yml` run after merge.
+  - **I2 (PR #147, branch `fix/signal-crash-fails-run`):** copied the #144 pattern to `.github/workflows/generate-signals.yml` (`id: groups` + final `Fail if the group signal run crashed` step).
+- **For the manager / portfolio (BEFORE I3 ships):**
+  - **Upcoming export meaning change (I3):** for Crypto coins (`sector == "Crypto"`), `return_1yr` in `Crypto/prices-data.js` — and therefore `return_1yr`, `change_1y`, `pct_1y`, `val_*_1y`, `profit_*_1y` in the daily export (`exports/YYYY-MM-DD.json` / `.csv`) — previously copied `change_ytd` (YTD). With I3, it will be a **real 1-year return** computed from CoinGecko 365-day history (same definition as equities: current price vs price ~365 days ago), and `null` when unknown or when a coin has less than a year of history. No field names, types, or `schema_version` (stays `2`) change; `null` is already allowed by `monitoring/export-contract.json`.
+- **Open:**
+  - **PR #146 (I1)** and **PR #147 (I2):** waiting on CI checks and the manager's OK to merge.
+  - **I3, I4, I5, I6:** building next.
+
 ## 2026-12-04 13:20 UTC · HANDOVER: #144 merged; no open `decided` issues
 
 **Done:** #144, PR #145 merged (`5a49d8b`) after the manager's OK and green Lint.
