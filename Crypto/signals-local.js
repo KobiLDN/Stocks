@@ -1,13 +1,178 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
-  "prompt_version": "b5edfdd40218",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "6adaf3180793",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ALGO",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "ALGO surged +15.39% 1d and +18.63% 1w on quantum-safe narrative; OI jumped to 570M ALGO and spot inflows hit $593K, per [fxstreet.com](https://www.fxstreet.com/cryptocurrencies/news/algorand-price-forecast-algo-rallies-as-post-quantum-panic-triggers-broader-crypto-sell-off-202612031053).",
+      "drivers": [
+        "+15.39% 1d",
+        "+18.63% 1w",
+        "quantum-safe narrative",
+        "OI surge to 570M ALGO"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NEAR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "NEAR gained +7.16% 1d and +6.70% 1w, with YTD +118.63%; spot NEAR ETFs recorded $24.5M inflow (2nd highest since launch) and long/short ratio at 1.18, per [fxstreet.com](https://www.fxstreet.com/cryptocurrencies/news/near-protocol-price-forecast-recovery-boost-as-etf-inflows-hit-second-highest-level-since-launch-202612030518).",
+      "drivers": [
+        "+7.16% 1d",
+        "YTD +118.63%",
+        "ETF inflow $24.5M",
+        "long/short ratio 1.18"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DOGE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "DOGE showed relative resilience with +0.83% 1d and -3.68% 1w, and positive news sentiment of 0.202, the highest among major tokens.",
+      "drivers": [
+        "+0.83% 1d",
+        "news sentiment +0.202",
+        "least negative 1w among memes"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "FET",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "FET bounced +1.47% 1d despite -6.03% 1w, and is an AI token with neutral news sentiment 0.0, potentially benefiting from AI narrative.",
+      "drivers": [
+        "+1.47% 1d",
+        "AI sector exposure",
+        "neutral sentiment"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SUI",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "SUI rose +2.55% 1d and -5.81% 1w, showing strong daily momentum among emerging L1s with a market cap of $2.675B.",
+      "drivers": [
+        "+2.55% 1d",
+        "emerging L1 momentum",
+        "market cap $2.675B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SOL",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "SOL gained +1.92% 1d and set a post-quantum date for March 2027, with a large market cap of $40.14B providing relative stability.",
+      "drivers": [
+        "+1.92% 1d",
+        "post-quantum roadmap",
+        "large cap $40.14B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ARKM",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "ARKM rose +1.50% 1d with -5.57% 1w, a small-cap AI token ($0.015B) showing positive daily momentum in a down market.",
+      "drivers": [
+        "+1.50% 1d",
+        "small-cap AI",
+        "positive daily momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ADA",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "ADA edged +0.17% 1d and -8.39% 1w, with a market cap of $5.155B and neutral news sentiment 0.0, offering a large-cap entry.",
+      "drivers": [
+        "+0.17% 1d",
+        "large cap $5.155B",
+        "neutral sentiment"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PEPE",
+      "signal": "buy",
+      "confidence": 0.35,
+      "rationale": "PEPE gained +1.18% 1d with -8.90% 1w, a meme token with high beta and a market cap of $1.357B, showing speculative bounce.",
+      "drivers": [
+        "+1.18% 1d",
+        "meme token",
+        "market cap $1.357B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AVAX",
+      "signal": "buy",
+      "confidence": 0.3,
+      "rationale": "AVAX rose +0.11% 1d and -9.57% 1w, a layer-1 with market cap $2.73B, showing marginal positive daily momentum.",
+      "drivers": [
+        "+0.11% 1d",
+        "layer-1",
+        "market cap $2.73B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "BNB",
@@ -172,179 +337,6 @@ window.SIGNALS_DATA = {
         "mild -16.61% 1M",
         "infrastructure play",
         "token recovery event"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TAO",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "TAO shows strong momentum (+2.41% 1D) and a 1-year return of -15% (best in AI category). Web search reveals subnet capacity expanded to 160, annualized subnet revenue hit $70M (up 40% from October), and Grayscale filed to convert its Bittensor Trust into an ETF \u2014 all bullish catalysts.",
-      "drivers": [
-        "+2.41% 1D momentum",
-        "subnet capacity expansion to 160",
-        "annualized subnet revenue $70M (+40% MoM)",
-        "Grayscale ETF conversion filing"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "LINK",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "LINK has a 1-year return of -25% (better than most large caps), +2.37% 1W momentum, and launched 24/7 pricing feeds for tokenized assets \u2014 a key catalyst for institutional adoption. Market cap $6.99B provides relative stability.",
-      "drivers": [
-        "+2.37% 1W momentum",
-        "launched 24/7 pricing feeds for tokenized assets",
-        "1-year return -25% (outperforming peers)",
-        "market cap $6.99B"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "TRX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "TRX is the only asset with positive YTD (+4.90%) and 1-year (+5%) returns in the entire universe. Web search confirms continued treasury accumulation (holdings >724M TRX) and $2.18T in Q3 stablecoin transfers, though technicals show near-term weakness (RSI 34).",
-      "drivers": [
-        "+4.90% YTD (best in universe)",
-        "treasury accumulation >724M TRX",
-        "$2.18T Q3 stablecoin transfers",
-        "RSI 34 near oversold"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BNB",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "BNB has a 1-year return of -36% (better than ETH/SOL), positive news sentiment of 0.123, and a market cap of $72.9B providing strong relative value. The 1W decline of -0.32% is minimal, suggesting stabilization.",
-      "drivers": [
-        "1-year return -36% (outperforming ETH/SOL)",
-        "positive news sentiment 0.123",
-        "market cap $72.9B (large-cap stability)",
-        "minimal 1W decline -0.32%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RNDR",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "RNDR has a positive 1-year return of +2% and YTD of +2.21%, making it one of the few assets with positive annual performance. The 1M decline of -16.79% is less severe than most peers, and the AI narrative remains a long-term catalyst.",
-      "drivers": [
-        "+2% 1-year return (positive)",
-        "+2.21% YTD",
-        "AI narrative catalyst",
-        "1M decline -16.79% (less severe than peers)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "TON",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "TON shows strong 1D momentum (+2.80%) and a 1-year return of -41% (better than SOL/ADA). The 1M decline of -17.07% is relatively mild, and the Telegram ecosystem integration provides a unique adoption catalyst.",
-      "drivers": [
-        "+2.80% 1D momentum",
-        "1-year return -41% (outperforming SOL/ADA)",
-        "Telegram ecosystem integration",
-        "1M decline -17.07% (mild)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "POL",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "POL has a 1-year return of -24% (best in infra category) and +1.10% 1D momentum. The 1M decline of -17.38% is moderate, and the Polygon ecosystem's continued development provides a catalyst for recovery.",
-      "drivers": [
-        "1-year return -24% (best in infra)",
-        "+1.10% 1D momentum",
-        "Polygon ecosystem development",
-        "1M decline -17.38% (moderate)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ALGO",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "ALGO has a 1-year return of -30% (best in emerging category) and a small market cap of $0.705B offering high beta potential. The 1D momentum of +0.12% is flat but the 1W decline of -0.43% is minimal, suggesting stabilization.",
-      "drivers": [
-        "1-year return -30% (best in emerging)",
-        "market cap $0.705B (high beta potential)",
-        "minimal 1W decline -0.43%",
-        "stabilization signal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "GRT",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "GRT shows +2.78% 1D momentum and +0.24% 1W momentum, with a 1-year return of -51% (in line with AI peers). The small market cap of $0.181B provides high beta exposure to the AI narrative.",
-      "drivers": [
-        "+2.78% 1D momentum",
-        "+0.24% 1W momentum",
-        "AI narrative catalyst",
-        "small market cap $0.181B (high beta)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AIOZ",
-      "signal": "buy",
-      "confidence": 0.35,
-      "rationale": "AIOZ has the strongest 1D momentum in the AI category at +7.12%, with a 1-year return of -14% (second best in AI after TAO). The small market cap of $0.096B offers high beta potential, though liquidity risk is elevated.",
-      "drivers": [
-        "+7.12% 1D momentum (best in AI)",
-        "1-year return -14% (second best in AI)",
-        "small market cap $0.096B (high beta)",
-        "AI narrative catalyst"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

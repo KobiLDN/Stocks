@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,183 @@ window.SIGNALS_DATA = {
   "group_name": "FTSE 100",
   "group_kind": "market",
   "variant": "live-2",
-  "prompt_version": "87a913ffdecb",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "251adb6a3542",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "LSEG.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong_buy with +19.1% YTD and +11.93% 1M; recent directorate changes and Octus acquisition reinforce growth trajectory.",
+      "drivers": [
+        "+19.1% YTD",
+        "+11.93% 1M",
+        "strong_buy consensus",
+        "acquisition catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IAG.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Buy-rated with +9.42% YTD and +8.47% 1M; Q3 operating profit of \u20ac1.7bn and 10% dividend increase confirm robust cash flow.",
+      "drivers": [
+        "+8.47% 1M",
+        "\u20ac1.7bn Q3 profit",
+        "10% dividend hike",
+        "P/E 8.11"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong_buy with +31.25% YTD and +6.63% 1M; P/E 18.17 and low beta 0.552 indicate solid value.",
+      "drivers": [
+        "+31.25% YTD",
+        "+6.63% 1M",
+        "P/E 18.17",
+        "strong_buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong_buy with +19.56% YTD and +7.73% 1M; 1-year return +31% and beta 1.291 reflect strong defence demand.",
+      "drivers": [
+        "+19.56% YTD",
+        "+31% 1Y",
+        "+7.73% 1M",
+        "strong_buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy with +14.91% YTD and exceptional +13.76% 1M; healthcare sector tailwinds support momentum.",
+      "drivers": [
+        "+13.76% 1M",
+        "+14.91% YTD",
+        "strong_buy",
+        "healthcare"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy with +39.95% YTD and +50% 1Y; low P/E 13.97 and beta 0.369 suggest undervalued insurer.",
+      "drivers": [
+        "+39.95% YTD",
+        "+50% 1Y",
+        "P/E 13.97",
+        "low beta 0.369"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DGE.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy with +24.60% YTD and +10.63% 1M; beta 0.37 and strong dividend yield 2.28% support consumer staples resilience.",
+      "drivers": [
+        "+24.60% YTD",
+        "+10.63% 1M",
+        "beta 0.37",
+        "dividend 2.28%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SSE.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy with +24.81% YTD and +4.50% 1M; P/E 24.03 and regulated utility status provide steady outlook.",
+      "drivers": [
+        "+24.81% YTD",
+        "+4.50% 1M",
+        "P/E 24.03",
+        "utility stability"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "UU.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy with +34.37% YTD and +4.09% 1M; P/E 15.31 and 3.35% dividend yield attract income-focused investors.",
+      "drivers": [
+        "+34.37% YTD",
+        "+4.09% 1M",
+        "P/E 15.31",
+        "3.35% dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy with +8.24% 1M and +10.37% 1W; RBC cites 72% upside after positive trading update, despite -12.46% YTD.",
+      "drivers": [
+        "+8.24% 1M",
+        "+10.37% 1W",
+        "RBC 72% upside",
+        "trading update catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "buy consensus 2.32",
         "luxury brand",
         "momentum play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Takeover bid from Altria confirmed, +21.5% 1M and +25.7% 1W; P/E 14.5, div yield 4.77%, strong cash flow \u00a32.6bn.",
-      "drivers": [
-        "Altria takeover offer confirmed",
-        "+21.5% 1M momentum",
-        "P/E 14.5, div 4.77%",
-        "\u00a32.6bn free cash flow"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record Q3 with +8.8% income growth, raised full-year guidance, +14% 1M, +8.4% 1W; strong buybacks and Octus/Trumid acquisitions.",
-      "drivers": [
-        "Q3 income +8.8%",
-        "raised FY guidance",
-        "+14% 1M momentum",
-        "\u00a32.6bn buybacks in 2026"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IAG.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Q3 operating margin 17.7%, strong yield, +10.3% 1M, P/E 7.9, 10% dividend increase, \u20ac1.5bn buyback underway.",
-      "drivers": [
-        "Q3 margin 17.7%",
-        "P/E 7.9",
-        "+10.3% 1M",
-        "10% dividend increase"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong recovery with +19.5% 1M and +11.7% 1W, P/E 7.8, div yield 3.21%, attractive valuation after recent dip.",
-      "drivers": [
-        "+19.5% 1M rebound",
-        "P/E 7.8",
-        "div yield 3.21%",
-        "recent dip recovery"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong buy analyst consensus (score 1.4), +13% 1M, +15% YTD, healthcare defensive with growing demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "+13% 1M",
-        "+15% YTD",
-        "healthcare defensive"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "RKT.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Reversal with +10.4% 1M, P/E 12.9, div yield 3.75%, buy analyst consensus (score 1.63), attractive after -7.4% YTD.",
-      "drivers": [
-        "+10.4% 1M reversal",
-        "P/E 12.9",
-        "div yield 3.75%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong momentum +11.5% 1M, +20.5% YTD, P/E 32.8, buy consensus, premium spirits demand resilient.",
-      "drivers": [
-        "+11.5% 1M",
-        "+20.5% YTD",
-        "buy consensus",
-        "premium spirits demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RTO.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Sharp recovery +12.1% 1M, +4.7% 1W, buy consensus (score 1.65), turnaround potential after -13.3% YTD.",
-      "drivers": [
-        "+12.1% 1M recovery",
-        "buy consensus",
-        "turnaround potential",
-        "P/E 42.7"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "AZN",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong 1M +9.4%, 1W +4.1%, P/E 26.5, buy consensus (score 1.62), low beta 0.16, defensive pharma leader.",
-      "drivers": [
-        "+9.4% 1M",
-        "buy consensus",
-        "low beta 0.16",
-        "defensive pharma"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BRBY.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Sharp bounce +14.1% 1M, +5.3% 1W, buy consensus (score 2.32), luxury turnaround story after -10% YTD.",
-      "drivers": [
-        "+14.1% 1M bounce",
-        "buy consensus",
-        "luxury turnaround",
-        "recent weakness"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

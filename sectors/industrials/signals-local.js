@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,188 @@ window.SIGNALS_DATA = {
   "group_name": "Industrials",
   "group_kind": "sector",
   "variant": "live-2",
-  "prompt_version": "0ac5c5450567",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "bfc424ff54cc",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "UPS",
+      "signal": "buy",
+      "confidence": 0.9,
+      "rationale": "YTD +27.67%, P/E 21.83, dividend 5.57%, and positive holiday volume outlook from CEO with raised full-year guidance.",
+      "drivers": [
+        "YTD +27.67%",
+        "P/E 21.83",
+        "Dividend 5.57%",
+        "Holiday volume catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "1M +13.46%, low P/E 15.05, and acquisition of Ultra I&C Mission Solutions boosting national security portfolio.",
+      "drivers": [
+        "1M +13.46%",
+        "P/E 15.05",
+        "Acquisition catalyst",
+        "Low beta 0.28"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "GNRC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Exceptional YTD +72.16%, 1W +15.09%, and buy consensus (score 1.64) reflecting strong demand for backup power.",
+      "drivers": [
+        "YTD +72.16%",
+        "1W +15.09%",
+        "Buy consensus 1.64"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +72.66%, 1M +12.18%, strong momentum in electrical equipment with buy consensus.",
+      "drivers": [
+        "YTD +72.66%",
+        "1M +12.18%",
+        "Strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "FGR.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Low P/E 10.18, high dividend 4.21%, recent 1M +10.84% and buy consensus (score 1.88).",
+      "drivers": [
+        "P/E 10.18",
+        "Dividend 4.21%",
+        "1M +10.84%",
+        "Buy consensus 1.88"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BVI.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +23.82%, 1M +11.34%, buy consensus with score 1.65, solid testing and certification demand.",
+      "drivers": [
+        "YTD +23.82%",
+        "1M +11.34%",
+        "Buy consensus 1.65"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "PCAR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "1M +11.23%, P/E 21.7, buy consensus, benefiting from strong truck demand and infrastructure spending.",
+      "drivers": [
+        "1M +11.23%",
+        "P/E 21.7",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "DAL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong_buy consensus, P/E 16.58, YTD +22.33%, robust air travel demand and cost discipline.",
+      "drivers": [
+        "Strong_buy consensus",
+        "P/E 16.58",
+        "YTD +22.33%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "GEV",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong_buy consensus, YTD +29.05%, P/E 22.36, energy transition and electrification tailwinds.",
+      "drivers": [
+        "Strong_buy consensus",
+        "YTD +29.05%",
+        "P/E 22.36"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "HON",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Low P/E 11.51, YTD +17.93%, buy consensus, diversified industrial with margin expansion potential.",
+      "drivers": [
+        "P/E 11.51",
+        "YTD +17.93%",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "BE",
+      "signal": "buy",
+      "confidence": 0.645,
+      "ytd": 161.46,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 161.46 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 161.46 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "POWL",
@@ -166,179 +344,6 @@ window.SIGNALS_DATA = {
         "1W +8.3%, 1M +8.3%",
         "Analyst score 2.08",
         "P/E 27.9x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "VLTO",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +22.42%, 1M +16.79%, P/E 29.64 \u2014 Q3 sales grew 7.5% YoY, raised FY EPS guidance to $4.49-$4.52, with 5.1% core sales growth and strong free cash flow [sec.gov](https://www.sec.gov/Archives/edgar/data/1967680/000196768026000047/vlto-20261029xex991.htm).",
-      "drivers": [
-        "YTD +22.42%",
-        "1M +16.79%",
-        "raised FY EPS guidance",
-        "core sales growth 5.1%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "MAS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +37.66%, 1M +15.14%, P/E 18.92 \u2014 Q3 adjusted EPS grew 23% YoY to $1.19, raised FY adjusted EPS guidance to $4.65-$4.75, with 4% organic sales growth and 160 bps margin expansion [businesswire.com](https://investor.masco.com/news-stream/news-details/2026/Masco-Corporation-Reports-Third-Quarter-2026-Results/default.aspx).",
-      "drivers": [
-        "YTD +37.66%",
-        "1M +15.14%",
-        "P/E 18.92",
-        "raised FY EPS guidance"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +6.81%, 1M +12.83%, P/E 23.58 \u2014 strong short-term momentum with analyst consensus 'buy' and reasonable valuation, benefiting from industrial automation and infrastructure demand.",
-      "drivers": [
-        "1M +12.83%",
-        "P/E 23.58",
-        "analyst consensus buy",
-        "industrial automation tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "FERG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +18.14%, 1M +13.92%, P/E 24.32 \u2014 strong recent momentum driven by resilient North American construction and repair/remodel demand, with analyst 'buy' rating.",
-      "drivers": [
-        "1M +13.92%",
-        "YTD +18.14%",
-        "P/E 24.32",
-        "construction demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "PNR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +14.04%, 1W +6.89%, P/E 19.84 \u2014 deep value rebound after -29% YTD, with analyst 'buy' rating and potential catalyst from water treatment and industrial demand.",
-      "drivers": [
-        "1M +14.04%",
-        "P/E 19.84",
-        "analyst buy",
-        "value rebound"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CHRW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +15.19%, 1W +6.55%, P/E 26.01 \u2014 strong short-term momentum in logistics, with analyst 'buy' rating and potential tailwinds from supply chain normalization.",
-      "drivers": [
-        "1M +15.19%",
-        "1W +6.55%",
-        "analyst buy",
-        "logistics demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ROL",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1M +15.13%, P/E 35.2 \u2014 strong monthly rebound after -33.9% YTD, with analyst 'buy' rating and defensive pest control business providing stable cash flows.",
-      "drivers": [
-        "1M +15.13%",
-        "analyst buy",
-        "defensive business",
-        "rebound momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CPRT",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1M +14.64%, 1W +7.58%, P/E 21.42 \u2014 strong short-term momentum in vehicle salvage auctions, with analyst 'buy' rating and solid fundamentals.",
-      "drivers": [
-        "1M +14.64%",
-        "1W +7.58%",
-        "P/E 21.42",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "DD",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "YTD +29.87%, 1M +13.41%, P/E 54.8 \u2014 strong YTD and monthly performance, with analyst 'buy' rating and exposure to electronics and industrial materials demand.",
-      "drivers": [
-        "YTD +29.87%",
-        "1M +13.41%",
-        "analyst buy",
-        "industrial materials"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "FER",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "1M +12.27%, 1W +2.07%, P/E 33.1 \u2014 strong monthly momentum in infrastructure and toll road operator, with high dividend yield of 3.66% and potential from European infrastructure spending.",
-      "drivers": [
-        "1M +12.27%",
-        "dividend yield 3.66%",
-        "infrastructure exposure",
-        "momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

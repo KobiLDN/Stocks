@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,272 @@
   "group_name": "Technology",
   "group_kind": "sector",
   "variant": "live-2",
-  "prompt_version": "8c04eef4e420",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "2f5e42253ac1",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ANET",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong_buy consensus (score 1.30), +53.5% YTD, +22.7% 1W, P/E 53.4, benefiting from AI networking demand and a multi-year encryption upgrade cycle.",
+      "drivers": [
+        "strong_buy consensus",
+        "+53.5% YTD",
+        "AI networking catalyst",
+        "encryption upgrade cycle"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Surged +11.3% on Dec 3 as TD Cowen highlighted strong product fit for post-quantum encryption; +107% YTD, P/E 54.3, with accelerating momentum (+28.5% 1M).",
+      "drivers": [
+        "encryption catalyst",
+        "+107% YTD",
+        "strong product fit",
+        "+28.5% 1M"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NET",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Jumped +13.2% on quantum encryption warning; +89.5% YTD, +36.6% 1M, but no P/E (negative earnings) tempers conviction; analyst buy (score 1.89).",
+      "drivers": [
+        "quantum encryption catalyst",
+        "+89.5% YTD",
+        "+36.6% 1M",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Hit 52-week high after earnings beat ($1.05 vs $0.97) and +39.2% revenue growth; +151% YTD, +31.9% 1M, but P/E 830 is extreme; analyst buy (score 1.64).",
+      "drivers": [
+        "earnings beat",
+        "+151% YTD",
+        "encryption beneficiary",
+        "high P/E risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.602
+    },
+    {
+      "rank": 5,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Strong momentum with +46.3% YTD, +30.2% 1M, +37.6% 1W; P/E 55.9, analyst buy (score 1.52); optical/datacom demand supports growth.",
+      "drivers": [
+        "+46.3% YTD",
+        "+30.2% 1M",
+        "optical demand",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Soared +15% on quantum encryption news, but DA Davidson cut PT to $230 citing light Q4 guide; +169% YTD, P/E 146, analyst buy (score 1.67).",
+      "drivers": [
+        "quantum encryption catalyst",
+        "+169% YTD",
+        "light Q4 guide",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.673
+    },
+    {
+      "rank": 7,
+      "ticker": "CDW",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Solid value play with +35.7% YTD, P/E 20.5, dividend yield 1.57%, and buy consensus (score 1.80); steady IT spending tailwind.",
+      "drivers": [
+        "P/E 20.5",
+        "+35.7% YTD",
+        "dividend 1.57%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "AKAM",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Up +6.8% on cybersecurity rally, +16.3% YTD, P/E 40.4, buy consensus (score 2.08); high short interest (18%) could fuel further upside.",
+      "drivers": [
+        "cybersecurity rally",
+        "short interest 18%",
+        "buy consensus",
+        "+16.3% YTD"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MSI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Steady performer with +48.8% YTD, +15.2% 1M, P/E 45.3, buy consensus (score 1.64); mission-critical communications demand remains strong.",
+      "drivers": [
+        "+48.8% YTD",
+        "buy consensus",
+        "mission-critical demand",
+        "steady momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "FFIV",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "Spiked +18.1% on Dec 3 amid cybersecurity surge, +53.5% YTD, P/E 30.6, but hold consensus (score 2.69) limits conviction; momentum may be short-lived.",
+      "drivers": [
+        "+18.1% 1D",
+        "+53.5% YTD",
+        "hold consensus",
+        "short-term momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.961,
+      "ytd": 240.79,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 240.79 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 240.79 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.807,
+      "ytd": 201.99,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 201.99 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 201.99 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.775,
+      "ytd": 194.15,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 194.15 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 194.15 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.721,
+      "ytd": 180.58,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 180.58 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 180.58 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.666,
+      "ytd": 166.86,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 166.86 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 166.86 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "buy",
+      "confidence": 0.611,
+      "ytd": 153.03,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 153.03 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 153.03 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "CRWD",
+      "signal": "buy",
+      "confidence": 0.526,
+      "ytd": 131.78,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 131.78 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 131.78 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "signal": "buy",
+      "confidence": 0.515,
+      "ytd": 129.0,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 129.0 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 129.0 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "COHR",
@@ -175,257 +437,6 @@
         "1M +15.03%",
         "P/E 27.32",
         "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.715,
-      "ytd": "+179.13%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +179.13% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +179.13% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.69,
-      "ytd": "+172.84%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +172.84% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +172.84% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.668,
-      "ytd": "+167.37%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +167.37% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +167.37% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.62,
-      "ytd": "+155.34%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +155.34% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +155.34% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.585,
-      "ytd": "+146.63%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +146.63% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +146.63% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "AXTI",
-      "signal": "buy",
-      "confidence": 0.554,
-      "ytd": "+138.84%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +138.84% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +138.84% \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.528,
-      "ytd": "+132.11%",
-      "ret_1y": "",
-      "rationale": "Momentum screener: +132.11% YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD +132.11% \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "GEN",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "GEN has strong momentum with +25.65% 1-month gain, a P/E of 15.31, and a 1.64% dividend yield, supported by a buy analyst consensus.",
-      "drivers": [
-        "+25.65% 1M momentum",
-        "P/E 15.31",
-        "1.64% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "MSI",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "MSI shows robust YTD return of +44.17%, a 1-month gain of +12.71%, and an 11% dividend increase announced in November 2026, with a buy rating.",
-      "drivers": [
-        "+44.17% YTD",
-        "+12.71% 1M",
-        "11% dividend increase",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CDW",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "CDW delivered a strong Q3 earnings beat with net sales up 17.7% YoY, driving a +37.20% YTD return and a P/E of 20.9, with a buy rating.",
-      "drivers": [
-        "+37.20% YTD",
-        "Q3 sales +17.7% YoY",
-        "P/E 20.9",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "VRSN",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "VRSN has a solid +34.72% YTD return, +4.57% 1-month gain, low beta of 0.67, and a buy analyst consensus.",
-      "drivers": [
-        "+34.72% YTD",
-        "+4.57% 1M",
-        "beta 0.67",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ROP",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "ROP offers a +9.94% 1-month gain, a P/E of 19.12, low beta of 0.66, and a buy rating, with steady +12.33% YTD performance.",
-      "drivers": [
-        "+9.94% 1M",
-        "P/E 19.12",
-        "beta 0.66",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SONY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "SONY has a +10.90% 1-month gain, a P/E of 21.19, and an upcoming interim dividend of 17.50 yen on December 4, 2026, with strong half-year sales up 9.4%.",
-      "drivers": [
-        "+10.90% 1M",
-        "P/E 21.19",
-        "interim dividend Dec 4",
-        "sales +9.4% H1"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TYL",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "TYL shows a strong +17.06% 1-month gain, low beta of 0.73, and a buy analyst consensus, despite a P/E of 52.48.",
-      "drivers": [
-        "+17.06% 1M",
-        "beta 0.73",
-        "buy consensus",
-        "momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "REL.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "REL.L has a +7.23% 1-month gain, a P/E of 24.8, very low beta of 0.27, a 2.22% dividend yield, and a buy rating.",
-      "drivers": [
-        "+7.23% 1M",
-        "P/E 24.8",
-        "beta 0.27",
-        "2.22% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "LOGN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "LOGN.SW has a +5.54% 1-month gain, a P/E of 19.58, low beta of 0.61, and a 1.57% dividend yield, with no analyst rating but solid fundamentals.",
-      "drivers": [
-        "+5.54% 1M",
-        "P/E 19.58",
-        "beta 0.61",
-        "1.57% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AUTO.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "AUTO.L has a +4.71% 1-month gain, a P/E of 15.62, low beta of 0.81, a 2.12% dividend yield, and a buy rating.",
-      "drivers": [
-        "+4.71% 1M",
-        "P/E 15.62",
-        "beta 0.81",
-        "2.12% dividend yield"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

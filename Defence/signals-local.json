@@ -1,13 +1,186 @@
 {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:05",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
-  "prompt_version": "665993b81bb4",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "332c67941eb1",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "CACI shows +32.38% YTD, +13.92% 1W momentum, P/E 28.34, analyst strong_buy, and positive news sentiment 0.362, boosted by SAIC guidance raise and federal IT budget resilience.",
+      "drivers": [
+        "+32.38% YTD",
+        "+13.92% 1W",
+        "strong_buy analyst",
+        "news_s 0.362"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "BAH has +19.72% YTD, +11.34% 1D and +13.46% 1M momentum, P/E 15.05, dividend yield 2.68%, and catalysts from SAIC earnings beat and NSA post-quantum encryption push.",
+      "drivers": [
+        "+19.72% YTD",
+        "+11.34% 1D",
+        "P/E 15.05",
+        "NSA encryption catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "MRCY delivers +20.09% YTD, +19.99% 1W momentum, news sentiment 0.487, analyst buy, and is well-positioned for a surge per recent analysis.",
+      "drivers": [
+        "+20.09% YTD",
+        "+19.99% 1W",
+        "news_s 0.487",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RKLB",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "RKLB shows +27.88% 1W momentum, +10.47% 1M, analyst buy, news sentiment 0.126, and outperforms SpaceX news despite high beta 3.176.",
+      "drivers": [
+        "+27.88% 1W",
+        "+10.47% 1M",
+        "analyst buy",
+        "space momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "RR.L has +19.56% YTD, +9.88% 1W, analyst strong_buy with score 1.5, news sentiment 0.341, but P/E 39.56 is elevated.",
+      "drivers": [
+        "+19.56% YTD",
+        "+9.88% 1W",
+        "strong_buy analyst",
+        "news_s 0.341"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "NOC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "NOC has +4.42% YTD, +6.89% 1M momentum, P/E 18.17, beta -0.136, analyst buy, news sentiment 0.326, and is listed among defense stocks to watch.",
+      "drivers": [
+        "+6.89% 1M",
+        "P/E 18.17",
+        "beta -0.136",
+        "news_s 0.326"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "LMT",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "LMT has +30.92% YTD, +42% 1Y, P/E 21.88, beta 0.081, analyst buy, news sentiment 0.195, with strong prime contractor fundamentals.",
+      "drivers": [
+        "+30.92% YTD",
+        "beta 0.081",
+        "P/E 21.88",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "LDOS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "LDOS has -21.21% YTD but recent recovery with +6.71% 1D and +7.82% 1W, P/E 12.55 low, analyst buy, and benefits from SAIC guidance raise and new GPS-denied navigation contract.",
+      "drivers": [
+        "+6.71% 1D",
+        "+7.82% 1W",
+        "P/E 12.55",
+        "recovery play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "RTX",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "RTX has +13.69% YTD, +24% 1Y, P/E 32.6, beta 0.282, analyst buy, news sentiment 0.235, solid prime with backlog strength.",
+      "drivers": [
+        "+13.69% YTD",
+        "beta 0.282",
+        "analyst buy",
+        "news_s 0.235"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SAIC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "SAIC has +70.32% YTD, +12.78% 1D, +14.00% 1W, P/E 19.94, raised fiscal guidance and strong earnings beat, despite analyst hold.",
+      "drivers": [
+        "+70.32% YTD",
+        "+14.00% 1W",
+        "raised guidance",
+        "P/E 19.94"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "PLTR",
@@ -175,179 +348,6 @@
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "HII",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "HII has strong momentum (+9.55% 1M, +6.76% 1W) and a low P/E of 16.12, with a recent $186M UK MoD contract for REMUS 620 UUVs, the largest international unmanned systems order in its history.",
-      "drivers": [
-        "+9.55% 1M momentum",
-        "P/E 16.12",
-        "UK MoD $186M contract win",
-        "largest intl unmanned order"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "RTX",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "RTX shows solid momentum (+1.73% 1M, +2.99% 1W), positive news sentiment 0.341, and secured a $2.53B Navy F-35 engine support contract; Bernstein raised PT to $231.",
-      "drivers": [
-        "+7.55% YTD",
-        "news sentiment 0.341",
-        "$2.53B Navy contract",
-        "Bernstein PT $231"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "HEI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "HEI has strong 1M momentum (+10.32%) and a 1-year return of +11%, though P/E is elevated at 57.15; recent news highlights it as a top nuclear/defense stock to watch.",
-      "drivers": [
-        "+10.32% 1M momentum",
-        "+11% 1-year return",
-        "defense/nuclear tailwinds",
-        "market cap $47.9B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "BAH has strong 1M (+7.16%) and 1W (+7.50%) momentum, a low P/E of 13.65, and a 2.66% dividend yield; golden cross signal adds technical support.",
-      "drivers": [
-        "+7.16% 1M momentum",
-        "P/E 13.65",
-        "dividend yield 2.66%",
-        "golden cross signal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "GD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "GD has steady momentum (+2.54% 1M, +4.61% 1W), a reasonable P/E of 21.2, and a 1.75% dividend yield; positive news sentiment 0.231 supports its prime defense positioning.",
-      "drivers": [
-        "+7.73% YTD",
-        "P/E 21.2",
-        "dividend yield 1.75%",
-        "news sentiment 0.231"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.68,
-      "rationale": "RR.L has strong 1M momentum (+5.44%), a 1-year return of +26%, and analyst consensus strong_buy with a score of 1.5; positive news sentiment 0.308 reflects optimism.",
-      "drivers": [
-        "+5.44% 1M momentum",
-        "+26% 1-year return",
-        "analyst strong_buy",
-        "news sentiment 0.308"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "LHX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "LHX shows improving momentum (+2.10% 1M, +3.72% 1W) with a low P/E of 24.39 and a 1.88% dividend yield; news sentiment 0.281 is positive despite YTD decline.",
-      "drivers": [
-        "+3.72% 1W momentum",
-        "P/E 24.39",
-        "dividend yield 1.88%",
-        "news sentiment 0.281"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TDG",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "TDG has 1M momentum of +3.41% and reported strong Q4 FY2026 results with 23% sales growth and 33% EPS growth; BofA maintains Buy with PT $1,550 despite near-term dilution.",
-      "drivers": [
-        "+3.41% 1M momentum",
-        "Q4 sales +23% YoY",
-        "EPS +33% YoY",
-        "BofA Buy PT $1,550"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TXT",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "TXT has 1M momentum of +4.86% and a low P/E of 14.54, though news sentiment is slightly negative at -0.051; its drone and defense exposure offers upside.",
-      "drivers": [
-        "+4.86% 1M momentum",
-        "P/E 14.54",
-        "defense/drone exposure",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "OLN",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "OLN has strong 1M (+5.93%) and 1W (+7.17%) momentum, a high dividend yield of 4.64%, and trades at a discount after a 70% slump; high short interest 13.78% could fuel a squeeze.",
-      "drivers": [
-        "+5.93% 1M momentum",
-        "dividend yield 4.64%",
-        "discount valuation",
-        "high short interest 13.78%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

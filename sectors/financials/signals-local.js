@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,183 @@ window.SIGNALS_DATA = {
   "group_name": "Financials",
   "group_kind": "sector",
   "variant": "live-2",
-  "prompt_version": "3a26eb4c1789",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "5252af68367b",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CPAY",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "CPAY has strong momentum (+55% 1Y, +54% YTD, +14% 1M), P/E 25.34, analyst buy (1.69), and recent catalysts: UBS reiterated $465 PT, acquisition of BILL with TPG, Q3 beat with 11% organic growth and raised guidance [investing.com](https://www.investing.com/news/analyst-ratings/corpay-stock-gets-465-price-target-reiterated-by-ubs-on-growth-outlook-93CH-5060970).",
+      "drivers": [
+        "+55% 1Y return",
+        "+14% 1M momentum",
+        "BILL acquisition catalyst",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "LSEG.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "LSEG.L shows strong momentum (+22% 1Y, +19% YTD, +11.93% 1M), analyst strong_buy (1.5), and catalysts: Q3 trading update raised full-year guidance, acquisition of Octus, and strong subscription growth [lseg.com](https://www.lseg.com/en/investor-relations/financial-results/trading-update-22-october-2026).",
+      "drivers": [
+        "+11.93% 1M momentum",
+        "raised FY guidance",
+        "Octus acquisition",
+        "strong_buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CBOE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "CBOE has exceptional momentum (+47% 1Y, +48.75% YTD, +7.66% 1M), P/E 26.36, and catalysts: Q3 record EPS of $4.08 (+43%), raised 2026 organic revenue growth target to 'high teens', and extended S&P license through 2051 [cboe.com](https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Results-for-Third-Quarter-2026/default.aspx).",
+      "drivers": [
+        "+48.75% YTD return",
+        "record Q3 EPS",
+        "raised revenue guidance",
+        "S&P license extension"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BNP.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "BNP.PA offers strong momentum (+34% 1Y, +24.33% YTD, +8.47% 1M), attractive valuation (P/E 8.15, div 6.84%), and analyst buy (1.68). French bank benefiting from higher rates and capital returns.",
+      "drivers": [
+        "+34% 1Y return",
+        "P/E 8.15",
+        "6.84% dividend yield",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "UCG.MI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "UCG.MI has strong momentum (+31% 1Y, +20.54% YTD, +12.15% 1M), cheap valuation (P/E 10.39, div 7.49%), and analyst buy (1.94). Italian bank with high capital returns and rate tailwinds.",
+      "drivers": [
+        "+12.15% 1M momentum",
+        "P/E 10.39",
+        "7.49% dividend yield",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CS.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "CS.PA (Axa) shows strong momentum (+29% 1Y, +21.62% YTD, +9.38% 1M), reasonable valuation (P/E 12.28, div 4.94%), and analyst buy (1.76). Insurance sector benefits from higher yields.",
+      "drivers": [
+        "+29% 1Y return",
+        "P/E 12.28",
+        "4.94% dividend yield",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "GLE.PA has strong recent momentum (+10.68% 1M, +10.99% 1W), cheap valuation (P/E 8.34), and analyst buy (1.85). French bank with potential for further upside as rate environment supports.",
+      "drivers": [
+        "+10.68% 1M momentum",
+        "P/E 8.34",
+        "analyst buy consensus",
+        "recent breakout"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "WTW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "WTW has good momentum (+13% 1Y, +8.61% YTD, +7.81% 1M), P/E 21.39, and analyst buy (1.76). Insurance broker with steady growth and margin expansion potential.",
+      "drivers": [
+        "+7.81% 1M momentum",
+        "analyst buy consensus",
+        "steady growth",
+        "insurance broker"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "APO",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "APO has a recent bounce (+9.97% 1M, +3.15% 1W) despite negative YTD (-12.65%), analyst buy (1.74). Asset manager with strong fee income and capital deployment potential.",
+      "drivers": [
+        "+9.97% 1M bounce",
+        "analyst buy consensus",
+        "asset management",
+        "turnaround potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ARES",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "ARES shows recent momentum (+8.69% 1M, +4.63% 1W) despite -10% 1Y, analyst buy (1.9). High P/E (111.26) and short interest (14.08%) add risk, but strong fee income and alternative asset growth.",
+      "drivers": [
+        "+8.69% 1M momentum",
+        "analyst buy consensus",
+        "alternative assets",
+        "high short interest risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CPAY",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "turnaround potential",
         "hold consensus",
         "payment processing"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ICE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "ICE reported record Q3 2026 with net revenues +15% y/y to $2.8B and adj. EPS +18% to $2.02, while returning $2.5B to shareholders YTD; the stock has strong momentum (+14.45% 1M, +12.71% YTD) and a buy consensus with an_score 1.88.",
-      "drivers": [
-        "record Q3 earnings +15% y/y",
-        "strong 1M momentum +14.45%",
-        "buy analyst consensus",
-        "capital returns $2.5B YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CPAY",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Corpay has exceptional momentum (+52.47% YTD, +15.77% 1M, +5.53% 1W) and a buy consensus (an_score 1.69), with a reasonable P/E of 25.2 for a high-growth payments processor.",
-      "drivers": [
-        "strong YTD return +52.47%",
-        "robust 1M momentum +15.77%",
-        "favorable analyst consensus",
-        "attractive growth valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "LSEG recently launched RepoAgent with Tradeweb to modernize repo post-trade, boosting efficiency ahead of T+1; the stock shows strong momentum (+18.94% YTD, +13.98% 1M, +8.36% 1W) and benefits from growing data & analytics demand.",
-      "drivers": [
-        "RepoAgent launch catalyst",
-        "strong 1M momentum +13.98%",
-        "solid YTD return +18.94%",
-        "data & analytics growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "AIZ",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Assurant has outstanding momentum (+39.52% YTD, +15.15% 1M) with a strong_buy consensus (an_score 1.43) and a reasonable P/E of 15.36, reflecting solid underwriting and capital returns.",
-      "drivers": [
-        "strong_buy analyst consensus",
-        "exceptional YTD return +39.52%",
-        "strong 1M momentum +15.15%",
-        "attractive P/E 15.36"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "JKHY",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Jack Henry has strong 1M momentum (+15.14%) and a buy consensus (an_score 1.76), with a P/E of 25.0 reflecting its stable recurring revenue from core banking systems.",
-      "drivers": [
-        "strong 1M momentum +15.14%",
-        "buy analyst consensus",
-        "stable recurring revenue model",
-        "reasonable P/E 25.0"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "3i has explosive short-term momentum (+19.51% 1M, +11.68% 1W) and a low P/E of 7.84, with a buy consensus (an_score 2.08) and strong capital returns via dividends.",
-      "drivers": [
-        "strong 1M momentum +19.51%",
-        "low P/E 7.84",
-        "buy analyst consensus",
-        "attractive dividend yield 3.21%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "GPN",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Global Payments has exceptional momentum (+29.76% YTD, +16.15% 1M, +16.19% 1W) and a buy consensus (an_score 2.22), though the P/E of 173.29 is elevated; near-term catalysts from payment volume growth.",
-      "drivers": [
-        "strong YTD return +29.76%",
-        "exceptional 1M momentum +16.15%",
-        "buy analyst consensus",
-        "payment volume growth catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BRO",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Brown & Brown shows strong momentum (+19.28% 1M, +8.33% 1W) with a buy consensus (an_score 2.48) and a P/E of 24.8, benefiting from insurance brokerage growth and rate hardening.",
-      "drivers": [
-        "strong 1M momentum +19.28%",
-        "buy analyst consensus",
-        "insurance brokerage growth",
-        "rate hardening tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ERIE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Erie Indemnity has strong momentum (+13.78% 1M, +4.24% 1W) and a P/E of 25.42, with a dividend yield of 2.09% and low beta of 0.22, offering defensive growth in insurance.",
-      "drivers": [
-        "strong 1M momentum +13.78%",
-        "low beta 0.22",
-        "attractive dividend yield 2.09%",
-        "defensive insurance growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "FISV",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Fiserv has strong momentum (+28.48% 1M, +8.60% 1W) and recently beat Q3 EPS estimates ($1.75 vs $1.72); despite a hold consensus (an_score 2.77), the recent Baird upgrade to $85 target and strong 1M move signal upside.",
-      "drivers": [
-        "strong 1M momentum +28.48%",
-        "Q3 EPS beat",
-        "Baird upgrade to $85 target",
-        "positive short-term momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

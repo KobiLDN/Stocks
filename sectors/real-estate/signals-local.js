@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,182 @@ window.SIGNALS_DATA = {
   "group_name": "Real Estate",
   "group_kind": "sector",
   "variant": "live-2",
-  "prompt_version": "53fa603d7844",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "b154b2988db3",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "42% 1Y return, +35.42% YTD, strong_buy consensus (score 1.47) and data-center tailwinds from AI demand.",
+      "drivers": [
+        "+42% 1Y return",
+        "+35.42% YTD",
+        "strong_buy analyst consensus",
+        "data-center demand catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "37.02% YTD, +4.33% 1M, buy rating (score 1.55) with healthcare REIT exposure benefiting from aging demographics.",
+      "drivers": [
+        "+37.02% YTD",
+        "+4.33% 1M",
+        "buy analyst consensus",
+        "healthcare REIT tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "28.73% YTD, P/E 16.75, buy rating (score 2.48) with strong retail fundamentals and low valuation.",
+      "drivers": [
+        "+28.73% YTD",
+        "P/E 16.75",
+        "buy analyst consensus",
+        "low valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "35.59% YTD, +5.60% 1M, buy rating (score 2.41) and 5.95% dividend yield in healthcare REITs.",
+      "drivers": [
+        "+35.59% YTD",
+        "+5.60% 1M",
+        "buy analyst consensus",
+        "5.95% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "12.96% YTD, strong_buy consensus (score 1.41) and data-center REIT benefiting from cloud/AI growth.",
+      "drivers": [
+        "+12.96% YTD",
+        "strong_buy analyst consensus",
+        "data-center demand catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "27.63% YTD, +2.82% 1M, buy rating (score 2.19) with self-storage demand and 4.07% dividend.",
+      "drivers": [
+        "+27.63% YTD",
+        "+2.82% 1M",
+        "buy analyst consensus",
+        "self-storage demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "UDR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "5.60% YTD, +3.59% 1M, P/E 17.35, buy rating (score 2.36) with multi-family residential exposure.",
+      "drivers": [
+        "+3.59% 1M",
+        "P/E 17.35",
+        "buy analyst consensus",
+        "multi-family residential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "FRT",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "16.26% YTD, P/E 22.33, buy rating (score 1.89) and near-zero short interest (0.05%) in retail REITs.",
+      "drivers": [
+        "+16.26% YTD",
+        "P/E 22.33",
+        "buy analyst consensus",
+        "0.05% short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VMRK",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "8.61% YTD, +5.48% 1M, merger synergies raised to $135M and core FFO per share up 5.1% YoY [businesswire.com](https://investors.vivmarkresidential.com/news-events/press-releases/detail/119/vivmark-residential-reports-third-quarter-2026-results-and-provides-fourth-quarter-and-full-year-2026-guidance).",
+      "drivers": [
+        "+5.48% 1M",
+        "merger synergies $135M",
+        "core FFO +5.1% YoY",
+        "multi-family residential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "6.71% YTD, P/E 25.64, strong_buy consensus (score 1.5) with tower REIT stability and 3.91% dividend.",
+      "drivers": [
+        "+6.71% YTD",
+        "P/E 25.64",
+        "strong_buy analyst consensus",
+        "tower REIT stability"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EQIX",
@@ -175,179 +347,6 @@ window.SIGNALS_DATA = {
         "beta 0.649",
         "buy consensus",
         "net-lease stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "KIM",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Kimco Realty delivered record portfolio occupancy of 96.6% and 6.8% FFO per share growth in Q3 2026, raising full-year guidance for the third consecutive year (+34% YTD, P/E 24.3).",
-      "drivers": [
-        "record occupancy 96.6%",
-        "FFO growth 6.8%",
-        "raised 2026 guidance",
-        "strong YTD momentum +34%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WELL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Welltower reported Q3 normalized FFO per share up 24.6% YoY and same-store NOI growth of 15.8%, driven by 21% seniors housing NOI growth (+35% YTD, P/E 105.8).",
-      "drivers": [
-        "FFO growth 24.6% YoY",
-        "SSNOI growth 15.8%",
-        "seniors housing NOI +21%",
-        "strong YTD +35%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Simon Property Group shows strong momentum with +32% YTD and +11% in the last month, supported by a reasonable P/E of 16.9 and a 3.9% dividend yield.",
-      "drivers": [
-        "YTD +32%",
-        "1M +11.4%",
-        "P/E 16.9 attractive",
-        "dividend yield 3.9%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Extra Space Storage has gained +28% YTD and +12% in the last month, with a P/E of 32.8 and a 4.0% dividend yield, benefiting from strong self-storage demand.",
-      "drivers": [
-        "YTD +28%",
-        "1M +11.8%",
-        "dividend yield 4.0%",
-        "self-storage demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "PSA",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Public Storage is up +35% YTD and +9% in the last month, with a P/E of 35.5 and a 3.6% dividend yield, reflecting strong self-storage fundamentals.",
-      "drivers": [
-        "YTD +35%",
-        "1M +9.1%",
-        "dividend yield 3.6%",
-        "self-storage strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Healthpeak Properties has surged +37% YTD and +14% in the last month, with a P/E of 38.8 and a 5.8% dividend yield, driven by healthcare real estate demand.",
-      "drivers": [
-        "YTD +37%",
-        "1M +13.6%",
-        "dividend yield 5.8%",
-        "healthcare REIT demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "VTR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Ventas is up +17% YTD and +9% in the last month, with a P/E of 167.15 and a 2.4% dividend yield, benefiting from strong seniors housing and healthcare demand.",
-      "drivers": [
-        "YTD +17%",
-        "1M +9.3%",
-        "seniors housing demand",
-        "healthcare REIT"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CBRE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CBRE reported Q3 Core EPS up 28% YoY and revenue up 13%, with strong infrastructure services growth (+50% trailing 12-month), despite a -13% YTD (-14% 1Y).",
-      "drivers": [
-        "Core EPS +28% YoY",
-        "revenue +13%",
-        "infrastructure services +50%",
-        "strong Q3 results"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ARE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Alexandria Real Estate Equities is down -7% YTD but has rebounded +9% in the last month, with a 6.6% dividend yield and a P/E of null, offering value in life sciences real estate.",
-      "drivers": [
-        "1M +8.7% rebound",
-        "dividend yield 6.6%",
-        "life sciences real estate",
-        "value opportunity"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CSGP",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CoStar Group is down -47% YTD but has surged +27% in the last month and +22% in the last week, with a P/E of 79.4 and no dividend, as a potential turnaround play.",
-      "drivers": [
-        "1M +26.8% surge",
-        "1W +21.7%",
-        "turnaround potential",
-        "real estate services"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

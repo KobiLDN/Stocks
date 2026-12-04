@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-02 08:03",
+  "updated": "2026-12-04 08:06",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -7,10 +7,183 @@
   "group_name": "Utilities",
   "group_kind": "sector",
   "variant": "live-2",
-  "prompt_version": "113ef2be8a9c",
-  "code_commit": "8f23fc465ce8",
+  "prompt_version": "1610732a1b2f",
+  "code_commit": "4b11c0188fd6",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "RWE.DE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "RWE delivered excellent Q3 2026 results with adjusted EBITDA +35% to \u20ac4.6B and EPS +42% to \u20ac2.52, while breaking ground on an 800 MW hydrogen-ready CCGT plant and forming a 5 GW offshore wind JV with TotalEnergies; YTD +36.13%, 1W +8.98%, analyst score 1.56 (buy).",
+      "drivers": [
+        "+36% YTD",
+        "Q3 EBITDA +35%",
+        "800 MW CCGT plant",
+        "5 GW offshore wind JV"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "NRG announced a $4B asset sale to LS Power, boosting share repurchases to $3B and debt reduction, while Q3 2026 adjusted EPS was $4.68; YTD -34.43% but 1W +11.92%, strong_buy consensus with analyst score 1.41.",
+      "drivers": [
+        "$4B asset sale",
+        "Q3 adj. EPS $4.68",
+        "1W +11.92%",
+        "strong_buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Engie shows strong momentum with YTD +23.33%, 1M +12.15%, and attractive valuation at P/E 16.19 with a 5.13% dividend yield; analyst score 1.53 (buy).",
+      "drivers": [
+        "YTD +23.33%",
+        "P/E 16.19",
+        "div yield 5.13%",
+        "analyst score 1.53"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Talen Energy has strong_buy analyst consensus (score 1.50) and robust short-term momentum with 1M +11.47% and 1W +13.27%, though high short interest of 12.4% adds risk.",
+      "drivers": [
+        "strong_buy consensus",
+        "1M +11.47%",
+        "1W +13.27%",
+        "short interest 12.4%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "IBE.MC",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Iberdrola has outstanding YTD return of +32.79% and 1Y +36%, supported by a buy rating (analyst score 2.50) and a P/E of 31.93 reflecting growth expectations.",
+      "drivers": [
+        "YTD +32.79%",
+        "1Y +36%",
+        "analyst buy",
+        "P/E 31.93"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Brookfield Renewable has strong momentum with YTD +33.84%, 1M +15.02%, and a 4.54% dividend yield; analyst score 2.18 (buy) and low short interest of 0.69%.",
+      "drivers": [
+        "YTD +33.84%",
+        "1M +15.02%",
+        "div yield 4.54%",
+        "low short interest 0.69%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "EIX",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Edison International offers deep value with a P/E of 6.83 and a high dividend yield of 5.52%, while YTD +12.98% and 1M +7.68% show positive momentum despite a hold rating (3.19).",
+      "drivers": [
+        "P/E 6.83",
+        "div yield 5.52%",
+        "YTD +12.98%",
+        "1M +7.68%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PCG",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "PG&E has a low P/E of 10.78 and low beta of 0.177, with recent 1M +10.16% recovery; analyst rating is buy (2.06) and YTD -7.99% suggests potential upside.",
+      "drivers": [
+        "P/E 10.78",
+        "low beta 0.177",
+        "1M +10.16%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Vistra has a strong_buy consensus (analyst score 1.36) and a 1W +10.22% bounce, with P/E 18.32; YTD -16.75% reflects prior weakness but catalysts from data center demand may drive recovery.",
+      "drivers": [
+        "strong_buy consensus",
+        "1W +10.22%",
+        "P/E 18.32",
+        "data center demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Constellation Energy has a strong buy rating (analyst score 1.72) and a 1W +11.99% surge, with P/E 21.38; YTD -24.97% offers a potential turnaround play on nuclear and data center growth.",
+      "drivers": [
+        "analyst score 1.72",
+        "1W +11.99%",
+        "P/E 21.38",
+        "nuclear/data center"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NRG",
@@ -178,179 +351,6 @@
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "WEC",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "WEC raised 2026 EPS guidance to $5.60-$5.64 after strong Q3 results ($1.18 vs $0.83 YoY) and received a constructive ICC rate order for its gas utilities, supporting a 5-7% long-term growth profile. YTD +15.68%, P/E 21.65, dividend yield 3.2%.",
-      "drivers": [
-        "raised guidance",
-        "constructive rate case",
-        "strong Q3 beat",
-        "5-7% EPS growth target"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "ES",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Eversource updated 2026 non-GAAP EPS guidance to $4.62-$4.70 (midpoint $4.66) and reaffirmed 5-7% long-term EPS growth, with a constructive PURA storm cost securitization decision. YTD +11%, P/E 19.27, dividend yield 4.31%.",
-      "drivers": [
-        "raised guidance midpoint",
-        "constructive regulatory decision",
-        "5-7% EPS growth",
-        "4.31% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AEE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Ameren beat Q3 estimates ($2.42 vs $2.29 consensus) with revenue up 6.8% YoY, and Morgan Stanley raised its price target to $119 (5.85% upside). YTD +16.27%, P/E 19.97, dividend yield 2.61%.",
-      "drivers": [
-        "Q3 earnings beat",
-        "price target upgrade",
-        "revenue growth 6.8%",
-        "low beta 0.42"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DUK",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Duke Energy shows strong momentum with YTD +16.24%, 1-month +7.66%, and a reasonable P/E of 19.2 with a 3.29% dividend yield. Analyst consensus is Buy (score 2.13).",
-      "drivers": [
-        "strong YTD momentum",
-        "low P/E 19.2",
-        "3.29% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "EIX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Edison International offers a compelling value with a P/E of 6.75, a high dividend yield of 5.52%, and YTD +10.13% with 1-month +7.99% momentum. Analyst consensus is Hold but the valuation is attractive.",
-      "drivers": [
-        "low P/E 6.75",
-        "high dividend yield 5.52%",
-        "strong 1-month momentum",
-        "value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LNT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Alliant Energy has solid YTD +15.12% and 1-month +6.35% momentum, with a P/E of 20.4 and a 2.92% dividend yield. Analyst consensus is Buy (score 2.0).",
-      "drivers": [
-        "solid YTD return",
-        "buy consensus",
-        "low beta 0.5",
-        "2.92% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Brookfield Renewable has strong momentum with YTD +16.26%, 1-month +8.25%, and a high dividend yield of 5.0%. Analyst consensus is Buy (score 2.18).",
-      "drivers": [
-        "strong YTD momentum",
-        "high dividend yield 5.0%",
-        "buy consensus",
-        "renewables tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Engie offers a low P/E of 15.35, a high dividend yield of 5.4%, and strong YTD +14.42% with 1-month +6.65% momentum. Analyst consensus is Strong Buy (score 1.53).",
-      "drivers": [
-        "low P/E 15.35",
-        "high dividend yield 5.4%",
-        "strong buy consensus",
-        "strong 1-month momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PCG",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "PG&E shows a strong 1-month rebound of +9.73% and a low P/E of 10.53, with YTD -10.43% offering a potential value entry. Analyst consensus is Buy (score 2.06).",
-      "drivers": [
-        "low P/E 10.53",
-        "strong 1-month rebound",
-        "buy consensus",
-        "low beta 0.177"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AWK",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "American Water Works has strong YTD +21.16% and 1-month +10.66% momentum, but UBS downgraded to Neutral on valuation after a 21% rally. P/E 26.46 is elevated, and short interest is high at 11.84%.",
-      "drivers": [
-        "strong YTD momentum",
-        "valuation downgrade",
-        "high P/E 26.46",
-        "high short interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }
