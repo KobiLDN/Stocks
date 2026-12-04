@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-04 07:35",
+ "updated": "2026-12-04 12:59",
  "fx": {
-  "USD": 1.2939958572387695,
-  "EUR": 1.197100043296814,
-  "JPY": 208.20799255371094,
-  "CHF": 1.1035300493240356,
-  "CAD": 1.847409963607788,
-  "AUD": 1.96642005443573,
-  "HKD": 10.13599967956543
+  "USD": 1.2954542636871338,
+  "EUR": 1.1985000371932983,
+  "JPY": 208.6009979248047,
+  "CHF": 1.1059999465942383,
+  "CAD": 1.8491499423980713,
+  "AUD": 1.9707499742507935,
+  "HKD": 10.144000053405762
  },
  "groups": {
   "sp500": {
@@ -941,23 +941,25 @@
   "series": {},
   "flat": {},
   "currency": {},
-  "gap": {}
+  "gap": {
+   "SNDK": "1 of 4 trading days in the last week; previous close 2026-11-19 (NASDAQ 2026-12-02): 1D and 1W left blank"
+  }
  },
  "all": {
   "path": "All/all-data.js",
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-04T12:53:50Z",
+  "checked_at": "2026-12-04T13:11:49Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
    {
-    "file": "markets/europe/prices-data.js",
-    "ticker": "CFR.SW",
-    "check": "behind",
-    "detail": "price from 2026-12-02, SIX has 2026-12-03"
+    "file": "AI/prices-data.js",
+    "ticker": "SNDK",
+    "check": "gap",
+    "detail": "1 of 4 trading days in the last week; previous close 2026-11-19 (NASDAQ 2026-12-02): 1D and 1W left blank"
    },
    {
     "file": "markets/sp500/prices-data.js",
