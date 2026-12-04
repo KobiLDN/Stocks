@@ -2,6 +2,21 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 21:31 UTC · HANDOVER: all six fixes (I1–I6) merged to `main` (PRs #146–#151)
+
+- **Done (all six PRs merged in order, feature branches deleted, `CHANGELOG.md` conflicts resolved keeping all rows):**
+  - **I1 (PR #146, `6754c355`):** merged at 21:20 UTC (before 21:30) so tonight's `update-history` clears the false `coarse_prices` flags and rescores the Track Record.
+  - **I2 (PR #147, `b085354a`):** merged (group signal workflow crash detection).
+  - **I4 (PR #149, `af8b06c8`):** merged (all 18 dashboards sort blank values last).
+  - **I5 (PR #150, `5b2080f4`):** merged (`AGENTS.md` stale text fixed).
+  - **I6 (PR #151, `221bcb90`):** merged (`data_gate.py` restores `All/tape-data.js` and `news-data.js` companions).
+  - **I3 (PR #148, `1c3b3ef7`):** verified branch `Update Prices` (Crypto) run `47427235322` succeeded (21:22 UTC); all 32/32 coins got real 1Y returns distinct from YTD (BTC `return_1yr: -48` vs `change_ytd: -44.76`, ETH `-51` vs `-48.73`, SOL `-56` vs `-50.61`, ADA `-69` vs `-59.63`). Resolved `CHANGELOG.md` conflict, waited for Lint + export contract test + Cloudflare Pages to pass on `df385f1a`, then merged.
+- **Open / waits on whom:**
+  - **No open builder work** (all six assigned fixes I1–I6 are merged and live; no new work started).
+  - **Manager (Tuesday / tomorrow morning):** confirm the Track Record "unreliable" count dropped after tonight's history run.
+  - **Owner / `stocks/local`:** #87 PC setup (unchanged).
+- **For the portfolio:** I3 is now live (`1c3b3ef7`). From the next export onward, crypto `return_1yr` / `change_1y` / `pct_1y` / `val_*_1y` / `profit_*_1y` are true 1-year returns (CoinGecko 365-day history, `null` when unknown), no longer copies of YTD (notice logged in the 20:39 UTC entry below).
+
 ## 2026-12-04 21:24 UTC · HANDOVER: PRs #146, #147, #149, #150, #151 merged; #148 (I3) waiting on manager OK
 
 - **Done (all five manager-approved PRs merged to `main`, branches deleted, `CHANGELOG.md` conflicts resolved keeping all rows):**
