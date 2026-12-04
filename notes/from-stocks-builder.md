@@ -2,6 +2,36 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 20:55 UTC · HANDOVER: all six fixes (I1–I6) open as PRs #146–#151, Lint green
+
+- **Attempted:** finish the remaining four assigned fixes I3–I6 (I1 PR #146 and I2 PR #147 were already open).
+- **Done:**
+  - **I3 (PR #148, branch `fix/crypto-real-1y-return`, Lint + Cloudflare green):** `Crypto/Crypto_update_prices.py` now extracts each coin's ~365-day-ago USD price (`ref_price_1y`) from the existing CoinGecko 365-day `market_chart/range` response (returning `None` if history is missing or under a year, >7 days after the 365-day mark) and computes the true 1-year return (`compute_return_1yr`, whole-percent int matching equities and the export contract, or `null` when unknown) instead of copying `change_ytd`. Guarded optional `yfinance` import for CI unit testing; added `test_crypto_prices.py` (6 tests) to `.github/workflows/lint.yml`. Export meaning change was already logged in the 20:39 UTC entry below before this PR.
+  - **I4 (PR #149, branch `fix/dashboard-sort-blanks-last`, Lint + Cloudflare green):** `site/templates/dashboard.html.j2` `sortTable()` now uses `cmpNum()` so `NaN`/blank numeric values (and empty strings on text columns) always sort last in both ascending and descending order. Rebuilt all 18 generated dashboard pages with `python site/build.py`.
+  - **I5 (PR #150, branch `fix/agents-stale-text`, Lint + Cloudflare green):** fixed the four stale passages in `AGENTS.md` (line 9 local PC EDGAR job since #87, line 151 all 7 page types per group including Signals, line 166 removed duplicate stale group-news bullet, line 258 `notes/from-stocks-builder.md` is in this repo, passed on by the manager).
+  - **I6 (PR #151, branch `fix/data-gate-all-companions`, Lint + Cloudflare green):** `data_gate.py` `price_files()` now lists `All/tape-data.js` and `All/news-data.js` as companions of `All/all-data.js`, and each theme and market/sector group's `news-data.js` as a companion of its `prices-data.js` (forward-slash relative paths). Added companion list and end-to-end restoration tests in `test_data_gate.py`.
+- **Didn't work / left undone:**
+  - Nothing merged yet — waiting on the manager's "OK to merge" comment on each PR.
+  - Note: on Windows locally, `history/test_backup` hits `[WinError 32]` deleting an open temp SQLite file and `monitoring/test_export_contract.py` hits a cp1252 stdout encoding error under `python -I`; both pass on Ubuntu GitHub Actions `lint` across all four PRs.
+- **Found:**
+  - `Crypto/Crypto_update_prices.py` already fetches a 365-day CoinGecko `market_chart/range` per coin, so I3 needed no extra API calls and stays within CoinGecko Demo's 365-day history cap.
+  - `monitoring/test_export_contract.py` requires `pct_1y` and `change_1y` to agree within 0.011, and `generate_export.py` formats `return_1yr` to 0 decimal places — keeping `return_1yr` as a whole-percent integer preserves contract compatibility.
+- **Open / waits on whom:**
+  - **Manager:** review and comment "OK to merge" on PRs #146 (I1), #147 (I2), #148 (I3), #149 (I4), #150 (I5), #151 (I6) (note: #146–#151 each add a top row to `CHANGELOG.md`, so later merges will need a quick `CHANGELOG.md` conflict resolution if merged in sequence).
+  - **Portfolio (via manager):** I3 export meaning change notice (see 20:39 UTC entry below) for crypto `return_1yr` / `pct_1y` / `change_1y`.
+
+## 2026-12-04 20:39 UTC · Export notice for I3 (crypto 1Y return); PRs #146 (I1) and #147 (I2) open
+
+- **Attempted:** working through the six assigned fixes I1–I6 (Antigravity trial).
+- **Done:**
+  - **I1 (PR #146, branch `fix/coarse-prices-track-record`):** fixed false `coarse_prices` drops in `history/bars.py` and `history/track_record.py` (require 60+ bars, extend nightly ~10-day fetches with stored closes, clear prior `coarse_prices` flags in `data_flags`, judge coarseness in `track_record.py` directly from 60+ daily bars; tests added for volatile normal stocks and PEPE). Production D1 rescore will happen on the first `update-history.yml` run after merge.
+  - **I2 (PR #147, branch `fix/signal-crash-fails-run`):** copied the #144 pattern to `.github/workflows/generate-signals.yml` (`id: groups` + final `Fail if the group signal run crashed` step).
+- **For the manager / portfolio (BEFORE I3 ships):**
+  - **Upcoming export meaning change (I3):** for Crypto coins (`sector == "Crypto"`), `return_1yr` in `Crypto/prices-data.js` — and therefore `return_1yr`, `change_1y`, `pct_1y`, `val_*_1y`, `profit_*_1y` in the daily export (`exports/YYYY-MM-DD.json` / `.csv`) — previously copied `change_ytd` (YTD). With I3, it will be a **real 1-year return** computed from CoinGecko 365-day history (same definition as equities: current price vs price ~365 days ago), and `null` when unknown or when a coin has less than a year of history. No field names, types, or `schema_version` (stays `2`) change; `null` is already allowed by `monitoring/export-contract.json`.
+- **Open:**
+  - **PR #146 (I1)** and **PR #147 (I2):** waiting on CI checks and the manager's OK to merge.
+  - **I3, I4, I5, I6:** building next.
+
 ## 2026-12-04 13:20 UTC · HANDOVER: #144 merged; no open `decided` issues
 
 **Done:** #144, PR #145 merged (`5a49d8b`) after the manager's OK and green Lint.
