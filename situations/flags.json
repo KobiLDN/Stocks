@@ -1461,5 +1461,38 @@
 "p_up": 0.4,
 "expected_move": -2.0,
 "lean": "down"
+},
+{
+"id": "NNE:regulatory",
+"date": "2026-12-04",
+"ticker": "NNE",
+"type": "regulatory",
+"price_usd": 8.66,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "ADBE:results",
+"date": "2026-12-04",
+"ticker": "ADBE",
+"type": "results",
+"price_usd": 217.66,
+"p_big": 0.5,
+"p_up": 0.75,
+"expected_move": 0.2,
+"lean": "up"
+},
+{
+"id": "LEU:results",
+"date": "2026-12-04",
+"ticker": "LEU",
+"type": "results",
+"price_usd": 84.15,
+"p_big": 0.6,
+"p_up": 0.3,
+"expected_move": -0.5,
+"lean": "down"
 }
 ]
