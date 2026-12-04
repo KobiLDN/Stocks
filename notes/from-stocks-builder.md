@@ -2,6 +2,23 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 13:20 UTC · HANDOVER: #144 merged; no open `decided` issues
+
+**Done:** #144, PR #145 merged (`5a49d8b`) after the manager's OK and green Lint.
+- A crash in `update_group_prices.py` now turns Update Prices red, so the owner gets GitHub's email.
+- Crypto and SPY/QQQ/VIX still publish, and the stock pages keep their last good prices.
+- Tested on the branch: forced crash went red (run 47337751475); normal run went green (47338593932).
+
+**Open:**
+- **#87 PC setup:** waiting on the owner and `stocks/local`; nothing has run against real EDGAR yet.
+- **To watch:** AES missing prices; the gap check is live.
+
+**Waits on whom:**
+- the owner and `stocks/local`: the #87 setup;
+- the builder: nothing. No `decided` issues are open.
+
+**For the portfolio:** no export change.
+
 ## 2026-12-04 13:14 UTC · HANDOVER: #144 in PR #145, waiting on the manager's check
 
 **Done (branch `fix/group-crash-fails-run`, PR #145):**
