@@ -179,6 +179,61 @@ class Run(unittest.TestCase):
         self.assertIn('"price_usd": 51', open(os.path.join(self.tmp, "sectors/tech/prices-data.js")).read())
         self.assertTrue(any("HARD unit_jump" in line for line in g.summary_lines(gate)))
 
+    def test_price_files_lists_companions(self):
+        pf = {path: companions for _, path, companions in g.price_files()}
+        self.assertEqual(pf["All/all-data.js"], ["All/tape-data.js", "All/news-data.js"])
+        for t in g.THEMES:
+            self.assertEqual(pf[f"{t}/prices-data.js"], [f"{t}/prices.json", f"{t}/news-data.js"])
+        group_paths = [p for p in pf if p.startswith(("markets/", "sectors/"))]
+        self.assertTrue(group_paths)
+        for p in group_paths:
+            folder = p.rsplit("/", 1)[0]
+            self.assertEqual(pf[p], [f"{folder}/news-data.js"])
+
+    def test_all_and_group_companions_restored_together(self):
+        # Set up All/all-data.js with a hard failure plus its companions, and a failing group + its news-data.js
+        old_files = {
+            "All/all-data.js": "window.ALL_DATA = " + json.dumps({"stocks": [row("AAA", 100), row("BBB", 50)]}) + ";\n",
+            "All/tape-data.js": "window.TAPE_DATA = {\"stocks\":[{\"ticker\":\"AAA\",\"price_usd\":100}]};\n",
+            "All/news-data.js": "window.NEWS_DATA = {\"updated\":\"old\",\"stocks\":[]};\n",
+            "markets/sp500/prices-data.js": "window.PRICES_DATA = " + json.dumps({"group": "sp500", "stocks": [row("AAA", 100), row("BBB", 50)]}) + ";\n",
+            "markets/sp500/news-data.js": "window.NEWS_DATA = {\"updated\":\"old-sp500\",\"stocks\":[]};\n",
+        }
+        new_files = {
+            "All/all-data.js": "window.ALL_DATA = " + json.dumps({"stocks": [row("AAA", 1.0), row("BBB", 51)]}) + ";\n",
+            "All/tape-data.js": "window.TAPE_DATA = {\"stocks\":[{\"ticker\":\"AAA\",\"price_usd\":1.0}]};\n",
+            "All/news-data.js": "window.NEWS_DATA = {\"updated\":\"new-bad\",\"stocks\":[]};\n",
+            "markets/sp500/prices-data.js": "window.PRICES_DATA = " + json.dumps({"group": "sp500", "stocks": [row("AAA", 1.0), row("BBB", 51)]}) + ";\n",
+            "markets/sp500/news-data.js": "window.NEWS_DATA = {\"updated\":\"new-bad-sp500\",\"stocks\":[]};\n",
+        }
+        for p, text in new_files.items():
+            os.makedirs(os.path.join(self.tmp, os.path.dirname(p)), exist_ok=True)
+            with open(os.path.join(self.tmp, p), "w", encoding="utf-8") as f:
+                f.write(text)
+        files = [
+            ("group", "markets/sp500/prices-data.js", ["markets/sp500/news-data.js"]),
+            ("all", "All/all-data.js", ["All/tape-data.js", "All/news-data.js"]),
+        ]
+
+        def read_new(p):
+            if p == g.STATUS_PATH:
+                return json.dumps(self.status)
+            try:
+                with open(os.path.join(self.tmp, p), encoding="utf-8") as f:
+                    return f.read()
+            except OSError:
+                return None
+
+        with mock.patch.object(g, "ROOT", self.tmp), mock.patch.object(g, "price_files", lambda: files), \
+             mock.patch.object(g, "context", lambda status, today: ctx(diag=status["diag"])):
+            gate = g.run(read_new=read_new, read_old=old_files.get, today=TODAY)
+
+        self.assertFalse(gate["ok"])
+        self.assertEqual(sorted(gate["kept_files"]), ["All/all-data.js", "markets/sp500/prices-data.js"])
+        for p, expected in old_files.items():
+            with open(os.path.join(self.tmp, p), encoding="utf-8") as f:
+                self.assertEqual(f.read(), expected, f"{p} was not restored")
+
 
 if __name__ == "__main__":
     unittest.main()

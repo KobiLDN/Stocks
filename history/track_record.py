@@ -229,7 +229,7 @@ def load(h):
     splits, divs = {}, {}
     for a in h.fetch_all("corporate_actions", ["symbol", "date", "kind"]):
         (splits if a["kind"] == "split" else divs).setdefault(a["symbol"], {})[a["date"]] = a["value"]
-    coarse = {f["symbol"] for f in h.fetch_all("data_flags", ["symbol", "date", "kind"]) if f["kind"] == "coarse_prices"}
+    coarse = set()  # coarseness is judged in build() from 60+ bars, not stale data_flags rows
     members = {}
     for m in h.fetch_all("asset_sectors", ["asset_id", "sector"]):
         members.setdefault(m["sector"], []).append(m["asset_id"])
@@ -292,6 +292,9 @@ def build(assets, runs, signals, bars, splits, divs, coarse, members, run_member
     ai_1m, random_1m = {}, {}      # run id -> 1-month excesses vs SPY (AI buy picks; every stock in its list)
     ai_1w, random_1w = {}, {}      # the same at 1 week: the early read for new runs
 
+    coarse_syms = set(coarse or ()) | {
+        sym for sym, sym_bars in bars.items() if coarse_closes([b["close"] for b in sym_bars])
+    }
     rows, groups = [], {}
     def add(group, key, horizon, pair):
         groups.setdefault(group, {}).setdefault(key, {}).setdefault(horizon, []).append(pair)
@@ -310,7 +313,7 @@ def build(assets, runs, signals, bars, splits, divs, coarse, members, run_member
         note = ""
         if s["asset_id"] in UNRELIABLE:
             entry, res, note = None, {}, UNRELIABLE[s["asset_id"]]
-        elif symbol in coarse or (symbol in bars and coarse_closes([b["close"] for b in bars[symbol]], 10)):
+        elif symbol in coarse_syms:
             entry, res, note = None, {}, "unreliable price (Yahoo rounds it too coarsely)"
         else:
             ser = series_for(symbol, a["exchange"]) if a else None
@@ -386,7 +389,7 @@ def build(assets, runs, signals, bars, splits, divs, coarse, members, run_member
         lists["own" if candidates else "today"] += 1
         for aid in candidates or members.get(run["sector"], []):
             a = assets.get(aid)
-            if not a or aid in UNRELIABLE or a["yahoo"] in coarse:
+            if not a or aid in UNRELIABLE or a["yahoo"] in coarse_syms:
                 continue
             ser = series_for(a["yahoo"], a["exchange"])
             if ser is None:

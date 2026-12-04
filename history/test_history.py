@@ -306,18 +306,25 @@ class RawBars(unittest.TestCase):
         self.assertEqual(bars.jump_flags(normal, set()), [])
 
     def test_coarse_series(self):
-        flat = [(f"d{i}", 0, 0, 0, 5e-06, 0) for i in range(6)]
+        flat = [(f"d{i}", 0, 0, 0, 5e-06, 0) for i in range(65)]
         self.assertTrue(bars.coarse(flat))
-        self.assertFalse(bars.coarse(flat[:3]))                                    # too few days to judge
+        self.assertFalse(bars.coarse(flat[:59]))                                   # too few days to judge
         b, _, _ = bars.to_raw(self.ROWS)
         self.assertFalse(bars.coarse(b))
 
     def test_coarse_by_step_size(self):
-        pepe = [5e-06, 4e-06, 5e-06, 6e-06, 5e-06, 4e-06, 5e-06, 6e-06, 7e-06, 5e-06]   # moves in 20% steps
+        pepe = ([5e-06, 4e-06, 5e-06, 6e-06, 5e-06, 4e-06, 5e-06, 6e-06, 7e-06, 5e-06] * 7)
         self.assertTrue(bars.coarse_closes(pepe))
-        btc = [73708.88, 74026.92, 75223.15, 74584.65, 75747.58, 75746.93]
+        self.assertTrue(bars.coarse_closes(pepe + [4.11e-06, 4.12e-06]))           # stray unrounded live bars
+        # Volatile normal stock (e.g. NVDA / MU): 2%+ moves over an 8-day nightly window,
+        # or 70 days of realistic 1.5-4% swings that still revisit price levels within 1%.
+        nvda_8d = [120.0, 122.5, 125.1, 127.8, 130.6, 133.4, 136.3, 139.2]
+        self.assertFalse(bars.coarse_closes(nvda_8d))
+        nvda_70d = [120.0 + ((i * 7) % 19) * 1.15 + (i % 5) * 0.37 for i in range(70)]
+        self.assertFalse(bars.coarse_closes(nvda_70d))
+        btc = [73708.88 + i * 11.2 for i in range(65)]
         self.assertFalse(bars.coarse_closes(btc))
-        pence = [1909.0, 1925.0, 1913.0, 1846.0, 1880.5, 1988.0]                        # BAE in pence
+        pence = [1909.0 + (i % 15) * 3.5 for i in range(65)]                        # BAE in pence
         self.assertFalse(bars.coarse_closes(pence))
 
     def test_float32_noise_rounded(self):
@@ -379,6 +386,35 @@ class BarsJob(Base):
     def test_mostly_failing_run_is_red(self):
         with mock.patch.object(bars, "fetch", side_effect=RuntimeError("yahoo down")), mock.patch.object(bars.time, "sleep"):
             self.assertEqual(bars.main(["--only", "AAPL,MSFT"]), 1)
+
+    def test_nightly_clears_false_coarse_flags_and_keeps_pepe(self):
+        # Seed 65 prior bars: NVDA is volatile but fine-grained; PEPE is rounded to 1e-06 steps.
+        d0 = _dt.date(2026, 9, 1)
+        prior = []
+        for k in range(65):
+            d = (d0 + _dt.timedelta(days=k)).isoformat()
+            p_nvda = 120.0 + ((k * 7) % 19) * 1.15 + (k % 5) * 0.37
+            prior.append(["NVDA", d, p_nvda, p_nvda, p_nvda, p_nvda, 1000, "USD", "old"])
+            p_pepe = (4e-06, 5e-06, 6e-06)[k % 3]
+            prior.append(["PEPE24478-USD", d, p_pepe, p_pepe, p_pepe, p_pepe, 1000, "USD", "old"])
+        self.h.write("daily_bars", bars.BAR_COLS, prior)
+        # Old false flag on NVDA from a past nightly run
+        self.h.write("data_flags", bars.FLAG_COLS, [["NVDA", "2026-10-01", "coarse_prices", "old", "old"]])
+
+        def fetch_8d(symbol, start, end):
+            if symbol == "NVDA":
+                # 8-day window where every close steps by 2%+ (previously triggered coarse_prices)
+                return [((_dt.date(2026, 11, 20) + _dt.timedelta(days=i)).isoformat(),
+                         120 + i * 3, 121 + i * 3, 119 + i * 3, round(120 * 1.02 ** i, 2), 100, 0, 0)
+                        for i in range(8)], "USD"
+            return [((_dt.date(2026, 11, 20) + _dt.timedelta(days=i)).isoformat(),
+                     5e-06, 6e-06, 4e-06, (4e-06, 5e-06, 6e-06)[i % 3], 100, 0, 0)
+                    for i in range(8)], "USD"
+
+        with mock.patch.object(bars, "fetch", side_effect=fetch_8d), mock.patch.object(bars.time, "sleep"):
+            self.assertEqual(bars.main(["--only", "NVDA,PEPE24478-USD"]), 0)
+        flagged = {r["symbol"] for r in self.h.run("SELECT symbol FROM data_flags WHERE kind = 'coarse_prices'")}
+        self.assertEqual(flagged, {"PEPE24478-USD"})
 
 
 class Backup(Base):
@@ -536,6 +572,54 @@ class TrackRecordBuild(Base):
         self.assertEqual(aapl[cols.index("provenance")], "live")
         self.assertEqual(out["names"]["AAPL"], "Apple")
         json.dumps(out)                                                       # serialisable
+
+    def test_volatile_stock_scored_while_pepe_unreliable(self):
+        h = self.h
+        h.sync_universe(self.universe, db.BENCHMARKS)
+        bars_rows = []
+        d0 = _dt.date(2026, 6, 1)
+        for k in range(90):
+            d = (d0 + _dt.timedelta(days=k)).isoformat()
+            # Volatile normal stock: steps 2%+ on the first 10 days, revisits levels over 90 days
+            p_nvda = round(100.0 * (1.02 ** k), 2) if k < 10 else round(115.0 + (k % 23) * 0.71, 2)
+            bars_rows.append(["NVDA", d, p_nvda, p_nvda, p_nvda, p_nvda + 0.5, 1000, "USD", "r"])
+            bars_rows.append(["SPY", d, 100 + k * 0.2, 100 + k * 0.2, 100 + k * 0.2, 100 + k * 0.2 + 0.1, 1000, "USD", "r"])
+            p_pepe = (4e-06, 5e-06, 6e-06)[k % 3]
+            bars_rows.append(["PEPE24478-USD", d, p_pepe, p_pepe, p_pepe, p_pepe, 1, "USD", "r"])
+        # Short 12-bar volatile series for AAPL (previously caught by coarse_closes(..., 10))
+        for k in range(12):
+            d = (d0 + _dt.timedelta(days=k)).isoformat()
+            p = round(200.0 * (1.03 ** k), 2)
+            bars_rows.append(["AAPL", d, p, p, p, p + 0.2, 1000, "USD", "r"])
+        h.write("daily_bars", bars.BAR_COLS, bars_rows)
+        # Stale false flag in data_flags must not cause track_record to drop NVDA
+        h.write("data_flags", bars.FLAG_COLS, [["NVDA", "2026-07-01", "coarse_prices", "old", "old"]])
+        h.write("signal_runs", snapshot.SIGNAL_RUN_COLS, [
+            ["AI:2026-06-01T07:00:00Z", "AI", "2026-06-01T07:00:00Z", "m", "live", "git:abc", None, None, None, None],
+            ["Crypto:2026-06-01T07:00:00Z", "Crypto", "2026-06-01T07:00:00Z", "m", "live", "r", None, None, None, None],
+        ])
+        h.write("signals", snapshot.SIGNAL_COLS, [
+            ["AI:2026-06-01T07:00:00Z", "ai", "NVDA", 1, "buy", 0.9, "x", None, None, None, None],
+            ["AI:2026-06-01T07:00:00Z", "ai", "AAPL", 2, "buy", 0.8, "x", None, None, None, None],
+            ["Crypto:2026-06-01T07:00:00Z", "ai", "PEPE", 1, "buy", 0.8, "x", None, None, None, None],
+        ])
+        h.write("run_universe", snapshot.RUN_UNIVERSE_COLS, [
+            ["AI:2026-06-01T07:00:00Z", "NVDA", "live"],
+            ["AI:2026-06-01T07:00:00Z", "AAPL", "live"],
+            ["Crypto:2026-06-01T07:00:00Z", "PEPE", "live"],
+        ])
+        out = tr.build(*tr.load(h), now=_dt.datetime(2026, 9, 15, 22, 0, tzinfo=UTC))
+        cols = out["columns"]
+        rows = {r[cols.index("ticker")]: r for r in out["rows"]}
+        self.assertEqual(rows["NVDA"][cols.index("note")], "")
+        self.assertIsNotNone(rows["NVDA"][cols.index("r1m")])
+        self.assertEqual(rows["AAPL"][cols.index("note")], "")
+        self.assertIsNotNone(rows["AAPL"][cols.index("r1w")])
+        self.assertTrue(rows["PEPE"][cols.index("note")].startswith("unreliable price"))
+        # Baselines must exclude PEPE (coarse) while scoring NVDA and AAPL
+        self.assertEqual(out["counts"]["scored"], 2)
+        self.assertEqual(out["counts"]["unreliable"], 1)
+        self.assertEqual(out["summary"]["baselines"]["random"]["1w"]["n"], 2)
 
 
 class TrackRecordBaselines(unittest.TestCase):

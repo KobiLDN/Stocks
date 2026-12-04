@@ -6,7 +6,7 @@ This file is for any AI or human contributor working in this repo.
 
 This session manages **Stocks only**. The portfolio dashboard is a separate project in the private repo `KobiLDN/portfolio-private` — see [Portfolio dashboard](#portfolio-dashboard-separate-private-repo) for what it reads from this site.
 
-**Everything runs in the cloud** (since Nov 2026). Code is edited in the web Claude container, the bots run on GitHub Actions (started by cron-job.org — see `WORKFLOW.md`), and the site is served by Cloudflare Pages. Nothing runs on a local PC: there are no `.bat` files, no local clones and no `dev` branch.
+**Almost everything runs in the cloud** (since Nov 2026). The bots run on GitHub Actions (started by cron-job.org — see `WORKFLOW.md`), and the site is served by Cloudflare Pages; there is no `dev` branch. The one local job is the weekly SEC EDGAR fundamentals download (#87, `docs/fundamentals-local.md`), which runs on the owner's PC because SEC blocks GitHub Actions IPs.
 
 Worktrees are disabled (`"worktree": false` in `.claude/settings.json`).
 
@@ -148,7 +148,7 @@ A move whose reference close doesn't exist (a listing under a year old has no 1Y
 
 **Prices:** `update_group_prices.py` (run by `update-prices.yml` after the theme price scripts, 3× a day) prices every stock in the groups and writes one compact `prices-data.js` into each group's folder, next to its pages. The format is the sector pages' `window.PRICES_DATA` plus `fx` and, per stock, `markets`, `sector`, `industry`, `themes`, `t212`, `currency` and `price_as_of`. Each page loads only its own group's file.
 
-**Pages:** `site/build.py` renders 6 page types per group (no Signals page until the groups get signal runs, #88 PR 8) from the same templates as the themes. The pages are two folders deep, so templates take `root` (`../` for themes, `../../` for groups); the group settings are generated in `group_configs()`, with shared wording from the Tech pages. Group dashboards add a "not on T212" mark and a "Hide stocks not on T212" box (`{% if s.t212 is defined %}` blocks, so the theme pages are unchanged).
+**Pages:** `site/build.py` renders all 7 page types per group (including Signals, #88 PR 8) from the same templates as the themes. The pages are two folders deep, so templates take `root` (`../` for themes, `../../` for groups); the group settings are generated in `group_configs()`, with shared wording from the Tech pages. Group dashboards add a "not on T212" mark and a "Hide stocks not on T212" box (`{% if s.t212 is defined %}` blocks, so the theme pages are unchanged).
 
 **All pages (#88 PR 7):** `update_group_prices.py` also writes `All/all-data.js` (`window.ALL_DATA`): every stock once, ~720 rows including the coins from `Crypto/prices-data.js`, with `markets`, `sector`, `themes` (keys `ai`, `megacap`, ...) and `t212`. The All Dashboard, Metrics, What-If and Heatmap pages load only that file and use `all-filters.js`: market / sector / theme selects, "Hide stocks not on T212", debounced search, all kept in the URL (`All/?theme=ai`, `?market=ftse100&t212=1`). The tables draw 50 rows at a time ("Show 50 more"; What-If totals still cover every filtered stock). The All Heatmap groups tiles by the 11 sectors + Crypto, biggest sector first, sized by market cap by default ("Size by: Market cap / Move"). All Charts shows the 3 biggest per theme, or the 6 biggest of one sector. **All News still reads the theme price files:** only those carry headlines until news is collected per #88 PR 8.
 
@@ -163,7 +163,6 @@ A move whose reference close doesn't exist (a listing under a year old has no 1Y
 - **Fundamentals:** at most once a day per stock, in `groups/fundamentals.json`, time-boxed to 15 min a run, with backoff.
 - **News:** Yahoo headlines + VADER sentiment for every live run's picks, each group's 5 biggest risers and fallers, then the theme stocks (in that order); at most every 6 h per stock, in `groups/news.json`, time-boxed to 6 min a run; lists older than 7 days are hidden.
 - **Failures:** a stock that fails keeps its last good row (`price_as_of` shows its age). If more than half fail, nothing is written and the step fails, but it can't block the theme prices.
-- **News:** not fetched for the groups yet (`news: []`, and the group News pages say so); per #88 it will cover signal picks and big movers only.
 - **Freshness:** `groups/status.json` is part of `/health`'s Prices stream.
 
 ## Adding a stock to an existing sector
@@ -255,7 +254,7 @@ Prices, market, signals and end-of-day bars are also written to a Cloudflare D1 
 
 Results appear in `signals-local.json` per sector under the `momentum` key and are displayed inline on each sector's `signals.html` below the AI picks, labelled `// Momentum Screener`.
 
-**Since #70 (variant `live-2`) the screen never changes an AI pick.** It used to upgrade `buy` → `strong_buy` and raise confidence; now `signal_meta.annotate_momentum()` only records `pre_momentum_label` (the AI's label), `post_momentum_label` (the same), `momentum_label` and `momentum_score` on each pick. Every run also carries `variant`, `prompt_version`, `code_commit` and `input_version` from `signal_meta.run_meta()`. **Bump `signal_meta.VARIANT` whenever the signal recipe changes on purpose**, so the track record can compare versions. Tell the portfolio via `notes/from-stocks-builder.md` (portfolio repo) before changing what `signal` means.
+**Since #70 (variant `live-2`) the screen never changes an AI pick.** It used to upgrade `buy` → `strong_buy` and raise confidence; now `signal_meta.annotate_momentum()` only records `pre_momentum_label` (the AI's label), `post_momentum_label` (the same), `momentum_label` and `momentum_score` on each pick. Every run also carries `variant`, `prompt_version`, `code_commit` and `input_version` from `signal_meta.run_meta()`. **Bump `signal_meta.VARIANT` whenever the signal recipe changes on purpose**, so the track record can compare versions. Tell the portfolio via `notes/from-stocks-builder.md` (in this repo; the manager passes it on) before changing what `signal` means.
 
 **Shadow trial (#92): ended by the owner on 22 Nov 2026.** Its past picks stay in D1 under `<sector>:<time>:shadow-runup-1`; `track_record.is_shadow()` keeps them out of every figure. No run makes a shadow call any more.
 
