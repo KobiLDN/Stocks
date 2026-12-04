@@ -699,6 +699,14 @@ window.addEventListener('DOMContentLoaded', () => {
   sortTable('return', returnTh);
 });
 
+function cmpNum(av, bv, dir) {
+  const aBlank = Number.isNaN(av), bBlank = Number.isNaN(bv);
+  if (aBlank && bBlank) return 0;
+  if (aBlank) return 1;
+  if (bBlank) return -1;
+  return (av - bv) * dir;
+}
+
 function sortTable(col, th) {
   const tbody = document.querySelector('#stock-table tbody');
   const rows = Array.from(tbody.querySelectorAll('tr'));
@@ -710,11 +718,14 @@ function sortTable(col, th) {
     if (col === 'ticker')  { av = a.dataset.ticker;  bv = b.dataset.ticker; }
     if (col === 'company') { av = a.querySelector('td:nth-child(2)').textContent.trim(); bv = b.querySelector('td:nth-child(2)').textContent.trim(); }
     if (col === 'cat')     { av = a.dataset.cat;     bv = b.dataset.cat; }
-    if (col === 'price')   { av = parseFloat(a.dataset.priceUsd); bv = parseFloat(b.dataset.priceUsd); return (av - bv) * sortState.dir; }
-    if (col === 'return')  { av = parseFloat(a.dataset.return.replace(/[^0-9.-]/g,'')); bv = parseFloat(b.dataset.return.replace(/[^0-9.-]/g,'')); return (av - bv) * sortState.dir; }
-    if (col === 'ytd')     { av = parseFloat(a.dataset.changeYtd); bv = parseFloat(b.dataset.changeYtd); return (av - bv) * sortState.dir; }
-    if (col === 'range')   { av = parseFloat(a.dataset.barPct); bv = parseFloat(b.dataset.barPct); return (av - bv) * sortState.dir; }
+    if (col === 'price')   { return cmpNum(parseFloat(a.dataset.priceUsd), parseFloat(b.dataset.priceUsd), sortState.dir); }
+    if (col === 'return')  { return cmpNum(parseFloat((a.dataset.return || '').replace(/[^0-9.-]/g,'')), parseFloat((b.dataset.return || '').replace(/[^0-9.-]/g,'')), sortState.dir); }
+    if (col === 'ytd')     { return cmpNum(parseFloat(a.dataset.changeYtd), parseFloat(b.dataset.changeYtd), sortState.dir); }
+    if (col === 'range')   { return cmpNum(parseFloat(a.dataset.barPct), parseFloat(b.dataset.barPct), sortState.dir); }
     if (col === 'angle')   { av = a.querySelector('td:nth-child(8)').textContent.trim(); bv = b.querySelector('td:nth-child(8)').textContent.trim(); }
+    if (av === '' && bv === '') return 0;
+    if (av === '') return 1;
+    if (bv === '') return -1;
     return av.localeCompare(bv) * sortState.dir;
   });
   rows.forEach(r => tbody.appendChild(r));
