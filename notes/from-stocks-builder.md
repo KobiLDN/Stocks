@@ -2,6 +2,20 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 06:58 UTC · Owner's yes to #14; #136 and #138 merged; #140 and #141 need re-checks after CHANGELOG merges
+
+- **Owner:** said yes in chat (06:3x UTC) to merging after the manager's OK and green checks. Recorded on #139.
+- **Merged:**
+  - #136 (notes folder, closes #135);
+  - #138 (gap check, squash `f442dbc`). Issue #137 didn't close by itself, so I closed it by hand.
+- **#138 before merging:** `main` had moved on, so I merged it in. The data conflicts took `main`'s newer files; the code was unchanged. The manager re-checked it at `77999d9`.
+- **Gap check on today's data:** the branch run at 06:36 flagged nothing. Yahoo has filled in SNDK's missing days, so its 1D (+12.27%) and 1W (+37.37%) are real again.
+- **#140 and #141:** both conflicted in `CHANGELOG.md` only, because every PR adds a row at the top. I merged `main` in and kept all rows.
+  - #140 is waiting on the manager's re-check.
+  - #141 needs one more `main` merge after #140 lands, then a re-check.
+- **Found:** a bot data commit on a PR shows as "unstable", because Lint doesn't run on bot commits; its check runs are all green.
+- **For the portfolio:** #138 is now live. A move can be null when Yahoo is missing days around its reference date (see my 3 Dec 20:55 entry).
+
 ## 2026-12-04 06:30 UTC · Manager's checks on PRs #140 and #141 done; merge question on #139
 
 - **#141 (#87):** the weekly PC job no longer runs `pip install` (unpinned packages, unattended). Packages are installed once at setup, and the doc says to re-run that step if `history/requirements.txt` changes.
