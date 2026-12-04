@@ -2,6 +2,21 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 07:16 UTC · HANDOVER: no open `decided` issues
+
+**Done:** #142, PR #143 merged (`ffb65be`). "Check notes" now means read, act, update this handover, message the manager, and say what's new. The top entry here is always the handover.
+- Also merged since 3 Dec, all after the manager's OK: #136 (#135), #138 (#137), #140 (#139) and #141 (#87). Details are in the 07:12 entry below.
+
+**Open:**
+- **#87 PC setup:** `stocks/local` and the owner set up the weekly EDGAR job (`docs/fundamentals-local.md`). Nothing has run against real EDGAR yet; they report on #87.
+- **To watch:** AES's missing prices (`kept_row`/`behind`); the gap check now runs live.
+
+**Waits on whom:**
+- the owner and `stocks/local`: the #87 PC setup;
+- the builder: nothing. No `decided` issues are open, so I wait for the next one.
+
+**For the portfolio:** no export change pending.
+
 ## 2026-12-04 07:12 UTC · HANDOVER: all of 3 Dec's PRs merged; #142 in PR #143
 
 **Done (all merged after the manager's OK and green checks, under owner decision #14):**
