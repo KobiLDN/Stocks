@@ -40,6 +40,7 @@ Rule: when a PR changes bot-side code, **run the script on the PR branch and com
 - **Soft (published, listed in `groups/status.json` `gate` and on `/health`):** a 1-day move of 25%+ (crypto 40%+), a 2:1-sized step, the same close 5 trading days running, a price older than its exchange's newest, a kept row (Yahoo returned nothing), and a **gap** (#137): fewer daily bars in the last 7 days than the stock's exchange has, judged against the exchange's most common count so a shared holiday flags nobody. Any move (1D, 1W, 1M, YTD, 1Y) whose reference close is older than the one most of its exchange's stocks use is left blank, because it would span the missing days.
 - A real move the owner has checked can be let through until a date in `monitoring/gate-overrides.json`: `{"TICKER": {"until": "YYYY-MM-DD", "reason": "..."}}`.
 - Missing values stay empty (`null`, shown as —): no made-up 52-week range and no +0.00% when a reference price is missing.
+- **A crash in `update_group_prices.py` fails the run (#144, owner decision #15).** Its step carries on so crypto and SPY/QQQ/VIX still publish, then the last step ("Fail if the group price update crashed") turns the run red, so GitHub emails the owner. The stock pages keep their last good prices.
 - `generate-export.yml` checks the new export against the portfolio's contract before committing it (`python monitoring/test_export_contract.py --check-latest`); a broken export isn't committed and the run fails.
 
 ## Monitoring — is the data fresh?
