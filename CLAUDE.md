@@ -17,6 +17,7 @@ Rules that apply to every session in this repo. Read before acting.
 - Bots push data updates directly to `main` — no PR needed
 - Never commit code directly to `main`
 - PR merge = goes live (Cloudflare deploys automatically)
+- **Who merges (owner decision #14, issue #139):** the builder may merge any PR itself once the manager has checked it and the automatic checks are green. The manager's check is a comment on the PR saying OK to merge, covering the current head commit; a later commit (other than the bots' data refresh) needs a new check. Anything risky still goes to the owner first, through the manager, before it is built: export or signal-meaning changes the portfolio hasn't been told about, deleting data, money rules or account data.
 
 ## Agora mode (see WORKFLOW.md for full protocol)
 
@@ -60,6 +61,7 @@ The owner's **manager** session (`stocks/cloud`) plans, keeps the owner's Decisi
 - **Open issues labelled `decided` are the owner's decisions.** At every session start, list them and work through them, oldest first.
 - **Close each one with the PR that does it** (`Closes #N` in the PR body), following the usual branch → PR → checks routine.
 - **If a `decided` issue looks wrong or risky, ask the owner in chat before doing it.** Examples: it contradicts an earlier decision, could break the portfolio export, or would expose account data.
+- **Questions for the owner go on GitHub too (#139).** Any question for the owner goes on the relevant issue or PR (or in `notes/`), plus the one-line message to the manager, as well as in your chat. A question asked only in chat never reaches the owner's Decision Desk. That includes asking the owner to confirm a permission such as #14.
 - **Tell the manager (#124).** When you finish a `decided` issue, or need the owner's answer on one, schedule a one-off message into the manager session `session_01J3rTmQA4upC5aXGozbqGyJ` (stocks/cloud): a scheduled task with `persistent_session_id`, about 2 minutes ahead. One line only, e.g. `stocks: #122 done (PR #125)` or `stocks: #122 needs an answer, see the issue`; details stay in the issue. The manager checks the work, puts any question on the owner's Decision Desk and replies through the issue.
 - **Planning and owner decisions belong to the manager**, not here. Ideas or open questions found while building go to the manager as issue comments, or to the owner in chat, not into new `decided` issues.
 - **These rules still apply:** the notes folder (log every piece of work in `notes/from-stocks-builder.md`; technical notes only) and no account data in this public repo.
