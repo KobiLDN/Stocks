@@ -1384,5 +1384,82 @@
 "p_up": 0.75,
 "expected_move": 4.8,
 "lean": "up"
+},
+{
+"id": "CNA.L:other",
+"date": "2026-12-04",
+"ticker": "CNA.L",
+"type": "other",
+"price_usd": 2.02,
+"p_big": 0.2,
+"p_up": 0.4,
+"expected_move": -1.8,
+"lean": "down"
+},
+{
+"id": "EL.PA:takeover",
+"date": "2026-12-04",
+"ticker": "EL.PA",
+"type": "takeover",
+"price_usd": 187.53,
+"p_big": 0.5,
+"p_up": 0.35,
+"expected_move": -2.1,
+"lean": "down"
+},
+{
+"id": "EL.PA:activist",
+"date": "2026-12-04",
+"ticker": "EL.PA",
+"type": "activist",
+"price_usd": 187.53,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": -3.5,
+"lean": "down"
+},
+{
+"id": "NG.L:regulatory",
+"date": "2026-12-04",
+"ticker": "NG.L",
+"type": "regulatory",
+"price_usd": 16.74,
+"p_big": 0.15,
+"p_up": 0.35,
+"expected_move": -0.5,
+"lean": "down"
+},
+{
+"id": "NBIS:financing",
+"date": "2026-12-04",
+"ticker": "NBIS",
+"type": "financing",
+"price_usd": 99.97,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": 1.0,
+"lean": "down"
+},
+{
+"id": "ORCL:legal",
+"date": "2026-12-04",
+"ticker": "ORCL",
+"type": "legal",
+"price_usd": 98.85,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "BAYN.DE:regulatory",
+"date": "2026-12-04",
+"ticker": "BAYN.DE",
+"type": "regulatory",
+"price_usd": 59.71,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -2.0,
+"lean": "down"
 }
 ]

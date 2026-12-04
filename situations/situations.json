@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 07:36",
+ "updated": "2026-12-04 15:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 35,
+ "count": 42,
  "situations": [
   {
    "ticker": "IREN",
@@ -244,32 +244,37 @@
    "price_at_flag": 260.89
   },
   {
-   "ticker": "BIIB",
+   "ticker": "VRTX",
    "type": "regulatory",
-   "source": null,
-   "title": "Biogen's Litifilimab FDA Filing Path for CLE",
-   "summary": "Biogen plans to file litifilimab with the FDA for cutaneous lupus (CLE) after positive Phase 3 results. The FDA's decision on approval is pending, with Breakthrough Therapy designation. Success could open a >$1B market; failure would be a major setback.",
+   "source": "Vertex Pharmaceuticals CEO Addresses Povetacicept Review Delay, Sees Major IgAN Opportunity",
+   "title": "Vertex Povetacicept FDA Review Delay",
+   "summary": "Vertex's povetacicept for IgAN faces an FDA review delay. CEO says questions are addressable, but the delay creates uncertainty about approval timeline and potential label.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "FDA approves litifilimab for CLE",
-     "probability": 0.65,
-     "move_pct": 15.0
+     "label": "FDA resolves delay, on track for approval",
+     "probability": 0.5,
+     "move_pct": 10.0
     },
     {
-     "label": "FDA rejects or delays approval",
-     "probability": 0.35,
-     "move_pct": -20.0
+     "label": "Delay extends, additional trials needed",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "FDA rejects or requires major changes",
+     "probability": 0.2,
+     "move_pct": -25.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.65,
-   "expected_move": 2.8,
-   "lean": "up",
-   "id": "BIIB:regulatory",
-   "first_flagged": "2026-12-02",
+   "p_up": 0.5,
+   "expected_move": -3.0,
+   "lean": "either way",
+   "id": "VRTX:regulatory",
+   "first_flagged": "2026-11-30",
    "last_seen": "2026-12-04",
-   "price_at_flag": 255.59
+   "price_at_flag": 527.8
   },
   {
    "ticker": "IREN",
@@ -303,34 +308,6 @@
    "first_flagged": "2026-12-03",
    "last_seen": "2026-12-03",
    "price_at_flag": 16.4
-  },
-  {
-   "ticker": "VRTX",
-   "type": "regulatory",
-   "source": "Vertex Pharmaceuticals CEO Addresses Povetacicept Review Delay, Sees Major IgAN Opportunity",
-   "title": "Vertex Povetacicept FDA Review Delay",
-   "summary": "Vertex's CEO addressed a review delay for povetacicept in IgAN, calling FDA questions addressable. The outcome of this regulatory review is pending and could significantly impact Vertex's pipeline value.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FDA approves povetacicept",
-     "probability": 0.6,
-     "move_pct": 12.0
-    },
-    {
-     "label": "FDA requires more data or rejects",
-     "probability": 0.4,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 1.2,
-   "lean": "up",
-   "id": "VRTX:regulatory",
-   "first_flagged": "2026-11-30",
-   "last_seen": "2026-12-04",
-   "price_at_flag": 527.8
   },
   {
    "ticker": "IMB.L",
@@ -399,39 +376,6 @@
    "price_at_flag": 408.08
   },
   {
-   "ticker": "TSLA",
-   "type": "takeover",
-   "source": "Tesla and SpaceX could merge by Christmas: Report",
-   "title": "Potential Tesla-SpaceX merger under discussion",
-   "summary": "Tesla and SpaceX in merger talks; no agreement reached yet; report suggests possible announcement by Christmas.",
-   "key_date": "2026-12-25",
-   "outcomes": [
-    {
-     "label": "No merger announced",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Merger announced",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Talks extended",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.3,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "TSLA:takeover",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-12-04",
-   "price_at_flag": 384.68
-  },
-  {
    "ticker": "ASML",
    "type": "regulatory",
    "source": "Update: Market Chatter: ASML's China Exports at Risk as Dutch Lawmakers Oppose US Bill",
@@ -463,6 +407,39 @@
    "first_flagged": "2026-11-26",
    "last_seen": "2026-12-04",
    "price_at_flag": 1303.08
+  },
+  {
+   "ticker": "BAYN.DE",
+   "type": "regulatory",
+   "source": null,
+   "title": "EPA glyphosate review decision due early 2027",
+   "summary": "The EPA is completing its review of glyphosate's human health risks, with a decision expected in early 2027. The outcome could affect Bayer's Roundup liability and stock valuation.",
+   "key_date": "2027-01-15",
+   "outcomes": [
+    {
+     "label": "Favorable EPA finding (glyphosate safe)",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Unfavorable EPA finding (carcinogenic link)",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Decision delayed beyond early 2027",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "BAYN.DE:regulatory",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 59.71
   },
   {
    "ticker": "CNA.L",
@@ -602,37 +579,37 @@
    "price_at_flag": 9.9
   },
   {
-   "ticker": "COO",
-   "type": "leadership",
-   "source": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
-   "title": "Cooper Companies CEO Search Continues",
-   "summary": "Cooper Companies is searching for a new CEO after the previous CEO's departure. The ongoing search creates uncertainty, and Q1 revenue guidance fell below consensus. The CEO appointment outcome could significantly impact the stock.",
+   "ticker": "BIIB",
+   "type": "regulatory",
+   "source": "Biogen Sees Path to Lupus Drug Filing After Phase 3 Skin Disease Win, SLE Setback",
+   "title": "Biogen's Lupus Drug FDA Breakthrough Tag",
+   "summary": "Biogen's skin lupus drug succeeded in Phase 3, but a SLE (systemic lupus) trial failed. FDA granted Breakthrough Therapy designation, but a filing path for lupus is still pending regulatory clarity.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Internal or less experienced CEO appointed",
+     "label": "FDA requests more data, delay",
      "probability": 0.4,
-     "move_pct": 5.0
+     "move_pct": -5.0
     },
     {
-     "label": "New CEO with strong track record appointed",
-     "probability": 0.35,
+     "label": "FDA accepts lupus filing, broad label",
+     "probability": 0.3,
      "move_pct": 15.0
     },
     {
-     "label": "No CEO appointed within month, search continues",
-     "probability": 0.25,
-     "move_pct": -10.0
+     "label": "Regulatory rejection or narrow label",
+     "probability": 0.3,
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.75,
-   "expected_move": 4.8,
-   "lean": "up",
-   "id": "COO:leadership",
-   "first_flagged": "2026-12-04",
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "BIIB:regulatory",
+   "first_flagged": "2026-12-02",
    "last_seen": "2026-12-04",
-   "price_at_flag": 57.78
+   "price_at_flag": 255.59
   },
   {
    "ticker": "IREN",
@@ -666,6 +643,39 @@
    "first_flagged": "2026-11-30",
    "last_seen": "2026-12-02",
    "price_at_flag": 14.87
+  },
+  {
+   "ticker": "ORCL",
+   "type": "legal",
+   "source": "Oracle Stocks Fall 1.69% After Court Lets $18 Billion Bondholder Suit Proceed",
+   "title": "$18 billion bondholder lawsuit proceeds",
+   "summary": "A court allowed an $18 billion bondholder lawsuit against Oracle to proceed. The outcome of this legal challenge poses a significant financial risk to the company.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Prolonged litigation / uncertainty",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Settled or dismissed favorably",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Liability found, damages awarded",
+     "probability": 0.2,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -4.5,
+   "lean": "down",
+   "id": "ORCL:legal",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 98.85
   },
   {
    "ticker": "SPCX",
@@ -734,6 +744,105 @@
    "price_at_flag": 197.21
   },
   {
+   "ticker": "EL.PA",
+   "type": "activist",
+   "source": "Why LVMH Has Dropped Out of Bidding for Giorgio Armani Stake",
+   "title": "Delfin ownership structure uncertainty",
+   "summary": "Uncertainty over the Del Vecchio family holding Delfin's ownership and governance creates strategic risk for EssilorLuxottica's control and direction.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Continued uncertainty / no change",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Stable governance resolution",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Governance crisis / control dispute",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "EL.PA:activist",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 187.53
+  },
+  {
+   "ticker": "COO",
+   "type": "leadership",
+   "source": "Cooper Cos. CEO Search Continues as Revenue Outlook Falls Short",
+   "title": "Cooper Companies CEO Search Ongoing",
+   "summary": "Cooper Companies reported Q4 earnings but guided Q1 below consensus. The CEO search continues, creating leadership uncertainty that could impact strategic direction and investor confidence.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Interim CEO extended, search drags on",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strong CEO hired, market reacts positively",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Weak CEO hire or failed search",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -2.5,
+   "lean": "down",
+   "id": "COO:leadership",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 57.78
+  },
+  {
+   "ticker": "EL.PA",
+   "type": "takeover",
+   "source": "Why LVMH Has Dropped Out of Bidding for Giorgio Armani Stake",
+   "title": "Bidding for Giorgio Armani stake",
+   "summary": "EssilorLuxottica is a final bidder for a 15% stake in Giorgio Armani. Winning could boost luxury positioning and earnings, while losing could signal strategic weakness.",
+   "key_date": "2027-03-01",
+   "outcomes": [
+    {
+     "label": "Loses Armani stake to rival",
+     "probability": 0.5,
+     "move_pct": -8.0
+    },
+    {
+     "label": "Wins Armani stake",
+     "probability": 0.35,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Bidding collapses / no deal",
+     "probability": 0.15,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.35,
+   "expected_move": -2.1,
+   "lean": "down",
+   "id": "EL.PA:takeover",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 187.53
+  },
+  {
    "ticker": "ALAB",
    "type": "product",
    "source": null,
@@ -765,6 +874,39 @@
    "first_flagged": "2026-12-03",
    "last_seen": "2026-12-03",
    "price_at_flag": 207.54
+  },
+  {
+   "ticker": "TSLA",
+   "type": "takeover",
+   "source": null,
+   "title": "Tesla-SpaceX merger talks unresolved",
+   "summary": "Tesla and SpaceX are in merger negotiations but no agreement yet; outcome could significantly impact both companies.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No decision, continuing talks",
+     "probability": 0.55,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Talks collapse",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Merger announced within month",
+     "probability": 0.15,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 0.45,
+   "p_up": 0.15,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "TSLA:takeover",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 384.68
   },
   {
    "ticker": "GSK",
@@ -856,6 +998,67 @@
    "price_at_flag": 424.59
   },
   {
+   "ticker": "NBIS",
+   "type": "financing",
+   "source": "Nebius Soars 35% in a Week on Snowflake Expansion and Nasdaq-100 Hopes: SemiAnalysis’ Dylan Patel Says It “Struck Gold”",
+   "title": "Nasdaq-100 index inclusion decision",
+   "summary": "Nebius is a candidate for Nasdaq-100 inclusion, which would trigger passive fund inflows. The decision is pending and could significantly impact the stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Not included in Nasdaq-100",
+     "probability": 0.7,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Included in Nasdaq-100",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.3,
+   "expected_move": 1.0,
+   "lean": "down",
+   "id": "NBIS:financing",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 99.97
+  },
+  {
+   "ticker": "CASY",
+   "type": "results",
+   "source": "Casey's General Stores (CASY) Reports Next Week: Wall Street Expects Earnings Growth",
+   "title": "Casey's General Stores Q3 earnings report due next week",
+   "summary": "Casey's reports fiscal Q3 results next week; earnings growth expected but stock may react sharply to any surprise.",
+   "key_date": "2026-12-08",
+   "outcomes": [
+    {
+     "label": "In-line results",
+     "probability": 0.4,
+     "move_pct": 1.0
+    },
+    {
+     "label": "Beat expectations",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Miss expectations",
+     "probability": 0.3,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -0.8,
+   "lean": "up",
+   "id": "CASY:results",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 691.55
+  },
+  {
    "ticker": "SAN.PA",
    "type": "financing",
    "source": "Sanofi weighs $35 billion bond sale to refinance Insmed buyout loan - Bloomberg",
@@ -915,6 +1118,39 @@
    "first_flagged": "2026-12-01",
    "last_seen": "2026-12-02",
    "price_at_flag": 150.37
+  },
+  {
+   "ticker": "CNA.L",
+   "type": "other",
+   "source": "Germany delays €12B Uniper IPO to April to allow final stake bids - Bloomberg",
+   "title": "Germany Delays Uniper IPO to April",
+   "summary": "Germany delayed the €12B Uniper IPO to April 2027 to allow final stake bids. The delay creates uncertainty about the IPO pricing and timing, affecting Centrica's potential stake value.",
+   "key_date": "2027-04-01",
+   "outcomes": [
+    {
+     "label": "IPO proceeds as planned, strong demand",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "IPO delayed further or downsized",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "IPO cancelled or stake sold privately",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.4,
+   "expected_move": -1.8,
+   "lean": "down",
+   "id": "CNA.L:other",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 2.02
   },
   {
    "ticker": "LITE",
@@ -983,39 +1219,6 @@
    "price_at_flag": 137.9
   },
   {
-   "ticker": "CASY",
-   "type": "results",
-   "source": "Casey's General Stores (CASY) Reports Next Week: Wall Street Expects Earnings Growth",
-   "title": "Casey's earnings report next week",
-   "summary": "Casey's General Stores reports quarterly earnings next week. Wall Street expects earnings growth; results could move stock significantly given recent run.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Earnings beat",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "In line with estimates",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Earnings miss",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.4,
-   "expected_move": -0.8,
-   "lean": "down",
-   "id": "CASY:results",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-03",
-   "price_at_flag": 691.55
-  },
-  {
    "ticker": "AVGO",
    "type": "results",
    "source": "Broadcom (AVGO) Heads Into December 9 Earnings With AI Chip Demand In Focus",
@@ -1075,6 +1278,39 @@
    "first_flagged": "2026-11-28",
    "last_seen": "2026-12-04",
    "price_at_flag": 280.55
+  },
+  {
+   "ticker": "NG.L",
+   "type": "regulatory",
+   "source": "National Grid submits $15.6bn plan to Ofgem for UK electricity upgrade",
+   "title": "Ofgem decision on £15.6bn grid plan",
+   "summary": "National Grid submitted its £15.6bn electricity network upgrade plan to regulator Ofgem. Approval or rejection will significantly impact future revenue and investment.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Partial approval / lower allowance",
+     "probability": 0.5,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Full approval of spending plan",
+     "probability": 0.35,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Rejection / major revisions required",
+     "probability": 0.15,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.35,
+   "expected_move": -0.5,
+   "lean": "down",
+   "id": "NG.L:regulatory",
+   "first_flagged": "2026-12-04",
+   "last_seen": "2026-12-04",
+   "price_at_flag": 16.74
   },
   {
    "ticker": "TSLA",
