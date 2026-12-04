@@ -27,12 +27,32 @@ def _num(x):
 
 def close_on_or_before(bars, day):
     """The last close dated on or before `day`, or None. bars: [(date, high, low, close, volume)]."""
+    b = bar_on_or_before(bars, day)
+    return b[3] if b else None
+
+
+def bar_on_or_before(bars, day):
     ref = None
     for b in bars:
         if b[0] > day:
             break
-        ref = b[3]
+        ref = b
     return ref
+
+
+def reference_dates(bars):
+    """The date of the reference close each move in moves() compares with (ISO text, or None when
+    there is none). A gap in the data shows up as a reference older than other stocks' (#137)."""
+    bars = [b for b in bars if _num(b[3])]
+    if len(bars) < 2:
+        return {}
+    last_date = bars[-1][0]
+    refs = {"1d": bars[-2],
+            "1w": bar_on_or_before(bars, last_date - timedelta(days=7)),
+            "1m": bar_on_or_before(bars, last_date - timedelta(days=30)),
+            "ytd": bar_on_or_before(bars, last_date.replace(month=1, day=1) - timedelta(days=1)),
+            "1y": bar_on_or_before(bars, last_date - timedelta(days=365))}
+    return {k: (b[0].isoformat() if b else None) for k, b in refs.items()}
 
 
 def pct(last, ref, digits=2):

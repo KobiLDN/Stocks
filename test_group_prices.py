@@ -146,6 +146,13 @@ class News(unittest.TestCase):
             order = gp.news_wanted({"x": g}, assets, prices, picks={"D", "ZZ"}, themed={"C", "A"})
         self.assertEqual(order, ["D.Y", "A.Y", "G.Y", "C.Y"])   # pick, faller, riser, theme (A already in)
 
+    def test_unknown_1d_is_not_a_mover(self):              # #137: a blank 1D crashed the sort
+        assets = {t: {"yahoo": t + ".Y"} for t in "ABC"}
+        prices = {"A.Y": {"change_1d": 1.0}, "B.Y": {"change_1d": None}, "C.Y": {"change_1d": -2.0}}
+        with unittest.mock.patch.object(gp, "MOVERS_PER_GROUP", 1):
+            order = gp.news_wanted({"x": {"tickers": list("ABC")}}, assets, prices, picks=set(), themed=set())
+        self.assertEqual(order, ["C.Y", "A.Y"])
+
     def test_refresh_due_only_and_keeps_old_on_failure(self):
         fresh = (self.NOW - timedelta(hours=1)).isoformat()
         old = (self.NOW - timedelta(hours=9)).isoformat()
@@ -345,3 +352,61 @@ class Numbers(unittest.TestCase):
         self.assertEqual((r["price_gbp"], r["low_gbp"], r["high_gbp"]), (12.0, 0.512, None))
         self.assertIsNone(r["change_1w"])
         self.assertEqual(gp.numberize(r), r)                            # numbers stay as they are
+
+
+class GapCheck(unittest.TestCase):
+    """#137: a stock missing days in its last week is flagged; a holiday the whole exchange shares isn't."""
+    TODAY = date(2026, 12, 2)                                        # Wednesday
+
+    def series(self, skip=()):
+        """Weekday bars 2026-10-01 .. 2026-12-02, leaving out the dates in `skip`."""
+        b = [x for x in bars([100 + i for i in range(45)], start=date(2026, 10, 1)) if x[0] not in skip]
+        return [x for x in b if x[0] <= self.TODAY]
+
+    def test_missing_days_flagged_and_1d_blanked(self):
+        gap_days = {date(2026, 11, 26), date(2026, 11, 27), date(2026, 11, 30), date(2026, 12, 1)}
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B", "C")}
+        prices["SNDK"] = gp.stats(self.series(skip=gap_days), self.TODAY)
+        self.assertEqual(prices["SNDK"]["change_1d"], prices["SNDK"]["change_1w"])     # the bug #137 describes
+        week = prices["SNDK"]["change_1w"]
+        gaps = gp.apply_gaps(prices, {y: "NASDAQ" for y in prices})
+        self.assertEqual(list(gaps), ["SNDK"])
+        self.assertIn("1 of 5 trading days in the last week", gaps["SNDK"])
+        self.assertIn("previous close 2026-11-25 (NASDAQ 2026-12-01): 1D left blank", gaps["SNDK"])
+        self.assertIsNone(prices["SNDK"]["change_1d"])               # it spanned the missing days: unknown
+        self.assertEqual(prices["SNDK"]["change_1w"], week)         # 1W's reference (25 Nov) is everyone's
+        self.assertIsNotNone(prices["A"]["change_1d"])
+
+    def test_gap_reaching_past_the_week_blanks_1w_too(self):
+        """SanDisk on 3 Dec 2026: no bars from 20 Nov, so 1D and 1W both compared with 19 Nov."""
+        gap_days = {date(2026, 11, d) for d in (20, 23, 24, 25, 26, 27, 30)} | {date(2026, 12, 1)}
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B", "C")}
+        prices["SNDK"] = gp.stats(self.series(skip=gap_days), self.TODAY)
+        month = prices["SNDK"]["change_1m"]
+        gaps = gp.apply_gaps(prices, {y: "NASDAQ" for y in prices})
+        self.assertIn("previous close 2026-11-19 (NASDAQ 2026-12-01): 1D and 1W left blank", gaps["SNDK"])
+        self.assertIsNone(prices["SNDK"]["change_1d"])
+        self.assertIsNone(prices["SNDK"]["change_1w"])
+        self.assertEqual(prices["SNDK"]["change_1m"], month)         # 1M's reference (2 Nov) is fine
+        self.assertIsNotNone(month)
+        self.assertIsNotNone(prices["A"]["change_1w"])
+
+    def test_gap_at_the_month_reference_blanks_only_1m(self):
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B", "C")}
+        prices["X"] = gp.stats(self.series(skip={date(2026, 10, 30), date(2026, 11, 2)}), self.TODAY)
+        gaps = gp.apply_gaps(prices, {y: "NYSE" for y in prices})
+        self.assertEqual(gaps, {"X": "1M reference close 2026-10-29 (NYSE 2026-11-02): 1M left blank"})
+        self.assertIsNone(prices["X"]["change_1m"])
+        self.assertIsNotNone(prices["X"]["change_1d"])
+        self.assertIsNotNone(prices["X"]["change_1w"])
+
+    def test_shared_holiday_not_flagged(self):
+        holiday = {date(2026, 11, 26)}                               # every NYSE stock misses Thanksgiving
+        prices = {y: gp.stats(self.series(skip=holiday), self.TODAY) for y in ("A", "B", "C")}
+        self.assertEqual(gp.apply_gaps(prices, {y: "NYSE" for y in prices}), {})
+
+    def test_behind_is_left_to_laggards(self):
+        prices = {y: gp.stats(self.series(), self.TODAY) for y in ("A", "B")}
+        prices["OLD"] = gp.stats(self.series(skip={self.TODAY}), self.TODAY)
+        self.assertEqual(gp.apply_gaps(prices, {y: "NYSE" for y in prices}), {})
+        self.assertEqual(gp.laggards(prices, {y: "NYSE" for y in prices}), ["OLD"])

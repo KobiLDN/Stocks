@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-03 20:35",
+ "updated": "2026-12-04 06:32",
  "fx": {
-  "USD": 1.2969160079956055,
-  "EUR": 1.198799967765808,
-  "JPY": 208.5240020751953,
-  "CHF": 1.1054600477218628,
-  "CAD": 1.850250005722046,
-  "AUD": 1.9577200412750244,
-  "HKD": 10.156999588012695
+  "USD": 1.2945151329040527,
+  "EUR": 1.1972999572753906,
+  "JPY": 208.13900756835938,
+  "CHF": 1.102180004119873,
+  "CAD": 1.8474899530410767,
+  "AUD": 1.9666199684143066,
+  "HKD": 10.138999938964844
  },
  "groups": {
   "sp500": {
@@ -117,7 +117,8 @@
   }
  },
  "missing": [
-  "AES"
+  "AES",
+  "TECH"
  ],
  "themes": {
   "AI": {
@@ -839,7 +840,6 @@
    "T",
    "TDG",
    "TDY",
-   "TECH",
    "TEL",
    "TER",
    "TFC",
@@ -940,18 +940,25 @@
   ],
   "series": {},
   "flat": {},
-  "currency": {}
+  "currency": {},
+  "gap": {}
  },
  "all": {
   "path": "All/all-data.js",
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-03T20:36:46Z",
+  "checked_at": "2026-12-04T06:36:58Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
+   {
+    "file": "markets/europe/prices-data.js",
+    "ticker": "CFR.SW",
+    "check": "behind",
+    "detail": "price from 2026-12-02, SIX has 2026-12-03"
+   },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
@@ -967,6 +974,12 @@
    {
     "file": "groups/status.json",
     "ticker": "AES",
+    "check": "kept_row",
+    "detail": "no price from Yahoo this run; last good row kept"
+   },
+   {
+    "file": "groups/status.json",
+    "ticker": "TECH",
     "check": "kept_row",
     "detail": "no price from Yahoo this run; last good row kept"
    }
