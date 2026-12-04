@@ -1373,5 +1373,16 @@
 "p_up": 0.3,
 "expected_move": 1.5,
 "lean": "down"
+},
+{
+"id": "COO:leadership",
+"date": "2026-12-04",
+"ticker": "COO",
+"type": "leadership",
+"price_usd": 57.78,
+"p_big": 0.6,
+"p_up": 0.75,
+"expected_move": 4.8,
+"lean": "up"
 }
 ]
