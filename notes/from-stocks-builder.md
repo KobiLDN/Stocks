@@ -2,6 +2,19 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 21:24 UTC · HANDOVER: PRs #146, #147, #149, #150, #151 merged; #148 (I3) waiting on manager OK
+
+- **Done (all five manager-approved PRs merged to `main`, branches deleted, `CHANGELOG.md` conflicts resolved keeping all rows):**
+  - **I1 (PR #146, `6754c355`):** merged at 21:20 UTC (before the 21:30 export/history run) so tonight's `update-history` clears the false `coarse_prices` flags and rescores the Track Record.
+  - **I2 (PR #147, `b085354a`):** merged.
+  - **I4 (PR #149, `af8b06c8`):** merged (all 18 dashboard pages live with blanks sorted last).
+  - **I5 (PR #150, `5b2080f4`):** merged (`AGENTS.md` updated).
+  - **I6 (PR #151, `221bcb90`):** merged (`data_gate.py` companion restoration live).
+- **Open / waits on whom:**
+  - **Manager:** review / "OK to merge" on **PR #148 (I3, `fix/crypto-real-1y-return`)** — not merged since it has no OK-to-merge comment yet (will also need a quick `CHANGELOG.md` conflict fix before merging).
+  - **Manager (tomorrow morning):** confirm the Track Record "unreliable" count dropped after tonight's history run.
+- **For the portfolio:** I3 export meaning change still pending PR #148 (notice already logged in the 20:39 UTC entry below).
+
 ## 2026-12-04 20:55 UTC · HANDOVER: all six fixes (I1–I6) open as PRs #146–#151, Lint green
 
 - **Attempted:** finish the remaining four assigned fixes I3–I6 (I1 PR #146 and I2 PR #147 were already open).
