@@ -28,7 +28,7 @@ BAR_COLS = ["symbol", "date", "open", "high", "low", "close", "volume", "currenc
 ACTION_COLS = ["symbol", "date", "kind", "value", "currency", "run_id"]
 FLAG_COLS = ["symbol", "date", "kind", "detail", "run_id"]
 SPLIT_RATIOS = (2, 3, 4, 5, 8, 10, 15, 20, 25, 30, 40, 50)
-FLAG_KINDS = ("split_like_jump", "unit_jump")
+FLAG_KINDS = ("split_like_jump", "unit_jump", "coarse_prices")
 TOLERANCE = 0.06   # a split day can also move a few % on the day
 FALLBACK_CURRENCY = {"lse_pence": "GBp", "jpy": "JPY", "sar": "SAR"}
 
@@ -108,24 +108,34 @@ def jump_flags(bars, split_dates):
     return flags
 
 
-COARSE_TICK = 0.01   # price steps of 1%+ of the price make returns meaningless
+COARSE_TICK = 0.01    # price steps of 1%+ of the price make returns meaningless
+COARSE_MIN_BARS = 60  # ~3 months of bars so volatile normal stocks aren't flagged
 
 
-def coarse_closes(closes, min_bars=5):
+def coarse_closes(closes, min_bars=COARSE_MIN_BARS):
     """True when Yahoo rounds a series so hard that returns are meaningless: PEPE (~$0.000005)
-    only moves in $0.000001 steps, i.e. 20% jumps. Either almost no distinct prices, or the
-    smallest step between distinct prices is 1%+ of the typical price."""
+    only moves in $0.000001 steps, i.e. 20% jumps. Requires `min_bars` closes (60+ by default)
+    so a volatile stock moving 1%+ a day over a short window isn't misread as rounded.
+    Either almost no distinct prices, the smallest step between distinct prices is 1%+ of the
+    typical price, or almost all closes sit on a few coarse levels (even with stray intraday bars)."""
     closes = [c for c in closes if c]
     if len(closes) < min_bars:
         return False
     levels = sorted(set(closes))
     if len(levels) <= 2:
         return True
-    step = min(b - a for a, b in zip(levels, levels[1:]))
-    return step / sorted(closes)[len(closes) // 2] >= COARSE_TICK
+    median = sorted(closes)[len(closes) // 2]
+    steps = [b - a for a, b in zip(levels, levels[1:])]
+    if min(steps) / median >= COARSE_TICK:
+        return True
+    if len(levels) <= max(4, len(closes) // 5):
+        steps_sorted = sorted(steps)
+        if steps_sorted[len(steps_sorted) // 2] / median >= COARSE_TICK:
+            return True
+    return False
 
 
-def coarse(bars, min_bars=5):
+def coarse(bars, min_bars=COARSE_MIN_BARS):
     return coarse_closes([b[4] for b in bars], min_bars)
 
 
@@ -199,10 +209,12 @@ def main(argv=None):
 
     try:
         # Flags in the window are recomputed from scratch (a split Yahoo reports a day late
-        # turns yesterday's split_like_jump into a recorded split).
-        kinds = ", ".join(f"'{k}'" for k in FLAG_KINDS)
+        # turns yesterday's split_like_jump into a recorded split). coarse_prices is a
+        # series-wide flag dated today, so clear any earlier ones in scope before rechecking.
+        bar_kinds = ", ".join(f"'{k}'" for k in FLAG_KINDS if k != "coarse_prices")
         scope = f" AND symbol IN ({', '.join(lit(s) for s in insts)})" if args.only else ""
-        h.run(f"DELETE FROM data_flags WHERE date >= {lit(start.isoformat())} AND kind IN ({kinds}){scope}")
+        h.run(f"DELETE FROM data_flags WHERE ((date >= {lit(start.isoformat())} AND kind IN ({bar_kinds})) "
+              f"OR kind = 'coarse_prices'){scope}")
         for i, symbol in enumerate(todo, 1):
             if written + len(pending["bars"]) >= args.budget:
                 print(f"  budget reached after {i - 1} instruments — run again to continue")
@@ -227,9 +239,18 @@ def main(argv=None):
             if used != symbol:              # stored under our symbol; fix universe.yaml to silence
                 pending["flags"].append([symbol, today.isoformat(), "yahoo_symbol",
                                          f"no data for {symbol}; fetched as {used}", run_id])
-            if coarse(bars):
+            closes = [b[4] for b in bars]
+            if len(closes) < COARSE_MIN_BARS and coarse_closes(closes, min_bars=2):
+                # Nightly runs fetch only ~10 days, too short to separate a volatile stock from a
+                # rounded coin; extend with stored closes so coarseness is judged on 60+ bars.
+                prev = h.run(f"SELECT close FROM daily_bars WHERE symbol = {lit(symbol)} "
+                             f"AND date < {lit(bars[0][0])} AND close IS NOT NULL "
+                             f"ORDER BY date DESC LIMIT {COARSE_MIN_BARS}")
+                closes = [r["close"] for r in prev] + closes
+            if coarse_closes(closes):
                 pending["flags"].append([symbol, today.isoformat(), "coarse_prices",
-                                         f"only {len(set(b[4] for b in bars))} distinct closes in {len(bars)} days", run_id])
+                                         f"only {len(set(c for c in closes if c))} distinct closes in {len(closes)} days",
+                                         run_id])
             if not currency:
                 currency = "USD" if aid not in universe["assets"] else FALLBACK_CURRENCY.get(special, "USD")
                 pending["flags"].append([symbol, today.isoformat(), "currency_missing", f"assumed {currency}", run_id])
