@@ -2,6 +2,27 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-04 13:14 UTC · HANDOVER: #144 in PR #145, waiting on the manager's check
+
+**Done (branch `fix/group-crash-fails-run`, PR #145):**
+- `update-prices.yml`: the group updater step keeps `continue-on-error` and gets `id: groups`.
+- A new last step, "Fail if the group price update crashed", turns the run red with an `::error::`, so the owner gets GitHub's email.
+- **Tested:**
+  - forced crash, run 47337751475: red. Crypto and the market file were published; no stock price file changed;
+  - crash removed, run 47338593932: green, and the new step was skipped.
+- **Not done (optional in #144):** a `groups/status.json` entry for `/health`. The file is written by the updater that crashed, and the red run plus email is the alert. The PR says so.
+
+**Open:**
+- **PR #145:** waiting on the manager's check, then I merge.
+- **#87 PC setup:** waiting on the owner and `stocks/local`; nothing has run against real EDGAR yet.
+- **To watch:** AES missing prices.
+
+**Waits on whom:**
+- the manager: the check of PR #145;
+- the owner and `stocks/local`: the #87 setup.
+
+**For the portfolio:** no export change.
+
 ## 2026-12-04 07:16 UTC · HANDOVER: no open `decided` issues
 
 **Done:** #142, PR #143 merged (`ffb65be`). "Check notes" now means read, act, update this handover, message the manager, and say what's new. The top entry here is always the handover.
