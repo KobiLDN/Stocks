@@ -40,6 +40,7 @@ It **refuses to run without the three D1 variables** (exit 2), so a scheduled ru
 4. **Windows variables (the owner types them):**
    - Run `rundll32 sysdm.cpl,EditEnvironmentVariables`, and under *User variables* add `CLOUDFLARE_ACCOUNT_ID`, `D1_DATABASE_ID` and `D1_API_TOKEN`.
    - Use the same account and database IDs as the GitHub `production` environment.
+   - If SEC rejects the default noreply User-Agent with 403 (decision #13 fallback), also add `SEC_USER_AGENT` under *User variables* with your contact line (e.g. `KobiLDN-Stocks you@example.com`) so no personal email is stored in this public repo.
    - Open a new PowerShell window afterwards, so it sees them.
 5. **Check with two companies:**
    ```powershell
