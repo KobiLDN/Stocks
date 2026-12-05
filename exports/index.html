@@ -171,7 +171,7 @@
     <div class="header-left">
       <div class="header-label">// DATA EXPORT</div>
       <h1>Daily <span>Export</span></h1>
-      <div class="header-sub">176 stocks · metrics · what-if · news sentiment · AI signals</div>
+      <div class="header-sub"><span id="export-sub-count">All</span> stocks · metrics · what-if · news sentiment · AI signals</div>
     </div>
     <div class="sector-switcher">
       <a class="sector-card hub-card" href="../index.html">
@@ -308,6 +308,7 @@ async function loadSnapshot(date) {
 
     document.getElementById('m-generated').textContent = utcToBST(data.generated || date);
     document.getElementById('m-total').textContent     = data.total + ' stocks';
+    const subc = document.getElementById('export-sub-count'); if (subc && data.total) subc.textContent = data.total;
     document.getElementById('m-json-size').textContent = fmt(jsonText.length);
     document.getElementById('m-csv-size').textContent  = fmt(csvText.length);
     document.getElementById('json-size-label').textContent = fmt(jsonText.length);
