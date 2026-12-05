@@ -216,6 +216,7 @@
       <button class="sort-btn" data-window="day" onclick="setWindow('day', this)">Last 24h</button>
       <button class="sort-btn" data-window="week" onclick="setWindow('week', this)">Last Week</button>
     </div>
+    <button class="sort-btn" id="post-filter-btn" onclick="togglePostsOnly(this)" title="Show only headlines quoting social posts or direct statements from market-moving figures">Posts &amp; Quotes <span id="post-filter-count"></span></button>
     <span class="row-count">Showing <span id="news-count">—</span> articles</span>
   </div>
 </header>
@@ -233,6 +234,7 @@
 </div><!-- /.page-main -->
 </div><!-- /.right-side -->
 
+<script src="post-tags.js"></script>
 <script src="rss-data.js"></script>
 <script>
   const SOURCE_LABELS = {
@@ -274,6 +276,13 @@
   let activeSource = 'all';
   let searchQuery = '';
   let timeWindow  = 'all';
+  let postsOnly   = false;
+
+  function togglePostsOnly(btn) {
+    postsOnly = !postsOnly;
+    btn.classList.toggle('active', postsOnly);
+    renderFeed();
+  }
 
   function setSort(mode, btn) {
     sortMode = mode;
@@ -321,6 +330,13 @@
       items = items.filter(n => n.published && n.published >= cutoff);
     }
 
+    const postHits = items.filter(n => n._postTag).length;
+    const pcnt = document.getElementById('post-filter-count');
+    if (pcnt) pcnt.textContent = postHits ? '(' + postHits + ')' : '';
+    if (postsOnly) {
+      items = items.filter(n => n._postTag);
+    }
+
     const sorted = [...items].sort((a, b) => {
       switch (sortMode) {
         case 'oldest':   return (a.published || 0) - (b.published || 0);
@@ -349,6 +365,7 @@
         '<div class="news-body">' +
           '<div class="news-meta-top">' +
             '<span class="src-badge src-' + n.source + '">' + escapeHtml(n.label) + '</span>' +
+            (n._postTag && typeof postTagBadgeHtml === 'function' ? postTagBadgeHtml(n._postTag, '') : '') +
             '<span class="news-time">' + timeAgo(n.published) + '</span>' +
           '</div>' +
           '<a class="news-headline" href="' + escapeHtml(n.url) + '" target="_blank" rel="noopener">' + escapeHtml(n.title) + '</a>' +
@@ -375,7 +392,9 @@
   }
 
   function init(data) {
-    window._rssItems = data.articles || [];
+    window._rssItems = (data.articles || []).map(a => Object.assign({}, a, {
+      _postTag: typeof tagMarketPost === 'function' ? tagMarketPost(a.title, a.summary) : null,
+    }));
     if (data.generated_utc) {
       const _fmt = typeof fmtDate === 'function' ? fmtDate : function(x){return x;};
       document.getElementById('feed-updated').textContent = _fmt(data.generated_utc);

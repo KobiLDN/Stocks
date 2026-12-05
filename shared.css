@@ -895,3 +895,28 @@ footer {
   .header-left { flex-shrink: 1; min-width: 0; }
   .header-sub { white-space: normal; overflow-wrap: anywhere; }
 }
+
+/* ---- Market-moving post / quote badges on News pages (#40, Decision #12) ---- */
+.post-tag-badge {
+  display: inline-flex;
+  align-items: center;
+  font-family: 'IBM Plex Mono', monospace;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  padding: 2px 7px;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: opacity 0.15s;
+}
+.post-tag-badge:hover { opacity: 0.85; }
+.post-tag-social {
+  background: rgba(255, 107, 53, 0.14);
+  color: var(--accent2);
+  border: 1px solid rgba(255, 107, 53, 0.35);
+}
+.post-tag-quote {
+  background: rgba(245, 158, 11, 0.13);
+  color: var(--amber);
+  border: 1px solid rgba(245, 158, 11, 0.35);
+}

@@ -37,6 +37,9 @@ jobs:
       - name: Freshness rules tests
         run: node --test monitoring/freshness.test.js
 
+      - name: Market-moving post tagger tests
+        run: node --test post-tags.test.js
+
       - name: History database tests
         run: |
           pip install -q pyyaml requests
