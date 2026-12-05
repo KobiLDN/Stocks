@@ -29,8 +29,9 @@ filers are covered: US companies. Foreign filers (20-F, IFRS) and UK stocks have
 quarters here; they are counted as "no data" and left out of fundamentals rules (#87).
 
 SEC fair access: at most 10 requests a second, with a User-Agent naming the app and a contact. This job
-stays at about 4 a second and backs off on 403/429. The User-Agent is the owner's choice (Decision Desk
-#13); it lives only in USER_AGENT below.
+stays at about 4 a second and backs off on 403/429. The default User-Agent is the owner's choice
+(Decision Desk #13) in USER_AGENT below; set SEC_USER_AGENT in the environment to override it locally
+(e.g. with a personal contact email) without putting a personal email in this public repo.
 """
 import argparse
 import datetime as dt
@@ -43,6 +44,12 @@ from history.db import HistoryError, connect, iso, load_universe, utc_now
 D1_VARS = ("CLOUDFLARE_ACCOUNT_ID", "D1_DATABASE_ID", "D1_API_TOKEN")
 
 USER_AGENT = "KobiLDN-Stocks/1.0 (https://github.com/KobiLDN/Stocks; KobiLDN@users.noreply.github.com)"
+
+
+def sec_user_agent():
+    """User-Agent for SEC EDGAR requests: SEC_USER_AGENT env var if set (keeps a personal
+    contact email out of this public repo, decision #13 fallback), else USER_AGENT."""
+    return (os.environ.get("SEC_USER_AGENT") or "").strip() or USER_AGENT
 TICKERS_URL = "https://www.sec.gov/files/company_tickers.json"
 FACTS_URL = "https://data.sec.gov/api/xbrl/companyfacts/CIK{cik:010d}.json"
 REQUEST_GAP_S = 0.25            # ~4 requests a second; SEC allows 10
@@ -215,7 +222,7 @@ class SEC:
     def __init__(self, session=None, gap=REQUEST_GAP_S):
         import requests
         self.s = session or requests.Session()
-        self.s.headers.update({"User-Agent": USER_AGENT, "Accept-Encoding": "gzip, deflate"})
+        self.s.headers.update({"User-Agent": sec_user_agent(), "Accept-Encoding": "gzip, deflate"})
         self.gap, self.last, self.calls = gap, 0.0, 0
 
     def get(self, url):

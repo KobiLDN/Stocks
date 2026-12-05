@@ -162,12 +162,26 @@ class Client(unittest.TestCase):
 
     def test_user_agent_and_backoff(self):
         s = self.session([429, 403, 200])
-        with mock.patch.object(f.time, "sleep") as sleep:
+        env = {k: v for k, v in os.environ.items() if k != "SEC_USER_AGENT"}
+        with mock.patch.dict(os.environ, env, clear=True), mock.patch.object(f.time, "sleep") as sleep:
             sec = f.SEC(session=s)
             self.assertEqual(sec.get("https://data.sec.gov/x"), {"ok": True})
         self.assertEqual(s.headers["User-Agent"], f.USER_AGENT)
         self.assertEqual(s.get.call_count, 3)
         self.assertTrue(any(c.args[0] >= 5 for c in sleep.call_args_list))     # backed off
+
+    def test_sec_user_agent_env_override(self):
+        env = {k: v for k, v in os.environ.items() if k != "SEC_USER_AGENT"}
+        with mock.patch.dict(os.environ, env, clear=True):
+            self.assertEqual(f.sec_user_agent(), f.USER_AGENT)
+        with mock.patch.dict(os.environ, {**env, "SEC_USER_AGENT": "   "}, clear=True):
+            self.assertEqual(f.sec_user_agent(), f.USER_AGENT)
+        custom = "KobiLDN-Stocks contact@example.com"
+        s = self.session([200])
+        with mock.patch.dict(os.environ, {**env, "SEC_USER_AGENT": f" {custom} "}, clear=True):
+            self.assertEqual(f.sec_user_agent(), custom)
+            f.SEC(session=s)
+        self.assertEqual(s.headers["User-Agent"], custom)
 
     def test_404_is_no_data(self):
         with mock.patch.object(f.time, "sleep"):
