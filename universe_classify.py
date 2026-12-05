@@ -229,17 +229,12 @@ def europe_tables(pages):
 
 
 def yahoo_info(symbol):
-    import yfinance as yf
-    for attempt in range(4):
-        try:
-            i = yf.Ticker(symbol).info or {}
-            return {"sector": i.get("sector"), "industry": i.get("industry"), "currency": i.get("currency"),
-                    "exchange": i.get("exchange"), "name": i.get("longName") or i.get("shortName")}
-        except Exception as e:  # 429s and proxy hiccups: jittered backoff
-            if attempt == 3:
-                print(f"  yahoo {symbol}: {str(e)[:80]}")
-            time.sleep(1.5 * 2 ** attempt + random.random())
-    return {}
+    import yahoo_client
+    i = yahoo_client.ticker_info(symbol, retries=4, base_delay=1.5, log_failure=True)
+    if not i:
+        return {}
+    return {"sector": i.get("sector"), "industry": i.get("industry"), "currency": i.get("currency"),
+            "exchange": i.get("exchange"), "name": i.get("longName") or i.get("shortName")}
 
 
 def wikipedia_isin(name):

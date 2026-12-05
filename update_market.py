@@ -12,14 +12,12 @@ final close, 1Y vs the close 365 days back. Stored as numbers (1.23), with a
 London-timezone "updated" timestamp.
 """
 
-import yfinance as yf
 import json
-import contextlib
-import io
 from datetime import datetime, timedelta, timezone
 from zoneinfo import ZoneInfo
 
 import price_stats
+import yahoo_client
 
 JSON_FILE = "market.json"
 JS_FILE   = "market-data.js"
@@ -48,14 +46,10 @@ def vix_signal(level):
 def get_index(yahoo_symbol, include_long=False):
     """Price/level + 1d/1w/1m changes (+ ytd/1y when include_long=True), by price_stats.py's
     definitions: the same ones every stock on the site uses (#129)."""
-    t = yf.Ticker(yahoo_symbol)
     start = (datetime.now(timezone.utc).date() - timedelta(days=price_stats.HISTORY_DAYS)).isoformat()
     bars = []
     try:
-        with contextlib.redirect_stderr(io.StringIO()):
-            hist = t.history(start=start, auto_adjust=False)
-        bars = [(ts.date(), float(r["High"]), float(r["Low"]), float(r["Close"]), float(r["Volume"] or 0))
-                for ts, r in hist.iterrows()]
+        bars = yahoo_client.daily_bars(yahoo_symbol, start, prefer_adj=False, quiet=True)
     except Exception as e:
         print(f"  {yahoo_symbol}: history failed ({e})")
     m = price_stats.moves(bars) or {}
