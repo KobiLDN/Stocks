@@ -12,6 +12,7 @@
 <link href="../../shared.css" rel="stylesheet"/>
 <script src="../../asset-links.js"></script>
 <script src="../../format.js"></script>
+<script src="../../post-tags.js"></script>
 <script defer="" src="../../shared.js"></script>
 <style>
   .cat-packaged-foods-meats { background: rgba(0,212,255,0.1); color: var(--accent); border: 1px solid rgba(0,212,255,0.25); }
@@ -160,6 +161,7 @@
 <button class="sort-btn active" data-window="day" onclick="setWindow('day', this)">Last 24h</button>
 <button class="sort-btn" data-window="week" onclick="setWindow('week', this)">Last Week</button>
 </div>
+<button class="sort-btn" id="post-filter-btn" onclick="togglePostsOnly(this)" title="Show only headlines quoting social posts or direct statements from market-moving figures">Posts &amp; Quotes <span id="post-filter-count"></span></button>
 </div>
 <div class="search-count-bar">
 <input id="news-search" oninput="filterNews(this.value)" placeholder="Search ticker, company or headline..." type="text"/>
@@ -289,6 +291,13 @@
   let activeCategory = 'all';
   let searchQuery = '';
   let timeWindow = 'day';
+  let postsOnly = false;
+
+  function togglePostsOnly(btn) {
+    postsOnly = !postsOnly;
+    btn.classList.toggle('active', postsOnly);
+    renderFeed();
+  }
 
   function setSort(mode, btn) {
     sortMode = mode;
@@ -351,6 +360,13 @@
       items = items.filter(n => n.published && n.published >= cutoff);
     }
 
+    const postHits = items.filter(n => n._postTag).length;
+    const pcnt = document.getElementById('post-filter-count');
+    if (pcnt) pcnt.textContent = postHits ? '(' + postHits + ')' : '';
+    if (postsOnly) {
+      items = items.filter(n => n._postTag);
+    }
+
     const sorted = [...items].sort((a, b) => {
       switch (sortMode) {
         case 'oldest':   return (a.published || 0) - (b.published || 0);
@@ -388,6 +404,7 @@
             '<a class="news-ticker" href="' + assetUrl(n.ticker) + '" target="_blank" rel="noopener">' + n.ticker + '</a>' +
             '<span class="news-company">' + escapeHtml(n.name) + '</span>' +
             '<span class="cat-badge cat-' + n.category + '">' + catLabel + '</span>' +
+            (n._postTag && typeof postTagBadgeHtml === 'function' ? postTagBadgeHtml(n._postTag, '../../') : '') +
             '<span class="news-time">' + timeAgo(n.published) + '</span>' +
           '</div>' +
           headlineTag +
@@ -428,6 +445,7 @@
           publisher: n.publisher || null,
           published: (n.published !== undefined && n.published !== null) ? parseInt(n.published) : null,
           sentiment: (n.sentiment !== undefined && n.sentiment !== null) ? parseFloat(n.sentiment) : null,
+          _postTag:  typeof tagMarketPost === 'function' ? tagMarketPost(n.title) : null,
         });
       });
     });

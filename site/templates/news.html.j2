@@ -11,6 +11,7 @@
 <link href="{{ root }}shared.css" rel="stylesheet"/>
 <script src="{{ root }}asset-links.js"></script>
 <script src="{{ root }}format.js"></script>
+<script src="{{ root }}post-tags.js"></script>
 <script defer="" src="{{ root }}shared.js"></script>
 <style>
 {% for c in s.categories %}  .cat-{{ c.id }} { background: rgba({{ c.rgb }},{{ c.bg }}); color: {{ c.color }}; border: 1px solid rgba({{ c.rgb }},{{ c.border }}); }
@@ -153,6 +154,7 @@
 <button class="sort-btn{% if s.default_window == 'day' %} active{% endif %}" data-window="day" onclick="setWindow('day', this)">Last 24h</button>
 <button class="sort-btn{% if s.default_window == 'week' %} active{% endif %}" data-window="week" onclick="setWindow('week', this)">Last Week</button>
 </div>
+<button class="sort-btn" id="post-filter-btn" onclick="togglePostsOnly(this)" title="Show only headlines quoting social posts or direct statements from market-moving figures">Posts &amp; Quotes <span id="post-filter-count"></span></button>
 </div>
 <div class="search-count-bar">
 <input id="news-search" oninput="filterNews(this.value)" placeholder="{{ s.search_placeholder|safe }}" type="text"/>
@@ -213,6 +215,13 @@
   let activeCategory = 'all';
   let searchQuery = '';
   let timeWindow = '{{ s.default_window }}';
+  let postsOnly = false;
+
+  function togglePostsOnly(btn) {
+    postsOnly = !postsOnly;
+    btn.classList.toggle('active', postsOnly);
+    renderFeed();
+  }
 
   function setSort(mode, btn) {
     sortMode = mode;
@@ -275,6 +284,13 @@
       items = items.filter(n => n.published && n.published >= cutoff);
     }
 
+    const postHits = items.filter(n => n._postTag).length;
+    const pcnt = document.getElementById('post-filter-count');
+    if (pcnt) pcnt.textContent = postHits ? '(' + postHits + ')' : '';
+    if (postsOnly) {
+      items = items.filter(n => n._postTag);
+    }
+
     const sorted = [...items].sort((a, b) => {
       switch (sortMode) {
         case 'oldest':   return (a.published || 0) - (b.published || 0);
@@ -312,6 +328,7 @@
             '<a class="news-ticker" href="' + assetUrl(n.ticker) + '" target="_blank" rel="noopener">' + n.ticker + '</a>' +
             '<span class="news-company">' + escapeHtml(n.name) + '</span>' +
             '<span class="cat-badge cat-' + n.category + '">' + catLabel + '</span>' +
+            (n._postTag && typeof postTagBadgeHtml === 'function' ? postTagBadgeHtml(n._postTag, '{{ root }}') : '') +
             '<span class="news-time">' + timeAgo(n.published) + '</span>' +
           '</div>' +
           headlineTag +
@@ -352,6 +369,7 @@
           publisher: n.publisher || null,
           published: (n.published !== undefined && n.published !== null) ? parseInt(n.published) : null,
           sentiment: (n.sentiment !== undefined && n.sentiment !== null) ? parseFloat(n.sentiment) : null,
+          _postTag:  typeof tagMarketPost === 'function' ? tagMarketPost(n.title) : null,
         });
       });
     });

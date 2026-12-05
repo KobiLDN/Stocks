@@ -11,6 +11,7 @@
 <script src="../asset-links.js"></script>
 <script src="../all-filters.js"></script>
 <script src="../format.js"></script>
+<script src="../post-tags.js"></script>
 <script src="../shared.js" defer></script>
 <style>
   /* Sector filter active colours (All-specific) */
@@ -141,6 +142,7 @@
       <button class="sort-btn active" data-window="day"  onclick="setWindow('day',this)">Last 24h</button>
       <button class="sort-btn"        data-window="week" onclick="setWindow('week',this)">Last Week</button>
     </div>
+    <button class="sort-btn" id="post-filter-btn" onclick="togglePostsOnly(this)" title="Show only headlines quoting social posts or direct statements from market-moving figures">Posts &amp; Quotes <span id="post-filter-count"></span></button>
 </div>
 <div class="search-count-bar">
 <input id="news-search" oninput="filterNews(this.value)" placeholder="Search ticker, company or headline..." type="text"/>
@@ -162,6 +164,13 @@
   let activeSort   = 'newest';
   let activeWindow = 'day';
   let activeQuery  = '';
+  let postsOnly    = false;
+
+  function togglePostsOnly(btn) {
+    postsOnly = !postsOnly;
+    btn.classList.toggle('active', postsOnly);
+    applyFilters();
+  }
 
 
   function sentClass(score) {
@@ -218,6 +227,11 @@
       );
     }
 
+    const postHits = items.filter(n => n._postTag).length;
+    const pcnt = document.getElementById('post-filter-count');
+    if (pcnt) pcnt.textContent = postHits ? '(' + postHits + ')' : '';
+    if (postsOnly) items = items.filter(n => n._postTag);
+
     if (activeSort === 'newest')   items.sort((a, b) => b.ts - a.ts);
     if (activeSort === 'oldest')   items.sort((a, b) => a.ts - b.ts);
     if (activeSort === 'positive') items.sort((a, b) => (b.sent ?? -99) - (a.sent ?? -99));
@@ -246,6 +260,7 @@
           '<div class="news-meta-top">' +
             '<a class="news-ticker" href="' + assetUrl(n.ticker) + '" target="_blank" rel="noopener">' + esc(n.ticker) + '</a>' +
             '<span class="news-sector-badge">' + esc(slabel) + '</span>' +
+            (n._postTag && typeof postTagBadgeHtml === 'function' ? postTagBadgeHtml(n._postTag, '../') : '') +
             '<span class="news-time">' + timeAgo(n.ts) + '</span>' +
           '</div>' +
           (n.url
@@ -266,13 +281,17 @@
     const el = document.getElementById('data-bar-ts');
     if (el && data.updated) el.textContent = typeof fmtDate === 'function' ? fmtDate(data.updated) : data.updated;
     allNews = [];
-    data.stocks.forEach(s => (s.news || []).forEach(n => allNews.push({
-      ticker: s.ticker, company: s.company_name || '', sector: s.sector, stock: s,
-      headline: n.headline || n.title || '', url: n.url || '',
-      ts: n.published_at || n.published || 0,
-      sent: n.sentiment_score !== undefined ? n.sentiment_score : (n.sentiment !== undefined ? n.sentiment : null),
-      publisher: n.publisher || n.source || '',
-    })));
+    data.stocks.forEach(s => (s.news || []).forEach(n => {
+      const headline = n.headline || n.title || '';
+      allNews.push({
+        ticker: s.ticker, company: s.company_name || '', sector: s.sector, stock: s,
+        headline: headline, url: n.url || '',
+        ts: n.published_at || n.published || 0,
+        sent: n.sentiment_score !== undefined ? n.sentiment_score : (n.sentiment !== undefined ? n.sentiment : null),
+        publisher: n.publisher || n.source || '',
+        _postTag: typeof tagMarketPost === 'function' ? tagMarketPost(headline) : null,
+      });
+    }));
     const sc = document.getElementById('all-stock-count');
     if (sc) sc.textContent = data.stocks.length;
     if (typeof buildTape === 'function' && window.TAPE_DATA) buildTape(window.TAPE_DATA.stocks);
