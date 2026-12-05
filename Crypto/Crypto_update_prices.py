@@ -11,10 +11,6 @@ import json
 import time
 import datetime as dt
 import requests
-try:
-    import yfinance as yf
-except ImportError:
-    yf = None
 from datetime import datetime
 from zoneinfo import ZoneInfo
 import sys
@@ -22,6 +18,7 @@ import sys
 # universe.yaml (repo root) is the master list of tracked assets
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
 from universe import crypto_ids, sector_stocks  # noqa: E402
+import yahoo_client  # noqa: E402
 
 try:
     from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer
@@ -59,7 +56,10 @@ STOCKS = sector_stocks("Crypto")   # from universe.yaml
 def get_fx_rates():
     """Fetch GBP/USD rate."""
     try:
-        return yf.Ticker("GBPUSD=X").fast_info["last_price"]
+        rate = yahoo_client.last_price("GBPUSD=X")
+        if rate:
+            return rate
+        raise ValueError("no GBPUSD=X price")
     except Exception:
         import urllib.request, json as _json
         with urllib.request.urlopen(
@@ -380,9 +380,9 @@ def get_news_coinstats(ticker, analyzer, max_items=5):
 
 
 def get_news(yf_symbol, analyzer, max_items=5):
-    """Fetch recent headlines via yfinance and score with VADER."""
+    """Fetch recent headlines via Yahoo Finance and score with VADER."""
     try:
-        raw = yf.Ticker(yf_symbol).news or []
+        raw = yahoo_client.ticker_news(yf_symbol)
     except Exception as e:
         print(f"[news error: {e}]", end=" ")
         return [], None
