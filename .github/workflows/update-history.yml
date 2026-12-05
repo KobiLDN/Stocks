@@ -141,9 +141,12 @@ jobs:
       - name: Publish recent data flags
         run: python -m history.flags --out data-flags.json
 
-      # #44 (Decision #11): per-stock 12-month green/red trading-day calendar
+      # #44 (Decision #11): per-stock 12-month green/red trading-day calendar.
+      # continue-on-error so a calendar crash never blocks track-record.json / data-flags.json (#144 pattern).
       - name: Build stock calendar data
-        run: python -m history.calendar_data --out calendar-data.json
+        id: calendar
+        continue-on-error: true
+        run: python -m history.calendar_data --out-dir calendar
 
       - name: Commit and push if changed
         run: |
@@ -151,8 +154,8 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add track-record.json
           if [ -f data-flags.json ]; then git add data-flags.json; fi
-          if [ -f calendar-data.json ]; then git add calendar-data.json; fi
-          if git diff --cached --quiet -- track-record.json data-flags.json calendar-data.json; then
+          if [ -d calendar ]; then git add calendar; fi
+          if git diff --cached --quiet -- track-record.json data-flags.json calendar; then
             echo "Track record, data flags, and calendar data unchanged."
           else
             git commit -m "Update track record — $(date -u '+%Y-%m-%d %H:%M UTC')"
@@ -164,3 +167,9 @@ jobs:
               sleep $((2 ** i))
             done
           fi
+
+      - name: Fail if stock calendar build crashed
+        if: steps.calendar.outcome == 'failure'
+        run: |
+          echo "::error::Build stock calendar data failed (track-record.json and data-flags.json were still published)"
+          exit 1

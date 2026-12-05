@@ -1,12 +1,13 @@
 """Build per-stock daily green/red calendar data from the history database (#44, Decision #11).
 
-    python -m history.calendar_data --out calendar-data.json
-    python -m history.calendar_data --local --out calendar-data.json
+    python -m history.calendar_data --out-dir calendar
+    python -m history.calendar_data --local --out-dir calendar
 
 Reads `daily_bars` and `corporate_actions` (splits) from D1 (or local SQLite with --local),
 computes each trading day's split-adjusted percentage return for every active stock in
-`universe.yaml` over the last 365 calendar days, and writes a compact JSON file for
-`calendar.html`.
+`universe.yaml` over the last 365 calendar days, and writes:
+  - <out-dir>/index.json           small ticker index (~45 KB) for the search picker
+  - <out-dir>/stocks/<KEY>.json    one tiny file per stock (~2 KB) loaded on demand
 
 No extra Yahoo/API calls: everything comes from the nightly `daily_bars` table.
 """
@@ -14,12 +15,24 @@ import argparse
 import datetime as dt
 import json
 import os
+import re
 import sys
 
 from history.db import connect, connect_for_bot, iso, load_universe, utc_now
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 DEFAULT_DAYS = 365
+
+
+_WIN_RESERVED = {"CON", "PRN", "AUX", "NUL", *(f"COM{i}" for i in range(1, 10)), *(f"LPT{i}" for i in range(1, 10))}
+
+
+def safe_file_key(ticker):
+    """Filesystem- and URL-safe stem for a ticker (avoids Windows reserved names like CON.DE)."""
+    key = re.sub(r"[^A-Za-z0-9._-]", "_", ticker)
+    if key.split(".", 1)[0].upper() in _WIN_RESERVED:
+        key = f"_{key}"
+    return key
 
 
 def daily_moves(bars, splits=None):
@@ -45,9 +58,8 @@ def daily_moves(bars, splits=None):
 
 
 def build_calendar(h, universe, days=DEFAULT_DAYS, today=None):
-    """Query daily_bars + splits from `h` and build the compact calendar-data payload."""
+    """Query daily_bars + splits from `h` and return (index_payload, per_stock_payloads)."""
     today = today or utc_now().date()
-    # Fetch 14 extra days before the cutoff so the first day in the window has a previous close
     cutoff = (today - dt.timedelta(days=days)).isoformat()
     fetch_from = (today - dt.timedelta(days=days + 14)).isoformat()
 
@@ -64,7 +76,6 @@ def build_calendar(h, universe, days=DEFAULT_DAYS, today=None):
             splits_by_sym.setdefault(r["symbol"], {})[r["date"]] = float(r["value"])
 
     assets = universe.get("assets") or {}
-    # Deduplicate by Yahoo symbol (keep primary ticker; prefer .L over dot-trailing London alias)
     by_yahoo = {}
     for ticker, meta in assets.items():
         if not isinstance(meta, dict):
@@ -73,49 +84,56 @@ def build_calendar(h, universe, days=DEFAULT_DAYS, today=None):
         if y not in by_yahoo or (by_yahoo[y][0].endswith(".") and not ticker.endswith(".")):
             by_yahoo[y] = (ticker, meta)
 
-    all_dates = set()
-    moves_by_ticker = {}
-    meta_by_ticker = {}
+    index_rows = []
+    per_stock = {}
     for y, (ticker, meta) in sorted(by_yahoo.items(), key=lambda kv: kv[1][0]):
         series = sorted(bars_by_sym.get(y) or [], key=lambda x: x[0])
         if len(series) < 2:
             continue
-        mv = [(d, p) for d, p in daily_moves(series, splits_by_sym.get(y)) if d >= cutoff]
+        mv = [[d, p] for d, p in daily_moves(series, splits_by_sym.get(y)) if d >= cutoff]
         if not mv:
             continue
-        moves_by_ticker[ticker] = mv
-        meta_by_ticker[ticker] = {
-            "name": meta.get("name") or ticker,
-            "sector": meta.get("sector") or ("Crypto" if meta.get("exchange") == "Crypto" else ""),
-            "exchange": meta.get("exchange") or "",
-        }
-        for d, _ in mv:
-            all_dates.add(d)
-
-    dates = sorted(all_dates)
-    date_idx = {d: i for i, d in enumerate(dates)}
-
-    stocks = {}
-    for ticker in sorted(moves_by_ticker):
-        m = meta_by_ticker[ticker]
-        stocks[ticker] = {
-            "name": m["name"],
-            "sector": m["sector"],
-            "exchange": m["exchange"],
-            "m": [[date_idx[d], p] for d, p in moves_by_ticker[ticker]],
+        name = meta.get("name") or ticker
+        sector = meta.get("sector") or ("Crypto" if meta.get("exchange") == "Crypto" else "")
+        exchange = meta.get("exchange") or ""
+        fkey = safe_file_key(ticker)
+        index_rows.append([ticker, name, sector, exchange, fkey])
+        per_stock[fkey] = {
+            "ticker": ticker,
+            "name": name,
+            "sector": sector,
+            "exchange": exchange,
+            "m": mv,
         }
 
-    return {
+    index_payload = {
         "generated_utc": iso(utc_now()),
         "days": days,
-        "dates": dates,
-        "stocks": stocks,
+        "stocks": index_rows,
     }
+    return index_payload, per_stock
+
+
+def write_calendar(out_dir, index_payload, per_stock):
+    """Write <out_dir>/index.json and <out_dir>/stocks/<KEY>.json; prune stale stock files."""
+    stocks_dir = os.path.join(out_dir, "stocks")
+    os.makedirs(stocks_dir, exist_ok=True)
+    with open(os.path.join(out_dir, "index.json"), "w", encoding="utf-8") as f:
+        json.dump(index_payload, f, separators=(",", ":"))
+    expected = set()
+    for fkey, payload in per_stock.items():
+        fn = f"{fkey}.json"
+        expected.add(fn)
+        with open(os.path.join(stocks_dir, fn), "w", encoding="utf-8") as f:
+            json.dump(payload, f, separators=(",", ":"))
+    for existing in os.listdir(stocks_dir):
+        if existing.endswith(".json") and existing not in expected:
+            os.remove(os.path.join(stocks_dir, existing))
 
 
 def main(argv=None):
     ap = argparse.ArgumentParser(description=__doc__.split("\n")[0])
-    ap.add_argument("--out", default=os.path.join(ROOT, "calendar-data.json"), help="output JSON path")
+    ap.add_argument("--out-dir", default=os.path.join(ROOT, "calendar"), help="output directory (default calendar/)")
     ap.add_argument("--days", type=int, default=DEFAULT_DAYS, help="calendar days to include (default 365)")
     ap.add_argument("--local", action="store_true", help="read local history/history.sqlite instead of D1")
     args = ap.parse_args(argv)
@@ -124,11 +142,9 @@ def main(argv=None):
     if h is None:
         return 0
     universe = load_universe()
-    payload = build_calendar(h, universe, days=args.days)
-    os.makedirs(os.path.dirname(os.path.abspath(args.out)), exist_ok=True)
-    with open(args.out, "w", encoding="utf-8") as f:
-        json.dump(payload, f, separators=(",", ":"))
-    print(f"Calendar data -> {args.out}: {len(payload['stocks'])} stocks, {len(payload['dates'])} dates")
+    index_payload, per_stock = build_calendar(h, universe, days=args.days)
+    write_calendar(args.out_dir, index_payload, per_stock)
+    print(f"Calendar data -> {args.out_dir}/: {len(per_stock)} stocks")
     return 0
 
 

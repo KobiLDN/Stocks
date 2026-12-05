@@ -197,8 +197,10 @@ const MONTHS = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov
 const DAYS_7 = ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'];
 const DAYS_5 = ['Mon','Tue','Wed','Thu','Fri'];
 
-let DATA = null;
+let INDEX = null;
+let BY_TICKER = {};
 let TICKERS = [];
+const CACHE = new Map();
 let CURRENT = 'NVDA';
 
 function clsFor(pct) {
@@ -223,27 +225,17 @@ function isoDate(dt) {
   return dt.toISOString().slice(0, 10);
 }
 
-function selectStock(ticker) {
-  if (!DATA || !DATA.stocks[ticker]) return;
-  CURRENT = ticker;
-  const url = new URL(location.href);
-  url.searchParams.set('t', ticker);
-  history.replaceState(null, '', url.toString());
-
-  const s = DATA.stocks[ticker];
+function renderStock(ticker, s) {
   const isCrypto = s.exchange === 'Crypto' || s.sector === 'Crypto';
   const map = new Map();
   const list = [];
-  for (const [idx, pct] of s.m) {
-    const d = DATA.dates[idx];
+  for (const [d, pct] of s.m) {
     map.set(d, pct);
     list.push({ date: d, pct });
   }
 
-  // Update quick chips active state
   document.querySelectorAll('.qchip').forEach(b => b.classList.toggle('active', b.dataset.t === ticker));
 
-  // Header
   const link = typeof assetUrl === 'function' ? assetUrl(ticker) : '#';
   document.getElementById('stock-head').innerHTML =
     `<a class="stock-ticker" href="${link}" target="_blank" rel="noopener">${ticker}</a>` +
@@ -252,7 +244,6 @@ function selectStock(ticker) {
     (s.exchange ? `<span class="chip">${s.exchange}</span>` : '') +
     `<span class="chip">${list.length} trading days</span>`;
 
-  // Stats
   let green = 0, red = 0, flat = 0;
   let best = null, worst = null;
   let curG = 0, maxG = 0, curR = 0, maxR = 0;
@@ -286,14 +277,19 @@ function selectStock(ticker) {
       <div class="stat-sub">green streak · red streak</div>
     </div>`;
 
-  // Build calendar grid from earliest date to latest date (or last 365 days)
-  const lastStr = list.length ? list[list.length - 1].date : DATA.dates[DATA.dates.length - 1];
-  const firstStr = list.length ? list[0].date : DATA.dates[0];
+  if (!list.length) {
+    document.getElementById('cal-inspect').textContent = 'No daily moves available.';
+    document.getElementById('cal-grid').innerHTML = '';
+    document.getElementById('m-body').innerHTML = '';
+    return;
+  }
+
+  const lastStr = list[list.length - 1].date;
+  const firstStr = list[0].date;
   document.getElementById('cal-range').textContent = `${firstStr} → ${lastStr}`;
 
   const endDt = parseIso(lastStr);
   const startDt = parseIso(firstStr);
-  // Align startDt back to Monday (ISO weekday 0=Mon..6=Sun)
   const startDow = (startDt.getUTCDay() + 6) % 7;
   const gridStart = new Date(startDt.getTime() - startDow * 86400000);
   const endDow = (endDt.getUTCDay() + 6) % 7;
@@ -338,11 +334,8 @@ function selectStock(ticker) {
   monthRow.innerHTML = monthHtml.join('');
   grid.innerHTML = cells.join('');
 
-  // Day inspector on hover / tap
   const inspect = document.getElementById('cal-inspect');
-  inspect.textContent = list.length
-    ? `Latest: ${list[list.length - 1].date} · ${fmtMove(list[list.length - 1].pct)}`
-    : 'No daily moves available.';
+  inspect.textContent = `Latest: ${list[list.length - 1].date} · ${fmtMove(list[list.length - 1].pct)}`;
 
   grid.onmouseover = e => {
     const el = e.target.closest('.cal-cell[data-d]');
@@ -361,7 +354,6 @@ function selectStock(ticker) {
     inspect.innerHTML = `<b>${el.dataset.d}</b> · <span class="${cls}"><b>${fmtMove(p)}</b></span>`;
   };
 
-  // Month-by-month breakdown (newest first)
   const byM = new Map();
   for (const row of list) {
     const ym = row.date.slice(0, 7);
@@ -389,6 +381,29 @@ function selectStock(ticker) {
   }).join('');
 }
 
+function selectStock(ticker) {
+  const meta = BY_TICKER[ticker];
+  if (!meta) return;
+  CURRENT = ticker;
+  const url = new URL(location.href);
+  url.searchParams.set('t', ticker);
+  history.replaceState(null, '', url.toString());
+
+  if (CACHE.has(ticker)) {
+    renderStock(ticker, CACHE.get(ticker));
+    return;
+  }
+  fetch(`calendar/stocks/${encodeURIComponent(meta.fkey)}.json`)
+    .then(r => { if (!r.ok) throw new Error('HTTP ' + r.status); return r.json(); })
+    .then(s => {
+      CACHE.set(ticker, s);
+      if (CURRENT === ticker) renderStock(ticker, s);
+    })
+    .catch(() => {
+      document.getElementById('cal-inspect').textContent = `Could not load calendar data for ${ticker}.`;
+    });
+}
+
 function setupSearch() {
   const input = document.getElementById('stock-search');
   const listEl = document.getElementById('picker-list');
@@ -398,7 +413,7 @@ function setupSearch() {
     const term = q.trim().toLowerCase();
     if (!term) { listEl.classList.remove('open'); return; }
     matches = TICKERS.filter(t => {
-      const s = DATA.stocks[t];
+      const s = BY_TICKER[t];
       return t.toLowerCase().includes(term) || (s.name || '').toLowerCase().includes(term);
     }).sort((a, b) => {
       const al = a.toLowerCase(), bl = b.toLowerCase();
@@ -413,7 +428,7 @@ function setupSearch() {
       listEl.innerHTML = `<div class="picker-opt"><span class="nm">No matching stock</span></div>`;
     } else {
       listEl.innerHTML = matches.map((t, i) => {
-        const s = DATA.stocks[t];
+        const s = BY_TICKER[t];
         return `<div class="picker-opt${i === 0 ? ' hi' : ''}" data-t="${t}"><span class="tk">${t}</span><span class="nm">${s.name}</span><span class="sc">${s.sector || ''}</span></div>`;
       }).join('');
     }
@@ -447,17 +462,21 @@ window.addEventListener('DOMContentLoaded', () => {
   if (typeof buildTape === 'function' && window.TAPE_DATA && window.TAPE_DATA.stocks) {
     buildTape(window.TAPE_DATA.stocks);
   }
-  fetch('calendar-data.json')
+  fetch('calendar/index.json')
     .then(r => r.json())
     .then(d => {
-      DATA = d;
-      TICKERS = Object.keys(d.stocks || {}).sort();
+      INDEX = d;
+      BY_TICKER = {};
+      for (const [ticker, name, sector, exchange, fkey] of (d.stocks || [])) {
+        BY_TICKER[ticker] = { ticker, name, sector, exchange, fkey };
+      }
+      TICKERS = Object.keys(BY_TICKER).sort();
       const ts = document.getElementById('data-bar-ts');
       if (ts && d.generated_utc) ts.textContent = d.generated_utc.replace('T', ' ').replace('Z', ' UTC');
-      document.getElementById('cal-universe-count').textContent = `${TICKERS.length} stocks · ${d.dates.length} dates`;
+      document.getElementById('cal-universe-count').textContent = `${TICKERS.length} stocks`;
 
       const qc = document.getElementById('quick-chips');
-      qc.innerHTML = QUICK.filter(t => d.stocks[t]).map(t =>
+      qc.innerHTML = QUICK.filter(t => BY_TICKER[t]).map(t =>
         `<button type="button" class="qchip" data-t="${t}">${t}</button>`
       ).join('');
       qc.addEventListener('click', e => {
@@ -467,11 +486,11 @@ window.addEventListener('DOMContentLoaded', () => {
 
       setupSearch();
       const param = (new URLSearchParams(location.search).get('t') || '').toUpperCase();
-      const initial = d.stocks[param] ? param : (d.stocks['NVDA'] ? 'NVDA' : TICKERS[0]);
+      const initial = BY_TICKER[param] ? param : (BY_TICKER['NVDA'] ? 'NVDA' : TICKERS[0]);
       if (initial) selectStock(initial);
     })
     .catch(() => {
-      document.getElementById('cal-inspect').textContent = 'Could not load calendar-data.json.';
+      document.getElementById('cal-inspect').textContent = 'Could not load calendar/index.json.';
     });
 });
 </script>

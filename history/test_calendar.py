@@ -3,6 +3,7 @@
 Run: python -m unittest history/test_calendar.py   (also discovered in CI)
 """
 import datetime as dt
+import json
 import os
 import tempfile
 import unittest
@@ -12,6 +13,11 @@ from history.db import connect
 
 
 class CalendarDataTests(unittest.TestCase):
+    def test_safe_file_key_avoids_windows_reserved_names(self):
+        self.assertEqual(cd.safe_file_key("CON.DE"), "_CON.DE")
+        self.assertEqual(cd.safe_file_key("AAPL"), "AAPL")
+        self.assertEqual(cd.safe_file_key("BRK-B"), "BRK-B")
+
     def test_daily_moves_normal_and_split_adjusted(self):
         bars = [
             ("2026-11-02", 100.0),
@@ -30,7 +36,7 @@ class CalendarDataTests(unittest.TestCase):
             ("2026-11-10", -5.0),
         ])
 
-    def test_build_calendar_compact_dates_and_dedupe(self):
+    def test_build_and_write_per_stock_files_and_prune(self):
         with tempfile.TemporaryDirectory() as tmp:
             db_path = os.path.join(tmp, "test.sqlite")
             h = connect(sqlite_path=db_path)
@@ -54,13 +60,26 @@ class CalendarDataTests(unittest.TestCase):
                     "RR.L": {"name": "Rolls-Royce", "sector": "Industrials", "exchange": "LSE", "yahoo": "RR.L"},
                 }
             }
-            payload = cd.build_calendar(h, universe, days=30, today=dt.date(2026, 12, 4))
-            self.assertEqual(payload["dates"], ["2026-12-02", "2026-12-03"])
-            self.assertIn("AAPL", payload["stocks"])
-            self.assertIn("RR.L", payload["stocks"])
-            self.assertNotIn("RR.", payload["stocks"])
-            self.assertEqual(payload["stocks"]["AAPL"]["m"], [[0, 2.0], [1, -1.0]])
-            self.assertEqual(payload["stocks"]["RR.L"]["m"], [[0, 2.0]])
+            index_payload, per_stock = cd.build_calendar(h, universe, days=30, today=dt.date(2026, 12, 4))
+            tickers = [r[0] for r in index_payload["stocks"]]
+            self.assertEqual(tickers, ["AAPL", "RR.L"])
+            self.assertEqual(per_stock["AAPL"]["m"], [["2026-12-02", 2.0], ["2026-12-03", -1.0]])
+            self.assertEqual(per_stock["RR.L"]["m"], [["2026-12-02", 2.0]])
+
+            out_dir = os.path.join(tmp, "calendar")
+            os.makedirs(os.path.join(out_dir, "stocks"), exist_ok=True)
+            stale = os.path.join(out_dir, "stocks", "OLD.json")
+            with open(stale, "w", encoding="utf-8") as f:
+                f.write("{}")
+
+            cd.write_calendar(out_dir, index_payload, per_stock)
+            self.assertFalse(os.path.exists(stale))
+            with open(os.path.join(out_dir, "index.json"), encoding="utf-8") as f:
+                idx = json.load(f)
+            self.assertEqual(len(idx["stocks"]), 2)
+            with open(os.path.join(out_dir, "stocks", "AAPL.json"), encoding="utf-8") as f:
+                aapl = json.load(f)
+            self.assertEqual(aapl["m"], [["2026-12-02", 2.0], ["2026-12-03", -1.0]])
             h.db.con.close()
 
 
