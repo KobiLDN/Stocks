@@ -40,6 +40,7 @@ from zoneinfo import ZoneInfo
 
 import data_gate
 import price_stats
+import yahoo_client
 import groups_config
 import universe
 
@@ -80,15 +81,10 @@ def to_gbp_factor(currency, fx):
 
 def get_fx():
     """{currency: units per GBP} for USD, EUR, JPY, CHF, CAD, AUD, HKD (Yahoo, then frankfurter)."""
-    import yfinance as yf
     want = ["USD", "EUR", "JPY", "CHF", "CAD", "AUD", "HKD"]
     fx = {}
     try:
-        df = yf.download([f"GBP{c}=X" for c in want], period="10d", progress=False, auto_adjust=False)["Close"]
-        for c in want:
-            col = df.get(f"GBP{c}=X")
-            if col is not None and col.dropna().size:
-                fx[c] = float(col.dropna().iloc[-1])
+        fx.update(yahoo_client.fx_rates(want))
     except Exception as e:
         print(f"  FX from Yahoo failed: {e}")
     missing = [c for c in want if c not in fx]
@@ -223,27 +219,12 @@ def fill_last_close(bars, last_price):
 def fetch_prices(symbols, today, exchange_of):
     """{yahoo symbol: stats} via batched downloads; failed batches retried with backoff; stocks
     missing from a batch or a day behind their exchange are fetched again on their own."""
-    import yfinance as yf
     out = {}
     start = (today - timedelta(days=price_stats.HISTORY_DAYS)).isoformat()   # 1Y and YTD need older closes
     for first in range(0, len(symbols), BATCH):
         chunk = symbols[first:first + BATCH]
-        for attempt in range(4):
-            try:
-                df = yf.download(chunk, start=start, interval="1d", group_by="ticker",
-                                 auto_adjust=False, progress=False, threads=True)
-                break
-            except Exception as e:
-                print(f"  batch {first // BATCH + 1}: {str(e)[:80]} — retrying")
-                time.sleep(2 ** attempt + random.random())
-        else:
-            continue
-        for y in chunk:
-            try:
-                d = df[y] if len(chunk) > 1 else df
-                bars = _bars(d)
-            except KeyError:
-                continue
+        batch_bars = yahoo_client.download_daily_batch(chunk, start, retries=4, prefer_adj=True)
+        for y, bars in batch_bars.items():
             s = stats(bars, today)
             if s:
                 out[y] = s
@@ -252,8 +233,8 @@ def fetch_prices(symbols, today, exchange_of):
     again = sorted(set(symbols) - set(out)) + laggards(out, exchange_of)
     for y in again:
         try:
-            tk = yf.Ticker(y)
-            bars = fill_last_close(_bars(tk.history(start=start, auto_adjust=False)), tk.fast_info.last_price)
+            raw_bars, lp = yahoo_client.daily_bars_with_last(y, start, prefer_adj=True)
+            bars = fill_last_close(raw_bars, lp)
             s = stats(bars, today)
         except Exception:
             s = None
@@ -304,23 +285,17 @@ def due(cache, symbols, now):
 
 
 def refresh_fundamentals(cache, symbols, currencies, now, minutes):
-    import yfinance as yf
     todo = due(cache, symbols, now)
     stop = time.monotonic() + minutes * 60
     done = failed = 0
     for y in todo:
         if time.monotonic() > stop:
             break
-        for attempt in range(3):
-            try:
-                info = yf.Ticker(y).info or {}
-                if info:
-                    cache[y] = {"fetched": now.isoformat(timespec="seconds"),
-                                **fundamentals_from_info(info, currencies[y])}
-                    done += 1
-                break
-            except Exception:
-                time.sleep(2 ** attempt * 2 + random.random())      # 429s: back off, then move on
+        info = yahoo_client.ticker_info(y, retries=3, base_delay=2.0)
+        if info:
+            cache[y] = {"fetched": now.isoformat(timespec="seconds"),
+                        **fundamentals_from_info(info, currencies[y])}
+            done += 1
         else:
             failed += 1                                            # keep the last good values
         time.sleep(0.2 + random.random() * 0.3)
@@ -399,8 +374,7 @@ def refresh_news(cache, wanted, now, minutes, fetch=None, analyzer=None):
     """Fetch headlines for `wanted` symbols whose cache is missing or older than NEWS_MAX_AGE, in order,
     until the time budget runs out. A failed fetch keeps the old headlines."""
     if fetch is None:
-        import yfinance as yf
-        fetch = lambda y: yf.Ticker(y).news
+        fetch = yahoo_client.ticker_news
     if analyzer is None:
         try:
             from vaderSentiment.vaderSentiment import SentimentIntensityAnalyzer

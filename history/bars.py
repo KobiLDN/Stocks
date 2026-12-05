@@ -139,19 +139,11 @@ def coarse(bars, min_bars=COARSE_MIN_BARS):
     return coarse_closes([b[4] for b in bars], min_bars)
 
 
-# ── yfinance adapter ──────────────────────────────────────────────────────────
+# ── Yahoo adapter (shared yahoo_client.py, Decision #10) ──────────────────────
 def fetch(symbol, start, end):
     """Returns (rows, currency) from Yahoo, rows as to_raw() expects."""
-    import yfinance as yf
-    t = yf.Ticker(symbol)
-    df = t.history(start=start.isoformat(), end=end.isoformat(), interval="1d",
-                   auto_adjust=False, actions=True)
-    meta = getattr(t, "history_metadata", None) or {}
-    rows = []
-    for idx, r in df.iterrows():
-        rows.append((idx.strftime("%Y-%m-%d"), r.get("Open"), r.get("High"), r.get("Low"), r.get("Close"),
-                     r.get("Volume"), r.get("Stock Splits"), r.get("Dividends")))
-    return rows, meta.get("currency")
+    import yahoo_client
+    return yahoo_client.daily_bars_with_actions(symbol, start, end)
 
 
 # ── Job ───────────────────────────────────────────────────────────────────────
