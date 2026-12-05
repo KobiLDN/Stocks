@@ -32,8 +32,9 @@
   .picker-opt .sc { font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); white-space: nowrap; }
 
   .quick-chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .qchip { font-family: 'IBM Plex Mono', monospace; font-size: 11px; padding: 5px 9px; background: var(--surface); border: 1px solid var(--border); color: var(--text); cursor: pointer; }
-  .qchip:hover, .qchip.active { border-color: var(--accent); color: var(--accent); }
+  .qchip { font-family: 'IBM Plex Mono', monospace; font-size: 10px; letter-spacing: 1.5px; text-transform: uppercase; padding: 5px 12px; background: transparent; border: 1px solid var(--border); color: var(--muted); cursor: pointer; transition: all 0.15s; }
+  .qchip:hover { border-color: var(--accent); color: var(--accent); }
+  .qchip.active { background: var(--accent); color: var(--bg); border-color: var(--accent); font-weight: 700; }
 
   .stock-head { display: flex; flex-wrap: wrap; align-items: baseline; gap: 8px 12px; margin-bottom: 14px; }
   .stock-ticker { font-family: 'IBM Plex Mono', monospace; font-size: 22px; font-weight: 700; color: var(--text); text-decoration: none; }
@@ -48,16 +49,17 @@
   .stat-val { font-family: 'IBM Plex Mono', monospace; font-size: 20px; font-weight: 700; margin-top: 4px; }
   .stat-sub { font-family: 'IBM Plex Mono', monospace; font-size: 11px; color: var(--muted); margin-top: 4px; }
 
-  .cal-card { background: var(--surface); border: 1px solid var(--border); padding: 16px; margin-bottom: 18px; }
+  .cal-card { --cell: 18px; --gap: 4px; background: var(--surface); border: 1px solid var(--border); padding: 16px 18px; margin-bottom: 18px; }
+  @media (max-width: 900px) { .cal-card { --cell: 13px; --gap: 3px; } }
   .cal-top { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 8px; margin-bottom: 12px; font-family: 'IBM Plex Mono', monospace; font-size: 12px; }
   .cal-inspect { color: var(--text); min-height: 18px; }
   .cal-scroll { overflow-x: auto; padding-bottom: 6px; }
-  .cal-months { display: grid; gap: 3px; margin-left: 34px; margin-bottom: 4px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
+  .cal-months { display: grid; gap: var(--gap); margin-left: 36px; margin-bottom: 5px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
   .cal-body { display: flex; gap: 6px; align-items: flex-start; }
-  .cal-days { display: grid; gap: 3px; width: 28px; flex-shrink: 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
-  .cal-days span { height: 13px; line-height: 13px; }
-  .cal-grid { display: grid; grid-auto-flow: column; gap: 3px; }
-  .cal-cell { width: 13px; height: 13px; border-radius: 2px; background: var(--surface2); border: 1px solid transparent; box-sizing: border-box; cursor: pointer; }
+  .cal-days { display: grid; gap: var(--gap); width: 30px; flex-shrink: 0; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
+  .cal-days span { height: var(--cell); line-height: var(--cell); }
+  .cal-grid { display: grid; grid-auto-flow: column; gap: var(--gap); }
+  .cal-cell { width: var(--cell); height: var(--cell); border-radius: 2px; background: var(--surface2); border: 1px solid transparent; box-sizing: border-box; cursor: pointer; }
   .cal-cell.empty { background: transparent; cursor: default; pointer-events: none; }
   .cal-cell.nodata { background: var(--surface2); opacity: 0.45; cursor: default; }
   .cal-cell:not(.empty):not(.nodata):hover, .cal-cell.selected { border-color: var(--text); }
@@ -83,6 +85,8 @@
 
   .cal-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 5px; margin-top: 10px; font-family: 'IBM Plex Mono', monospace; font-size: 10px; color: var(--muted); }
   .cal-legend .swatch { width: 11px; height: 11px; border-radius: 2px; display: inline-block; }
+  .cal-legend a { color: var(--accent); text-decoration: none; }
+  .cal-legend a:hover { text-decoration: underline; }
 
   .m-wrap { overflow-x: auto; background: var(--surface); border: 1px solid var(--border); }
   .m-table { width: 100%; border-collapse: collapse; font-size: 13px; }
@@ -110,22 +114,16 @@
 
 <div class="right-side">
 <header>
+  <div class="header-inner">
+  <button class="hamburger" id="hamburger" onclick="openDrawer()" aria-label="Menu">☰</button>
   <div class="header-left">
-    <button class="hamburger" onclick="openDrawer()" aria-label="Menu">☰</button>
-    <div>
-      <h1>Stock Calendar</h1>
-      <div class="header-sub">Daily green/red trading-day view per stock · last 12 months</div>
-    </div>
+    <div class="header-label">// Daily Performance</div>
+    <h1>Stock <span>Calendar</span></h1>
+    <div class="header-sub">Per-stock green/red trading-day view · <span id="cal-universe-count">—</span> · Last updated <span id="data-bar-ts">—</span></div>
   </div>
-  <div class="header-right">
-    <button class="theme-btn" id="theme-btn" onclick="toggleTheme()">🌙 Dark</button>
+  <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">☾</button>
   </div>
 </header>
-
-<div class="data-bar">
-  <span>Data from history DB · updated <b id="data-bar-ts">—</b></span>
-  <span id="cal-universe-count"></span>
-</div>
 
 <div class="page-main">
 <div class="container">
@@ -303,16 +301,16 @@ function selectStock(ticker) {
 
   const rowDays = isCrypto ? 7 : 5;
   const dayLabels = isCrypto ? DAYS_7 : DAYS_5;
-  document.getElementById('cal-days').style.gridTemplateRows = `repeat(${rowDays}, 13px)`;
+  document.getElementById('cal-days').style.gridTemplateRows = `repeat(${rowDays}, var(--cell))`;
   document.getElementById('cal-days').innerHTML = dayLabels.map(d => `<span>${d}</span>`).join('');
 
   const weeks = Math.round((gridEnd - gridStart) / (7 * 86400000)) + 1;
   const grid = document.getElementById('cal-grid');
-  grid.style.gridTemplateRows = `repeat(${rowDays}, 13px)`;
-  grid.style.gridTemplateColumns = `repeat(${weeks}, 13px)`;
+  grid.style.gridTemplateRows = `repeat(${rowDays}, var(--cell))`;
+  grid.style.gridTemplateColumns = `repeat(${weeks}, var(--cell))`;
 
   const monthRow = document.getElementById('cal-months');
-  monthRow.style.gridTemplateColumns = `repeat(${weeks}, 13px)`;
+  monthRow.style.gridTemplateColumns = `repeat(${weeks}, var(--cell))`;
   const monthHtml = [];
   let prevMonth = -1;
 
