@@ -12,6 +12,7 @@ const _RAIL_TOP = [
   { key: 'rss',   label: 'News Feed',    icon: '📰', path: 'news.html' },
   { key: 'track', label: 'Track Record', icon: '🏁', path: 'track-record.html' },
   { key: 'situations', label: 'Situations', icon: '🧭', path: 'situations.html' },
+  { key: 'calendar',   label: 'Calendar',   icon: '📅', path: 'calendar.html' },
   { key: 'all',   label: 'All Stocks',   icon: '🌐', path: 'All/index.html' },
 ];
 const _RAIL_SECTIONS = [
@@ -88,9 +89,10 @@ function buildNav() {
   const isRSS = !inSection && file === 'news.html';
   const isTrack = !inSection && (file === 'track-record.html' || file === 'track-record');
   const isSituations = !inSection && (file === 'situations.html' || file === 'situations');
+  const isCalendar = !inSection && (file === 'calendar.html' || file === 'calendar');
   const isGlossary = !inSection && (file === 'glossary.html' || file === 'glossary');
   const groupItem = group && _RAIL_ITEMS.find(p => p.group === group);
-  const activeKey = isHub ? 'hub' : isRSS ? 'rss' : isTrack ? 'track' : isSituations ? 'situations' : isGlossary ? 'glossary'
+  const activeKey = isHub ? 'hub' : isRSS ? 'rss' : isTrack ? 'track' : isSituations ? 'situations' : isCalendar ? 'calendar' : isGlossary ? 'glossary'
     : inAll ? ((_RAIL_ITEMS.find(p => p.allTheme && p.allTheme === new URLSearchParams(location.search).get('theme')) || {}).key || 'all')
     : groupItem ? groupItem.key : theme;
   const onSubPage = inSection && file !== 'index.html';

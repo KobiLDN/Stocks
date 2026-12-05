@@ -39,6 +39,7 @@ const MUST_RENDER = [
   [/^track-record\.html$/, '.verdict-card', 'the verdict cards'],
   [/^glossary\.html$/, '#glossary', 'the glossary entries'],
   [/^situations\.html$/, '#sit-grid > *', 'the situation cards (or the empty message)'],
+  [/^calendar\.html$/, '#cal-grid .cal-cell', 'the calendar grid'],
   // #88 market and sector pages: their tables are built from the group's own prices-data.js
   [/^(markets|sectors)\/[^/]+\/index\.html$/, '#stock-table tbody tr', 'the stock table'],
   [/^(markets|sectors)\/[^/]+\/metrics\.html$/, '#metrics-body tr', 'the metrics table'],

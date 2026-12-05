@@ -141,14 +141,19 @@ jobs:
       - name: Publish recent data flags
         run: python -m history.flags --out data-flags.json
 
+      # #44 (Decision #11): per-stock 12-month green/red trading-day calendar
+      - name: Build stock calendar data
+        run: python -m history.calendar_data --out calendar-data.json
+
       - name: Commit and push if changed
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add track-record.json
           if [ -f data-flags.json ]; then git add data-flags.json; fi
-          if git diff --cached --quiet -- track-record.json data-flags.json; then
-            echo "Track record and data flags unchanged."
+          if [ -f calendar-data.json ]; then git add calendar-data.json; fi
+          if git diff --cached --quiet -- track-record.json data-flags.json calendar-data.json; then
+            echo "Track record, data flags, and calendar data unchanged."
           else
             git commit -m "Update track record — $(date -u '+%Y-%m-%d %H:%M UTC')"
             for i in 1 2 3 4; do
