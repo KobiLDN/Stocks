@@ -527,14 +527,10 @@
 
     /* Metric cards */
     .market-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 8px; }
-    .market-card { border: 1px solid var(--border); background: var(--surface); padding: 18px 20px; display: flex; align-items: center; gap: 18px; }
-    .market-card .mc-left { flex: 0 0 auto; display: flex; flex-direction: column; gap: 10px; }
-    .market-card .mc-desc { flex: 1; min-width: 0; border-left: 1px solid var(--border); padding-left: 16px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+    .market-card { border: 1px solid var(--border); background: var(--surface); padding: 18px 20px; display: flex; flex-direction: column; gap: 12px; }
+    .market-card .mc-left { display: flex; flex-direction: column; gap: 10px; }
+    .market-card .mc-desc { margin-top: auto; border-top: 1px solid var(--border); padding-top: 10px; font-size: 12px; line-height: 1.5; color: var(--muted); }
     .market-card .mc-desc strong { color: var(--text); font-weight: 600; }
-    @media (max-width: 1150px) {
-      .market-card { flex-direction: column; align-items: stretch; gap: 12px; }
-      .market-card .mc-desc { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 10px; }
-    }
     .market-card .mc-label { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
     .market-card .mc-value { font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 700; color: var(--text); line-height: 1; }
     .market-card .mc-changes { display: flex; gap: 14px; flex-wrap: wrap; }
