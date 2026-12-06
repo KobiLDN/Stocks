@@ -53,7 +53,7 @@ Merging the PR is going live. Feature branches are deleted after merge.
 
 When you make a change, update these in the same commit:
 
-1. **`CHANGELOG.md`**
+1. **`docs/CHANGELOG.md`**
    - Prepend one new table row (immediately under the header) with **date** (`YYYY-MM-DD BST`), AI Name, **Where** (`Desktop`, `Mobile`, or `Web`), and what changed — **newest first**
 
 Note: `last-updated` and `fx-rate` in `index.html` are now set dynamically from `prices-data.js` — do not manually edit them.
@@ -69,10 +69,13 @@ Note: `last-updated` and `fx-rate` in `index.html` are now set dynamically from 
 
 ```
 Stocks/
-├── index.html            ← Stock Hub (market overview, group heatmap, top picks)
+├── index.html            ← Stock Hub (market overview, SPY/QQQ/VIX cards, group heatmap, top picks)
 ├── situations.html       ← Situations: unresolved events with the AI's odds (situations/situations-data.js)
 ├── track-record.html     ← every pick scored; run review (track-record.json, rebuilt nightly)
+├── calendar.html         ← per-stock 12-month green/red trading-day grid (calendar/index.json + calendar/stocks/*.json)
 ├── news.html, glossary.html, market.html (redirect)
+├── post-tags.js          ← client-side market-moving post & quote badge/filter across all 20 News pages (#155)
+├── yahoo_client.py       ← single shared Yahoo Finance adapter used by all 5 price/history/classify callers (#153)
 ├── universe.yaml         ← master list: assets (markets, isin, currency, sector, industry, t212), themes, overrides
 ├── universe.py / universe_classify.py / index_refresh.py   ← load + validate / classify / quarterly index refresh
 ├── groups_config.py      ← the 15 market + sector groups (shared by the price bot and site/build.py)
@@ -85,15 +88,16 @@ Stocks/
 ├── AI/, Defence/, Crypto/← themes with their own price script, signal run and pages
 ├── Biotech/, Energy/, MegaCap/, Tech/ ← retired (#88): redirect pages only → All pages with ?theme=…
 ├── site/                 ← templates + build.py (generated pages; CI checks they are current)
-├── history/              ← D1 history: snapshot, bars, import_signals, track_record
-├── situations/, exports/, groups/, index_members/   ← bot outputs
+├── history/              ← D1 history: snapshot, bars, fundamentals (#87 PC), calendar_data, import_signals, track_record, backup
+├── calendar/, situations/, exports/, groups/, index_members/   ← bot outputs
+├── docs/                 ← ARCHITECTURE.md, CHANGELOG.md, RUNBOOK.md, WORKFLOW.md, DESIGN.md, FEATURES.md, MIGRATION.md, fundamentals-local.md
 ├── functions/health.js   ← /health (rules in monitoring/freshness.js)
 └── monitoring/           ← page check, export contract test, freshness rules
 ```
 
-## Leaf pages (News, Glossary, Situations, Track Record)
+## Leaf pages (News, Glossary, Situations, Track Record, Calendar)
 
-`news.html`, `glossary.html`, `situations.html` and `track-record.html` are leaf pages: they have a **left-rail only**, no nav-panel or bottom-tabs. (`market.html` is now only a redirect, and the old `rss.html` is gone: the RSS headlines are on `news.html`, from `rss-data.js`.) Key rules when editing:
+`news.html`, `glossary.html`, `situations.html`, `track-record.html`, and `calendar.html` are leaf pages: they have a **left-rail only**, no nav-panel or bottom-tabs. (`market.html` is now only a redirect, and the old `rss.html` is gone: the RSS headlines are on `news.html`, from `rss-data.js`.) Key rules when editing:
 
 - `body[data-layout="rail"]`: same as sector pages, but no `<div class="nav-panel">` block
 - All hrefs are **root-relative** (`news.html`, `AI/index.html`, not `../AI/...`)
