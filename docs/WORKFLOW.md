@@ -12,7 +12,7 @@
 
 ## How it works
 
-All editing happens in the web Claude container. Changes are reviewed via Cloudflare Pages PR preview before merging.
+Code changes are made by the active builder session (Antigravity local/cloud or Claude) on a feature branch and reviewed via Cloudflare Pages PR preview before merging.
 
 ### The 3-step workflow for code changes
 
@@ -140,8 +140,8 @@ Use a short `type/description` slug:
 
 Update these in the same commit (or a final commit before opening the PR):
 
-1. **`CHANGELOG.md`** — prepend one row (newest first): date (BST), AI Name, Where, what changed
-2. **`FEATURES.md`** — move completed item from Backlog → Done, or add new Done entry
+1. **`docs/CHANGELOG.md`** — prepend one row (newest first): date (BST), AI Name, Where, what changed
+2. **`docs/FEATURES.md`** — move completed item from Backlog → Done, or add new Done entry
 
 ## Going live
 
