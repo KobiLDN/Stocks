@@ -15,7 +15,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 
 const ROOT = path.resolve(process.argv[2] || '.');
-const EXTERNAL_GLOBALS = ['TradingView', 'd3'];
+const EXTERNAL_GLOBALS = ['TradingView', 'd3', 'LightweightCharts'];
 const FUNCTION_URLS = new Set(['/health']);   // Cloudflare Pages Functions: no file for a plain server to return
 // #130: nothing is optional any more: shared.js no longer guesses at a prices.json, so any 404 is a bug
 const OPTIONAL = [];
@@ -40,6 +40,7 @@ const MUST_RENDER = [
   [/^glossary\.html$/, '#glossary', 'the glossary entries'],
   [/^situations\.html$/, '#sit-grid > *', 'the situation cards (or the empty message)'],
   [/^calendar\.html$/, '#m-body tr', 'the calendar breakdown table'],
+  [/^trading\/index\.html$/, '#price-val', 'the Trading Hub price overview'],
   // #88 market and sector pages: their tables are built from the group's own prices-data.js
   [/^(markets|sectors)\/[^/]+\/index\.html$/, '#stock-table tbody tr', 'the stock table'],
   [/^(markets|sectors)\/[^/]+\/metrics\.html$/, '#metrics-body tr', 'the metrics table'],

@@ -1,0 +1,89 @@
+name: "Trading: Generate AI Analysis"
+
+on:
+  workflow_run:
+    workflows: ["Trading: Update Prices"]
+    types: [completed]
+    branches: [main]
+  workflow_dispatch:
+
+jobs:
+  analyse:
+    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    defaults:
+      run:
+        working-directory: trading/data
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+
+      - name: Install dependencies
+        run: pip install -q requests python-dotenv
+
+      - name: Analyse GBP/USD
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "GBP/USD"
+        run: python ../bots/generate_analysis.py
+
+      - name: Analyse EUR/USD
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "EUR/USD"
+        run: python ../bots/generate_analysis.py || echo "EUR/USD analysis failed — skipping"
+
+      - name: Analyse USD/JPY
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "USD/JPY"
+        run: python ../bots/generate_analysis.py || echo "USD/JPY analysis failed — skipping"
+
+      - name: Analyse XAU/USD
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "XAU/USD"
+        run: python ../bots/generate_analysis.py || echo "XAU/USD analysis failed — skipping"
+
+      - name: Analyse SPX
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "SPY"
+        run: python ../bots/generate_analysis.py || echo "SPY analysis failed — skipping"
+
+      - name: Analyse XAG/USD
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "SLV"
+        run: python ../bots/generate_analysis.py || echo "SLV analysis failed — skipping"
+
+      - name: Analyse WTI Crude Oil
+        env:
+          OPENROUTER_API_KEY: ${{ secrets.OPENROUTER_API_KEY }}
+          ASSET: "USO"
+        run: python ../bots/generate_analysis.py || echo "USO analysis failed — skipping"
+
+      - name: Fetch news (Yahoo Finance RSS)
+        run: python ../bots/update_news.py || echo "News fetch failed — skipping"
+
+      - name: Record and score forecasts
+        run: python ../bots/update_forecasts.py || echo "Forecast recording failed — skipping"
+
+      - name: Commit trading analysis output
+        working-directory: .
+        run: |
+          git config user.name  "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add trading/data/analysis-data*.js trading/data/last_analysis*.md trading/data/sims/topic*.txt trading/data/news-data.js trading/data/forecast-data.js
+          git diff --cached --quiet || git commit -m "Trading: update AI analysis — $(date -u '+%Y-%m-%d %H:%M UTC')"
+          git pull --rebase origin main
+          git push origin main
