@@ -1,13 +1,6 @@
 {
- "generated": "2026-12-04T21:39:36Z",
- "since": "2026-11-27",
- "count": 1,
- "flags": [
-  {
-   "symbol": "PEPE24478-USD",
-   "date": "2026-12-04",
-   "kind": "coarse_prices",
-   "detail": "only 4 distinct closes in 71 days"
-  }
- ]
+ "generated": "2026-12-06T10:20:09Z",
+ "since": "2026-11-29",
+ "count": 0,
+ "flags": []
 }
