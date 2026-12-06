@@ -227,6 +227,55 @@ for row in all_stocks:
 if picks_by_ticker:
     print(f"  WARNING: picks for stocks with no price row: {sorted(picks_by_ticker)}")
 
+# ── Situations (Decision #21): open unresolved events with 10%+ move odds ─────
+# Strictly additive to export v2 (schema_version stays 2): top-level `situations` list
+# plus a compact `situation` object on each stock row (None when no open situation).
+def read_situations():
+    data = read_json(os.path.join(BASE, "situations", "situations.json"))
+    if not data or not isinstance(data.get("situations"), list):
+        return None, []
+    items = []
+    for s in data["situations"]:
+        tk = s.get("ticker")
+        if not tk:
+            continue
+        items.append({
+            "id":            s.get("id"),
+            "ticker":        alias.get(tk, tk),
+            "type":          s.get("type"),
+            "title":         s.get("title") or "",
+            "summary":       s.get("summary") or "",
+            "key_date":      s.get("key_date"),
+            "p_big":         s.get("p_big"),
+            "p_up":          s.get("p_up"),
+            "expected_move": s.get("expected_move"),
+            "lean":          s.get("lean"),
+            "first_flagged": s.get("first_flagged"),
+            "last_seen":     s.get("last_seen"),
+        })
+    return data, items
+
+sit_data, open_situations = read_situations()
+sit_by_ticker = {}
+for s in open_situations:
+    cur = sit_by_ticker.get(s["ticker"])
+    if cur is None or (s.get("p_big") or 0) > (cur.get("p_big") or 0):
+        sit_by_ticker[s["ticker"]] = s
+
+for row in all_stocks:
+    sit = sit_by_ticker.get(alias.get(row["ticker"], row["ticker"]))
+    row["situation"] = None if not sit else {
+        "id":            sit["id"],
+        "type":          sit["type"],
+        "title":         sit["title"],
+        "p_big":         sit["p_big"],
+        "p_up":          sit["p_up"],
+        "expected_move": sit["expected_move"],
+        "lean":          sit["lean"],
+        "key_date":      sit["key_date"],
+        "first_flagged": sit["first_flagged"],
+    }
+
 whatsit_fields = []
 for label, _ in PERIODS:
     whatsit_fields.append(f"pct_{label}")
@@ -239,7 +288,7 @@ csv_fields = PRICE_FIELDS + ["industry", "currency", "themes", "markets", "t212"
     "news3_title", "news3_publisher", "news3_date", "news3_sentiment",
     "signal_rank", "signal", "signal_confidence", "signal_rationale", "signal_drivers",
     "pre_momentum_label", "momentum_label", "momentum_score", "signal_variant",
-    "signal_run", "picked_by",
+    "signal_run", "picked_by", "situation",
 ]
 
 os.makedirs(os.path.join(BASE, "exports"), exist_ok=True)
@@ -287,10 +336,11 @@ def oldest_iso(values):
 
 macro_block = read_macro()
 as_of = {
-    "generated": now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
-    "prices":    oldest_iso([m["prices_updated"] for m in meta.values()]),
-    "signals":   oldest_iso([m["signals_updated"] for m in runs_meta.values()]),
-    "market":    london_to_iso(macro_block.get("updated")) if macro_block else None,
+    "generated":  now_utc.strftime("%Y-%m-%dT%H:%M:%SZ"),
+    "prices":     oldest_iso([m["prices_updated"] for m in meta.values()]),
+    "signals":    oldest_iso([m["signals_updated"] for m in runs_meta.values()]),
+    "market":     london_to_iso(macro_block.get("updated")) if macro_block else None,
+    "situations": london_to_iso(sit_data.get("updated")) if sit_data else None,
 }
 
 # ── Write JSON ────────────────────────────────────────────────────────────────
@@ -304,6 +354,7 @@ payload = {
     "signal_runs":      runs_meta,     # every live signal run (#88)
     "macro":            macro_block,
     "momentum_picks":   compute_export_momentum(all_stocks),
+    "situations":       open_situations,
     "stocks":           all_stocks,
 }
 with open(out_json, "w", encoding="utf-8") as f:
@@ -316,12 +367,20 @@ portfolio_fields = [
 ]
 all_csv_fields = csv_fields + portfolio_fields
 
+def _fmt_situation_csv(sit):
+    if not sit:
+        return ""
+    pct = f"{round(sit['p_big'] * 100)}%" if sit.get("p_big") is not None else "?"
+    lean = sit.get("lean") or "even"
+    return f"{sit.get('type') or 'other'} ({pct} 10%+, {lean}): {sit.get('title') or ''}"
+
 with open(out_csv, "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, fieldnames=all_csv_fields, extrasaction="ignore")
     w.writeheader()
     for row in all_stocks:      # lists as text in the CSV: "ai|defence", "Technology #3|AI #1"
         w.writerow({**row, "themes": "|".join(row["themes"]), "markets": "|".join(row["markets"]),
-                    "picked_by": "|".join(f"{p['run']} #{p['rank']}" for p in row["picked_by"])})
+                    "picked_by": "|".join(f"{p['run']} #{p['rank']}" for p in row["picked_by"]),
+                    "situation": _fmt_situation_csv(row.get("situation"))})
 
 # ── Update manifest ───────────────────────────────────────────────────────────
 manifest_path = os.path.join(BASE, "exports", "manifest.json")
