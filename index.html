@@ -527,7 +527,14 @@
 
     /* Metric cards */
     .market-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; margin-bottom: 8px; }
-    .market-card { border: 1px solid var(--border); background: var(--surface); padding: 18px 20px; display: flex; flex-direction: column; gap: 10px; }
+    .market-card { border: 1px solid var(--border); background: var(--surface); padding: 18px 20px; display: flex; align-items: center; gap: 18px; }
+    .market-card .mc-left { flex: 0 0 auto; display: flex; flex-direction: column; gap: 10px; }
+    .market-card .mc-desc { flex: 1; min-width: 0; border-left: 1px solid var(--border); padding-left: 16px; font-size: 12.5px; line-height: 1.55; color: var(--muted); }
+    .market-card .mc-desc strong { color: var(--text); font-weight: 600; }
+    @media (max-width: 1150px) {
+      .market-card { flex-direction: column; align-items: stretch; gap: 12px; }
+      .market-card .mc-desc { border-left: none; border-top: 1px solid var(--border); padding-left: 0; padding-top: 10px; }
+    }
     .market-card .mc-label { font-family: 'IBM Plex Mono', monospace; font-size: 11px; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
     .market-card .mc-value { font-family: 'IBM Plex Mono', monospace; font-size: 30px; font-weight: 700; color: var(--text); line-height: 1; }
     .market-card .mc-changes { display: flex; gap: 14px; flex-wrap: wrap; }
@@ -781,20 +788,29 @@
 
       <div class="market-cards">
         <div class="market-card">
-          <span class="mc-label">SPY · S&amp;P 500</span>
-          <span class="mc-value" id="spy-price">—</span>
-          <div class="mc-changes" id="spy-changes"></div>
+          <div class="mc-left">
+            <span class="mc-label">SPY · S&amp;P 500</span>
+            <span class="mc-value" id="spy-price">—</span>
+            <div class="mc-changes" id="spy-changes"></div>
+          </div>
+          <p class="mc-desc"><strong>S&amp;P 500 ETF.</strong> Tracks the 500 largest US public companies across every sector — the main yardstick for overall US stock market health.</p>
         </div>
         <div class="market-card">
-          <span class="mc-label">QQQ · Nasdaq 100</span>
-          <span class="mc-value" id="qqq-price">—</span>
-          <div class="mc-changes" id="qqq-changes"></div>
+          <div class="mc-left">
+            <span class="mc-label">QQQ · Nasdaq 100</span>
+            <span class="mc-value" id="qqq-price">—</span>
+            <div class="mc-changes" id="qqq-changes"></div>
+          </div>
+          <p class="mc-desc"><strong>Nasdaq-100 ETF.</strong> Tracks the 100 largest non-financial companies on the Nasdaq, heavily weighted toward big tech, AI, and growth stocks.</p>
         </div>
         <div class="market-card">
-          <span class="mc-label">VIX · Volatility</span>
-          <span class="mc-value" id="vix-level">—</span>
-          <div class="mc-changes" id="vix-changes"></div>
-          <span class="vix-tag" id="vix-tag"></span>
+          <div class="mc-left">
+            <span class="mc-label">VIX · Volatility</span>
+            <span class="mc-value" id="vix-level">—</span>
+            <div class="mc-changes" id="vix-changes"></div>
+            <span class="vix-tag" id="vix-tag"></span>
+          </div>
+          <p class="mc-desc"><strong>Market fear gauge.</strong> Measures expected S&amp;P 500 swings over the next 30 days. Below 15 is calm, 15–25 normal, 25–30 high fear, 30+ extreme.</p>
         </div>
       </div>
 
