@@ -145,9 +145,10 @@ document.addEventListener('DOMContentLoaded', () => {
 
   // Populate ticker tape
   // #130: no more guessing at a prices.json that most folders don't have (a 404 on every All page)
-  const tapeData = window.PRICES_DATA || window.TAPE_DATA || window.ALL_DATA;
-  if (tapeData) {
-    buildTape(tapeData.stocks.slice(0, window.PRICES_DATA ? undefined : 80));
+  const stockPrices = (window.PRICES_DATA && Array.isArray(window.PRICES_DATA.stocks)) ? window.PRICES_DATA : null;
+  const tapeData = stockPrices || window.TAPE_DATA || window.ALL_DATA;
+  if (tapeData && Array.isArray(tapeData.stocks)) {
+    buildTape(tapeData.stocks.slice(0, stockPrices ? undefined : 80));
   } else {
     const rows = Array.from(document.querySelectorAll('tbody tr[data-ticker]'));
     if (rows.length) buildTape(rows.map(row => ({
