@@ -78,7 +78,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           SECTOR="${{ inputs.sector }}"
           LABEL="${SECTOR:-all sectors}"
-          # main pushes to main; a branch run commits its output to its own branch (WORKFLOW.md
+          # main pushes to main; a branch run commits its output to its own branch (docs/WORKFLOW.md
           # "Bot-code changes": the PR preview then shows real picks)
           TARGET="${{ github.ref_name }}"
           for f in markets/*/signals-local.js* sectors/*/signals-local.js*; do [ -e "$f" ] && git add "$f"; done

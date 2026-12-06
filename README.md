@@ -55,8 +55,7 @@ theme and "on Trading 212" filters kept in the URL.
 
 ## Development
 
-Read [CLAUDE.md](CLAUDE.md), [AGENTS.md](AGENTS.md) (how each part works), [WORKFLOW.md](WORKFLOW.md)
-(branch → PR → main), [CHANGELOG.md](CHANGELOG.md) and [FEATURES.md](FEATURES.md) (what's next).
+Read [AGENTS.md](AGENTS.md) (short standing rules for every AI), [docs/ARCHITECTURE.md](docs/ARCHITECTURE.md) (how each part works), [docs/WORKFLOW.md](docs/WORKFLOW.md) (branch → PR → main), [docs/RUNBOOK.md](docs/RUNBOOK.md) (rollback & recovery), [docs/CHANGELOG.md](docs/CHANGELOG.md) and [docs/FEATURES.md](docs/FEATURES.md) (what's next).
 
 Everything runs in the cloud: code changes go on a short-lived branch + PR; merging to `main` is going live.
 
