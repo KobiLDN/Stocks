@@ -90,7 +90,7 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           SECTOR="${{ inputs.sector }}"
           LABEL="${SECTOR:-all sectors}"
-          # main pushes to main; a branch run commits its output to its own branch (WORKFLOW.md
+          # main pushes to main; a branch run commits its output to its own branch (docs/WORKFLOW.md
           # "Bot-code changes"). It used to push every run to main, branch code included.
           TARGET="${{ github.ref_name }}"
           if git diff --quiet -- market.json market-data.js Crypto/ytd_cache.json && [ -z "$(git status --porcelain -- AI/prices.json AI/prices-data.js AI/news-data.js Defence/prices.json Defence/prices-data.js Defence/news-data.js Crypto/prices.json Crypto/prices-data.js Crypto/news-data.js groups/ markets/ sectors/ All/all-data.js All/news-data.js All/tape-data.js)" ]; then
