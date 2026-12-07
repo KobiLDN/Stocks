@@ -7,9 +7,44 @@ on:
     branches: [main]
   workflow_dispatch:
 
+concurrency:
+  group: trading-analysis
+  cancel-in-progress: false
+
 jobs:
+  # Decision #25: trading-prices.yml runs 3x/day (07:30, 13:30, 21:30 UTC).
+  # Keep daily AI analysis once per weekday (London-open 07:30 UTC slot) or on manual dispatch.
+  gate:
+    runs-on: ubuntu-latest
+    outputs:
+      should_run: ${{ steps.check.outputs.should_run }}
+    steps:
+      - name: Check if daily analysis should run
+        id: check
+        run: |
+          if [ "${{ github.event_name }}" = "workflow_dispatch" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "${{ github.event.workflow_run.conclusion }}" != "success" ]; then
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          if [ "${{ github.event.workflow_run.event }}" = "workflow_dispatch" ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          HOUR=$(date -u +%H)
+          if [ "$((10#$HOUR))" -ge 6 ] && [ "$((10#$HOUR))" -lt 11 ]; then
+            echo "should_run=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "Skipping AI analysis outside London-open slot (UTC hour=$HOUR)"
+            echo "should_run=false" >> "$GITHUB_OUTPUT"
+          fi
+
   analyse:
-    if: github.event_name == 'workflow_dispatch' || github.event.workflow_run.conclusion == 'success'
+    needs: gate
+    if: needs.gate.outputs.should_run == 'true'
     runs-on: ubuntu-latest
     permissions:
       contents: write
