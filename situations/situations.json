@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 07:47",
+ "updated": "2026-12-07 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 7,
+ "count": 12,
  "situations": [
   {
    "ticker": "NBIS",
@@ -54,30 +54,30 @@
    "ticker": "AZN",
    "type": "trial",
    "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
-   "title": "Weight-Loss Pill Phase 3 Tolerability Test",
-   "summary": "AstraZeneca's weight-loss pill faces a tolerability test in Phase 3, which could determine its viability. Outcome could significantly impact stock.",
+   "title": "AstraZeneca weight-loss pill Phase 3 tolerability test",
+   "summary": "AstraZeneca's oral weight-loss drug faces a tolerability test in Phase 3; positive results could boost the stock, while failures could lead to a sharp drop.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Test successful, tolerability confirmed",
-     "probability": 0.4,
-     "move_pct": 15.0
+     "label": "Positive tolerability, progress",
+     "probability": 0.5,
+     "move_pct": 10.0
     },
     {
-     "label": "Test fails, tolerability issues",
+     "label": "Negative tolerability, program setback",
      "probability": 0.3,
-     "move_pct": -20.0
+     "move_pct": -15.0
     },
     {
-     "label": "Test inconclusive or delayed",
-     "probability": 0.3,
-     "move_pct": -5.0
+     "label": "Mixed tolerability, moderate reaction",
+     "probability": 0.2,
+     "move_pct": -2.0
     }
    ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": -1.5,
-   "lean": "down",
+   "p_big": 0.8,
+   "p_up": 0.5,
+   "expected_move": 0.1,
+   "lean": "either way",
    "id": "AZN:trial",
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
@@ -117,6 +117,39 @@
    "price_at_flag": 301.08
   },
   {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
+   "title": "U.S. MATCH bill threatens ASML's China sales",
+   "summary": "The U.S. MATCH Act could restrict ASML's ability to service and sell chipmaking equipment in China. Dutch trade minister is lobbying against it. Outcome uncertain and could impact revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "MATCH Act passed moderately",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "MATCH Act blocked or weakened",
+     "probability": 0.35,
+     "move_pct": 12.0
+    },
+    {
+     "label": "MATCH Act passed strictly",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.35,
+   "expected_move": -1.6,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_at_flag": 1330.29
+  },
+  {
    "ticker": "ORCL",
    "type": "results",
    "source": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
@@ -148,6 +181,39 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 97.52
+  },
+  {
+   "ticker": "MU",
+   "type": "results",
+   "source": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
+   "title": "Micron Technology Q1 FY2027 Earnings Report",
+   "summary": "Micron reports earnings on Dec 17 after market close. The report will provide updates on DRAM/NAND pricing, demand, and guidance amid recent downgrade and memory cycle concerns.",
+   "key_date": "2026-12-17",
+   "outcomes": [
+    {
+     "label": "In-line results, mixed guidance",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Miss and lower guidance",
+     "probability": 0.3,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": 0.1,
+   "lean": "down",
+   "id": "MU:results",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_at_flag": 676.23
   },
   {
    "ticker": "LEU",
@@ -216,33 +282,132 @@
    "price_at_flag": 132.01
   },
   {
-   "ticker": "SMCI",
-   "type": "regulatory",
-   "source": "Nvidia’s China Chip Troubles Deepen as Taiwan Teams Up With US to Probe Suspected Illegal AI Server Shipments: ‘Highly Concerned’",
-   "title": "Super Micro faces China chip export probe",
-   "summary": "Taiwan and US probe suspected illegal AI server shipments to China. Super Micro, as a major server maker, could face regulatory risk if found involved. Hearing on Dec 17 adds to uncertainty.",
-   "key_date": "2026-12-17",
+   "ticker": "SPCX",
+   "type": "other",
+   "source": null,
+   "title": "SpaceX lock-up expiration on Dec 8",
+   "summary": "Up to 797.6M shares (6% of outstanding) become eligible for sale after lock-up expiry on Dec 8, potentially creating selling pressure.",
+   "key_date": "2026-12-08",
    "outcomes": [
     {
-     "label": "No involvement found, cleared",
-     "probability": 0.5,
-     "move_pct": 8.0
+     "label": "Moderate selling, modest decline",
+     "probability": 0.4,
+     "move_pct": -4.0
     },
     {
-     "label": "Minor compliance issues, fine",
+     "label": "Heavy selling, sharp decline",
      "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "No notable selling, stable or up",
+     "probability": 0.3,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.3,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "SPCX:other",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_at_flag": 130.49
+  },
+  {
+   "ticker": "ORCL",
+   "type": "legal",
+   "source": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype",
+   "title": "Lawsuit alleges Ellison, Catz pumped stock with AI hype",
+   "summary": "A lawsuit accuses Oracle's CEO and CFO of artificially inflating stock price with false AI claims; outcome could affect investor confidence.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Lawsuit dismissed, relief rally",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Lawsuit allowed to proceed, negative",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Settlement or mixed outcome",
+     "probability": 0.3,
+     "move_pct": -3.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.4,
+   "expected_move": -1.9,
+   "lean": "down",
+   "id": "ORCL:legal",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_at_flag": 94.24
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Nvidia stock sinks on SEC filing delay, DOJ investigation, and more",
+   "title": "SEC filing delay and DOJ investigation",
+   "summary": "Nvidia missed an SEC filing deadline and faces a DOJ investigation; regulatory outcomes could range from fines to clearance.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Continued uncertainty, underperformance",
+     "probability": 0.5,
      "move_pct": -5.0
     },
     {
-     "label": "Major violation, shipment restrictions",
+     "label": "Resolution without penalties, relief",
+     "probability": 0.3,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Fines or restrictions imposed",
      "probability": 0.2,
-     "move_pct": -20.0
+     "move_pct": -15.0
     }
    ],
    "p_big": 0.2,
-   "p_up": 0.5,
-   "expected_move": -1.5,
-   "lean": "either way",
+   "p_up": 0.3,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-07",
+   "price_at_flag": 131.11
+  },
+  {
+   "ticker": "SMCI",
+   "type": "regulatory",
+   "source": "Taiwan Works With the US to Probe AI Servers Bound for China. Who’s Exposed",
+   "title": "Taiwan probes AI server shipments to China",
+   "summary": "Taiwan is investigating AI server shipments to China, with ministry 'highly concerned'; potential sanctions could hurt SMCI's revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Prolonged investigation, uncertainty weighs",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Investigation clears, no impact",
+     "probability": 0.3,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Sanctions imposed, significant revenue loss",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.3,
+   "expected_move": -4.0,
+   "lean": "down",
    "id": "SMCI:regulatory",
    "first_flagged": "2026-12-02",
    "last_seen": "2026-12-07",

@@ -1549,5 +1549,60 @@
 "p_up": 0.4,
 "expected_move": -1.5,
 "lean": "down"
+},
+{
+"id": "SPCX:other",
+"date": "2026-12-07",
+"ticker": "SPCX",
+"type": "other",
+"price_usd": 130.49,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": -4.0,
+"lean": "down"
+},
+{
+"id": "ORCL:legal",
+"date": "2026-12-07",
+"ticker": "ORCL",
+"type": "legal",
+"price_usd": 94.24,
+"p_big": 0.3,
+"p_up": 0.4,
+"expected_move": -1.9,
+"lean": "down"
+},
+{
+"id": "NVDA:regulatory",
+"date": "2026-12-07",
+"ticker": "NVDA",
+"type": "regulatory",
+"price_usd": 131.11,
+"p_big": 0.2,
+"p_up": 0.3,
+"expected_move": -4.0,
+"lean": "down"
+},
+{
+"id": "MU:results",
+"date": "2026-12-07",
+"ticker": "MU",
+"type": "results",
+"price_usd": 676.23,
+"p_big": 0.6,
+"p_up": 0.3,
+"expected_move": 0.1,
+"lean": "down"
+},
+{
+"id": "ASML:regulatory",
+"date": "2026-12-07",
+"ticker": "ASML",
+"type": "regulatory",
+"price_usd": 1330.29,
+"p_big": 0.6,
+"p_up": 0.35,
+"expected_move": -1.6,
+"lean": "down"
 }
 ]
