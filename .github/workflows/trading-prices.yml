@@ -76,7 +76,7 @@ jobs:
       - name: Fetch economic calendar
         run: python ../bots/update_calendar.py || echo "Calendar fetch failed — skipping"
 
-      - name: Scan unusual options activity
+      - name: Fetch options analytics & unusual activity
         run: python ../bots/update_options.py || echo "Options scan failed — skipping"
 
       - name: Fetch futures sessions & CFTC COT positioning
@@ -88,7 +88,7 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add trading/data/prices-data*.js trading/data/prices*.json
-          git add trading/data/calendar-data.js trading/data/options-data.js trading/data/futures-data.js trading/data/futures.json 2>/dev/null || true
+          git add trading/data/calendar-data.js trading/data/options-data.js trading/data/options.json trading/data/futures-data.js trading/data/futures.json 2>/dev/null || true
           git diff --cached --quiet || git commit -m "Trading: update prices — $(date -u '+%Y-%m-%d %H:%M UTC')"
           git pull --rebase origin main
           git push origin main

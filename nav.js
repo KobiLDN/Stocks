@@ -66,6 +66,7 @@ const _SECTOR_PAGES = [
 const _TRADING_PAGES = [
   { key: 'overview',     label: 'Overview',     icon: '📊', file: 'index.html' },
   { key: 'futures',      label: 'Futures',      icon: '📉', file: 'futures.html' },
+  { key: 'options',      label: 'Options',      icon: '🎯', file: 'options.html' },
   { key: 'trade-log',    label: 'Trade Log',    icon: '📓', file: 'trade-log.html' },
   { key: 'encyclopedia', label: 'Encyclopedia', icon: '📚', file: 'encyclopedia.html' },
   { key: 'traders',      label: 'Traders',      icon: '🏆', file: 'traders.html' },
@@ -73,7 +74,7 @@ const _TRADING_PAGES = [
 // Page types a market/sector group doesn't have (none since #88 PR 8 gave them signal runs)
 const _GROUP_NO_PAGES = [];
 const _THEMES = ['AI', 'Biotech', 'Defence', 'Tech', 'Crypto', 'Energy', 'MegaCap'];
-const _KNOWN_PAGES = ['index', 'metrics', 'news', 'signals', 'heatmap', 'charts', 'calculator', 'futures', 'trade-log', 'encyclopedia', 'traders'];
+const _KNOWN_PAGES = ['index', 'metrics', 'news', 'signals', 'heatmap', 'charts', 'calculator', 'futures', 'options', 'trade-log', 'encyclopedia', 'traders'];
 
 /* Where am I? { theme, group, inAll, inTrading, file, root } — handles Cloudflare's clean URLs
    (/AI/, /AI/metrics, /markets/sp500/heatmap, /trading/, /trading/trade-log). */

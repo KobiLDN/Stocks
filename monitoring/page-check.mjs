@@ -42,6 +42,7 @@ const MUST_RENDER = [
   [/^calendar\.html$/, '#m-body tr', 'the calendar breakdown table'],
   [/^trading\/index\.html$/, '#price-val', 'the Trading Hub price overview'],
   [/^trading\/futures\.html$/, '#specs-body tr', 'the Futures contract specs table'],
+  [/^trading\/options\.html$/, '#em-body tr', 'the Options expected-move table'],
   // #88 market and sector pages: their tables are built from the group's own prices-data.js
   [/^(markets|sectors)\/[^/]+\/index\.html$/, '#stock-table tbody tr', 'the stock table'],
   [/^(markets|sectors)\/[^/]+\/metrics\.html$/, '#metrics-body tr', 'the metrics table'],
