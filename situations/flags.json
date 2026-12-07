@@ -1604,5 +1604,49 @@
 "p_up": 0.35,
 "expected_move": -1.6,
 "lean": "down"
+},
+{
+"id": "LEU:results",
+"date": "2026-12-07",
+"ticker": "LEU",
+"type": "results",
+"price_usd": 74.37,
+"p_big": 0.7,
+"p_up": 0.55,
+"expected_move": -2.2,
+"lean": "either way"
+},
+{
+"id": "AZN:product",
+"date": "2026-12-07",
+"ticker": "AZN",
+"type": "product",
+"price_usd": 188.47,
+"p_big": 0.75,
+"p_up": 0.35,
+"expected_move": -4.2,
+"lean": "down"
+},
+{
+"id": "LULU:results",
+"date": "2026-12-07",
+"ticker": "LULU",
+"type": "results",
+"price_usd": 97.27,
+"p_big": 0.5,
+"p_up": 0.15,
+"expected_move": -7.2,
+"lean": "down"
+},
+{
+"id": "FFIV:regulatory",
+"date": "2026-12-07",
+"ticker": "FFIV",
+"type": "regulatory",
+"price_usd": 396.41,
+"p_big": 0.05,
+"p_up": 0.95,
+"expected_move": 1.2,
+"lean": "up"
 }
 ]
