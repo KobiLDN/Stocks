@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +69.47%, P/E 17.47, strong_buy analyst consensus, strong momentum in steel.",
+      "drivers": [
+        "YTD +69.47%",
+        "P/E 17.47",
+        "strong_buy analyst",
+        "steel demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CF",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +58.60%, P/E 8.48, Mosaic ammonia deal and strong Q3 earnings growth.",
+      "drivers": [
+        "YTD +58.60%",
+        "P/E 8.48",
+        "Mosaic ammonia deal",
+        "Q3 earnings +31%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "AI.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +36.20%, P/E 35.0, strong_buy analyst, low beta 0.591.",
+      "drivers": [
+        "YTD +36.20%",
+        "strong_buy analyst",
+        "low beta 0.591",
+        "industrial gases"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +46.47%, P/E 48.03, analyst buy, strong steel price recovery.",
+      "drivers": [
+        "YTD +46.47%",
+        "analyst buy",
+        "steel prices",
+        "1M +3.09%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +46.13%, P/E 55.62, analyst buy, consistent momentum.",
+      "drivers": [
+        "YTD +46.13%",
+        "analyst buy",
+        "specialty chemicals",
+        "1M +3.30%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +49.25%, 1M +11.29%, analyst buy, strong recent momentum.",
+      "drivers": [
+        "YTD +49.25%",
+        "1M +11.29%",
+        "analyst buy",
+        "high P/E 70.54"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ECL",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD +20.32%, strong_buy analyst, P/E 42.63, stable growth.",
+      "drivers": [
+        "strong_buy analyst",
+        "YTD +20.32%",
+        "P/E 42.63",
+        "low beta 0.841"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SIKA.SW",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +23.73%, 1M +4.94%, Jefferies buy rating and target hike.",
+      "drivers": [
+        "YTD +23.73%",
+        "Jefferies buy rating",
+        "1M +4.94%",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HEI.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD -13.30% but 1M +10.52% recovery, JPMorgan top pick, DZ BANK buy.",
+      "drivers": [
+        "1M +10.52% recovery",
+        "JPMorgan top pick",
+        "cement price gains",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "LIN",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +25.65%, P/E 35.12, analyst buy, large cap industrial gases.",
+      "drivers": [
+        "YTD +25.65%",
+        "analyst buy",
+        "P/E 35.12",
+        "low beta 0.663"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AI.PA",
@@ -172,179 +345,6 @@ window.SIGNALS_DATA = {
         "P/E 16.25",
         "buy consensus",
         "recent momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Air Liquide has strong momentum with +35.88% YTD, a low beta of 0.618, and a strong_buy analyst consensus (score 1.45).",
-      "drivers": [
-        "+35.88% YTD",
-        "low beta 0.618",
-        "strong_buy consensus",
-        "P/E 34.6"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Croda International delivered +42.94% YTD, Q3 sales up 6.6% organic, and analysts see 5.57% upside with 11 buy ratings.",
-      "drivers": [
-        "+42.94% YTD",
-        "Q3 organic sales +6.6%",
-        "strong analyst support",
-        "P/E 68.74"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "SY1.DE",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Symrise shows excellent momentum with +44.99% YTD and +2.89% in the past month, supported by a buy consensus.",
-      "drivers": [
-        "+44.99% YTD",
-        "+2.89% 1M",
-        "buy consensus",
-        "low beta 0.592"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SIKA.SW",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Sika AG posted +20.32% YTD, strong 9-month sales growth of 4.8% in local currencies, and is expanding via acquisitions.",
-      "drivers": [
-        "+20.32% YTD",
-        "9M sales +4.8% LC",
-        "acquisition growth",
-        "P/E 29.55"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "GIVN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Givaudan has strong YTD performance (+36.18%) and low beta 0.636, but a hold consensus and P/E of 40.08 limit upside.",
-      "drivers": [
-        "+36.18% YTD",
-        "low beta 0.636",
-        "hold consensus",
-        "P/E 40.08"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SHW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Sherwin-Williams has modest +9.56% YTD, positive 1M momentum (+1.21%), and a buy consensus with P/E 33.07.",
-      "drivers": [
-        "+9.56% YTD",
-        "+1.21% 1M",
-        "buy consensus",
-        "P/E 33.07"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "HEI.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Heidelberg Materials has a strong 1M rebound (+17.28%) and a low P/E of 16.05, with a buy consensus despite negative YTD.",
-      "drivers": [
-        "+17.28% 1M",
-        "P/E 16.05",
-        "buy consensus",
-        "beta 0.884"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "HOLN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Holcim shows positive 1M momentum (+7.31%) and a buy consensus, though P/E of 109 is elevated.",
-      "drivers": [
-        "+7.31% 1M",
-        "buy consensus",
-        "low beta 0.714",
-        "P/E 109"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MOS",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Mosaic has strong 1M rebound (+12.87%) and a buy consensus, but Q3 loss missed estimates and P/E is negative.",
-      "drivers": [
-        "+12.87% 1M",
-        "buy consensus",
-        "short interest 14.89%",
-        "Q3 loss"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AMRZ.SW",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Amrize AG has positive 1M (+4.17%) and 1W (+7.87%) momentum, but a hold consensus and negative YTD (-16.15%) limit appeal.",
-      "drivers": [
-        "+4.17% 1M",
-        "+7.87% 1W",
-        "hold consensus",
-        "P/E 20.63"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

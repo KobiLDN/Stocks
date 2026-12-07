@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,172 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Takeover interest from Altria drives +20.77% 1M move; P/E 14.92, div yield 4.64%.",
+      "drivers": [
+        "Takeover catalyst",
+        "Low P/E",
+        "High dividend yield",
+        "Strong 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAB.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record \u00a38.7bn submarine contract; 1M +13.42%, analyst buy.",
+      "drivers": [
+        "Record contract win",
+        "Strong 1M momentum",
+        "Analyst buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "RR.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Moderate buy consensus, 1M +11.36%, YTD +22.29%, analyst buy.",
+      "drivers": [
+        "Analyst consensus",
+        "Strong YTD return",
+        "Positive momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "RBC sees 72% upside; 1M +11.97%, undervalued cash flow story.",
+      "drivers": [
+        "Undervalued per RBC",
+        "Aerospace rally",
+        "Recent momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong_buy consensus, 1M +10.33%, YTD +33.71%, P/E 18.28.",
+      "drivers": [
+        "Strong_buy analyst",
+        "Excellent YTD",
+        "Reasonable P/E"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong_buy, 1M +12.28%, YTD +17.30%.",
+      "drivers": [
+        "Strong_buy consensus",
+        "Strong 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DGE.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy, 1M +11.47%, YTD +26.13%, P/E 34.86.",
+      "drivers": [
+        "Strong YTD",
+        "Positive momentum",
+        "Analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BNZL.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +45.23%, P/E 19.83, 1M +5.10%.",
+      "drivers": [
+        "Exceptional YTD",
+        "Low P/E",
+        "Steady momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy, YTD +40.72%, P/E 14.2, low beta.",
+      "drivers": [
+        "Strong YTD",
+        "Low P/E",
+        "Analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CCEP.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +35.88%, 1M +8.28%, P/E 23.92.",
+      "drivers": [
+        "Strong YTD",
+        "Good 1M momentum",
+        "Stable consumer staple"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -175,179 +338,6 @@ window.SIGNALS_DATA = {
         "+10.37% 1W",
         "RBC 72% upside",
         "trading update catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "LSEG delivered record Q3 with total income +8.8% and raised full-year guidance; +19.7% YTD, P/E 37.9, and strong cash generation supporting \u00a32.6B buybacks and a further \u00a31-1.5B in 2027.",
-      "drivers": [
-        "+8.8% Q3 revenue growth",
-        "raised FY guidance",
-        "\u00a32.6B buybacks YTD",
-        "strong analyst momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Imperial Brands surged +20% in 1M and +25% in 1W, with a low beta of 0.13, P/E 14.8, and a 4.68% dividend yield, offering defensive income with strong near-term momentum.",
-      "drivers": [
-        "+20% 1M momentum",
-        "low beta 0.13",
-        "P/E 14.8",
-        "4.68% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IAG.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "IAG trades at a compelling P/E of 8.05 with +7.9% 1M momentum, +15% 1Y return, and a 1.91% dividend; analyst consensus is strong buy with a score of 1.56.",
-      "drivers": [
-        "P/E 8.05",
-        "+7.9% 1M momentum",
-        "strong buy consensus",
-        "1.91% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Convatec shows strong buy analyst consensus (score 1.4), +12.6% 1M momentum, +15.5% YTD, and a 2.03% dividend yield, with solid healthcare demand.",
-      "drivers": [
-        "strong buy consensus 1.4",
-        "+12.6% 1M momentum",
-        "+15.5% YTD",
-        "2.03% dividend yield"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HLN.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Haleon rebounded +10.6% in 1M, with a low beta of 0.29, P/E 19.9, and a 2.04% dividend yield; recent weakness offers a buying opportunity in a defensive healthcare name.",
-      "drivers": [
-        "+10.6% 1M rebound",
-        "low beta 0.29",
-        "P/E 19.9",
-        "defensive healthcare"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "3i trades at a low P/E of 7.58 with +7.7% 1M momentum and a buy analyst consensus (score 2.08), offering value in the financials sector despite -15.2% YTD.",
-      "drivers": [
-        "P/E 7.58",
-        "+7.7% 1M momentum",
-        "buy consensus",
-        "value in financials"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "RTO.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Rentokil Initial gained +7% in 1M, with a buy analyst consensus (score 1.65) and a 2.47% dividend yield; the -13.9% YTD decline may present a turnaround opportunity.",
-      "drivers": [
-        "+7% 1M momentum",
-        "buy consensus 1.65",
-        "2.47% dividend yield",
-        "turnaround potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Croda International surged +42.9% YTD and +6.8% in 1M, with a buy analyst consensus (score 1.71) and a 2.86% dividend yield, though P/E of 68.7 is elevated.",
-      "drivers": [
-        "+42.9% YTD",
-        "+6.8% 1M momentum",
-        "buy consensus 1.71",
-        "2.86% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Babcock International rallied +8.3% in 1M and +8.3% in 1W, with a buy analyst consensus (score 2.08) and P/E 27.9; the -12.3% YTD decline offers a potential entry point.",
-      "drivers": [
-        "+8.3% 1M momentum",
-        "buy consensus 2.08",
-        "P/E 27.9",
-        "recent rally"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BRBY.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Burberry gained +10.6% in 1M with a buy analyst consensus (score 2.32); despite a high P/E of 78.6 and -10.5% YTD, the luxury brand's momentum and analyst support are positive.",
-      "drivers": [
-        "+10.6% 1M momentum",
-        "buy consensus 2.32",
-        "luxury brand",
-        "momentum play"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

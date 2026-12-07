@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "PWR",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Quanta Services has surged +55.28% YTD and +12.82% in the last month, with a strong_buy consensus (an_score 1.44) and a P/E of 51.97 reflecting high growth expectations tied to infrastructure and grid modernization spending.",
+      "drivers": [
+        "+55% YTD",
+        "strong_buy consensus",
+        "infrastructure catalyst",
+        "low dividend yield 0.08%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GNRC",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Generac is up +66.87% YTD and +20.20% in the last month, with a buy consensus (an_score 1.64) and a P/E of 44.88; recent news highlights a $4.5B backlog and data-center growth with a TD Cowen price target raise to $295.",
+      "drivers": [
+        "+66.87% YTD",
+        "$4.5B backlog",
+        "data center catalyst",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Powell Industries has rallied +59.20% YTD and +18.06% in the last month, with a buy consensus (an_score 2.5) and a P/E of 27.96, driven by strong demand for electrical equipment in energy and infrastructure projects.",
+      "drivers": [
+        "+59% YTD",
+        "strong monthly momentum",
+        "electrical equipment demand",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Booz Allen Hamilton has gained +25.12% YTD and +16.86% in the last month, with a low P/E of 15.91 and a dividend yield of 2.3%, benefiting from robust government IT and defense spending.",
+      "drivers": [
+        "+25% YTD",
+        "low P/E 15.91",
+        "defense IT catalyst",
+        "2.3% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Thales is up +15.32% YTD and +14.92% in the last month, with a buy consensus (an_score 2.05) and a P/E of 35.85, supported by strong defense budgets and aerospace demand in Europe.",
+      "drivers": [
+        "+14.92% monthly gain",
+        "defense budget catalyst",
+        "buy consensus",
+        "low beta 0.103"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Babcock International has climbed +13.42% in the last month and +8.07% in the last week, with a buy consensus (an_score 2.08) and a P/E of 29.48, benefiting from UK defence spending and naval contracts.",
+      "drivers": [
+        "+13.42% monthly gain",
+        "defence spending catalyst",
+        "buy consensus",
+        "low dividend yield 0.66%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DTG.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Daimler Truck is up +28.81% YTD and +12.44% in the last month, with a buy consensus (an_score 2.11) and a P/E of 25.13, offering a 4.13% dividend yield, driven by strong truck demand and cost initiatives.",
+      "drivers": [
+        "+28.81% YTD",
+        "4.13% dividend yield",
+        "buy consensus",
+        "strong monthly momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "NOC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Northrop Grumman has gained +12.19% in the last month and +4.97% in the last week, with a buy consensus (an_score 1.89) and a P/E of 18.52, supported by a large defence backlog and missile/space programs.",
+      "drivers": [
+        "+12.19% monthly gain",
+        "low P/E 18.52",
+        "defence backlog catalyst",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Melrose Industries has rebounded +11.97% in the last month and +6.65% in the last week, with a buy consensus (an_score 2.0) and a P/E of 40.94; recent news cites 72% upside potential per RBC after a positive trading update.",
+      "drivers": [
+        "+11.97% monthly rebound",
+        "RBC upside catalyst",
+        "buy consensus",
+        "aerospace restructuring"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Mercury Systems has surged +20.86% in the last month and +15.09% in the last week, with a buy consensus (an_score 1.92) and strong orders; J.P. Morgan upgraded to Overweight citing improved margins and a growing backlog.",
+      "drivers": [
+        "+20.86% monthly surge",
+        "JPM upgrade catalyst",
+        "growing backlog",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "BE",
+      "signal": "buy",
+      "confidence": 0.591,
+      "ytd": 148.03,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 148.03 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 148.03 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "UPS",
@@ -168,182 +353,6 @@
         "P/E 11.51",
         "YTD +17.93%",
         "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.645,
-      "ytd": 161.46,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 161.46 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 161.46 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "POWL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record $2.7B backlog (+96% YoY), Q4 new orders of $710M (+162%), and a 1.8x book-to-bill ratio driven by AI data center and LNG mega-orders; stock up +18.6% 1M and +10.9% 1D on sector-wide AI power rally [marketbeat.com](https://www.marketbeat.com/instant-alerts/price-powell-industries-nasdaq-powl-shares-up-87-should-you-buy-2026-12-01/) [tickeron.com](https://tickeron.com/blogs/why-is-powell-industries-powl-stock-up-6-76-today-51973/).",
-      "drivers": [
-        "Backlog $2.7B (+96% YoY)",
-        "Q4 new orders $710M (+162%)",
-        "1M return +18.6%, 1D +10.9%",
-        "P/E 27.2x on strong earnings growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Massive YTD return of +130% and 1W surge of +35% driven by AI data center power demand and a Texas AI campus catalyst; however, P/E of 129x and beta of 3.6 signal extreme valuation risk.",
-      "drivers": [
-        "YTD +130%, 1W +35%",
-        "AI data center power catalyst",
-        "P/E 129x, beta 3.6"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.52
-    },
-    {
-      "rank": 3,
-      "ticker": "GNRC",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong YTD return of +63% and 1M gain of +14% as backup power demand rises with AI infrastructure buildout; P/E of 45x is elevated but supported by earnings momentum.",
-      "drivers": [
-        "YTD +63%, 1M +14%",
-        "Backup power demand catalyst",
-        "P/E 45x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CHRW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1M return of +13% and analyst consensus 'buy' with score 1.61; P/E of 25.8x is reasonable for a logistics firm benefiting from peak shipping season.",
-      "drivers": [
-        "1M +13%, analyst score 1.61",
-        "P/E 25.8x",
-        "Logistics demand catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD return of +30.5% and 1M gain of +11.9% with a 'buy' analyst score of 1.61; P/E of 53.5x is high but reflects specialty chemicals exposure to electronics and water.",
-      "drivers": [
-        "YTD +30.5%, 1M +11.9%",
-        "Analyst score 1.61",
-        "P/E 53.5x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "RKLB",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1W return of +17.2% and 1M gain of +11.8% on space and defense momentum; no P/E due to losses, but analyst consensus 'buy' with score 1.77 reflects growth expectations.",
-      "drivers": [
-        "1W +17.2%, 1M +11.8%",
-        "Analyst score 1.77",
-        "Space/defense catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "FER",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M return of +9.5% and dividend yield of 3.56% with low beta of 0.76; P/E of 33.9x is fair for infrastructure exposure, but analyst consensus is 'hold' (score 2.67).",
-      "drivers": [
-        "1M +9.5%, div yield 3.56%",
-        "Beta 0.76",
-        "P/E 33.9x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BVI.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD return of +23% and 1M gain of +9.3% with a strong 'buy' analyst score of 1.65; P/E of 28.8x and dividend yield of 2.88% offer balanced risk/reward.",
-      "drivers": [
-        "YTD +23%, 1M +9.3%",
-        "Analyst score 1.65",
-        "P/E 28.8x, div yield 2.88%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "HONA",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1W return of +10.4% and 1M gain of +8.3% on aerospace recovery; P/E of 46.6x is high and analyst consensus is 'hold' (score 2.56), limiting upside conviction.",
-      "drivers": [
-        "1W +10.4%, 1M +8.3%",
-        "P/E 46.6x",
-        "Analyst score 2.56"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1W return of +8.3% and 1M gain of +8.3% with a 'buy' analyst score of 2.08; P/E of 27.9x is reasonable for a defense contractor with UK budget tailwinds.",
-      "drivers": [
-        "1W +8.3%, 1M +8.3%",
-        "Analyst score 2.08",
-        "P/E 27.9x"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

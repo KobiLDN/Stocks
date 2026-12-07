@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TGT",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Target has surged +100% over the past year and +87% YTD, yet trades at a reasonable P/E of 16.4 with a 2.6% dividend yield. Guggenheim raised its price target to $180, citing 10x S&P 500 outperformance and strong Q3 earnings beat ($2.65 vs $2.07 consensus).",
+      "drivers": [
+        "+100% 1-year return",
+        "P/E 16.4",
+        "analyst upgrades",
+        "earnings beat"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CCEP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Coca-Cola Europacific Partners has rallied +37% YTD and +37% over 1 year, with a 1-month gain of +5.9% and a low beta of 0.44. The EU antitrust probe is a near-term overhang, but strong momentum and a 2.1% yield support the buy case.",
+      "drivers": [
+        "+37% YTD",
+        "low beta 0.44",
+        "strong momentum",
+        "2.1% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DGE.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Diageo reported Q1 organic sales growth of 1.4% (vs consensus -0.4%), with North America beating expectations. The stock is up +26% YTD and +11.5% in the past month, and Citi reiterated a 'buy' rating with a \u00a321.50 target.",
+      "drivers": [
+        "Q1 sales beat",
+        "+26% YTD",
+        "analyst buy rating",
+        "momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CLX",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Clorox beat Q1 earnings ($1.55 vs $1.07 consensus) and raised its price target to $88 on productivity gains. The stock is up +17.5% YTD and +13.7% in the past month, with a 4.4% dividend yield and P/E of 20.8.",
+      "drivers": [
+        "earnings beat",
+        "+13.7% 1-month",
+        "4.4% dividend yield",
+        "P/E 20.8"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Imperial Brands has surged +20.8% in the past month and is up +15.4% YTD, with a low beta of 0.06 and a 4.6% dividend yield. The P/E of 14.9 is attractive for a tobacco stock with strong cash generation.",
+      "drivers": [
+        "+20.8% 1-month",
+        "P/E 14.9",
+        "4.6% dividend yield",
+        "low beta"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "COST",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Costco continues to deliver strong momentum with a +32.5% YTD return and +28% over 1 year, supported by a 1-month gain of +8.6%. Despite a high P/E of 53.2, its consistent traffic growth and membership model justify the premium.",
+      "drivers": [
+        "+32.5% YTD",
+        "strong 1-month",
+        "consistent growth",
+        "low short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SYY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Sysco has gained +16.4% YTD and +8.4% in the past month, with a P/E of 22.2 and a 2.6% dividend yield. The foodservice distributor benefits from steady demand and a low beta of 0.65.",
+      "drivers": [
+        "+8.4% 1-month",
+        "P/E 22.2",
+        "2.6% dividend yield",
+        "steady demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "HEN3.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Henkel has rallied +32.6% YTD and +8.3% in the past month, with a P/E of 19.1 and a 2.3% dividend yield. The stock's momentum is supported by strong brand portfolio and cost-saving initiatives.",
+      "drivers": [
+        "+32.6% YTD",
+        "+8.3% 1-month",
+        "P/E 19.1",
+        "brand strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CASY",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Casey's is up +31.2% YTD and +29% over 1 year, with a 1-month gain of +7.1%. The convenience store operator trades at a P/E of 34.2, but its consistent growth and low beta of 0.59 make it a solid pick.",
+      "drivers": [
+        "+31.2% YTD",
+        "+7.1% 1-month",
+        "low beta 0.59",
+        "consistent growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "TSN",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Tyson Foods has gained +12.1% YTD and +6.7% in the past month, with a 3.3% dividend yield. The P/E of 49.6 is elevated, but the company benefits from improving protein demand and cost management.",
+      "drivers": [
+        "+6.7% 1-month",
+        "3.3% dividend yield",
+        "improving demand",
+        "cost management"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TGT",
@@ -174,179 +347,6 @@
         "P/E 20.75",
         "div 4.54%",
         "Q1 earnings beat"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TGT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Target has surged +96% over 1 year and +76% YTD, with a P/E of 15.9 and a buy consensus, reflecting strong momentum and reasonable valuation.",
-      "drivers": [
-        "+96% 1-year return",
-        "+76% YTD",
-        "P/E 15.9",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Imperial Brands has rallied +20% in the last month and +25% in the last week, with a P/E of 14.8 and a 4.7% dividend yield, signaling strong near-term momentum and value.",
-      "drivers": [
-        "+20% 1-month return",
-        "+25% 1-week return",
-        "P/E 14.8",
-        "dividend 4.7%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CLX",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Clorox beat Q1 estimates with adjusted EPS of $1.55 vs $1.07 consensus, and shares have risen +21% in the past month; the P/E of 19.6 and 4.6% dividend yield offer a balanced risk/reward.",
-      "drivers": [
-        "Q1 EPS beat $0.48",
-        "+21% 1-month return",
-        "P/E 19.6",
-        "dividend 4.6%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "AD.AS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Ahold Delhaize has gained +10.7% in the past month, with a low beta of 0.34, a P/E of 13.7, and a 3.5% dividend yield, offering defensive growth at a reasonable price.",
-      "drivers": [
-        "+10.7% 1-month return",
-        "beta 0.34",
-        "P/E 13.7",
-        "dividend 3.5%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HEN3.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Henkel has delivered a +31% YTD return and +8.4% in the past month, with a P/E of 18.8 and a 2.3% dividend yield, reflecting strong operational momentum.",
-      "drivers": [
-        "+31% YTD",
-        "+8.4% 1-month return",
-        "P/E 18.8",
-        "dividend 2.3%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Diageo has risen +19.9% YTD and +6.7% in the past month, with a buy consensus and a 2.4% dividend yield, supported by premium brand strength.",
-      "drivers": [
-        "+19.9% YTD",
-        "+6.7% 1-month return",
-        "buy consensus",
-        "dividend 2.4%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "COST",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Costco has gained +30.4% YTD and +6.4% in the past month, with a high P/E of 51.4 but strong membership-driven revenue growth and low short interest of 2.1%.",
-      "drivers": [
-        "+30.4% YTD",
-        "+6.4% 1-month return",
-        "short interest 2.1%",
-        "strong brand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "EL",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Est\u00e9e Lauder has surged +12.6% in the past week and +11.5% in the past month, with a YTD return of +10.6%, though a high P/E of 115.3 warrants caution.",
-      "drivers": [
-        "+12.6% 1-week return",
-        "+11.5% 1-month return",
-        "YTD +10.6%",
-        "short interest 2.8%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TSN",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Tyson Foods has rallied +8.9% in the past month and is up +11% over 1 year, with a P/E of 48.9 and a 3.4% dividend yield, benefiting from protein demand.",
-      "drivers": [
-        "+8.9% 1-month return",
-        "+11% 1-year return",
-        "dividend 3.4%",
-        "protein demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CA.PA",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Carrefour has a P/E of just 6.4 and a 7.1% dividend yield, with a +5.4% 1-month return and +10% over 1 year, offering deep value in European retail.",
-      "drivers": [
-        "P/E 6.4",
-        "dividend 7.1%",
-        "+5.4% 1-month return",
-        "value play"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

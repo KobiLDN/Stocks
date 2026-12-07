@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,178 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "1610732a1b2f",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strongest analyst consensus (an_score 1.36) with a 'Strong Buy' rating, massive upside catalysts from web search (nuclear, buyback), and strong 1M momentum (+7.28%).",
+      "drivers": [
+        "Strong Buy consensus (an_score 1.36)",
+        "1M momentum +7.28%",
+        "Nuclear upside catalyst",
+        "$2.5B buyback catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Deeply discounted (-40% 1Y, -36.66% YTD) with a 'Strong Buy' consensus (1.41) and explosive 1M reversal (+19.39%), powered by data centre demand catalysts.",
+      "drivers": [
+        "Strong Buy consensus (an_score 1.41)",
+        "1M momentum +19.39%",
+        "Data centre demand catalyst",
+        "Deeply discounted YTD"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SSE.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Excellent YTD (+27.19%) and 1M (+5.76%) momentum, backed by record \u00a32.6B capital investment, +83% EPS, and a \u00a333B regulatory plan.",
+      "drivers": [
+        "YTD +27.19%",
+        "Record \u00a32.6B investment",
+        "EPS +83%",
+        "Regulatory plan catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Outstanding YTD (+23.37%), strong 1M momentum (+9.35%), excellent fundamentals (P/E 16.15, beta 0.54), and a high dividend yield (5.13%).",
+      "drivers": [
+        "YTD +23.37%",
+        "1M momentum +9.35%",
+        "Dividend yield 5.13%",
+        "Buy consensus (an_score 1.53)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "'Strong Buy' analyst consensus (1.50) with massive 1M momentum (+16.52%) and 1W momentum (+5.88%), indicating a powerful short-term reversal.",
+      "drivers": [
+        "Strong Buy consensus (an_score 1.50)",
+        "1M momentum +16.52%",
+        "1W momentum +5.88%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Exceptional YTD (+32.46%) and explosive 1M (+11.58%) and 1W (+10.02%) momentum, combined with a high dividend yield (4.55%).",
+      "drivers": [
+        "YTD +32.46%",
+        "1M momentum +11.58%",
+        "Dividend yield 4.55%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "RWE.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Top YTD return (+37.35%) with strong 1M (+6.39%) and 1W (+6.46%) momentum, and a strong buy consensus (1.56), though P/E is high at 61.58.",
+      "drivers": [
+        "YTD +37.35%",
+        "1M momentum +6.39%",
+        "Buy consensus (an_score 1.56)",
+        "P/E 61.58 (high)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "UU.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Excellent YTD (+35.72%) with solid 1M (+4.25%) and 1W (+2.79%) momentum, a cheap P/E (15.43), and a buy analyst consensus (2.36).",
+      "drivers": [
+        "YTD +35.72%",
+        "P/E 15.43",
+        "Buy consensus (an_score 2.36)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PCG",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Attractive fundamentals (low beta 0.147, cheap P/E 10.79), recovering momentum (1M +8.73%), and a web search catalyst (+33% scenario value).",
+      "drivers": [
+        "Low beta 0.147",
+        "P/E 10.79",
+        "1M momentum +8.73%",
+        "Scenario value +33%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "XEL",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "'Strong Buy' consensus (1.45), very low beta (0.339), solid YTD (+13.26%), and stable fundamentals.",
+      "drivers": [
+        "Strong Buy consensus (an_score 1.45)",
+        "Low beta 0.339",
+        "YTD +13.26%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "RWE.DE",
@@ -178,179 +347,6 @@
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NRG",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "NRG reported Q3 adjusted EPS of $4.68, beating estimates by $1.52, and announced a $4B asset sale, with 1M +7.30% and 1D +5.65% momentum despite -37.99% YTD.",
-      "drivers": [
-        "strong_buy analyst",
-        "earnings beat $1.52",
-        "asset sale $4B",
-        "1M +7.30%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IBE.MC",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Iberdrola added 100k customers via Contigo Energ\u00eda acquisition, with YTD +30.50% and 1M +5.66% momentum, though P/E is 31.62.",
-      "drivers": [
-        "YTD +30.50%",
-        "customer growth 100k",
-        "1M +5.66%",
-        "low beta 0.45"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Engie shows strong buy consensus (an_score 1.53), YTD +15.52%, 1M +7.67%, and high dividend yield of 5.34%.",
-      "drivers": [
-        "an_score 1.53",
-        "YTD +15.52%",
-        "1M +7.67%",
-        "div yield 5.34%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Xcel Energy has strong_buy rating, YTD +11.14%, low beta 0.345, and P/E 18.91, with steady recent momentum.",
-      "drivers": [
-        "strong_buy analyst",
-        "YTD +11.14%",
-        "beta 0.345",
-        "P/E 18.91"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Talen Energy earns strong_buy with explosive 1M +14.53% and 1W +4.53% momentum, though YTD -3.87% and short interest 12.4%.",
-      "drivers": [
-        "strong_buy analyst",
-        "1M +14.53%",
-        "1W +4.53%",
-        "short interest 12.4%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "ENEL.MI",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Enel expanded US solar with 317 MW acquisition, YTD +13.00%, 1M +3.57%, and high dividend yield 5.07%.",
-      "drivers": [
-        "solar expansion 317 MW",
-        "YTD +13.00%",
-        "1M +3.57%",
-        "div yield 5.07%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "UU.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "United Utilities leads YTD at +31.46%, with 1M +2.86% and P/E 15.1, supported by buy analyst.",
-      "drivers": [
-        "YTD +31.46%",
-        "1M +2.86%",
-        "P/E 15.1",
-        "buy analyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "EVRG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Evergy has YTD +23.62%, 1M +1.80%, P/E 19.37, and buy analyst with an_score 1.81.",
-      "drivers": [
-        "YTD +23.62%",
-        "1M +1.80%",
-        "P/E 19.37",
-        "an_score 1.81"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Brookfield Renewable shows YTD +25.09%, 1M +12.25%, 1W +13.72%, and dividend yield 4.65% with buy analyst.",
-      "drivers": [
-        "YTD +25.09%",
-        "1M +12.25%",
-        "1W +13.72%",
-        "div yield 4.65%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "VST",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Vistra Corp has the best analyst score (1.32) with strong_buy, recent 1W +5.76% and 1D +3.26% recovery, though YTD -20.36%.",
-      "drivers": [
-        "strong_buy an_score 1.32",
-        "1W +5.76%",
-        "1D +3.26%",
-        "P/E 17.15"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

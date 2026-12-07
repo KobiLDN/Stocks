@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "4b11c0188fd6",
+  "code_commit": "3463cabfdaa7",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "WELL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +38.86% and 1Y +26% with very bullish analyst consensus (an_score 1.55) and low beta 0.769, supported by healthcare REIT demand tailwinds.",
+      "drivers": [
+        "YTD +38.86%",
+        "1Y +26%",
+        "analyst an_score 1.55",
+        "low beta 0.769"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +35.11% and 1Y +43% with strong_buy analyst (an_score 1.47) and data center demand catalyst.",
+      "drivers": [
+        "YTD +35.11%",
+        "1Y +43%",
+        "strong_buy analyst",
+        "data center demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "VMRK",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "1M +4.19% and YTD +10.19% with strong earnings call catalyst raising synergy targets to $185M and occupancy near 96% [tipranks.com](https://www.tipranks.com/news/company-announcements/vivmark-residential-earnings-call-signals-stronger-growth).",
+      "drivers": [
+        "1M +4.19%",
+        "occupancy ~96%",
+        "merger synergies $185M",
+        "low beta 0.465"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DOC",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "YTD +36.58% and 1Y +29% with Barclays raising price target to $23 (11.7% upside) [tickerreport.com](https://www.tickerreport.com/banking-finance/13684074/healthpeak-properties-nysedoc-price-target-raised-to-23-00.html) and dividend yield 5.89%.",
+      "drivers": [
+        "YTD +36.58%",
+        "Barclays PT $23",
+        "div yield 5.89%",
+        "healthcare REIT"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +29.87% and 1Y +33% with attractive P/E 16.79 and dividend yield 3.96%, retail REIT with strong momentum.",
+      "drivers": [
+        "YTD +29.87%",
+        "1Y +33%",
+        "P/E 16.79",
+        "div yield 3.96%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "HST",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +54.08% and 1Y +62% with analyst buy (an_score 1.9) and low P/E 19.11, benefiting from hotel recovery.",
+      "drivers": [
+        "YTD +54.08%",
+        "1Y +62%",
+        "P/E 19.11",
+        "analyst an_score 1.9"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +28.42% and 1Y +29% with dividend yield 4.01% and self-storage demand, analyst buy.",
+      "drivers": [
+        "YTD +28.42%",
+        "1Y +29%",
+        "div yield 4.01%",
+        "self-storage"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "VTR",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD +19.42% and 1Y +16% with very bullish analyst (an_score 1.57) and low beta 0.75, healthcare REIT.",
+      "drivers": [
+        "YTD +19.42%",
+        "analyst an_score 1.57",
+        "low beta 0.75",
+        "healthcare REIT"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VNA.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1M +7.05% with Bavaria deal catalyst and potential 34% undervaluation [simplywall.st](https://simplywall.st/stocks/de/real-estate-management-and-development/etr-vna/vonovia-shares/news/vonovia-xtravna-could-be-34-undervalued-as-bavaria-deal-fuel), P/E 9.83 and div yield 6.91%.",
+      "drivers": [
+        "1M +7.05%",
+        "Bavaria deal catalyst",
+        "P/E 9.83",
+        "div yield 6.91%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "FRT",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "YTD +17.09% and 1Y +22% with strong analyst (an_score 1.89) and low short interest 0.05%, retail REIT.",
+      "drivers": [
+        "YTD +17.09%",
+        "1Y +22%",
+        "analyst an_score 1.89",
+        "low short interest 0.05%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EQIX",
@@ -177,179 +350,6 @@
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Equinix has delivered exceptional momentum with +42% 1-year and +34.86% YTD returns, supported by a strong_buy consensus (an_score 1.47) and robust demand for data centers driven by AI and cloud adoption.",
-      "drivers": [
-        "+42% 1-year return",
-        "+34.86% YTD",
-        "strong_buy consensus",
-        "data center tailwinds"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Welltower shows strong momentum with +21% 1-year and +31.29% YTD returns, a buy consensus (an_score 1.55), and recent revenue growth of +38.4% year-over-year, benefiting from aging demographics and healthcare real estate demand.",
-      "drivers": [
-        "+31.29% YTD",
-        "buy consensus",
-        "+38.4% revenue growth",
-        "healthcare REIT demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Simon Property Group offers strong value with a P/E of 16.84, +34% 1-year return, and +30.6% YTD, supported by a buy consensus and resilient retail foot traffic.",
-      "drivers": [
-        "P/E 16.84",
-        "+34% 1-year return",
-        "buy consensus",
-        "retail resilience"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Digital Realty has a strong_buy consensus (an_score 1.41), +12% 1-year return, and benefits from data center demand for AI and cloud, with a recent +3.57% 1-day gain.",
-      "drivers": [
-        "strong_buy consensus",
-        "+12% 1-year return",
-        "data center demand",
-        "+3.57% 1-day"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Healthpeak Properties has impressive momentum with +20% 1-year and +33.01% YTD returns, a buy consensus, and a 6.01% dividend yield, supported by healthcare REIT fundamentals.",
-      "drivers": [
-        "+33.01% YTD",
-        "buy consensus",
-        "6.01% dividend yield",
-        "healthcare REIT"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "American Tower is a strong_buy with a $525M DISH settlement expected by year-end, Deutsche Bank top pick with $222 target, and data center outperformance driving raised 2026 outlook.",
-      "drivers": [
-        "strong_buy consensus",
-        "$525M settlement catalyst",
-        "Deutsche Bank top pick",
-        "raised 2026 outlook"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Extra Space Storage has strong momentum with +24% 1-year and +24.36% YTD returns, a buy consensus, and a P/E of 32.46, benefiting from self-storage demand.",
-      "drivers": [
-        "+24% 1-year return",
-        "buy consensus",
-        "self-storage demand",
-        "+24.36% YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ESS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Essex Property Trust shows solid performance with +9% 1-year and +9.67% YTD returns, a low beta of 0.706, and a 3.79% dividend yield, supported by multifamily rental demand.",
-      "drivers": [
-        "+9.67% YTD",
-        "beta 0.706",
-        "3.79% dividend yield",
-        "multifamily demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "INVH",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Invitation Homes has a buy consensus, +4% 1-year return, and a P/E of 24.23, with recent +3.64% 1-week gain, benefiting from single-family rental demand.",
-      "drivers": [
-        "buy consensus",
-        "P/E 24.23",
-        "+3.64% 1-week",
-        "single-family rental"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "O",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Realty Income offers a high 5.59% dividend yield with +8% 1-year return and a low beta of 0.649, supported by a buy consensus and net-lease retail stability.",
-      "drivers": [
-        "5.59% dividend yield",
-        "beta 0.649",
-        "buy consensus",
-        "net-lease stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

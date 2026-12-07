@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-04 08:06",
+  "updated": "2026-12-07 08:02",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,369 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "note": "The 11 sector runs' picks that are European (Euro Stoxx 50, DAX, CAC 40 or SMI); no Europe AI run of its own yet (it waits for the run review).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ARGX.BR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Phase 3 EMPASSION win in MMN with superiority over IVIg; +55.20% YTD, +36.50% 1M, analyst score 1.53 (buy). Baird raised PT to $920 on best-case outcome [investing.com](https://uk.investing.com/news/stock-market-news/baird-raises-argenx-stock-price-target-to-920-on-mmn-trial-win-93CH-5014463).",
+      "drivers": [
+        "+55% YTD momentum",
+        "Phase 3 MMN superiority",
+        "analyst upgrade to $920 PT",
+        "low beta -0.093"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "AI.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +36.20%, P/E 35.0, strong_buy analyst, low beta 0.591.",
+      "drivers": [
+        "YTD +36.20%",
+        "strong_buy analyst",
+        "low beta 0.591",
+        "industrial gases"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 3
+    },
+    {
+      "rank": 3,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Outstanding YTD (+23.37%), strong 1M momentum (+9.35%), excellent fundamentals (P/E 16.15, beta 0.54), and a high dividend yield (5.13%).",
+      "drivers": [
+        "YTD +23.37%",
+        "1M momentum +9.35%",
+        "Dividend yield 5.13%",
+        "Buy consensus (an_score 1.53)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 4
+    },
+    {
+      "rank": 4,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Thales is up +15.32% YTD and +14.92% in the last month, with a buy consensus (an_score 2.05) and a P/E of 35.85, supported by strong defense budgets and aerospace demand in Europe.",
+      "drivers": [
+        "+14.92% monthly gain",
+        "defense budget catalyst",
+        "buy consensus",
+        "low beta 0.103"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 5
+    },
+    {
+      "rank": 5,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +46.47%, P/E 48.03, analyst buy, strong steel price recovery.",
+      "drivers": [
+        "YTD +46.47%",
+        "analyst buy",
+        "steel prices",
+        "1M +3.09%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 4
+    },
+    {
+      "rank": 6,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Continental has solid momentum (+13.33% YTD, +18% 1Y, +4.77% 1M) with a reasonable P/E of 18.68 and a 3.66% dividend yield, benefiting from automotive supply chain recovery.",
+      "drivers": [
+        "Positive YTD return +13.33%",
+        "Reasonable P/E 18.68",
+        "Attractive dividend yield 3.66%",
+        "Buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 5
+    },
+    {
+      "rank": 7,
+      "ticker": "ENX.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Euronext has risen +40.57% YTD and +3.28% in the past month, with a P/E of 23.93 and a 'buy' analyst consensus.",
+      "drivers": [
+        "+41% YTD",
+        "strong 1-month momentum",
+        "buy consensus",
+        "exchange revenue growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 5
+    },
+    {
+      "rank": 8,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +46.13%, P/E 55.62, analyst buy, consistent momentum.",
+      "drivers": [
+        "YTD +46.13%",
+        "analyst buy",
+        "specialty chemicals",
+        "1M +3.30%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 5
+    },
+    {
+      "rank": 9,
+      "ticker": "DTG.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Daimler Truck is up +28.81% YTD and +12.44% in the last month, with a buy consensus (an_score 2.11) and a P/E of 25.13, offering a 4.13% dividend yield, driven by strong truck demand and cost initiatives.",
+      "drivers": [
+        "+28.81% YTD",
+        "4.13% dividend yield",
+        "buy consensus",
+        "strong monthly momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 7
+    },
+    {
+      "rank": 10,
+      "ticker": "RWE.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Top YTD return (+37.35%) with strong 1M (+6.39%) and 1W (+6.46%) momentum, and a strong buy consensus (1.56), though P/E is high at 61.58.",
+      "drivers": [
+        "YTD +37.35%",
+        "1M momentum +6.39%",
+        "Buy consensus (an_score 1.56)",
+        "P/E 61.58 (high)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 7
+    },
+    {
+      "rank": 11,
+      "ticker": "UCG.MI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "UniCredit is up +16.89% YTD and +3.31% in the past month, with a P/E of 10.35 and a high dividend yield of 7.72%.",
+      "drivers": [
+        "+17% YTD",
+        "low P/E 10.35",
+        "high dividend yield 7.72%",
+        "positive 1-month momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 6
+    },
+    {
+      "rank": 12,
+      "ticker": "SAN.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Strong 1M rally of +18.47%, YTD +27.18%, P/E 28.79, dividend yield 4.14%. Analyst score 1.86 (buy). Attractive yield and momentum combo.",
+      "drivers": [
+        "1M +18.5% rally",
+        "dividend yield 4.1%",
+        "YTD +27.2%",
+        "low beta 0.175"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 8
+    },
+    {
+      "rank": 13,
+      "ticker": "SIKA.SW",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +23.73%, 1M +4.94%, Jefferies buy rating and target hike.",
+      "drivers": [
+        "YTD +23.73%",
+        "Jefferies buy rating",
+        "1M +4.94%",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 8
+    },
+    {
+      "rank": 14,
+      "ticker": "HEN3.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Henkel has rallied +32.6% YTD and +8.3% in the past month, with a P/E of 19.1 and a 2.3% dividend yield. The stock's momentum is supported by strong brand portfolio and cost-saving initiatives.",
+      "drivers": [
+        "+32.6% YTD",
+        "+8.3% 1-month",
+        "P/E 19.1",
+        "brand strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 8
+    },
+    {
+      "rank": 15,
+      "ticker": "ZURN.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Zurich Insurance is up +15.94% YTD and +3.67% in the past month, with a P/E of 16.87 and a dividend yield of 4.54%.",
+      "drivers": [
+        "+16% YTD",
+        "strong 1-month momentum",
+        "high dividend yield 4.54%",
+        "low beta 0.253"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 8
+    },
+    {
+      "rank": 16,
+      "ticker": "HEI.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD -13.30% but 1M +10.52% recovery, JPMorgan top pick, DZ BANK buy.",
+      "drivers": [
+        "1M +10.52% recovery",
+        "JPMorgan top pick",
+        "cement price gains",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 9
+    },
+    {
+      "rank": 17,
+      "ticker": "VNA.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1M +7.05% with Bavaria deal catalyst and potential 34% undervaluation [simplywall.st](https://simplywall.st/stocks/de/real-estate-management-and-development/etr-vna/vonovia-shares/news/vonovia-xtravna-could-be-34-undervalued-as-bavaria-deal-fuel), P/E 9.83 and div yield 6.91%.",
+      "drivers": [
+        "1M +7.05%",
+        "Bavaria deal catalyst",
+        "P/E 9.83",
+        "div yield 6.91%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 9
+    },
+    {
+      "rank": 18,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale has risen +6.20% in the past month and +1.28% YTD, with a low P/E of 8.33 and a 'buy' analyst consensus.",
+      "drivers": [
+        "+6.2% 1-month",
+        "low P/E 8.33",
+        "buy consensus",
+        "positive short-term momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 9
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AI.PA",
@@ -417,348 +780,6 @@ window.SIGNALS_DATA = {
       "momentum_score": null,
       "from_group": "health-care",
       "from_group_name": "Health Care",
-      "group_rank": 10
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Air Liquide has strong momentum with +35.88% YTD, a low beta of 0.618, and a strong_buy analyst consensus (score 1.45).",
-      "drivers": [
-        "+35.88% YTD",
-        "low beta 0.618",
-        "strong_buy consensus",
-        "P/E 34.6"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 1
-    },
-    {
-      "rank": 2,
-      "ticker": "IBE.MC",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Iberdrola added 100k customers via Contigo Energ\u00eda acquisition, with YTD +30.50% and 1M +5.66% momentum, though P/E is 31.62.",
-      "drivers": [
-        "YTD +30.50%",
-        "customer growth 100k",
-        "1M +5.66%",
-        "low beta 0.45"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 2
-    },
-    {
-      "rank": 3,
-      "ticker": "ARGX.BR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Analyst consensus is strong_buy with a top-tier score of 1.47, and the stock shows robust momentum with +14.49% 1-month and +24.01% YTD, supported by a P/E of 36.94.",
-      "drivers": [
-        "strong_buy consensus (score 1.47)",
-        "+14.49% 1-month return",
-        "+24.01% YTD",
-        "P/E 36.94"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 3
-    },
-    {
-      "rank": 4,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Engie shows strong buy consensus (an_score 1.53), YTD +15.52%, 1M +7.67%, and high dividend yield of 5.34%.",
-      "drivers": [
-        "an_score 1.53",
-        "YTD +15.52%",
-        "1M +7.67%",
-        "div yield 5.34%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 3
-    },
-    {
-      "rank": 5,
-      "ticker": "SAN.PA",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Strong momentum with +21.48% 1-month and +14.88% 1-week returns, supported by a 4.21% dividend yield and a P/E of 28.62, while analyst consensus is buy.",
-      "drivers": [
-        "+21.48% 1-month return",
-        "4.21% dividend yield",
-        "P/E 28.62",
-        "analyst consensus buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 2
-    },
-    {
-      "rank": 6,
-      "ticker": "ENEL.MI",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Enel expanded US solar with 317 MW acquisition, YTD +13.00%, 1M +3.57%, and high dividend yield 5.07%.",
-      "drivers": [
-        "solar expansion 317 MW",
-        "YTD +13.00%",
-        "1M +3.57%",
-        "div yield 5.07%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 6
-    },
-    {
-      "rank": 7,
-      "ticker": "SY1.DE",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Symrise shows excellent momentum with +44.99% YTD and +2.89% in the past month, supported by a buy consensus.",
-      "drivers": [
-        "+44.99% YTD",
-        "+2.89% 1M",
-        "buy consensus",
-        "low beta 0.592"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 3
-    },
-    {
-      "rank": 8,
-      "ticker": "SIKA.SW",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Sika AG posted +20.32% YTD, strong 9-month sales growth of 4.8% in local currencies, and is expanding via acquisitions.",
-      "drivers": [
-        "+20.32% YTD",
-        "9M sales +4.8% LC",
-        "acquisition growth",
-        "P/E 29.55"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 4
-    },
-    {
-      "rank": 9,
-      "ticker": "AD.AS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Ahold Delhaize has gained +10.7% in the past month, with a low beta of 0.34, a P/E of 13.7, and a 3.5% dividend yield, offering defensive growth at a reasonable price.",
-      "drivers": [
-        "+10.7% 1-month return",
-        "beta 0.34",
-        "P/E 13.7",
-        "dividend 3.5%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 4
-    },
-    {
-      "rank": 10,
-      "ticker": "HEN3.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Henkel has delivered a +31% YTD return and +8.4% in the past month, with a P/E of 18.8 and a 2.3% dividend yield, reflecting strong operational momentum.",
-      "drivers": [
-        "+31% YTD",
-        "+8.4% 1-month return",
-        "P/E 18.8",
-        "dividend 2.3%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 5
-    },
-    {
-      "rank": 11,
-      "ticker": "BVI.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD return of +23% and 1M gain of +9.3% with a strong 'buy' analyst score of 1.65; P/E of 28.8x and dividend yield of 2.88% offer balanced risk/reward.",
-      "drivers": [
-        "YTD +23%, 1M +9.3%",
-        "Analyst score 1.65",
-        "P/E 28.8x, div yield 2.88%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 8
-    },
-    {
-      "rank": 12,
-      "ticker": "HEI.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Heidelberg Materials has a strong 1M rebound (+17.28%) and a low P/E of 16.05, with a buy consensus despite negative YTD.",
-      "drivers": [
-        "+17.28% 1M",
-        "P/E 16.05",
-        "buy consensus",
-        "beta 0.884"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 7
-    },
-    {
-      "rank": 13,
-      "ticker": "GIVN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Givaudan has strong YTD performance (+36.18%) and low beta 0.636, but a hold consensus and P/E of 40.08 limit upside.",
-      "drivers": [
-        "+36.18% YTD",
-        "low beta 0.636",
-        "hold consensus",
-        "P/E 40.08"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 5
-    },
-    {
-      "rank": 14,
-      "ticker": "HOLN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Holcim shows positive 1M momentum (+7.31%) and a buy consensus, though P/E of 109 is elevated.",
-      "drivers": [
-        "+7.31% 1M",
-        "buy consensus",
-        "low beta 0.714",
-        "P/E 109"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 8
-    },
-    {
-      "rank": 15,
-      "ticker": "UCG.MI",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "UniCredit shows strong 1M momentum of +6.6% and YTD +14.3%; P/E 10.2, dividend yield 7.9%, and analyst buy (score 1.94) with attractive capital returns.",
-      "drivers": [
-        "+14.3% YTD",
-        "+6.6% 1M",
-        "7.9% dividend yield",
-        "P/E 10.2"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 9
-    },
-    {
-      "rank": 16,
-      "ticker": "AMRZ.SW",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Amrize AG has positive 1M (+4.17%) and 1W (+7.87%) momentum, but a hold consensus and negative YTD (-16.15%) limit appeal.",
-      "drivers": [
-        "+4.17% 1M",
-        "+7.87% 1W",
-        "hold consensus",
-        "P/E 20.63"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 10
-    },
-    {
-      "rank": 17,
-      "ticker": "CA.PA",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Carrefour has a P/E of just 6.4 and a 7.1% dividend yield, with a +5.4% 1-month return and +10% over 1 year, offering deep value in European retail.",
-      "drivers": [
-        "P/E 6.4",
-        "dividend 7.1%",
-        "+5.4% 1-month return",
-        "value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
       "group_rank": 10
     }
   ]
