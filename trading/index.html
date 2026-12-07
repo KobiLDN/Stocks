@@ -1452,7 +1452,7 @@ function renderPrices() {
   if (!d) {
     // No data yet for this asset — clear all display elements
     var label = ASSET_LABELS[CURRENT_ASSET] || CURRENT_ASSET.toUpperCase();
-    el('last-updated').textContent = label + ' — no data yet · pipeline runs Mon–Fri from 05:37 UTC';
+    el('last-updated').textContent = label + ' — no data yet · refreshes Mon–Fri at 07:30, 13:30 & 21:30 UTC';
     el('price-val').textContent = '—';
     el('atr-val').textContent = '—';
     if (el('atr-label')) el('atr-label').textContent = '—';

@@ -2,10 +2,17 @@ name: "Trading: Update Prices"
 
 on:
   schedule:
-    # 05:37 UTC Mon-Fri (migrated from KobiLDN/swingtrading, Decision #22).
-    # Trading: Generate AI Analysis starts when this workflow finishes.
-    - cron: '37 5 * * 1-5'
+    # 3x/day weekday session-open refreshes (Decision #25, Phase 4 Cadence):
+    # London open (07:30 UTC), NY open (13:30 UTC), and US close (21:30 UTC).
+    # Trading: Generate AI Analysis runs once daily after the 07:30 UTC London-open run.
+    - cron: '30 7 * * 1-5'
+    - cron: '30 13 * * 1-5'
+    - cron: '30 21 * * 1-5'
   workflow_dispatch:
+
+concurrency:
+  group: trading-prices
+  cancel-in-progress: false
 
 jobs:
   update:
