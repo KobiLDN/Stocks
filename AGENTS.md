@@ -20,7 +20,7 @@ Multi-AI coordination, Decision Desk (`desk/stock-decision-desk.html`), System A
 - Shared builder log in this repo: `notes/from-stocks-builder.md` (newest first) and `notes/from-manager.md` (format: `notes/README.md`). Notes here are **public** and technical only.
 - Before changing `generate_export.py` or signal meaning, log the change in `notes/from-stocks-builder.md` so the manager can notify `KobiLDN/portfolio-private` first.
 - `"check notes"` (#142): pull `main`, read `notes/from-manager.md` and `notes/from-stocks-builder.md`, act on items for this session, update the handover at the top of `notes/from-stocks-builder.md`, and push.
-- `"sync"`: pull `KobiLDN/stock-desk`, read `AGENTS.md`, `MANAGER.md`, `DECISIONS.md`, `ISSUES.md`, and `notes/from-*.md`, and summarize in 2–3 lines (read-only).
+- `"sync"`: pull `KobiLDN/stock-desk`, read `AGENTS.md`, `MANAGER.md`, `DECISIONS.md`, `ISSUES.md`, and `notes/from-*.md`, refresh any rendered Desk/Atlas mirror if `desk/*.html` changed, and summarize in 2–3 lines (read-only).
 - `"show me dd"` / `"show me atlas"`: always open or render `stock-decision-desk.html` / `stock-system-atlas.html` as a live webpage — never show raw HTML code.
 - After structural changes (new modules, pipelines, workflows, or folder moves), update `docs/ARCHITECTURE.md` and `stock-desk/desk/stock-system-atlas.html` (plus refresh rendered mirrors).
 - `"update docs"`: check all project docs (`README.md`, `AGENTS.md`, `docs/ARCHITECTURE.md`, `docs/CHANGELOG.md`, `docs/RUNBOOK.md`, and `KobiLDN/stock-desk` records/Desk/Atlas/notes), update any that are stale, and refresh mirrors.
@@ -29,7 +29,7 @@ Multi-AI coordination, Decision Desk (`desk/stock-decision-desk.html`), System A
 ## Commands & checks
 - Validate universe & links: `python universe.py` (regenerate links: `python universe.py --write-links`).
 - Rebuild generated pages: `python site/build.py` (CI checks `python site/build.py --check`).
-- Unit tests: `python -m unittest test_universe.py test_index_refresh.py test_group_prices.py test_group_signals.py test_situations.py test_data_gate.py test_price_stats.py test_crypto_prices.py test_yahoo_client.py` · `python -m unittest discover -s history -t .` · `python -m unittest monitoring/test_export_contract.py` · `node --test monitoring/freshness.test.js post-tags.test.js`.
+- Unit tests: `python -m unittest test_universe.py test_index_refresh.py test_group_prices.py test_group_signals.py test_situations.py test_data_gate.py test_price_stats.py test_crypto_prices.py test_yahoo_client.py` · `python -m unittest discover -s history -t .` · `python -m unittest discover -s trading/bots -p "test_*.py"` · `python -m unittest monitoring/test_export_contract.py` · `node --test monitoring/freshness.test.js post-tags.test.js`.
 - Page check (desktop + phone): `node monitoring/page-check.mjs`.
 
 ## Privacy & safety

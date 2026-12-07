@@ -3,7 +3,7 @@
 Project-specific recovery steps for `KobiLDN/Stocks`. General multi-AI emergency rules live in `C:\ai\Programs\default-documentation\RUNBOOK.md`. **Never store real secrets, tokens, or account IDs in this file.**
 
 ## 1. Pause automation (stop the bleeding)
-- **GitHub Actions bots:** GitHub → `KobiLDN/Stocks` → **Actions** → select workflow (`Update Prices`, `Generate Signals`, `Generate Situations`, `Generate Export`, `Update History`, `Refresh Index Members`) → **Disable workflow**.
+- **GitHub Actions bots:** GitHub → `KobiLDN/Stocks` → **Actions** → select workflow (`Update Prices`, `Generate Signals`, `Generate Situations`, `Generate Export`, `Update History`, `Refresh Index Members`, `Trading: Update Prices`, `Trading: Generate AI Analysis`) → **Disable workflow**.
 - **External schedules (`cron-job.org`):** pause the matching job in the cron-job.org dashboard if a bot is re-triggering repeatedly.
 - **Local PC earnings job (`#87`):** in PowerShell on the owner's PC:
   ```powershell
@@ -29,7 +29,7 @@ Project-specific recovery steps for `KobiLDN/Stocks`. General multi-AI emergency
 - **D1 free-tier write limit (100k rows/day):** resets daily at `00:00 UTC`. Backfill runs (`history/bars.py --days 400 --budget 75000`, `history/fundamentals.py --budget 60000`) are resumable — wait for the UTC reset and re-run.
 
 ## 4. Secret / token leak
-1. **Rotate immediately** at the provider (Cloudflare API tokens, GitHub PATs, OpenRouter, CoinMarketCap, Trading 212) — deleting from git alone is not enough on a public repo.
+1. **Rotate immediately** at the provider (Cloudflare API tokens, GitHub PATs, OpenRouter, Twelve Data, CoinMarketCap, Trading 212) — deleting from git alone is not enough on a public repo.
 2. **Update secrets** in GitHub Actions (`production` / repo secrets) and Windows User environment variables (`CLOUDFLARE_ACCOUNT_ID`, `D1_DATABASE_ID`, `D1_API_TOKEN`, `SEC_USER_AGENT` for `#87`).
 3. **Verify** no secret was pasted into `notes/`, `docs/`, or `KobiLDN/stock-desk`.
 4. **Re-enable** paused workflows one at a time and confirm the first run finishes green.

@@ -39,7 +39,7 @@ Worktrees are disabled (`"worktree": false` in `.claude/settings.json`).
 
 ## Workflow
 
-All editing happens in the web Claude container. There are no local clones to manage.
+Changes are developed via feature branches + PRs from `stocks-cloud` (Antigravity cloud) or `stocks-local` (Antigravity on the owner's PC; Claude optional). Local clones live at `C:\ai\Stocks-antigravity` and `C:\Stocks`.
 
 ### The 3-step workflow for code changes
 
@@ -86,6 +86,7 @@ Stocks/
 ├── sectors/<slug>/       ← the 11 sectors: same
 ├── All/                  ← every stock: all-data.js, news-data.js, 7 pages with shared filters (all-filters.js)
 ├── AI/, Defence/, Crypto/← themes with their own price script, signal run and pages
+├── trading/              ← Trading Hub (Decisions #22–#25): Swing/FX overview, Futures, Options, Trade Log, Encyclopedia, Traders, bots/ & data/
 ├── Biotech/, Energy/, MegaCap/, Tech/ ← retired (#88): redirect pages only → All pages with ?theme=…
 ├── site/                 ← templates + build.py (generated pages; CI checks they are current)
 ├── history/              ← D1 history: snapshot, bars, fundamentals (#87 PC), calendar_data, import_signals, track_record, backup
@@ -108,6 +109,14 @@ Stocks/
 **`situations.html`** (rail item 🧭 *Situations*) lists stocks with an unresolved event that could move the price a lot (leadership, takeover, regulator, court, trial, results, ...). `generate_situations.py` runs after every price update on `main` (`generate-situations.yml`, workflow_run of Update Prices): it picks up to 60 candidates from `All/news-data.js` headlines with event words, big moves while in the news, and every still-open situation, then asks the AI (same model as the signal runs) for 2-4 outcomes each with a probability and a 1-month price move. It writes `situations/situations-data.js` (page), `situations/situations.json` (state between runs) and appends each first flag, with that day's price, to `situations/flags.json`. `history/track_record.py` scores each flag 30 days later (`situations` in `track-record.json`): did a 10%+ move happen as often as stated (Brier score vs the base rate of any stock moving that much), and did the lean get the direction right. The page shows that scoreboard. Never present it as a forecast of direction.
 
 **`track-record.html`** (left-rail leaf page, rail item 🏁 *Track Record* in `nav.js`) reads `track-record.json`, which `update-history.yml` rebuilds nightly from the history database (`history/track_record.py`). The page only reads that file. Its plain-English findings are computed from the data in the browser, so they stay true as results change. Don't hard-code conclusions. Since #88 PR 10 it also shows returns **in pounds** (stock and SPY converted at the entry and exit days' closing rates: `history.db.BENCHMARKS` adds GBPUSD=X, GBPEUR=X, GBPJPY=X; SAR is pegged to the dollar), **London picks vs the FTSE 100** (ISF.L, same window), and the **run review**: each signal run's AI picks vs every stock in its own list, per run date, 1-month excess; a run with at least 10 finished run dates whose median date is behind random is flagged for the owner's quarterly review (`run_review` in the JSON). Nothing pauses a run automatically.
+
+## Trading Hub (`trading/`, Decisions #22–#25)
+
+Consolidated from `KobiLDN/swingtrading` into `trading/` so Swing, Futures, and Options live on the same Cloudflare Pages site (`stocks-4qw.pages.dev/trading/`) with unified `shared.css` theming and a **📈 Trading Hub** left-rail link (`nav.js`), while staying completely isolated from `universe.yaml`, `exports/`, `history/`, and `portfolio-private`.
+
+- **Pages:** `trading/index.html` (Swing/FX & macro overview), `trading/futures.html` (ES/MES, NQ/MNQ, GC/MGC, CL/MCL, 6E, 6B contract specs, tick/contract-size risk calculator, Asia/London/NY sessions & weekly CFTC COT), `trading/options.html` (SPY, QQQ, IWM, GLD, USO, SLV — CBOE IV30, ATM-straddle expected moves, Call/Put OI & Net Dealer GEX strike walls, Max Pain, interactive strategy payoff & risk calculator with SVG diagram, unusual activity scanner), `trading/trade-log.html` (renders `trading/trade_log.md`, including the `Options Trades` table with Strike/Expiry/DTE/Premium), `trading/encyclopedia.html`, and `trading/traders.html`.
+- **Bots & data (`trading/bots/`, `trading/data/`):** `update_prices.py` (Twelve Data via `TWELVE_DATA_API_KEY`), `update_futures.py` (Yahoo continuous futures + CFTC Socrata API, free), `update_options.py` (CBOE delayed quotes, free), `update_calendar.py`, `generate_analysis.py` (OpenRouter via `OPENROUTER_API_KEY`), `update_news.py`, `update_forecasts.py`. Unit tests run in CI via `python -m unittest discover -s trading/bots -p "test_*.py"`.
+- **Workflows:** `.github/workflows/trading-prices.yml` runs **3×/day Mon–Fri** at session opens (`07:30 UTC` London, `13:30 UTC` NY, `21:30 UTC` US close) with `concurrency: trading-prices`. `.github/workflows/trading-analysis.yml` triggers on `workflow_run` with a lightweight `gate` job so daily AI analysis runs **once per weekday** (London-open slot or manual `workflow_dispatch`).
 
 ## Data architecture — how pages get their data
 
