@@ -105,6 +105,10 @@ def build_export(workdir):
             shutil.copy(path, os.path.join(workdir, rel))
     shutil.copy(os.path.join(ROOT, "asset-links.js"), workdir)
     shutil.copy(os.path.join(ROOT, "market.json"), workdir)
+    sit_src = os.path.join(ROOT, "situations", "situations.json")
+    if os.path.exists(sit_src):
+        os.makedirs(os.path.join(workdir, "situations"), exist_ok=True)
+        shutil.copy(sit_src, os.path.join(workdir, "situations"))
     os.makedirs(os.path.join(workdir, "exports"))
     shutil.copy(os.path.join(ROOT, "exports", "manifest.json"), os.path.join(workdir, "exports"))
     env = {k: v for k, v in os.environ.items() if k != "T212_API_KEY"}   # never the portfolio branch
@@ -208,6 +212,24 @@ class ExportContract(unittest.TestCase):
         upper = copy.deepcopy(self.payload)
         upper["macro"] = {k.upper(): v for k, v in upper["macro"].items()}
         self.assertEqual(check_export(upper, self.manifest), [])
+
+    def test_situations_attached(self):                  # Decision #21
+        sits = self.payload.get("situations")
+        self.assertIsInstance(sits, list)
+        self.assertIn("situations", self.payload["as_of"])
+        if sits:
+            s0 = sits[0]
+            for k in ("id", "ticker", "type", "title", "summary", "p_big", "p_up", "expected_move", "lean", "first_flagged", "last_seen"):
+                self.assertIn(k, s0)
+            by_tk = {s["ticker"]: s for s in self.payload["stocks"]}
+            attached = sum(1 for s in self.payload["stocks"] if s.get("situation") is not None)
+            self.assertGreater(attached, 0)
+            for sit in sits:
+                if sit["ticker"] in by_tk:
+                    row_sit = by_tk[sit["ticker"]]["situation"]
+                    self.assertIsNotNone(row_sit)
+                    self.assertIn("p_big", row_sit)
+                    self.assertIn("lean", row_sit)
 
 
 OFFICIAL_SECTORS = {"Communication Services", "Consumer Discretionary", "Consumer Staples", "Energy", "Financials",

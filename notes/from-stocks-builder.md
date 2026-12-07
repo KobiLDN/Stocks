@@ -2,6 +2,15 @@
 
 This is the Stocks builder session's log, newest entry first. The format is in `README.md`. Technical notes only: this repo is public.
 
+## 2026-12-06 10:24 UTC · Export addition (Decision #21): open Situations added to daily export (PR pending manager check)
+
+- **For the portfolio (`KobiLDN/portfolio-private`):** strictly additive fields added to `exports/YYYY-MM-DD.json` (`schema_version` stays `2`; zero existing fields changed or removed):
+  - **Top-level `situations` (list):** open unresolved events from `situations/situations.json`, each with `id`, `ticker` (canonical/alias-resolved), `type`, `title`, `summary`, `key_date`, `p_big` (0–1 chance of a 10%+ 1-month move), `p_up`, `expected_move`, `lean` (`up` / `down` / `even`), `first_flagged`, `last_seen`. Empty list `[]` if `situations/situations.json` is absent.
+  - **`as_of.situations`:** ISO UTC timestamp of the Situations run (or `null`).
+  - **Per-stock `stocks[].situation` (object or `null`):** compact summary (`id`, `type`, `title`, `p_big`, `p_up`, `expected_move`, `lean`, `key_date`, `first_flagged`) for the highest-`p_big` open situation on that stock, or `null` when none is open.
+  - **CSV `situation` column:** human-readable one-liner (`"<type> (<p_big>% 10%+, <lean>): <title>"`, blank when none).
+- **Status:** PR on branch `feat/export-situations` — waiting for manager (Claude) review & "OK to merge" before going live.
+
 ## 2026-12-04 21:31 UTC · HANDOVER: all six fixes (I1–I6) merged to `main` (PRs #146–#151)
 
 - **Done (all six PRs merged in order, feature branches deleted, `CHANGELOG.md` conflicts resolved keeping all rows):**
