@@ -21,6 +21,14 @@
 
 ---
 
+## Options Trades
+
+| Date | Ticker | Strategy | Type | Strike | Expiry | DTE | Premium | Contracts | Max Risk | Status | Result ($) | Outcome | Lessons |
+|------|--------|----------|------|--------|--------|-----|---------|-----------|----------|--------|------------|---------|---------|
+| — | — | — | — | — | — | — | — | — | — | — | — | — | — |
+
+---
+
 ## Setup Key
 
 | Code | Meaning |
@@ -71,3 +79,4 @@
 - Fill in **AI Verdict** (BUY/SELL) from the prompt output — note which variant was used
 - Fill in **Lessons** only after the trade is fully closed — one honest sentence
 - Only log trades that had a score ≥ 5 at entry — below that is gambling, not trading
+- For **Options Trades**, record **Strike**, **Expiry**, **DTE** at entry, and net **Premium** (credit/debit per share) alongside **Max Risk**

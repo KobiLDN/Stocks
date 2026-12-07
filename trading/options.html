@@ -1,0 +1,763 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Options trading toolkit — SPY, QQQ, IWM, GLD, USO & SLV expected moves, IV30 overview, Call/Put OI & Gamma strike walls, interactive strategy payoff & risk calculator, and unusual options activity scanner.">
+<title>Options Toolkit — Trading Hub</title>
+<script>if(localStorage.getItem('theme')==='dark'||(localStorage.getItem('theme')===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');</script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared.css">
+<link rel="stylesheet" href="trading.css">
+<script src="../All/tape-data.js"></script>
+<script src="../shared.js" defer></script>
+<script src="data/options-data.js"></script>
+<style>
+  .opt-wrap { max-width: var(--max-w); margin: 0 auto; padding: 20px 24px 56px; display: grid; gap: 22px; min-width: 0; }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .sec-title { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); }
+  .sec-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+
+  /* ETF overview cards */
+  .etf-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .etf-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; cursor: pointer; display: grid; gap: 6px; transition: border-color .15s, transform .12s;
+    text-align: left; color: var(--text); font: inherit; min-width: 0;
+  }
+  .etf-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .etf-card.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .etf-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .etf-sym { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--text); }
+  .etf-name { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .etf-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-top: 2px; }
+  .etf-price { font-family: var(--mono); font-size: 19px; font-weight: 700; }
+  .etf-chg { font-family: var(--mono); font-size: 12px; font-weight: 600; }
+  .etf-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-family: var(--mono); font-size: 10px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 7px; margin-top: 2px; }
+
+  .pos { color: var(--green); }
+  .neg { color: var(--red); }
+  .dim { color: var(--muted); }
+  .mono { font-family: var(--mono); }
+
+  /* Badges */
+  .badge {
+    display: inline-block; font-family: var(--mono); font-size: 10px; font-weight: 600;
+    padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); white-space: nowrap;
+  }
+  .badge.call { color: var(--green); border-color: rgba(34,197,94,.4); background: rgba(34,197,94,.1); }
+  .badge.put { color: var(--red); border-color: rgba(239,68,68,.4); background: rgba(239,68,68,.1); }
+  .badge.amber { color: var(--amber); border-color: rgba(245,158,11,.45); background: rgba(245,158,11,.12); }
+  .badge.purple { color: var(--purple); border-color: rgba(168,85,247,.45); background: rgba(168,85,247,.12); }
+  .badge.neutral { color: var(--muted); background: var(--surface2); }
+
+  /* Summary highlight strip */
+  .stat-strip { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .stat-box { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 12px 14px; min-width: 0; }
+  .stat-box.call-hi { border-left: 3px solid var(--green); }
+  .stat-box.put-hi { border-left: 3px solid var(--red); }
+  .stat-box.mp-hi { border-left: 3px solid var(--accent); }
+  .stat-lbl { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .stat-val { font-family: var(--mono); font-size: 18px; font-weight: 700; margin-top: 3px; }
+  .stat-sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin-top: 3px; }
+
+  /* Tables */
+  .tbl-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .opt-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .opt-tbl th {
+    font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase;
+    color: var(--muted); text-align: left; padding: 10px 12px; background: var(--surface2);
+    border-bottom: 1px solid var(--border); white-space: nowrap;
+  }
+  .opt-tbl td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+  .opt-tbl tr:last-child td { border-bottom: 0; }
+  .opt-tbl td.num, .opt-tbl th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .opt-tbl tbody tr:hover { background: var(--surface2); }
+
+  /* GEX bar */
+  .gex-bar-wrap { display: inline-flex; align-items: center; gap: 8px; min-width: 130px; }
+  .gex-bar { width: 72px; height: 7px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--border); overflow: hidden; flex-shrink: 0; }
+  .gex-fill { height: 100%; border-radius: 999px; }
+
+  /* Calculator */
+  .calc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 16px; }
+  .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 12px; }
+  .field { display: grid; gap: 5px; min-width: 0; }
+  .field label { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .field input, .field select {
+    width: 100%; min-width: 0; box-sizing: border-box;
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 6px;
+    color: var(--text); font-family: var(--mono); font-size: 13px; padding: 8px 10px; outline: none;
+  }
+  .field input:focus, .field select:focus { border-color: var(--accent); }
+  .field[hidden] { display: none; }
+  .calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(145px, 1fr)); gap: 10px; }
+  .out-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+  .out-box.hi { border-color: var(--accent); }
+  .out-lbl { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .out-val { font-family: var(--mono); font-size: 17px; font-weight: 700; margin-top: 3px; overflow-wrap: anywhere; }
+  .out-sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin-top: 3px; }
+  .calc-note { font-family: var(--mono); font-size: 11.5px; color: var(--muted); padding: 8px 12px; border-radius: 6px; background: var(--surface2); border-left: 3px solid var(--accent); }
+
+  /* Payoff SVG */
+  .payoff-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 12px 14px; overflow: hidden; }
+  .payoff-head { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px; font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin-bottom: 6px; }
+  #payoff-svg { width: 100%; height: 190px; display: block; }
+
+  /* Scanner filter pills */
+  .pill-row { display: flex; flex-wrap: wrap; gap: 6px; }
+  .flt-btn {
+    font-family: var(--mono); font-size: 11px; padding: 4px 10px; border-radius: 999px;
+    border: 1px solid var(--border); background: var(--surface); color: var(--muted); cursor: pointer;
+  }
+  .flt-btn:hover { border-color: var(--accent); color: var(--text); }
+  .flt-btn.active { background: var(--accent); border-color: var(--accent); color: #fff; font-weight: 600; }
+
+  .foot-note { font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.6; }
+
+  @media (max-width: 600px) {
+    .opt-wrap { padding: 14px 12px 44px; gap: 18px; }
+    .calc-card { padding: 14px; }
+    .etf-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .etf-card { padding: 11px 12px; }
+    .etf-price { font-size: 16px; }
+    .stat-strip { grid-template-columns: 1fr 1fr; }
+  }
+</style>
+</head>
+<body data-layout="rail">
+
+<div id="ticker-tape"><div class="tape-track" id="tape-track"></div></div>
+<div class="left-rail"></div>
+
+<div class="right-side">
+<header>
+  <div class="header-inner">
+    <button class="hamburger" id="hamburger" onclick="openDrawer()" aria-label="Menu">☰</button>
+    <div class="header-left">
+      <div class="header-label">// Trading Hub · Options</div>
+      <h1>Options <span>Toolkit</span></h1>
+      <div class="header-sub">SPY · QQQ · IWM · GLD · USO · SLV — IV30, expected moves, OI/gamma walls, strategy payoff &amp; unusual flow · <span id="opt-updated">—</span></div>
+    </div>
+    <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">☾</button>
+  </div>
+</header>
+<nav class="trading-subnav" aria-label="Trading Hub sections"></nav>
+
+<div class="page-main">
+<main class="opt-wrap">
+
+  <!-- 1. Core ETF Overview Strip -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">1 · Core ETF Options Overview</span>
+      <span class="sec-sub">Click any ETF to inspect its expected moves, strike walls &amp; load it into the calculator</span>
+    </div>
+    <div class="etf-grid" id="etf-grid"></div>
+  </section>
+
+  <!-- 2. Expected Move & IV Overview -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">2 · Expected Move &amp; IV Overview — <span id="em-ticker">SPY</span></span>
+      <span class="sec-sub">Market-implied 1-SD range (ATM straddle × 0.85) across upcoming expiries</span>
+    </div>
+    <div class="stat-strip" id="iv-strip"></div>
+    <div class="tbl-wrap">
+      <table class="opt-tbl">
+        <thead>
+          <tr>
+            <th>Bucket</th>
+            <th>Expiry</th>
+            <th class="num">DTE</th>
+            <th class="num">ATM Strike</th>
+            <th class="num">ATM Straddle</th>
+            <th class="num">Expected Move</th>
+            <th class="num">Implied Range</th>
+            <th class="num">ATM IV</th>
+          </tr>
+        </thead>
+        <tbody id="em-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 3. Key OI & Gamma Strike Walls -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">3 · Key OI &amp; Gamma Strike Walls — <span id="walls-ticker">SPY</span></span>
+      <span class="sec-sub" id="walls-sub">Near-term expiries (&le; 45 DTE) · Call Wall (resistance), Put Wall (support), Max Pain &amp; top dealer GEX strikes</span>
+    </div>
+    <div class="stat-strip" id="walls-strip"></div>
+    <div class="tbl-wrap">
+      <table class="opt-tbl">
+        <thead>
+          <tr>
+            <th class="num">Strike</th>
+            <th class="num">vs Spot</th>
+            <th>Net Dealer GEX ($M / 1% move)</th>
+            <th class="num">Call OI</th>
+            <th class="num">Put OI</th>
+            <th>Dealer Regime</th>
+          </tr>
+        </thead>
+        <tbody id="walls-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. Strategy Payoff & Risk Calculator -->
+  <section id="payoff-calc">
+    <div class="sec-head">
+      <span class="sec-title">4 · Strategy Payoff &amp; Risk Calculator</span>
+      <span class="sec-sub">Credit spreads, vertical debit spreads, iron condors &amp; covered calls (100 shares / contract)</span>
+    </div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <div class="field">
+          <label for="p-strat">Strategy</label>
+          <select id="p-strat">
+            <option value="bull-put">Bull Put Credit Spread</option>
+            <option value="bear-call">Bear Call Credit Spread</option>
+            <option value="bull-call">Bull Call Vertical (Debit)</option>
+            <option value="bear-put">Bear Put Vertical (Debit)</option>
+            <option value="iron-condor">Iron Condor</option>
+            <option value="covered-call">Covered Call</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="p-spot">Spot Price ($)</label>
+          <input id="p-spot" type="number" step="0.5" min="1" value="580">
+        </div>
+        <div class="field">
+          <label for="p-qty">Contracts</label>
+          <input id="p-qty" type="number" step="1" min="1" max="500" value="1">
+        </div>
+        <div class="field" id="f-k1">
+          <label for="p-k1" id="l-k1">Short Put Strike ($)</label>
+          <input id="p-k1" type="number" step="0.5" min="0.5" value="570">
+        </div>
+        <div class="field" id="f-k2">
+          <label for="p-k2" id="l-k2">Long Put Strike ($)</label>
+          <input id="p-k2" type="number" step="0.5" min="0.5" value="565">
+        </div>
+        <div class="field" id="f-k3" hidden>
+          <label for="p-k3" id="l-k3">Short Call Strike ($)</label>
+          <input id="p-k3" type="number" step="0.5" min="0.5" value="590">
+        </div>
+        <div class="field" id="f-k4" hidden>
+          <label for="p-k4" id="l-k4">Long Call Strike ($)</label>
+          <input id="p-k4" type="number" step="0.5" min="0.5" value="595">
+        </div>
+        <div class="field">
+          <label for="p-prem" id="l-prem">Net Credit / Share ($)</label>
+          <input id="p-prem" type="number" step="0.05" min="0.01" value="1.50">
+        </div>
+        <div class="field">
+          <label for="p-acct">Account Size ($)</label>
+          <input id="p-acct" type="number" step="500" min="100" value="10000">
+        </div>
+        <div class="field">
+          <label for="p-risk">Max Risk / Trade (%)</label>
+          <input id="p-risk" type="number" step="0.25" min="0.1" max="20" value="2.0">
+        </div>
+      </div>
+
+      <div class="calc-out" id="calc-out"></div>
+      <div class="payoff-box">
+        <div class="payoff-head">
+          <span>Payoff at Expiry ($)</span>
+          <span id="payoff-legend">—</span>
+        </div>
+        <svg id="payoff-svg" viewBox="0 0 680 190" preserveAspectRatio="none" role="img" aria-label="Strategy payoff diagram at expiry"></svg>
+      </div>
+      <div class="calc-note" id="calc-note">—</div>
+    </div>
+  </section>
+
+  <!-- 5. Unusual Options Activity Scanner -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">5 · Unusual Options Activity Scanner</span>
+      <div class="pill-row" id="scan-filters"></div>
+    </div>
+    <div class="tbl-wrap">
+      <table class="opt-tbl">
+        <thead>
+          <tr>
+            <th>ETF</th>
+            <th>Type</th>
+            <th class="num">Strike</th>
+            <th>Expiry</th>
+            <th class="num">DTE</th>
+            <th class="num">Volume</th>
+            <th class="num">Open Int</th>
+            <th class="num">Vol / OI</th>
+            <th class="num">Price</th>
+            <th class="num">Premium</th>
+            <th class="num">IV</th>
+          </tr>
+        </thead>
+        <tbody id="unusual-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot-note">
+    Source: CBOE free delayed option quotes (previous session totals, zero API keys). Updated weekdays by <code>trading-prices.yml</code>.<br>
+    Note: Unusual prints flag contracts with volume &gt; 3&times; open interest, volume &ge; 500, and &gt; 7 DTE. This shows where size went &mdash; it cannot tell whether contracts were bought or sold. Expected move uses the market-maker 0.85 &times; ATM straddle approximation.
+  </p>
+
+</main>
+</div>
+</div>
+
+<div class="drawer-overlay" id="drawer-overlay" onclick="if(event.target===this)closeDrawer()">
+  <div class="drawer left-rail"></div>
+</div>
+<script>
+function openDrawer()  { document.getElementById('drawer-overlay').classList.add('open'); }
+function closeDrawer() { document.getElementById('drawer-overlay').classList.remove('open'); }
+</script>
+<script src="../nav.js"></script>
+<script>
+(function () {
+  var DATA = window.OPTIONS_DATA || { tickers: {} };
+  var TICKERS = Object.keys(DATA.tickers || {});
+  var selected = TICKERS[0] || 'SPY';
+  var scanFilter = 'ALL';
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (c) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c];
+    });
+  }
+  function fmtNum(v, d) {
+    if (v == null || isNaN(v)) return '—';
+    return Number(v).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function fmtInt(v) {
+    if (v == null || isNaN(v)) return '—';
+    return Math.round(Number(v)).toLocaleString('en-US');
+  }
+  function fmtUsd(v) {
+    if (v == null || isNaN(v)) return '—';
+    var a = Math.abs(v), sign = v < 0 ? '-' : '';
+    if (a >= 1e9) return sign + '$' + (a / 1e9).toFixed(2) + 'B';
+    if (a >= 1e6) return sign + '$' + (a / 1e6).toFixed(2) + 'M';
+    if (a >= 1e3) return sign + '$' + (a / 1e3).toFixed(0) + 'K';
+    return sign + '$' + fmtNum(a, 0);
+  }
+  function fmtSignedUsd(v) {
+    if (v == null || isNaN(v)) return '—';
+    return (v > 0 ? '+' : v < 0 ? '-' : '') + '$' + fmtNum(Math.abs(v), 0);
+  }
+
+  document.getElementById('opt-updated').textContent = DATA.generated
+    ? 'Updated ' + DATA.generated.replace('T', ' ').replace('Z', ' UTC')
+    : 'No live snapshot';
+
+  function renderCards() {
+    var html = TICKERS.map(function (sym) {
+      var t = DATA.tickers[sym] || {};
+      var active = sym === selected ? ' active' : '';
+      if (!t.ok) {
+        return '<button type="button" class="etf-card' + active + '" data-sym="' + esc(sym) + '">' +
+          '<div class="etf-top"><span class="etf-sym">' + esc(sym) + '</span><span class="badge neutral">Offline</span></div>' +
+          '<div class="etf-name">' + esc(t.name || sym) + '</div>' +
+          '<div class="etf-meta"><span>Data unavailable</span></div></button>';
+      }
+      var chg = t.price_change_pct;
+      var chgCls = chg > 0 ? 'pos' : chg < 0 ? 'neg' : 'dim';
+      var chgTxt = chg != null ? (chg > 0 ? '+' : '') + fmtNum(chg, 2) + '%' : '—';
+      var em0 = (t.expected_moves && t.expected_moves[0]) || null;
+      var emTxt = em0 ? 'EM ±' + fmtNum(em0.expected_move_pct, 2) + '%' : 'EM —';
+      var ivTxt = t.iv30 != null ? 'IV30 ' + fmtNum(t.iv30, 1) + '%' : 'IV30 —';
+      var pcr = t.put_call_oi_ratio != null ? 'P/C ' + fmtNum(t.put_call_oi_ratio, 2) : 'P/C —';
+      return '<button type="button" class="etf-card' + active + '" data-sym="' + esc(sym) + '">' +
+        '<div class="etf-top"><span class="etf-sym">' + esc(sym) + '</span><span class="badge amber">' + esc(ivTxt) + '</span></div>' +
+        '<div class="etf-name">' + esc(t.name || sym) + '</div>' +
+        '<div class="etf-price-row"><span class="etf-price">$' + fmtNum(t.price, 2) + '</span><span class="etf-chg ' + chgCls + '">' + chgTxt + '</span></div>' +
+        '<div class="etf-meta"><span>' + esc(emTxt) + '</span><span>' + esc(pcr) + '</span><span>' + fmtInt(t.flagged_count) + ' prints</span></div>' +
+        '</button>';
+    }).join('');
+    var grid = document.getElementById('etf-grid');
+    grid.innerHTML = html || '<div class="dim mono">No options data loaded.</div>';
+    grid.querySelectorAll('.etf-card').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selected = btn.getAttribute('data-sym');
+        renderCards();
+        renderSelected(true);
+      });
+    });
+  }
+
+  function renderSelected(syncCalc) {
+    var t = DATA.tickers[selected] || {};
+    document.getElementById('em-ticker').textContent = selected;
+    document.getElementById('walls-ticker').textContent = selected;
+
+    // 2. IV & Expected Moves
+    var ivChg = t.iv30_change;
+    var ivChgTxt = ivChg != null ? ((ivChg > 0 ? '+' : '') + fmtNum(ivChg, 2) + ' pts') : '30-day implied vol';
+    document.getElementById('iv-strip').innerHTML = [
+      { lbl: 'Spot Price', val: t.price != null ? '$' + fmtNum(t.price, 2) : '—', sub: t.as_of ? 'As of ' + t.as_of : '—' },
+      { lbl: 'CBOE IV30', val: t.iv30 != null ? fmtNum(t.iv30, 2) + '%' : '—', sub: ivChgTxt },
+      { lbl: 'Put / Call OI', val: t.put_call_oi_ratio != null ? fmtNum(t.put_call_oi_ratio, 2) : '—', sub: 'Calls ' + fmtInt(t.total_call_oi) + ' · Puts ' + fmtInt(t.total_put_oi) },
+      { lbl: 'Put / Call Vol', val: t.put_call_vol_ratio != null ? fmtNum(t.put_call_vol_ratio, 2) : '—', sub: 'Calls ' + fmtInt(t.total_call_vol) + ' · Puts ' + fmtInt(t.total_put_vol) }
+    ].map(function (s) {
+      return '<div class="stat-box"><div class="stat-lbl">' + esc(s.lbl) + '</div><div class="stat-val">' + esc(s.val) + '</div><div class="stat-sub">' + esc(s.sub) + '</div></div>';
+    }).join('');
+
+    var moves = t.expected_moves || [];
+    document.getElementById('em-body').innerHTML = moves.length ? moves.map(function (m) {
+      return '<tr>' +
+        '<td><strong>' + esc(m.label) + '</strong></td>' +
+        '<td class="mono">' + esc(m.expiry) + '</td>' +
+        '<td class="num">' + fmtInt(m.dte) + 'd</td>' +
+        '<td class="num">$' + fmtNum(m.atm_strike, 2) + '</td>' +
+        '<td class="num">$' + fmtNum(m.straddle, 2) + '</td>' +
+        '<td class="num"><strong>±$' + fmtNum(m.expected_move, 2) + '</strong> <span class="dim">(±' + fmtNum(m.expected_move_pct, 2) + '%)</span></td>' +
+        '<td class="num">$' + fmtNum(m.lower, 2) + ' – $' + fmtNum(m.upper, 2) + '</td>' +
+        '<td class="num">' + (m.atm_iv != null ? fmtNum(m.atm_iv, 1) + '%' : '—') + '</td>' +
+        '</tr>';
+    }).join('') : '<tr><td colspan="8" class="dim mono">No expected move data available for ' + esc(selected) + '.</td></tr>';
+
+    // 3. Key OI & Gamma Walls
+    var w = t.walls || {};
+    var spot = t.price || 0;
+    var cw = w.call_wall, pw = w.put_wall, mp = w.max_pain;
+    var cwDist = cw && spot ? (((cw.strike - spot) / spot) * 100) : null;
+    var pwDist = pw && spot ? (((pw.strike - spot) / spot) * 100) : null;
+    var mpDist = mp && spot ? (((mp - spot) / spot) * 100) : null;
+
+    document.getElementById('walls-strip').innerHTML =
+      '<div class="stat-box call-hi"><div class="stat-lbl">Call OI Wall (Resistance)</div>' +
+        '<div class="stat-val">' + (cw ? '$' + fmtNum(cw.strike, 2) : '—') + '</div>' +
+        '<div class="stat-sub">' + (cw ? fmtInt(cw.oi) + ' OI · ' + (cwDist >= 0 ? '+' : '') + fmtNum(cwDist, 1) + '% vs spot' : '—') + '</div></div>' +
+      '<div class="stat-box put-hi"><div class="stat-lbl">Put OI Wall (Support)</div>' +
+        '<div class="stat-val">' + (pw ? '$' + fmtNum(pw.strike, 2) : '—') + '</div>' +
+        '<div class="stat-sub">' + (pw ? fmtInt(pw.oi) + ' OI · ' + (pwDist >= 0 ? '+' : '') + fmtNum(pwDist, 1) + '% vs spot' : '—') + '</div></div>' +
+      '<div class="stat-box mp-hi"><div class="stat-lbl">Max Pain (&le; ' + (w.window_dte || 45) + ' DTE)</div>' +
+        '<div class="stat-val">' + (mp != null ? '$' + fmtNum(mp, 2) : '—') + '</div>' +
+        '<div class="stat-sub">' + (mpDist != null ? (mpDist >= 0 ? '+' : '') + fmtNum(mpDist, 1) + '% vs spot' : 'Expiry magnet strike') + '</div></div>';
+
+    var gwalls = w.gamma_walls || [];
+    var maxAbsGex = gwalls.reduce(function (m, g) { return Math.max(m, Math.abs(g.net_gex || 0)); }, 1);
+    document.getElementById('walls-body').innerHTML = gwalls.length ? gwalls.map(function (g) {
+      var dist = spot ? ((g.strike - spot) / spot) * 100 : null;
+      var pct = Math.min(100, Math.round(Math.abs(g.net_gex) / maxAbsGex * 100));
+      var pos = g.net_gex >= 0;
+      var color = pos ? 'var(--green)' : 'var(--red)';
+      var regime = pos
+        ? '<span class="badge call">Pin / Dampening (+GEX)</span>'
+        : '<span class="badge put">Vol / Accelerant (-GEX)</span>';
+      return '<tr>' +
+        '<td class="num"><strong>$' + fmtNum(g.strike, 2) + '</strong></td>' +
+        '<td class="num ' + (dist > 0 ? 'pos' : dist < 0 ? 'neg' : 'dim') + '">' + (dist != null ? (dist > 0 ? '+' : '') + fmtNum(dist, 2) + '%' : '—') + '</td>' +
+        '<td><div class="gex-bar-wrap"><div class="gex-bar"><div class="gex-fill" style="width:' + pct + '%;background:' + color + '"></div></div><span class="mono ' + (pos ? 'pos' : 'neg') + '">' + (pos ? '+' : '') + fmtUsd(g.net_gex) + '</span></div></td>' +
+        '<td class="num">' + fmtInt(g.call_oi) + '</td>' +
+        '<td class="num">' + fmtInt(g.put_oi) + '</td>' +
+        '<td>' + regime + '</td>' +
+        '</tr>';
+    }).join('') : '<tr><td colspan="6" class="dim mono">No gamma exposure walls available for ' + esc(selected) + '.</td></tr>';
+
+    if (syncCalc && spot > 0) {
+      prefillCalculator(spot);
+    }
+  }
+
+  // 4. Interactive Strategy Payoff & Risk Calculator
+  var elStrat = document.getElementById('p-strat');
+  var elSpot  = document.getElementById('p-spot');
+  var elQty   = document.getElementById('p-qty');
+  var elK1    = document.getElementById('p-k1');
+  var elK2    = document.getElementById('p-k2');
+  var elK3    = document.getElementById('p-k3');
+  var elK4    = document.getElementById('p-k4');
+  var elPrem  = document.getElementById('p-prem');
+  var elAcct  = document.getElementById('p-acct');
+  var elRisk  = document.getElementById('p-risk');
+
+  function roundStrike(v, step) { return Math.round(v / step) * step; }
+
+  function prefillCalculator(spot) {
+    var step = spot >= 200 ? 5 : spot >= 50 ? 1 : 0.5;
+    var s = elStrat.value;
+    elSpot.value = Number(spot).toFixed(2);
+    if (s === 'bull-put') {
+      elK1.value = roundStrike(spot * 0.98, step);
+      elK2.value = roundStrike(spot * 0.98 - step * 2, step);
+      elPrem.value = (step * 0.6).toFixed(2);
+    } else if (s === 'bear-call') {
+      elK1.value = roundStrike(spot * 1.02, step);
+      elK2.value = roundStrike(spot * 1.02 + step * 2, step);
+      elPrem.value = (step * 0.6).toFixed(2);
+    } else if (s === 'bull-call') {
+      elK1.value = roundStrike(spot, step);
+      elK2.value = roundStrike(spot + step * 2, step);
+      elPrem.value = (step * 0.9).toFixed(2);
+    } else if (s === 'bear-put') {
+      elK1.value = roundStrike(spot, step);
+      elK2.value = roundStrike(spot - step * 2, step);
+      elPrem.value = (step * 0.9).toFixed(2);
+    } else if (s === 'iron-condor') {
+      elK1.value = roundStrike(spot * 0.97, step);
+      elK2.value = roundStrike(spot * 0.97 - step * 2, step);
+      elK3.value = roundStrike(spot * 1.03, step);
+      elK4.value = roundStrike(spot * 1.03 + step * 2, step);
+      elPrem.value = (step * 0.85).toFixed(2);
+    } else if (s === 'covered-call') {
+      elK1.value = roundStrike(spot * 1.03, step);
+      elPrem.value = (spot * 0.015).toFixed(2);
+    }
+    updateCalc();
+  }
+
+  function configureFields() {
+    var s = elStrat.value;
+    var f2 = document.getElementById('f-k2');
+    var f3 = document.getElementById('f-k3');
+    var f4 = document.getElementById('f-k4');
+    var l1 = document.getElementById('l-k1');
+    var l2 = document.getElementById('l-k2');
+    var lp = document.getElementById('l-prem');
+
+    f2.hidden = (s === 'covered-call');
+    f3.hidden = (s !== 'iron-condor');
+    f4.hidden = (s !== 'iron-condor');
+
+    if (s === 'bull-put') {
+      l1.textContent = 'Short Put Strike ($)';
+      l2.textContent = 'Long Put Strike ($)';
+      lp.textContent = 'Net Credit / Share ($)';
+    } else if (s === 'bear-call') {
+      l1.textContent = 'Short Call Strike ($)';
+      l2.textContent = 'Long Call Strike ($)';
+      lp.textContent = 'Net Credit / Share ($)';
+    } else if (s === 'bull-call') {
+      l1.textContent = 'Long Call Strike ($)';
+      l2.textContent = 'Short Call Strike ($)';
+      lp.textContent = 'Net Debit / Share ($)';
+    } else if (s === 'bear-put') {
+      l1.textContent = 'Long Put Strike ($)';
+      l2.textContent = 'Short Put Strike ($)';
+      lp.textContent = 'Net Debit / Share ($)';
+    } else if (s === 'iron-condor') {
+      l1.textContent = 'Short Put Strike ($)';
+      l2.textContent = 'Long Put Strike ($)';
+      lp.textContent = 'Total Net Credit / Share ($)';
+    } else if (s === 'covered-call') {
+      l1.textContent = 'Short Call Strike ($)';
+      lp.textContent = 'Call Credit / Share ($)';
+    }
+  }
+
+  function payoffAt(strat, S, k1, k2, k3, k4, prem, qty) {
+    var m = 100 * qty;
+    if (strat === 'bull-put') {
+      // Short K1 put, long K2 put (K1 > K2)
+      return (prem - Math.max(0, k1 - S) + Math.max(0, k2 - S)) * m;
+    }
+    if (strat === 'bear-call') {
+      // Short K1 call, long K2 call (K2 > K1)
+      return (prem - Math.max(0, S - k1) + Math.max(0, S - k2)) * m;
+    }
+    if (strat === 'bull-call') {
+      // Long K1 call, short K2 call (K2 > K1)
+      return (Math.max(0, S - k1) - Math.max(0, S - k2) - prem) * m;
+    }
+    if (strat === 'bear-put') {
+      // Long K1 put, short K2 put (K1 > K2)
+      return (Math.max(0, k1 - S) - Math.max(0, k2 - S) - prem) * m;
+    }
+    if (strat === 'iron-condor') {
+      // Short put K1, long put K2, short call K3, long call K4
+      return (prem - Math.max(0, k1 - S) + Math.max(0, k2 - S) - Math.max(0, S - k3) + Math.max(0, S - k4)) * m;
+    }
+    if (strat === 'covered-call') {
+      // Long 100 shares at current spot, short K1 call for prem
+      var entry = parseFloat(elSpot.value) || 0;
+      return ((S - entry) + prem - Math.max(0, S - k1)) * m;
+    }
+    return 0;
+  }
+
+  function renderSvg(strat, spot, k1, k2, k3, k4, prem, qty, bes) {
+    var svg = document.getElementById('payoff-svg');
+    var strikes = [spot, k1];
+    if (strat !== 'covered-call') strikes.push(k2);
+    if (strat === 'iron-condor') { strikes.push(k3, k4); }
+    var lo = Math.min.apply(null, strikes);
+    var hi = Math.max.apply(null, strikes);
+    var pad = Math.max((hi - lo) * 0.45, spot * 0.04, 1);
+    var minX = Math.max(0.5, lo - pad), maxX = hi + pad;
+
+    var pts = [];
+    var steps = 80;
+    var minY = Infinity, maxY = -Infinity;
+    for (var i = 0; i <= steps; i++) {
+      var sx = minX + (maxX - minX) * (i / steps);
+      var sy = payoffAt(strat, sx, k1, k2, k3, k4, prem, qty);
+      pts.push([sx, sy]);
+      if (sy < minY) minY = sy;
+      if (sy > maxY) maxY = sy;
+    }
+    minY = Math.min(minY, 0);
+    maxY = Math.max(maxY, 0);
+    if (maxY === minY) { maxY += 100; minY -= 100; }
+
+    var W = 680, H = 190, L = 56, R = 16, T = 16, B = 24;
+    var sxMap = function (x) { return L + ((x - minX) / (maxX - minX)) * (W - L - R); };
+    var syMap = function (y) { return T + ((maxY - y) / (maxY - minY)) * (H - T - B); };
+    var y0 = syMap(0);
+    var xSpot = sxMap(spot);
+
+    var poly = pts.map(function (p) { return sxMap(p[0]).toFixed(1) + ',' + syMap(p[1]).toFixed(1); }).join(' ');
+    var beLines = bes.filter(function (b) { return b >= minX && b <= maxX; }).map(function (b) {
+      var bx = sxMap(b).toFixed(1);
+      return '<line x1="' + bx + '" y1="' + T + '" x2="' + bx + '" y2="' + (H - B) + '" stroke="var(--amber)" stroke-dasharray="3 3" stroke-width="1"/>' +
+        '<text x="' + bx + '" y="' + (H - 7) + '" text-anchor="middle" fill="var(--amber)" font-size="10" font-family="IBM Plex Mono,monospace">BE $' + b.toFixed(1) + '</text>';
+    }).join('');
+
+    svg.innerHTML =
+      '<line x1="' + L + '" y1="' + y0.toFixed(1) + '" x2="' + (W - R) + '" y2="' + y0.toFixed(1) + '" stroke="var(--border)" stroke-width="1.2"/>' +
+      '<line x1="' + xSpot.toFixed(1) + '" y1="' + T + '" x2="' + xSpot.toFixed(1) + '" y2="' + (H - B) + '" stroke="var(--muted)" stroke-dasharray="4 4" stroke-width="1"/>' +
+      beLines +
+      '<polyline fill="none" stroke="var(--accent)" stroke-width="2.4" points="' + poly + '"/>' +
+      '<text x="' + (L - 6) + '" y="' + (T + 8) + '" text-anchor="end" fill="var(--green)" font-size="10" font-family="IBM Plex Mono,monospace">' + fmtSignedUsd(maxY) + '</text>' +
+      '<text x="' + (L - 6) + '" y="' + (y0 + 3).toFixed(1) + '" text-anchor="end" fill="var(--muted)" font-size="10" font-family="IBM Plex Mono,monospace">$0</text>' +
+      '<text x="' + (L - 6) + '" y="' + (H - B) + '" text-anchor="end" fill="var(--red)" font-size="10" font-family="IBM Plex Mono,monospace">' + fmtSignedUsd(minY) + '</text>' +
+      '<text x="' + xSpot.toFixed(1) + '" y="' + (T - 4) + '" text-anchor="middle" fill="var(--muted)" font-size="10" font-family="IBM Plex Mono,monospace">Spot $' + spot.toFixed(1) + '</text>';
+  }
+
+  function updateCalc() {
+    var strat = elStrat.value;
+    var spot = parseFloat(elSpot.value) || 0;
+    var qty  = Math.max(1, parseInt(elQty.value, 10) || 1);
+    var k1   = parseFloat(elK1.value) || 0;
+    var k2   = parseFloat(elK2.value) || 0;
+    var k3   = parseFloat(elK3.value) || 0;
+    var k4   = parseFloat(elK4.value) || 0;
+    var prem = parseFloat(elPrem.value) || 0;
+    var acct = parseFloat(elAcct.value) || 0;
+    var riskPct = parseFloat(elRisk.value) || 0;
+
+    var maxProfit = 0, maxLoss = 0, bes = [], note = '';
+    var m = 100 * qty;
+
+    if (strat === 'bull-put') {
+      var w = Math.max(0, k1 - k2);
+      maxProfit = prem * m;
+      maxLoss = Math.max(0, w - prem) * m;
+      bes = [k1 - prem];
+      note = 'Bull Put Credit Spread: collect $' + prem.toFixed(2) + '/sh credit. Wins full credit if ' + selected + ' stays above $' + k1.toFixed(2) + ' at expiry.';
+    } else if (strat === 'bear-call') {
+      var w = Math.max(0, k2 - k1);
+      maxProfit = prem * m;
+      maxLoss = Math.max(0, w - prem) * m;
+      bes = [k1 + prem];
+      note = 'Bear Call Credit Spread: collect $' + prem.toFixed(2) + '/sh credit. Wins full credit if ' + selected + ' stays below $' + k1.toFixed(2) + ' at expiry.';
+    } else if (strat === 'bull-call') {
+      var w = Math.max(0, k2 - k1);
+      maxProfit = Math.max(0, w - prem) * m;
+      maxLoss = prem * m;
+      bes = [k1 + prem];
+      note = 'Bull Call Debit Spread: pay $' + prem.toFixed(2) + '/sh debit. Max profit reached if ' + selected + ' finishes above $' + k2.toFixed(2) + '.';
+    } else if (strat === 'bear-put') {
+      var w = Math.max(0, k1 - k2);
+      maxProfit = Math.max(0, w - prem) * m;
+      maxLoss = prem * m;
+      bes = [k1 - prem];
+      note = 'Bear Put Debit Spread: pay $' + prem.toFixed(2) + '/sh debit. Max profit reached if ' + selected + ' finishes below $' + k2.toFixed(2) + '.';
+    } else if (strat === 'iron-condor') {
+      var wp = Math.max(0, k1 - k2), wc = Math.max(0, k4 - k3);
+      var wide = Math.max(wp, wc);
+      maxProfit = prem * m;
+      maxLoss = Math.max(0, wide - prem) * m;
+      bes = [k1 - prem, k3 + prem];
+      note = 'Iron Condor: collect $' + prem.toFixed(2) + '/sh total credit. Full profit if ' + selected + ' stays between $' + k1.toFixed(2) + ' and $' + k3.toFixed(2) + ' at expiry.';
+    } else if (strat === 'covered-call') {
+      maxProfit = (Math.max(0, k1 - spot) + prem) * m;
+      maxLoss = Math.max(0, spot - prem) * m;
+      bes = [spot - prem];
+      note = 'Covered Call: own ' + (100 * qty) + ' shares at $' + spot.toFixed(2) + ' + sell $' + k1.toFixed(2) + ' call for $' + prem.toFixed(2) + '. Caps upside at $' + k1.toFixed(2) + ' while lowering cost basis to $' + (spot - prem).toFixed(2) + '.';
+    }
+
+    var ror = maxLoss > 0 ? (maxProfit / maxLoss) * 100 : 0;
+    var riskBudget = acct * (riskPct / 100);
+    var riskPer1 = maxLoss / qty;
+    var suggested = riskPer1 > 0 ? Math.floor(riskBudget / riskPer1) : 0;
+    var beText = bes.map(function (b) { return '$' + fmtNum(b, 2); }).join(' / ');
+
+    document.getElementById('calc-out').innerHTML =
+      '<div class="out-box"><div class="out-lbl">Max Profit</div><div class="out-val pos">+' + fmtUsd(maxProfit) + '</div><div class="out-sub">' + fmtInt(qty) + ' contract' + (qty > 1 ? 's' : '') + '</div></div>' +
+      '<div class="out-box"><div class="out-lbl">Max Risk / Loss</div><div class="out-val neg">-' + fmtUsd(maxLoss) + '</div><div class="out-sub">' + fmtUsd(riskPer1) + ' per contract</div></div>' +
+      '<div class="out-box"><div class="out-lbl">Return on Risk</div><div class="out-val">' + fmtNum(ror, 1) + '%</div><div class="out-sub">Max profit / max loss</div></div>' +
+      '<div class="out-box"><div class="out-lbl">Breakeven(s)</div><div class="out-val">' + esc(beText) + '</div><div class="out-sub">At expiration</div></div>' +
+      '<div class="out-box hi"><div class="out-lbl">Suggested Size</div><div class="out-val">' + fmtInt(suggested) + ' ct</div><div class="out-sub">Risk budget ' + fmtUsd(riskBudget) + ' (' + fmtNum(riskPct, 1) + '%)</div></div>';
+
+    document.getElementById('payoff-legend').textContent = 'Spot $' + fmtNum(spot, 2) + ' · BE ' + beText;
+    document.getElementById('calc-note').textContent = note;
+    renderSvg(strat, spot, k1, k2, k3, k4, prem, qty, bes);
+  }
+
+  elStrat.addEventListener('change', function () {
+    configureFields();
+    var spot = parseFloat(elSpot.value) || ((DATA.tickers[selected] || {}).price || 580);
+    prefillCalculator(spot);
+  });
+  [elSpot, elQty, elK1, elK2, elK3, elK4, elPrem, elAcct, elRisk].forEach(function (el) {
+    el.addEventListener('input', updateCalc);
+  });
+
+  // 5. Unusual Options Activity Scanner
+  function renderScanner() {
+    var filters = ['ALL'].concat(TICKERS);
+    var fltEl = document.getElementById('scan-filters');
+    fltEl.innerHTML = filters.map(function (f) {
+      return '<button type="button" class="flt-btn' + (scanFilter === f ? ' active' : '') + '" data-flt="' + esc(f) + '">' + esc(f) + '</button>';
+    }).join('');
+    fltEl.querySelectorAll('.flt-btn').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        scanFilter = btn.getAttribute('data-flt');
+        renderScanner();
+      });
+    });
+
+    var rows = [];
+    TICKERS.forEach(function (sym) {
+      if (scanFilter !== 'ALL' && sym !== scanFilter) return;
+      var t = DATA.tickers[sym] || {};
+      (t.flagged || []).forEach(function (f) {
+        rows.push(Object.assign({ sym: sym }, f));
+      });
+    });
+    rows.sort(function (a, b) { return (b.premium || 0) - (a.premium || 0); });
+
+    document.getElementById('unusual-body').innerHTML = rows.length ? rows.map(function (r) {
+      var badge = r.type === 'call' ? '<span class="badge call">CALL</span>' : '<span class="badge put">PUT</span>';
+      return '<tr>' +
+        '<td class="mono"><strong>' + esc(r.sym) + '</strong></td>' +
+        '<td>' + badge + '</td>' +
+        '<td class="num">$' + fmtNum(r.strike, 2) + '</td>' +
+        '<td class="mono">' + esc(r.expiry) + '</td>' +
+        '<td class="num">' + (r.dte != null ? fmtInt(r.dte) + 'd' : '—') + '</td>' +
+        '<td class="num">' + fmtInt(r.volume) + '</td>' +
+        '<td class="num">' + fmtInt(r.open_interest) + '</td>' +
+        '<td class="num">' + (r.ratio != null ? fmtNum(r.ratio, 1) + '×' : 'New') + '</td>' +
+        '<td class="num">$' + fmtNum(r.price, 2) + '</td>' +
+        '<td class="num"><strong>' + fmtUsd(r.premium) + '</strong></td>' +
+        '<td class="num">' + (r.iv != null ? fmtNum(r.iv * 100, 1) + '%' : '—') + '</td>' +
+        '</tr>';
+    }).join('') : '<tr><td colspan="11" class="dim mono">No unusual prints matched the &gt;3× Vol/OI &amp; &gt;7 DTE filter for ' + esc(scanFilter) + '.</td></tr>';
+  }
+
+  configureFields();
+  renderCards();
+  renderSelected(true);
+  renderScanner();
+})();
+</script>
+</body>
+</html>

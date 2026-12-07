@@ -195,6 +195,10 @@ const GROUPS = [
              '<b>Correction</b>: SPY and QQQ both down 3% or more in a week. <b>Crisis</b>: VIX 22 or higher. <b>Uncertain</b>: VIX 16–22 and QQQ lagging SPY by 2 points or more. <b>Rotation</b>: VIX 16–22 and QQQ ahead by 2 or more. <b>Bullish</b>: VIX under 16 and both up on the week. <b>Normal</b>: anything else.',
              'The banner doesn\'t flip on a single reading: a new mood has to show up again before it changes, to stop it jumping back and forth.'],
       where: 'Hub banner' },
+    { id: 'options-toolkit', term: 'Expected Move · OI / GEX Walls · Max Pain', also: 'IV30, gamma exposure, straddle, call wall, put wall, options',
+      text: ['<b>IV30</b> is CBOE\'s 30-day implied volatility for an ETF. <b>Expected Move</b> estimates the market\'s 1-standard-deviation range into an expiry using 85% of the at-the-money straddle price.',
+             '<b>Call Wall / Put Wall</b> are the strikes with the largest near-term call or put open interest (often acting as resistance or support). <b>Max Pain</b> is the expiry strike where option buyers\' total intrinsic payout is smallest. <b>Net Dealer GEX</b> estimates whether dealer hedging around a strike tends to dampen swings (+GEX) or amplify them (-GEX).'],
+      where: 'Trading Hub · Options' },
   ]},
   { title: 'Data and units', terms: [
     { id: 'pence', term: 'Pence and pounds (£)', also: 'GBp, London, currency',

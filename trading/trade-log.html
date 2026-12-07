@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Trade Log — Swing Trading</title>
+<title>Trade Log — Trading Hub</title>
 <script>if(localStorage.getItem('theme')==='dark'||(localStorage.getItem('theme')===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');</script>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../shared.css">
@@ -70,7 +70,7 @@ a { color: var(--accent); text-decoration: none; }
     <div class="header-left">
       <div class="header-label">// Trading Hub · Journal</div>
       <h1>Trade <span>Log</span></h1>
-      <div class="header-sub">Live swing trades recorded from trading/trade_log.md</div>
+      <div class="header-sub">Live swing, futures &amp; options trades recorded from trading/trade_log.md</div>
     </div>
     <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">☾</button>
   </div>
@@ -99,6 +99,11 @@ a { color: var(--accent); text-decoration: none; }
   <section id="closed-sec" hidden>
     <h2>Closed trades</h2>
     <div id="closed"></div>
+  </section>
+
+  <section id="options-sec" hidden>
+    <h2>Options trades</h2>
+    <div id="options-trades"></div>
   </section>
 
   <section id="monthly-sec" hidden>
@@ -151,9 +156,9 @@ function col(t, name) { return t.head.findIndex(function (h) { return h.toLowerC
 
 function cellHtml(head, v) {
   var h = head.toLowerCase();
-  if (h === 'direction') {
+  if (h === 'direction' || h === 'type') {
     var d = v.toUpperCase();
-    return '<span class="' + (d === 'BUY' ? 'buy' : d === 'SELL' ? 'sell' : '') + '">' + esc(v) + '</span>';
+    return '<span class="' + (d === 'BUY' || d === 'CALL' ? 'buy' : d === 'SELL' || d === 'PUT' ? 'sell' : '') + '">' + esc(v) + '</span>';
   }
   if (h === 'outcome' || h === 'status') {
     var o = v.toUpperCase().replace(/[^A-Z0-9]/g, '');
@@ -173,7 +178,7 @@ function tableHtml(t, longCols) {
     return '<tr>' + r.map(function (v, i) {
       var h = t.head[i] || '';
       var long = (longCols || []).indexOf(h.toLowerCase()) !== -1;
-      var mono = /^(date|entry|exit|sl|stop|target|score|r:r|result|trades|wins|losses|be|win rate|total)/i.test(h);
+      var mono = /^(date|entry|exit|sl|stop|target|score|r:r|result|trades|wins|losses|be|win rate|total|strike|expiry|dte|premium|contracts|max risk)/i.test(h);
       return '<td class="' + (long ? 'long' : mono ? 'num' : '') + '">' + cellHtml(h, v) + '</td>';
     }).join('') + '</tr>';
   }).join('');
@@ -184,9 +189,10 @@ function show(id) { document.getElementById(id).hidden = false; }
 function put(id, html) { document.getElementById(id).innerHTML = html; }
 
 function render(sec) {
-  var active = sec['Active Trades'], closed = sec['Closed Trades'];
+  var active = sec['Active Trades'], closed = sec['Closed Trades'], opts = sec['Options Trades'];
   var aRows = active && active.table ? active.table.rows.filter(function (r) { return !isBlankRow(r); }) : [];
   var cRows = closed && closed.table ? closed.table.rows.filter(function (r) { return !isBlankRow(r); }) : [];
+  var oRows = opts && opts.table ? opts.table.rows.filter(function (r) { return !isBlankRow(r); }) : [];
 
   // At a glance
   var wins = 0, losses = 0, flat = 0, pips = 0, havePips = false;
@@ -202,6 +208,7 @@ function render(sec) {
   var tiles = [
     [aRows.length, 'Active trades'],
     [cRows.length, 'Closed trades'],
+    [oRows.length, 'Options trades'],
     [decided ? Math.round(wins / decided * 100) + '%' : '—', 'Win rate (TP vs SL)'],
     [havePips ? (pips > 0 ? '+' : '') + pips : '—', 'Total pips'],
     [wins + ' / ' + losses + ' / ' + flat, 'Wins / losses / flat']
@@ -218,6 +225,10 @@ function render(sec) {
     ? tableHtml({ head: closed.table.head, rows: cRows }, ['lessons'])
     : '<div class="empty">No closed trades yet. When a trade closes, fill in its Result and Lessons in <code>trading/trade_log.md</code> and it appears here.</div>');
   show('closed-sec');
+  put('options-trades', oRows.length
+    ? tableHtml({ head: opts.table.head, rows: oRows }, ['lessons'])
+    : '<div class="empty">No options trades logged yet. Record Strike, Expiry, DTE, and Premium in the <code>Options Trades</code> table of <code>trading/trade_log.md</code>.</div>');
+  show('options-sec');
 
   // Monthly summary + keys
   var m = sec['Monthly Summary'];
