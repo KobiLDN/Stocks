@@ -1494,5 +1494,60 @@
 "p_up": 0.3,
 "expected_move": -0.5,
 "lean": "down"
+},
+{
+"id": "ORCL:results",
+"date": "2026-12-07",
+"ticker": "ORCL",
+"type": "results",
+"price_usd": 97.52,
+"p_big": 0.6,
+"p_up": 0.25,
+"expected_move": -1.6,
+"lean": "down"
+},
+{
+"id": "LEU:other",
+"date": "2026-12-07",
+"ticker": "LEU",
+"type": "other",
+"price_usd": 83.5,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": 0.5,
+"lean": "down"
+},
+{
+"id": "NBIS:regulatory",
+"date": "2026-12-07",
+"ticker": "NBIS",
+"type": "regulatory",
+"price_usd": 101.65,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -5.0,
+"lean": "down"
+},
+{
+"id": "SPCX:financing",
+"date": "2026-12-07",
+"ticker": "SPCX",
+"type": "financing",
+"price_usd": 132.01,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": -5.0,
+"lean": "down"
+},
+{
+"id": "AZN:trial",
+"date": "2026-12-07",
+"ticker": "AZN",
+"type": "trial",
+"price_usd": 189.3,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -1.5,
+"lean": "down"
 }
 ]
