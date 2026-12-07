@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Futures trading toolkit — ES/MES, NQ/MNQ, GC/MGC, CL/MCL, 6E & 6B contract specs, tick & contract-size risk calculator, Asia/London/NY session highs/lows, and weekly CFTC COT positioning.">
+<title>Futures Toolkit — Trading Hub</title>
+<script>if(localStorage.getItem('theme')==='dark'||(localStorage.getItem('theme')===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');</script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared.css">
+<link rel="stylesheet" href="trading.css">
+<script src="../All/tape-data.js"></script>
+<script src="../shared.js" defer></script>
+<script src="data/futures-data.js"></script>
+<style>
+  .fut-wrap { max-width: var(--max-w); margin: 0 auto; padding: 20px 24px 56px; display: grid; gap: 22px; min-width: 0; }
+  .sec-head { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 8px; margin-bottom: 10px; }
+  .sec-title { font-family: var(--mono); font-size: 11px; font-weight: 700; letter-spacing: 1.8px; text-transform: uppercase; color: var(--muted); }
+  .sec-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+
+  /* Market cards */
+  .mkt-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
+  .mkt-card {
+    background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius);
+    padding: 14px 16px; cursor: pointer; display: grid; gap: 6px; transition: border-color .15s, transform .12s;
+    text-align: left; color: var(--text); font: inherit; min-width: 0;
+  }
+  .mkt-card:hover { border-color: var(--accent); transform: translateY(-1px); }
+  .mkt-card.active { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent); }
+  .mkt-top { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  .mkt-sym { font-family: var(--mono); font-size: 15px; font-weight: 700; color: var(--text); }
+  .mkt-pair { font-family: var(--mono); font-size: 10px; color: var(--muted); margin-left: 5px; }
+  .mkt-name { font-size: 12px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .mkt-price-row { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; margin-top: 2px; }
+  .mkt-price { font-family: var(--mono); font-size: 19px; font-weight: 700; }
+  .mkt-chg { font-family: var(--mono); font-size: 12px; font-weight: 600; }
+  .mkt-meta { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px; font-family: var(--mono); font-size: 10px; color: var(--muted); border-top: 1px solid var(--border); padding-top: 7px; margin-top: 2px; }
+
+  .pos { color: var(--green); }
+  .neg { color: var(--red); }
+  .dim { color: var(--muted); }
+  .mono { font-family: var(--mono); }
+
+  /* Badges */
+  .badge {
+    display: inline-block; font-family: var(--mono); font-size: 10px; font-weight: 600;
+    padding: 2px 7px; border-radius: 999px; border: 1px solid var(--border); white-space: nowrap;
+  }
+  .badge.bull { color: var(--green); border-color: rgba(34,197,94,.4); background: rgba(34,197,94,.1); }
+  .badge.bear { color: var(--red); border-color: rgba(239,68,68,.4); background: rgba(239,68,68,.1); }
+  .badge.crowded-long { color: var(--amber); border-color: rgba(245,158,11,.45); background: rgba(245,158,11,.12); }
+  .badge.crowded-short { color: var(--purple); border-color: rgba(168,85,247,.45); background: rgba(168,85,247,.12); }
+  .badge.neutral { color: var(--muted); background: var(--surface2); }
+
+  /* Calculator */
+  .calc-card { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); padding: 18px 20px; display: grid; gap: 16px; }
+  .calc-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+  .field { display: grid; gap: 5px; min-width: 0; }
+  .field label { font-family: var(--mono); font-size: 10px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .field input, .field select {
+    width: 100%; min-width: 0; box-sizing: border-box;
+    background: var(--surface2); border: 1px solid var(--border); border-radius: 6px;
+    color: var(--text); font-family: var(--mono); font-size: 13px; padding: 8px 10px; outline: none;
+  }
+  .field input:focus, .field select:focus { border-color: var(--accent); }
+  .calc-out { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+  .out-box { background: var(--surface2); border: 1px solid var(--border); border-radius: 6px; padding: 10px 12px; min-width: 0; }
+  .out-box.hi { border-color: var(--accent); }
+  .out-lbl { font-family: var(--mono); font-size: 9.5px; text-transform: uppercase; letter-spacing: 1px; color: var(--muted); }
+  .out-val { font-family: var(--mono); font-size: 18px; font-weight: 700; margin-top: 3px; overflow-wrap: anywhere; }
+  .out-sub { font-family: var(--mono); font-size: 10.5px; color: var(--muted); margin-top: 3px; }
+  .calc-note { font-family: var(--mono); font-size: 11.5px; color: var(--muted); padding: 8px 12px; border-radius: 6px; background: var(--surface2); border-left: 3px solid var(--accent); }
+
+  /* Tables */
+  .tbl-wrap { background: var(--surface); border: 1px solid var(--border); border-radius: var(--radius); overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .fut-tbl { width: 100%; border-collapse: collapse; font-size: 12.5px; }
+  .fut-tbl th {
+    font-family: var(--mono); font-size: 10px; font-weight: 600; letter-spacing: .8px; text-transform: uppercase;
+    color: var(--muted); text-align: left; padding: 10px 12px; background: var(--surface2);
+    border-bottom: 1px solid var(--border); white-space: nowrap;
+  }
+  .fut-tbl td { padding: 9px 12px; border-bottom: 1px solid var(--border); vertical-align: middle; white-space: nowrap; }
+  .fut-tbl tr:last-child td { border-bottom: 0; }
+  .fut-tbl td.num, .fut-tbl th.num { text-align: right; font-family: var(--mono); font-variant-numeric: tabular-nums; }
+  .fut-tbl tbody tr:hover { background: var(--surface2); }
+
+  /* COT 52-week bar */
+  .cot-bar-wrap { display: inline-flex; align-items: center; gap: 8px; min-width: 125px; }
+  .cot-bar { width: 76px; height: 7px; border-radius: 999px; background: var(--surface2); border: 1px solid var(--border); overflow: hidden; flex-shrink: 0; }
+  .cot-fill { height: 100%; border-radius: 999px; background: var(--accent); }
+
+  .foot-note { font-family: var(--mono); font-size: 11px; color: var(--muted); line-height: 1.6; }
+
+  @media (max-width: 600px) {
+    .fut-wrap { padding: 14px 12px 44px; gap: 18px; }
+    .calc-card { padding: 14px; }
+    .mkt-grid { grid-template-columns: 1fr 1fr; gap: 8px; }
+    .mkt-card { padding: 11px 12px; }
+    .mkt-price { font-size: 16px; }
+  }
+</style>
+</head>
+<body data-layout="rail">
+
+<div id="ticker-tape"><div class="tape-track" id="tape-track"></div></div>
+<div class="left-rail"></div>
+
+<div class="right-side">
+<header>
+  <div class="header-inner">
+    <button class="hamburger" id="hamburger" onclick="openDrawer()" aria-label="Menu">☰</button>
+    <div class="header-left">
+      <div class="header-label">// Trading Hub · Futures</div>
+      <h1>Futures <span>Toolkit</span></h1>
+      <div class="header-sub">ES/MES · NQ/MNQ · GC/MGC · CL/MCL · 6E · 6B — specs, risk calculator, session levels &amp; CFTC COT · <span id="fut-updated">—</span></div>
+    </div>
+    <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">☾</button>
+  </div>
+</header>
+<nav class="trading-subnav" aria-label="Trading Hub sections"></nav>
+
+<div class="page-main">
+<main class="fut-wrap">
+
+  <!-- 1. Live Market Overview Strip -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">1 · Core Futures Markets</span>
+      <span class="sec-sub">Click any market to load it into the calculator below</span>
+    </div>
+    <div class="mkt-grid" id="mkt-grid"></div>
+  </section>
+
+  <!-- 2. Tick Value & Contract-Size Risk Calculator -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">2 · Tick Value &amp; Contract-Size Risk Calculator</span>
+      <span class="sec-sub">Auto-suggests Micro contract if 1 Mini exceeds your risk budget</span>
+    </div>
+    <div class="calc-card">
+      <div class="calc-grid">
+        <div class="field">
+          <label for="c-sym">Contract</label>
+          <select id="c-sym"></select>
+        </div>
+        <div class="field">
+          <label for="c-acct">Account Size ($)</label>
+          <input id="c-acct" type="number" min="100" step="500" value="10000">
+        </div>
+        <div class="field">
+          <label for="c-risk">Risk per Trade (%)</label>
+          <input id="c-risk" type="number" min="0.1" max="10" step="0.1" value="1.0">
+        </div>
+        <div class="field">
+          <label for="c-mode">Stop Input Mode</label>
+          <select id="c-mode">
+            <option value="points">Points</option>
+            <option value="ticks">Ticks</option>
+            <option value="price">Stop Price</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="c-entry">Entry Price</label>
+          <input id="c-entry" type="number" step="any">
+        </div>
+        <div class="field">
+          <label for="c-stop" id="c-stop-lbl">Stop Distance (Points)</label>
+          <input id="c-stop" type="number" step="any">
+        </div>
+        <div class="field">
+          <label for="c-rr">Target (R-Multiple)</label>
+          <input id="c-rr" type="number" min="0.5" max="10" step="0.5" value="2.0">
+        </div>
+      </div>
+
+      <div class="calc-out" id="calc-out"></div>
+      <div class="calc-note" id="calc-note"></div>
+    </div>
+  </section>
+
+  <!-- 3. Session Highs & Lows -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">3 · Session Highs &amp; Lows (Asia · London · NY)</span>
+      <span class="sec-sub" id="sess-sub">Asia 00:00–07:00 · London 07:00–13:00 · NY 13:00–21:00 UTC</span>
+    </div>
+    <div class="tbl-wrap">
+      <table class="fut-tbl">
+        <thead>
+          <tr>
+            <th>Contract</th>
+            <th class="num">Last</th>
+            <th class="num">PDH / PDL</th>
+            <th class="num">Asia H / L</th>
+            <th class="num">London H / L</th>
+            <th class="num">New York H / L</th>
+            <th>Position</th>
+          </tr>
+        </thead>
+        <tbody id="sess-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 4. CFTC Commitment of Traders (COT) -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">4 · Weekly CFTC COT Positioning</span>
+      <span class="sec-sub" id="cot-sub">Official CFTC TFF (Leveraged Funds) &amp; Disaggregated (Managed Money)</span>
+    </div>
+    <div class="tbl-wrap">
+      <table class="fut-tbl">
+        <thead>
+          <tr>
+            <th>Contract</th>
+            <th>Trader Group</th>
+            <th class="num">Net Position</th>
+            <th class="num">WoW Change</th>
+            <th class="num">Open Interest</th>
+            <th>52W COT Index</th>
+            <th>Bias</th>
+          </tr>
+        </thead>
+        <tbody id="cot-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- 5. Contract Specifications Reference -->
+  <section>
+    <div class="sec-head">
+      <span class="sec-title">5 · Contract Specifications (Mini &amp; Micro)</span>
+      <span class="sec-sub">CME · COMEX · NYMEX standard multipliers &amp; typical margins</span>
+    </div>
+    <div class="tbl-wrap">
+      <table class="fut-tbl">
+        <thead>
+          <tr>
+            <th>Symbol</th>
+            <th>Name</th>
+            <th>Exch.</th>
+            <th class="num">Point Value</th>
+            <th class="num">Tick Size</th>
+            <th class="num">Tick Value</th>
+            <th class="num">ATR(14) $</th>
+            <th class="num">Day / Maint. Margin</th>
+            <th>Roll Cycle</th>
+          </tr>
+        </thead>
+        <tbody id="specs-body"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <p class="foot-note">
+    Data updated by <code>trading/bots/update_futures.py</code> (Yahoo Finance continuous futures + CFTC weekly Socrata API — zero paid APIs). Margins are indicative broker/exchange figures; always verify exact overnight &amp; intraday margin with your futures broker before placing orders.
+  </p>
+
+</main>
+</div>
+</div>
+
+<div class="drawer-overlay" id="drawer-overlay" onclick="if(event.target===this)closeDrawer()">
+  <div class="drawer left-rail"></div>
+</div>
+<script>
+function openDrawer()  { document.getElementById('drawer-overlay').classList.add('open'); }
+function closeDrawer() { document.getElementById('drawer-overlay').classList.remove('open'); }
+</script>
+<script>
+(function () {
+  var DATA = window.FUTURES_DATA || { generated: '—', cot_updated: null, contracts: [] };
+  var CONTRACTS = DATA.contracts || [];
+  var BY_SYM = {};
+  CONTRACTS.forEach(function (c) { BY_SYM[c.symbol] = c; });
+  var PRIMARY = CONTRACTS.filter(function (c) { return !c.is_micro; });
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"]/g, function (ch) {
+      return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[ch];
+    });
+  }
+  function fmtNum(n, dec) {
+    if (n == null || isNaN(n)) return '—';
+    return Number(n).toLocaleString('en-US', { minimumFractionDigits: dec, maximumFractionDigits: dec });
+  }
+  function fmtUsd(n, dec) {
+    if (n == null || isNaN(n)) return '—';
+    var d = dec == null ? 0 : dec;
+    var sign = n < 0 ? '-' : '';
+    return sign + '$' + Math.abs(n).toLocaleString('en-US', { minimumFractionDigits: d, maximumFractionDigits: d });
+  }
+  function fmtSignedInt(n) {
+    if (n == null || isNaN(n)) return '—';
+    return (n > 0 ? '+' : '') + Math.round(n).toLocaleString('en-US');
+  }
+  function biasClass(bias) {
+    if (!bias) return 'neutral';
+    var b = bias.toLowerCase();
+    if (b === 'crowded long') return 'crowded-long';
+    if (b === 'crowded short') return 'crowded-short';
+    if (b === 'bullish') return 'bull';
+    if (b === 'bearish') return 'bear';
+    return 'neutral';
+  }
+
+  document.getElementById('fut-updated').textContent = 'Updated ' + (DATA.generated || '—');
+  if (DATA.cot_updated) {
+    document.getElementById('cot-sub').textContent = 'Official CFTC report date: ' + DATA.cot_updated + ' (TFF Leveraged Funds & Disaggregated Managed Money)';
+  }
+
+  var activeSym = 'MES';
+
+  // 1. Market cards
+  function renderMarketCards() {
+    var html = PRIMARY.map(function (c) {
+      var chgCls = c.change_pct == null ? 'dim' : (c.change_pct >= 0 ? 'pos' : 'neg');
+      var chgTxt = c.change_pct == null ? '—' : ((c.change_pct > 0 ? '+' : '') + c.change_pct.toFixed(2) + '%');
+      var cot = c.cot;
+      var pairLabel = c.pair && BY_SYM[c.pair] ? '/ ' + c.pair : '';
+      var isAct = activeSym === c.symbol || activeSym === c.pair;
+      var micro = c.pair && BY_SYM[c.pair] ? BY_SYM[c.pair] : null;
+      var atrTxt = c.atr_14 != null
+        ? 'ATR ' + fmtNum(c.atr_14, c.decimals) + ' (' + (micro ? fmtUsd(micro.atr_usd, 0) + ' micro' : fmtUsd(c.atr_usd, 0)) + ')'
+        : 'ATR —';
+      return '<button type="button" class="mkt-card' + (isAct ? ' active' : '') + '" data-sym="' + esc(micro ? micro.symbol : c.symbol) + '">' +
+        '<div class="mkt-top"><div><span class="mkt-sym">' + esc(c.symbol) + '</span><span class="mkt-pair">' + esc(pairLabel) + '</span></div>' +
+        '<span class="badge ' + biasClass(cot && cot.bias) + '">' + esc(cot ? cot.bias : 'No COT') + '</span></div>' +
+        '<div class="mkt-name">' + esc(c.name) + ' · ' + esc(c.exchange) + '</div>' +
+        '<div class="mkt-price-row"><span class="mkt-price">' + fmtNum(c.price, c.decimals) + '</span><span class="mkt-chg ' + chgCls + '">' + chgTxt + '</span></div>' +
+        '<div class="mkt-meta"><span>' + esc(atrTxt) + '</span><span>$' + fmtNum(c.tick_value, 2) + '/tick</span></div>' +
+      '</button>';
+    }).join('');
+    var grid = document.getElementById('mkt-grid');
+    grid.innerHTML = html;
+    grid.querySelectorAll('.mkt-card').forEach(function (btn) {
+      btn.addEventListener('click', function () {
+        selectContract(btn.getAttribute('data-sym'));
+      });
+    });
+  }
+
+  // 2. Calculator
+  var symEl   = document.getElementById('c-sym');
+  var acctEl  = document.getElementById('c-acct');
+  var riskEl  = document.getElementById('c-risk');
+  var modeEl  = document.getElementById('c-mode');
+  var entryEl = document.getElementById('c-entry');
+  var stopEl  = document.getElementById('c-stop');
+  var stopLbl = document.getElementById('c-stop-lbl');
+  var rrEl    = document.getElementById('c-rr');
+
+  symEl.innerHTML = CONTRACTS.map(function (c) {
+    return '<option value="' + esc(c.symbol) + '">' + esc(c.symbol) + ' — ' + esc(c.name) + ' ($' + c.tick_value.toFixed(2) + '/tick)</option>';
+  }).join('');
+
+  function selectContract(sym) {
+    if (!BY_SYM[sym]) return;
+    activeSym = sym;
+    symEl.value = sym;
+    var c = BY_SYM[sym];
+    if (c.price != null) entryEl.value = Number(c.price).toFixed(c.decimals);
+    setDefaultStop(c);
+    renderMarketCards();
+    recalc();
+  }
+
+  function setDefaultStop(c) {
+    var mode = modeEl.value;
+    var defaultPts = c.atr_14 != null ? (c.atr_14 * 0.5) : (c.tick_size * 20);
+    // Round to nearest tick
+    var ticks = Math.max(4, Math.round(defaultPts / c.tick_size));
+    var pts = +(ticks * c.tick_size).toFixed(c.decimals);
+    if (mode === 'points') {
+      stopLbl.textContent = 'Stop Distance (Points)';
+      stopEl.value = pts;
+    } else if (mode === 'ticks') {
+      stopLbl.textContent = 'Stop Distance (Ticks)';
+      stopEl.value = ticks;
+    } else {
+      stopLbl.textContent = 'Stop Price';
+      var ent = parseFloat(entryEl.value) || c.price || 0;
+      stopEl.value = (ent - pts).toFixed(c.decimals);
+    }
+  }
+
+  function recalc() {
+    var c = BY_SYM[symEl.value] || CONTRACTS[0];
+    if (!c) return;
+    var acct  = parseFloat(acctEl.value) || 0;
+    var riskP = parseFloat(riskEl.value) || 0;
+    var entry = parseFloat(entryEl.value) || c.price || 0;
+    var rawS  = parseFloat(stopEl.value);
+    var rr    = parseFloat(rrEl.value) || 2.0;
+    var mode  = modeEl.value;
+
+    var stopPts = 0;
+    var direction = 1; // +1 long, -1 short
+    if (mode === 'points') {
+      stopPts = Math.abs(rawS || 0);
+    } else if (mode === 'ticks') {
+      stopPts = Math.abs(rawS || 0) * c.tick_size;
+    } else if (!isNaN(rawS) && entry > 0) {
+      stopPts = Math.abs(entry - rawS);
+      direction = rawS <= entry ? 1 : -1;
+    }
+
+    var stopTicks = c.tick_size > 0 ? (stopPts / c.tick_size) : 0;
+    var riskBudget = acct * (riskP / 100);
+    var riskPerContract = stopPts * c.point_value;
+    var qty = riskPerContract > 0 ? Math.floor(riskBudget / riskPerContract) : 0;
+    var actualRisk = qty * riskPerContract;
+    var targetPts = stopPts * rr;
+    var targetPrice = entry > 0 ? (entry + direction * targetPts) : null;
+    var targetUsd = qty * targetPts * c.point_value;
+    var notional = qty * entry * c.point_value;
+    var dayM = qty * c.day_margin;
+    var maintM = qty * c.maint_margin;
+
+    var micro = (!c.is_micro && c.pair && BY_SYM[c.pair]) ? BY_SYM[c.pair] : null;
+    var qtySub = qty > 0
+      ? 'Actual risk: ' + fmtUsd(actualRisk, 2) + ' (' + (acct > 0 ? (actualRisk / acct * 100).toFixed(2) : '0') + '%)'
+      : 'Stop risk (' + fmtUsd(riskPerContract, 2) + '/ct) > budget (' + fmtUsd(riskBudget, 2) + ')';
+
+    var tiles = [
+      { hi: true,  lbl: 'Contracts (' + c.symbol + ')', val: qty > 0 ? qty + ' ' + c.symbol : '0 (Too large)', sub: qtySub },
+      { hi: false, lbl: 'Risk / Contract', val: fmtUsd(riskPerContract, 2), sub: fmtNum(stopPts, c.decimals) + ' pts · ' + Math.round(stopTicks) + ' ticks' },
+      { hi: false, lbl: 'Tick / Point Value', val: fmtUsd(c.tick_value, 2) + ' / tick', sub: fmtUsd(c.point_value, 0) + ' / point (tick ' + c.tick_size + ')' },
+      { hi: false, lbl: 'Target (' + rr + 'R)', val: qty > 0 ? fmtUsd(targetUsd, 2) : fmtUsd(targetPts * c.point_value, 2) + '/ct', sub: targetPrice != null ? 'Price ' + fmtNum(targetPrice, c.decimals) : '—' },
+      { hi: false, lbl: 'Notional Value', val: qty > 0 ? fmtUsd(notional, 0) : fmtUsd(entry * c.point_value, 0) + '/ct', sub: qty > 0 && acct > 0 ? (notional / acct).toFixed(1) + '× leverage' : '1 contract notional' },
+      { hi: false, lbl: 'Est. Margin', val: qty > 0 ? fmtUsd(dayM, 0) + ' day' : fmtUsd(c.day_margin, 0) + '/ct', sub: 'Overnight: ' + fmtUsd(qty > 0 ? maintM : c.maint_margin, 0) },
+    ];
+
+    document.getElementById('calc-out').innerHTML = tiles.map(function (t) {
+      return '<div class="out-box' + (t.hi ? ' hi' : '') + '">' +
+        '<div class="out-lbl">' + esc(t.lbl) + '</div>' +
+        '<div class="out-val">' + esc(t.val) + '</div>' +
+        '<div class="out-sub">' + esc(t.sub) + '</div>' +
+      '</div>';
+    }).join('');
+
+    var noteEl = document.getElementById('calc-note');
+    if (qty === 0 && micro && stopPts > 0) {
+      var mRisk = stopPts * micro.point_value;
+      var mQty = mRisk > 0 ? Math.floor(riskBudget / mRisk) : 0;
+      noteEl.innerHTML = '<b>Tip:</b> 1 ' + esc(c.symbol) + ' risks ' + fmtUsd(riskPerContract, 2) + ' (over your ' + fmtUsd(riskBudget, 2) + ' budget). Switch to <b>' + esc(micro.symbol) + '</b> (1/10th size): you can trade <b>' + mQty + ' ' + esc(micro.symbol) + '</b> (' + fmtUsd(mRisk, 2) + '/contract).';
+    } else if (qty > 0 && maintM > acct) {
+      noteEl.innerHTML = '<b>Heads up:</b> ' + qty + ' ' + esc(c.symbol) + ' fits your stop-loss risk, but overnight maintenance margin (' + fmtUsd(maintM, 0) + ') exceeds your account (' + fmtUsd(acct, 0) + ') — intraday only unless you reduce size.';
+    } else {
+      noteEl.innerHTML = '<b>' + esc(c.symbol) + '</b> (' + esc(c.exchange) + '): ' + fmtUsd(c.tick_value, 2) + ' per ' + c.tick_size + ' tick · ' + fmtUsd(c.point_value, 0) + ' per 1.0 point · Daily ATR(14) = ' + (c.atr_14 != null ? fmtNum(c.atr_14, c.decimals) + ' pts (' + fmtUsd(c.atr_usd, 0) + '/ct)' : '—') + '.';
+    }
+  }
+
+  symEl.addEventListener('change', function () { selectContract(symEl.value); });
+  modeEl.addEventListener('change', function () { setDefaultStop(BY_SYM[symEl.value]); recalc(); });
+  [acctEl, riskEl, entryEl, stopEl, rrEl].forEach(function (el) { el.addEventListener('input', recalc); });
+
+  // 3. Session Highs / Lows
+  function fmtSess(s, dec) {
+    if (!s) return '<span class="dim">—</span>';
+    return fmtNum(s.high, dec) + ' / ' + fmtNum(s.low, dec) + '<div class="dim" style="font-size:10px">rng ' + fmtNum(s.range, dec) + '</div>';
+  }
+  function renderSessions() {
+    var dates = PRIMARY.map(function (c) { return c.sessions && c.sessions.date; }).filter(Boolean);
+    if (dates.length) {
+      document.getElementById('sess-sub').textContent = 'Session date: ' + dates[0] + ' · Asia 00–07 · London 07–13 · NY 13–21 UTC';
+    }
+    document.getElementById('sess-body').innerHTML = PRIMARY.map(function (c) {
+      var s = c.sessions || {};
+      var dec = c.decimals;
+      var pd = (c.pdh != null && c.pdl != null) ? fmtNum(c.pdh, dec) + ' / ' + fmtNum(c.pdl, dec) : '—';
+      var posBadge = '<span class="badge neutral">Inside PD</span>';
+      if (c.price != null && c.pdh != null && c.price > c.pdh) posBadge = '<span class="badge bull">Above PDH</span>';
+      else if (c.price != null && c.pdl != null && c.price < c.pdl) posBadge = '<span class="badge bear">Below PDL</span>';
+      return '<tr>' +
+        '<td><b class="mono">' + esc(c.symbol) + '</b> <span class="dim">' + esc(c.name) + '</span></td>' +
+        '<td class="num"><b>' + fmtNum(c.price, dec) + '</b></td>' +
+        '<td class="num">' + pd + '</td>' +
+        '<td class="num">' + fmtSess(s.asia, dec) + '</td>' +
+        '<td class="num">' + fmtSess(s.london, dec) + '</td>' +
+        '<td class="num">' + fmtSess(s.ny, dec) + '</td>' +
+        '<td>' + posBadge + '</td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  // 4. COT Positioning
+  function renderCOT() {
+    document.getElementById('cot-body').innerHTML = PRIMARY.map(function (c) {
+      var cot = c.cot;
+      if (!cot) {
+        return '<tr><td><b class="mono">' + esc(c.symbol) + '</b></td><td colspan="6" class="dim">COT data unavailable</td></tr>';
+      }
+      var netCls = cot.net >= 0 ? 'pos' : 'neg';
+      var wowCls = cot.wow_change == null ? 'dim' : (cot.wow_change >= 0 ? 'pos' : 'neg');
+      var idx = cot.cot_index_52w != null ? cot.cot_index_52w : 50;
+      return '<tr>' +
+        '<td><b class="mono">' + esc(c.symbol) + '</b> <span class="dim">' + esc(c.name) + '</span></td>' +
+        '<td class="dim">' + esc(cot.group_label) + '</td>' +
+        '<td class="num ' + netCls + '"><b>' + fmtSignedInt(cot.net) + '</b></td>' +
+        '<td class="num ' + wowCls + '">' + fmtSignedInt(cot.wow_change) + '</td>' +
+        '<td class="num">' + (cot.open_interest ? cot.open_interest.toLocaleString('en-US') : '—') + '</td>' +
+        '<td><div class="cot-bar-wrap"><div class="cot-bar"><div class="cot-fill" style="width:' + Math.max(0, Math.min(100, idx)) + '%"></div></div><span class="mono" style="font-size:11px">' + idx.toFixed(0) + '%</span></div></td>' +
+        '<td><span class="badge ' + biasClass(cot.bias) + '">' + esc(cot.bias) + '</span></td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  // 5. Contract Specifications
+  function renderSpecs() {
+    document.getElementById('specs-body').innerHTML = CONTRACTS.map(function (c) {
+      return '<tr>' +
+        '<td><b class="mono">' + esc(c.symbol) + '</b>' + (c.is_micro ? ' <span class="badge neutral">Micro</span>' : '') + '</td>' +
+        '<td>' + esc(c.name) + '</td>' +
+        '<td class="mono dim">' + esc(c.exchange) + '</td>' +
+        '<td class="num">' + fmtUsd(c.point_value, 0) + '</td>' +
+        '<td class="num">' + esc(c.tick_size) + '</td>' +
+        '<td class="num"><b>' + fmtUsd(c.tick_value, 2) + '</b></td>' +
+        '<td class="num">' + (c.atr_usd != null ? fmtUsd(c.atr_usd, 0) : '—') + '</td>' +
+        '<td class="num">' + fmtUsd(c.day_margin, 0) + ' / ' + fmtUsd(c.maint_margin, 0) + '</td>' +
+        '<td class="dim">' + esc(c.roll) + '</td>' +
+      '</tr>';
+    }).join('');
+  }
+
+  renderSessions();
+  renderCOT();
+  renderSpecs();
+  selectContract('MES');
+})();
+</script>
+<script src="../nav.js"></script>
+</body>
+</html>
