@@ -1,0 +1,2245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="GBP/USD swing trading dashboard — live technical analysis powered by AI">
+<title>GBP/USD Swing Trading</title>
+<script>if(localStorage.getItem('theme')==='dark'||(localStorage.getItem('theme')===null&&window.matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.setAttribute('data-theme','dark');</script>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;700&family=IBM+Plex+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="../shared.css">
+<link rel="stylesheet" href="trading.css">
+<script src="../All/tape-data.js"></script>
+<script src="../shared.js" defer></script>
+<script src="https://unpkg.com/lightweight-charts@4.2.0/dist/lightweight-charts.standalone.production.js"></script>
+
+<style>
+html[data-theme="light"] .asset-pill.active { color: #fff; }
+a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  /* ── Dashboard-only header additions ── */
+  .header-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+  /* ── Asset bar — dashboard only, sits below header ── */
+  h1 { font-size: 22px; font-weight: 700; letter-spacing: -0.5px; }
+
+  /* ── Main layout ── */
+  .page-wrap {
+    margin-left: 0;
+  }
+  .container {
+    max-width: var(--max-w);
+    margin: 0;
+    padding: 24px;
+    display: grid;
+    gap: 16px;
+  }
+
+  /* ── Cards ── */
+  .card {
+    background: var(--surface);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 20px;
+  }
+  .card-title {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    letter-spacing: 2px;
+    text-transform: uppercase;
+    margin-bottom: 14px;
+  }
+
+  /* ── Grid layouts ── */
+  .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+  .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+
+  /* ── Card + explainer rows ── */
+  .card-row { display: flex; gap: 16px; align-items: flex-start; }
+  .card-row > :first-child { flex: 1; min-width: 0; }
+  .explainer {
+    width: 280px;
+    flex-shrink: 0;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    padding: 16px 18px;
+    font-size: 11px;
+    line-height: 1.65;
+  }
+  .exp-label {
+    font-size: 9px;
+    font-family: var(--mono);
+    text-transform: uppercase;
+    letter-spacing: 1.5px;
+    color: var(--muted);
+    opacity: 0.6;
+    margin-bottom: 12px;
+  }
+  .exp-term {
+    font-size: 12px;
+    font-weight: 600;
+    color: var(--text);
+    margin: 10px 0 3px;
+  }
+  .exp-def { color: var(--muted); }
+
+  /* ── Calendar "What moves" strip ── */
+  .cal-exp-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 14px 24px;
+  }
+  .cal-exp-item {}
+  .cal-exp-item .exp-term { margin-top: 0; font-size: 11px; }
+  .cal-exp-item .exp-def  { font-size: 11px; }
+
+  /* ── Price hero ── */
+  .price-hero {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+    flex-wrap: wrap;
+  }
+  .price-val {
+    font-family: var(--mono);
+    font-size: 42px;
+    font-weight: 700;
+    letter-spacing: -1px;
+    line-height: 1;
+  }
+  .price-sub { font-size: 12px; color: var(--muted); margin-top: 6px; }
+
+  /* ── Trend badge ── */
+  .trend-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 6px 14px;
+    border-radius: 20px;
+    font-size: 11px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid;
+  }
+  .trend-strong-up  { background: rgba(34,197,94,.12);  color: var(--green);  border-color: rgba(34,197,94,.3); }
+  .trend-strong-dn  { background: rgba(239,68,68,.12);  color: var(--red);    border-color: rgba(239,68,68,.3); }
+  .trend-bull       { background: rgba(34,197,94,.08);  color: var(--green);  border-color: rgba(34,197,94,.2); }
+  .trend-bear       { background: rgba(239,68,68,.08);  color: var(--red);    border-color: rgba(239,68,68,.2); }
+  .trend-neutral    { background: rgba(148,163,184,.1); color: var(--muted);  border-color: rgba(148,163,184,.2); }
+
+  /* ── Indicator rows ── */
+  .indicator-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 8px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .indicator-row:last-child { border-bottom: none; }
+  .ind-label { font-size: 12px; color: var(--muted); }
+  .ind-val   { font-family: var(--mono); font-size: 13px; font-weight: 500; }
+  .ind-val.bull  { color: var(--green); }
+  .ind-val.bear  { color: var(--red); }
+  .ind-val.warn  { color: var(--yellow); }
+  .ind-val.neut  { color: var(--text); }
+
+  /* ── RSI bar ── */
+  .rsi-bar-wrap {
+    width: 100%;
+    background: var(--surface2);
+    border-radius: 4px;
+    height: 6px;
+    margin-top: 8px;
+    position: relative;
+  }
+  .rsi-bar-fill {
+    height: 100%;
+    border-radius: 4px;
+    transition: width .5s ease;
+  }
+  .rsi-marker {
+    position: absolute;
+    top: -3px;
+    width: 12px;
+    height: 12px;
+    border-radius: 50%;
+    border: 2px solid var(--bg);
+    transform: translateX(-50%);
+    transition: left .5s ease;
+  }
+  .rsi-zones {
+    display: flex;
+    justify-content: space-between;
+    font-size: 9px;
+    color: var(--muted);
+    margin-top: 4px;
+    font-family: var(--mono);
+  }
+
+  /* ── Signal score ── */
+  .score-wrap {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+  .score-circle {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    border: 3px solid var(--border);
+    flex-shrink: 0;
+  }
+  .score-num  { font-family: var(--mono); font-size: 26px; font-weight: 700; line-height: 1; }
+  .score-denom { font-size: 10px; color: var(--muted); }
+  .score-wrap.buy   .score-circle { border-color: var(--green); }
+  .score-wrap.sell  .score-circle { border-color: var(--red); }
+  .score-wrap.watch .score-circle { border-color: var(--yellow); }
+  .score-wrap.buy   .score-num { color: var(--green); }
+  .score-wrap.sell  .score-num { color: var(--red); }
+  .score-wrap.watch .score-num { color: var(--yellow); }
+
+  .verdict-badge {
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: 1px;
+  }
+  .verdict-sub { font-size: 12px; color: var(--muted); margin-top: 4px; }
+
+  /* ── Patterns ── */
+  .pattern-item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 8px 12px;
+    background: var(--surface2);
+    border-radius: var(--radius);
+    border-left: 3px solid var(--border);
+  }
+  .pattern-item.bull { border-left-color: var(--green); }
+  .pattern-item.bear { border-left-color: var(--red); }
+  .pattern-item.neut { border-left-color: var(--muted); }
+  .pat-name   { font-size: 13px; font-weight: 600; }
+  .pat-signal { font-size: 11px; color: var(--muted); margin-top: 1px; }
+  .pat-date   { font-family: var(--mono); font-size: 11px; color: var(--muted); }
+  .pat-strength { font-family: var(--mono); font-size: 11px; }
+  .pat-none   { font-size: 13px; color: var(--muted); font-style: italic; }
+
+  /* ── AI Analysis ── */
+  .decision-row {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+    margin-bottom: 16px;
+  }
+  .dec-cell {
+    background: var(--surface2);
+    border-radius: var(--radius);
+    padding: 12px;
+    text-align: center;
+  }
+  .dec-label { font-size: 10px; color: var(--muted); letter-spacing: 1px; text-transform: uppercase; margin-bottom: 4px; }
+  .dec-val   { font-family: var(--mono); font-size: 14px; font-weight: 600; }
+  .dec-val.buy  { color: var(--green); }
+  .dec-val.sell { color: var(--red); }
+  .dec-val.wait { color: var(--yellow); }
+
+  .analysis-text {
+    font-size: 13px;
+    line-height: 1.7;
+    color: var(--text);
+    white-space: pre-wrap;
+    word-break: break-word;
+  }
+  .invalidation-text {
+    font-size: 12px;
+    color: var(--muted);
+    margin-top: 12px;
+    padding: 10px 14px;
+    background: var(--surface2);
+    border-radius: var(--radius);
+    border-left: 3px solid var(--orange);
+  }
+
+  /* ── Copy prompt ── */
+  .prompt-wrap { position: relative; }
+  .prompt-box {
+    width: 100%;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-radius: var(--radius);
+    color: var(--text);
+    font-family: var(--mono);
+    font-size: 12px;
+    padding: 14px;
+    resize: vertical;
+    min-height: 180px;
+    line-height: 1.6;
+  }
+  .copy-btn {
+    display: block;
+    margin-top: 10px;
+    background: var(--accent);
+    color: #000;
+    border: none;
+    border-radius: var(--radius);
+    padding: 10px 20px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: opacity .15s;
+    letter-spacing: .5px;
+  }
+  .copy-btn:hover { opacity: .85; }
+  .copy-btn.copied { background: var(--green); }
+
+  /* ── EMA indicator ── */
+  .ema-row {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-top: 4px;
+  }
+  .ema-tag {
+    font-family: var(--mono);
+    font-size: 11px;
+    padding: 3px 8px;
+    border-radius: 4px;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+  }
+  .ema-arrow { font-size: 16px; }
+
+  /* ── Regime badge ── */
+  .regime-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 10px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    border: 1px solid;
+  }
+  .regime-trending-up { background: rgba(34,197,94,.10);  color: var(--green);  border-color: rgba(34,197,94,.25); }
+  .regime-trending-dn { background: rgba(239,68,68,.10);  color: var(--red);    border-color: rgba(239,68,68,.25); }
+  .regime-consol      { background: rgba(245,158,11,.10); color: var(--yellow); border-color: rgba(245,158,11,.25); }
+  .regime-ranging     { background: rgba(148,163,184,.08);color: var(--muted);  border-color: rgba(148,163,184,.2); }
+
+  /* ── Position size calculator ── */
+  .calc-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    align-items: start;
+  }
+  .calc-field {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    margin-bottom: 14px;
+  }
+  .calc-field:last-child { margin-bottom: 0; }
+  .calc-field label {
+    font-size: 11px;
+    color: var(--muted);
+    letter-spacing: .5px;
+    text-transform: uppercase;
+  }
+  .calc-input-row { display: flex; align-items: stretch; }
+  .calc-select {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-right: none;
+    color: var(--text);
+    font-family: var(--mono);
+    font-size: 13px;
+    padding: 8px 10px;
+    border-radius: var(--radius) 0 0 var(--radius);
+    cursor: pointer;
+    transition: border-color .15s;
+  }
+  .calc-input {
+    flex: 1;
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    color: var(--text);
+    font-family: var(--mono);
+    font-size: 13px;
+    padding: 8px 10px;
+    border-radius: var(--radius);
+    transition: border-color .15s;
+    width: 100%;
+  }
+  .calc-select + .calc-input { border-radius: 0 var(--radius) var(--radius) 0; }
+  .calc-input.has-right { border-radius: var(--radius) 0 0 var(--radius); border-right: none; }
+  .calc-select:focus, .calc-input:focus { outline: none; border-color: var(--accent); }
+  .calc-suffix {
+    background: var(--surface2);
+    border: 1px solid var(--border);
+    border-left: none;
+    padding: 8px 10px;
+    font-size: 12px;
+    color: var(--muted);
+    border-radius: 0 var(--radius) var(--radius) 0;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+  }
+  .calc-results { display: flex; flex-direction: column; }
+  .calc-result-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 0;
+    border-bottom: 1px solid var(--border);
+  }
+  .calc-result-row:first-child { padding-top: 4px; }
+  .calc-result-row:last-child  { border-bottom: none; padding-bottom: 0; }
+  .calc-result-label { font-size: 12px; color: var(--muted); }
+  .calc-result-val {
+    font-family: var(--mono);
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--accent);
+  }
+  .calc-result-val.empty { color: var(--muted); }
+  @media (max-width: 768px) { .calc-grid { grid-template-columns: 1fr; } }
+
+  /* ── Asset pills ── */
+  .asset-pill {
+    display: block;
+    width: 100%;
+    background: transparent;
+    border: none;
+    color: var(--muted);
+    font-size: 11px;
+    font-weight: 600;
+    font-family: var(--mono);
+    padding: 7px 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    letter-spacing: .5px;
+    text-align: left;
+    transition: background .15s, color .15s;
+    white-space: nowrap;
+  }
+  .asset-pill:hover { background: var(--surface2); color: var(--text); }
+  .asset-pill.active { background: var(--accent); color: #000; }
+
+  /* ── Calendar warning banner ── */
+  .calendar-warning {
+    background: rgba(245,158,11,.10);
+    border: 1px solid rgba(245,158,11,.3);
+    border-radius: var(--radius);
+    padding: 12px 16px;
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .calendar-warning-icon { font-size: 18px; flex-shrink: 0; margin-top: 1px; }
+  .calendar-warning-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--yellow);
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    margin-bottom: 4px;
+  }
+  .cal-event-row { font-size: 12px; color: var(--text); margin-bottom: 2px; }
+  .cal-event-row .cal-time { font-family: var(--mono); color: var(--muted); }
+  .news-item {
+    border-bottom: 1px solid var(--border);
+    padding: 12px 0;
+    display: flex;
+    gap: 12px;
+    align-items: flex-start;
+  }
+  .news-item:last-child { border-bottom: none; padding-bottom: 0; }
+  .news-badge {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: .5px;
+    text-transform: uppercase;
+    padding: 2px 7px;
+    border-radius: 4px;
+    white-space: nowrap;
+    flex-shrink: 0;
+    margin-top: 2px;
+  }
+  .news-badge.bullish  { background: rgba(16,185,129,.15); color: var(--green); }
+  .news-badge.bearish  { background: rgba(239,68,68,.15);  color: var(--red);   }
+  .news-badge.neutral  { background: rgba(148,163,184,.12); color: var(--muted); }
+  .news-body { flex: 1; min-width: 0; }
+  .news-title { font-size: 13px; font-weight: 600; color: var(--text); margin-bottom: 4px; }
+  .news-title a { color: inherit; text-decoration: none; }
+  .news-title a:hover { color: var(--accent); }
+  .news-meta  { font-size: 11px; color: var(--muted); }
+  .tr-tag { display: inline-block; font-family: var(--mono); font-size: 10px; color: var(--muted); border: 1px solid var(--border); border-radius: 4px; padding: 0 5px; margin-left: 4px; }
+  #trump-card .news-title a { overflow-wrap: anywhere; }
+  .news-summary { font-size: 12px; color: var(--muted); margin-top: 4px; line-height: 1.5; }
+  .news-empty { font-size: 13px; color: var(--muted); padding: 16px 0; }
+  .cal-event-row .cal-ccy  { font-weight: 700; margin: 0 4px; }
+
+  /* ── Calendar events card ── */
+  .container > * { min-width: 0; }   /* grid items may shrink below their content, so wide tables scroll inside their card instead of widening the page */
+  #calendar-table-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .cal-table { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .cal-table th {
+    font-family: var(--mono);
+    font-size: 10px;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    padding: 0 8px 8px 0;
+    text-align: left;
+    border-bottom: 1px solid var(--border);
+  }
+  .cal-table td {
+    padding: 7px 8px 7px 0;
+    border-bottom: 1px solid var(--border);
+    vertical-align: middle;
+  }
+  .cal-table tr:last-child td { border-bottom: none; }
+  .cal-today-row td { background: rgba(245,158,11,.06); }
+  .cal-today-row td:first-child { border-left: 3px solid var(--yellow); padding-left: 5px; }
+  .cal-past-row td { opacity: .45; }
+  .cal-past-row td:first-child { border-left: 3px solid var(--muted); padding-left: 5px; }
+  .cal-badge-usd { color: #60a5fa; font-weight: 700; font-family: var(--mono); }
+  .cal-badge-gbp { color: #34d399; font-weight: 700; font-family: var(--mono); }
+  .cal-badge-eur { color: #a78bfa; font-weight: 700; font-family: var(--mono); }
+  .cal-badge-jpy { color: #f472b6; font-weight: 700; font-family: var(--mono); }
+  .cal-impact-dot {
+    display: inline-block; width: 7px; height: 7px;
+    border-radius: 50%; background: var(--red);
+    margin-right: 4px; vertical-align: middle;
+  }
+  .cal-empty { font-size: 12px; color: var(--muted); font-style: italic; }
+
+  /* ── Overview 3-col grid ── */
+  .overview-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+
+  /* Asset context card */
+  .ctx-name { font-size: 17px; font-weight: 700; margin-bottom: 2px; }
+  .ctx-aka  { font-size: 10px; font-family: var(--mono); color: var(--accent); letter-spacing: 1px; margin-bottom: 12px; }
+  .ctx-desc { font-size: 12px; color: var(--muted); line-height: 1.6; margin-bottom: 12px; }
+  .ctx-row  { font-size: 11px; color: var(--muted); margin-bottom: 6px; line-height: 1.5; }
+  .ctx-row strong { color: var(--text); }
+
+  /* AI verdict mini card */
+  .verdict-mini { display: flex; flex-direction: column; gap: 8px; }
+  .verdict-mini-dec { font-size: 26px; font-weight: 800; font-family: var(--mono); letter-spacing: 1px; }
+  .verdict-mini-row { display: flex; justify-content: space-between; align-items: center; font-size: 12px; padding: 4px 0; border-bottom: 1px solid var(--border); }
+  .verdict-mini-row:last-of-type { border-bottom: none; }
+  .verdict-mini-lbl { color: var(--muted); }
+  .verdict-mini-val { font-family: var(--mono); font-weight: 600; }
+
+  /* Patterns horizontal */
+  .pattern-list { display: flex; flex-wrap: wrap; gap: 8px; }
+  .pattern-item { min-width: 180px; flex: 1; }
+
+  /* Pattern guide grid */
+  .pat-guide-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(155px, 1fr));
+    gap: 12px 20px;
+  }
+  .pat-guide-item .exp-term { margin-top: 0; font-size: 11px; }
+  .pat-guide-item .exp-def  { font-size: 11px; }
+
+  /* ── Footer ── */
+  footer {
+    text-align: center;
+    padding: 24px;
+    font-size: 10px;
+    color: var(--muted);
+    border-top: 1px solid var(--border);
+    margin-top: 8px;
+  }
+
+  /* ── Forward test card ── */
+  #forecast-card { min-width: 0; }   /* lets the wide table scroll inside the card instead of widening the page */
+  .fc-tiles { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 10px; margin-bottom: 12px; }
+  .fc-tile { background: var(--surface2); border: 1px solid var(--border); border-radius: 8px; padding: 10px 12px; }
+  .fc-tile-num { font-family: var(--mono); font-size: 18px; font-weight: 700; line-height: 1.15; }
+  .fc-tile-sub { font-family: var(--mono); font-size: 11px; color: var(--muted); margin-top: 2px; }
+  .fc-tile-lbl { font-size: 11px; color: var(--muted); margin-top: 4px; line-height: 1.35; }
+  .fc-all  { font-size: 12px; color: var(--text); margin-bottom: 8px; }
+  .fc-note { font-size: 12px; color: var(--muted); background: var(--surface2); border-left: 3px solid var(--yellow); border-radius: 0 6px 6px 0; padding: 8px 12px; margin-bottom: 12px; line-height: 1.55; }
+  .fc-tbl-wrap { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+  .fc-tbl { width: 100%; border-collapse: collapse; font-size: 12px; }
+  .fc-tbl th { font-family: var(--mono); font-size: 10px; font-weight: 500; letter-spacing: .5px; text-transform: uppercase; color: var(--muted); text-align: left; padding: 6px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; }
+  .fc-tbl td { padding: 7px 10px; border-bottom: 1px solid var(--border); white-space: nowrap; font-family: var(--mono); }
+  .fc-tbl tr:last-child td { border-bottom: none; }
+  .fc-buy { color: var(--green); font-weight: 600; } .fc-sell { color: var(--red); font-weight: 600; }
+  .fc-ok { color: var(--green); } .fc-bad { color: var(--red); } .fc-pend { color: var(--muted); }
+  /* Up/down-day heatmap (#15) */
+  #hm-card { min-width: 0; }
+  .hm-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; padding-bottom: 4px; }
+  .hm-grid { display: inline-flex; gap: 3px; }
+  .hm-col { display: flex; flex-direction: column; gap: 3px; }
+  .hm-axis { position: sticky; left: 0; z-index: 1; background: var(--surface); padding-right: 2px; }
+  .hm-axis .hm-cell { background: none; border: none; font-family: var(--mono); font-size: 9px; color: var(--muted); line-height: 12px; width: 22px; }
+  .hm-mon { height: 14px; font-family: var(--mono); font-size: 10px; color: var(--muted); white-space: nowrap; width: 12px; overflow: visible; }
+  .hm-cell { width: 12px; height: 12px; border-radius: 2px; background: var(--surface2); border: 1px solid transparent; box-sizing: border-box; padding: 0; cursor: pointer; }
+  .hm-cell.hm-none { cursor: default; opacity: .5; }
+  .hm-cell.hm-sel { outline: 2px solid var(--accent); outline-offset: 1px; }
+  .hm-g3 { background: rgba(34,197,94,1); }   .hm-g2 { background: rgba(34,197,94,.6); }  .hm-g1 { background: rgba(34,197,94,.25); }
+  .hm-r3 { background: rgba(239,68,68,1); }   .hm-r2 { background: rgba(239,68,68,.6); }  .hm-r1 { background: rgba(239,68,68,.25); }
+  .hm-z  { background: var(--border); }
+  .hm-legend { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; font-size: 11px; color: var(--muted); margin: 10px 0 4px; }
+  .hm-legend .hm-cell { cursor: default; display: inline-block; }
+  .hm-key { display: inline-flex; align-items: center; gap: 4px; white-space: nowrap; margin-right: 8px; }
+  .hm-detail { font-family: var(--mono); font-size: 12px; color: var(--text); min-height: 18px; margin: 6px 0 12px; overflow-wrap: anywhere; }
+
+  /* ── Responsive ── */
+  @media (max-width: 768px) {
+    /* Asset sidebar becomes a scrollable pill strip under the header (was hidden, leaving no way to switch assets) */
+    .asset-sidebar {
+      position: sticky;
+      top: 58px;
+      width: 100%;
+      height: auto;
+      flex-direction: row;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 12px;
+      border-right: none;
+      border-bottom: 1px solid var(--border);
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+    }
+    .asset-sidebar-label { display: none; }
+    .asset-pill { display: inline-block; width: auto; flex: 0 0 auto; white-space: nowrap; padding: 8px 12px; }
+    /* "last updated" stamp: compact item at the end of the strip (inline styles need !important) */
+    #last-updated { flex: 0 0 auto; margin: 0 !important; padding: 0 0 0 8px !important; white-space: nowrap; }
+    .page-wrap { margin-left: 0; }
+    .overview-grid { grid-template-columns: 1fr; }
+    .grid-3, .grid-2 { grid-template-columns: 1fr; }
+    .price-val { font-size: 32px; }
+    .decision-row { grid-template-columns: repeat(2, 1fr); }
+    h1 { font-size: 18px; }
+    .card-row { flex-direction: column; }
+    .explainer { width: 100%; }
+  }
+  @media (max-width: 480px) {
+    .container { padding: 12px; }
+    .card { padding: 14px; }
+    .decision-row { grid-template-columns: repeat(2, 1fr); }
+  }
+</style>
+</head>
+<body data-layout="rail">
+<div id="ticker-tape"><div class="tape-track" id="tape-track"></div></div>
+<div class="left-rail"></div>
+<div class="right-side">
+<header>
+  <div class="header-inner">
+    <button class="hamburger" id="hamburger" onclick="openDrawer()" aria-label="Menu">☰</button>
+    <div class="header-left">
+      <div class="header-label">// Trading Hub · Swing &amp; Macro</div>
+      <h1>Trading <span>Hub</span></h1>
+      <div class="header-sub">GBP/USD · EUR/USD · USD/JPY · XAU/USD · XAG/USD · SPX · WTI Oil — daily AI technical analysis</div>
+    </div>
+    <button aria-label="Toggle theme" class="theme-toggle" id="theme-toggle" onclick="toggleTheme()">☾</button>
+  </div>
+</header>
+<nav class="trading-subnav" aria-label="Trading Hub sections"></nav>
+<div class="page-main">
+
+
+
+<div class="page-wrap">
+<main class="container">
+  <div class="asset-bar">
+  <div class="asset-bar-label">Assets</div>
+  <button class="asset-pill active" data-asset="gbpusd" onclick="switchAsset('gbpusd')">GBP/USD</button>
+  <button class="asset-pill" data-asset="eurusd" onclick="switchAsset('eurusd')">EUR/USD</button>
+  <button class="asset-pill" data-asset="usdjpy" onclick="switchAsset('usdjpy')">USD/JPY</button>
+  <button class="asset-pill" data-asset="xauusd" onclick="switchAsset('xauusd')">XAU/USD</button>
+  <button class="asset-pill" data-asset="xagusd" onclick="switchAsset('xagusd')">XAG/USD</button>
+  <button class="asset-pill" data-asset="spx" onclick="switchAsset('spx')">SPX</button>
+  <button class="asset-pill" data-asset="oil" onclick="switchAsset('oil')">WTI Oil</button>
+  <div class="asset-bar-ts" id="last-updated"></div>
+</div>
+
+  <!-- Calendar warning (today's high-impact events) — hidden until JS populates it -->
+  <div id="calendar-warning" class="calendar-warning" style="display:none">
+    <div class="calendar-warning-icon">⚠</div>
+    <div>
+      <div class="calendar-warning-title">High-Impact Events Today</div>
+      <div id="calendar-warning-events"></div>
+    </div>
+  </div>
+
+  <!-- Price Overview — 3-column grid -->
+  <div class="overview-grid">
+
+    <!-- Col 1: Price data -->
+    <div class="card">
+      <div class="card-title">Price Overview</div>
+      <div class="price-hero">
+        <div>
+          <div class="price-val" id="price-val">—</div>
+          <div class="price-sub">
+            ATR(14): <span id="atr-val" style="font-family:var(--mono)">—</span> <span id="atr-label">pips</span> &nbsp;·&nbsp;
+            Daily range guide
+          </div>
+          <div class="ema-row" style="margin-top:12px">
+            <span class="ema-tag">EMA 50: <span id="ema50-val">—</span></span>
+            <span class="ema-arrow" id="ema-arrow">—</span>
+            <span class="ema-tag">EMA 200: <span id="ema200-val">—</span></span>
+          </div>
+        </div>
+        <div style="display:flex;flex-direction:column;gap:8px;align-items:flex-end">
+          <span class="trend-badge trend-neutral" id="trend-badge">—</span>
+          <span class="regime-badge regime-ranging" id="regime-badge">— REGIME</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Col 2: Asset context -->
+    <div class="card" id="asset-ctx-card">
+      <div class="card-title">About This Asset</div>
+      <div id="asset-ctx-body">
+        <div class="ctx-desc" style="color:var(--muted);font-size:12px">Select an asset to see context.</div>
+      </div>
+    </div>
+
+    <!-- Col 3: AI quick verdict -->
+    <div class="card" id="verdict-mini-card">
+      <div class="card-title">AI Quick Verdict</div>
+      <div class="verdict-mini" id="verdict-mini-body">
+        <div class="ctx-desc" style="color:var(--muted);font-size:12px">Analysis runs each weekday morning after the price update.</div>
+      </div>
+    </div>
+
+  </div><!-- end overview-grid -->
+
+  <!-- Chart -->
+  <div class="card-row">
+    <div class="card" style="padding:20px">
+      <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:14px;flex-wrap:wrap;gap:8px">
+        <span class="card-title" style="margin:0" id="chart-title">Daily Chart — GBP/USD</span>
+        <div style="display:flex;gap:12px;font-size:11px;align-items:center">
+          <span><span style="display:inline-block;width:10px;height:2px;background:#00d4ff;vertical-align:middle;margin-right:4px"></span>EMA 50</span>
+          <span><span style="display:inline-block;width:10px;height:2px;background:#f59e0b;vertical-align:middle;margin-right:4px"></span>EMA 200</span>
+        </div>
+      </div>
+      <div id="chart-container" style="height:380px;width:100%;position:relative"></div>
+    </div>
+    <div class="explainer">
+      <div class="exp-label">Chart Lines</div>
+      <div class="exp-term">EMA 50 — cyan</div>
+      <div class="exp-def">Average closing price of the last 50 days, weighted toward recent candles. Short-term trend guide. Price above it = mild bullish bias.</div>
+      <div class="exp-term">EMA 200 — amber</div>
+      <div class="exp-def">Average of the last 200 days. The most-watched line by institutional traders. Above it = long-term uptrend. Many funds won't buy below the 200.</div>
+      <div class="exp-term">Golden Cross</div>
+      <div class="exp-def">EMA 50 crosses <em>above</em> EMA 200 = strong buy signal. Takes weeks to form but carries significant weight. The opposite is called a Death Cross.</div>
+      <div class="exp-term">Support / Resistance</div>
+      <div class="exp-def">Dashed lines from the AI analysis. Price tends to pause or reverse near these levels — watch for candle reactions when price approaches them.</div>
+    </div>
+  </div>
+
+  <!-- Economic Calendar -->
+  <div class="card" id="calendar-card" style="display:none">
+    <div class="card-title">Economic Calendar — High-Impact Events This Week</div>
+    <div id="calendar-table-wrap">
+      <span class="cal-empty">Loading...</span>
+    </div>
+    <div id="cal-footer" style="font-size:10px;color:var(--muted);margin-top:10px">
+      This week only: our free source (Forex Factory) doesn't publish next week's list &nbsp;·&nbsp; USD · GBP · EUR · JPY events only &nbsp;·&nbsp; <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);vertical-align:middle;margin-right:3px"></span>High impact &nbsp;·&nbsp; Today's events highlighted in amber
+    </div>
+  </div>
+
+  <!-- What moves this asset — full-width strip below calendar -->
+  <div class="card" id="cal-explainer" style="padding:16px 20px">
+    <div class="exp-label" style="margin-bottom:14px">What moves <span id="cal-exp-asset">GBP/USD</span></div>
+    <div id="cal-exp-body" class="cal-exp-grid"></div>
+  </div>
+
+  <!-- News sentiment -->
+  <div class="card" id="news-card" style="display:none">
+    <div class="card-title">News Sentiment — <span id="news-asset-label">GBP/USD</span></div>
+    <div id="news-list"></div>
+    <div style="font-size:10px;color:var(--muted);margin-top:10px">
+      Powered by Yahoo Finance RSS &nbsp;·&nbsp; Updated each weekday after the price update &nbsp;·&nbsp; Headlines only — not a trade signal
+    </div>
+  </div>
+
+  <!-- Headlines mentioning Trump (#13) -->
+  <div class="card" id="trump-card" style="display:none">
+    <div class="card-title">Headlines mentioning Trump · all assets · last 14 days</div>
+    <div id="trump-list"></div>
+    <div style="font-size:10px;color:var(--muted);margin-top:10px">
+      Media headlines from the Yahoo Finance feeds the dashboard already reads, plus S&amp;P 500, dollar index and oil futures feeds &nbsp;·&nbsp; Not his own posts &nbsp;·&nbsp; A mention is not a market move: check the chart
+    </div>
+  </div>
+
+  <!-- Unusual options activity (#16) -->
+  <div class="card" id="opt-card" style="display:none">
+    <div class="card-title">Unusual options activity · <span id="opt-asset"></span></div>
+    <div class="fc-all" id="opt-summary"></div>
+    <div class="fc-tbl-wrap" id="opt-table"></div>
+    <div class="fc-note" id="opt-note"></div>
+  </div>
+
+  <!-- Up/down-day heatmap (#15) -->
+  <div class="card" id="hm-card" style="display:none">
+    <div class="card-title">Up and down days · <span id="hm-asset"></span> · close vs previous close</div>
+    <div class="hm-scroll" id="hm-scroll"><div class="hm-grid" id="hm-grid"></div></div>
+    <div class="hm-legend" id="hm-legend"></div>
+    <div class="hm-detail" id="hm-detail"></div>
+    <div class="fc-tiles" id="hm-tiles"></div>
+    <div class="fc-note" id="hm-note"></div>
+  </div>
+
+  <!-- Indicators row -->
+  <div class="grid-3">
+
+    <!-- RSI -->
+    <div class="card">
+      <div class="card-title">RSI (14)</div>
+      <div style="font-family:var(--mono);font-size:28px;font-weight:700" id="rsi-big">—</div>
+      <div class="rsi-bar-wrap" style="margin-top:14px">
+        <div class="rsi-bar-fill" id="rsi-bar" style="width:50%;background:var(--muted)"></div>
+        <div class="rsi-marker" id="rsi-marker" style="left:50%;background:var(--muted)"></div>
+      </div>
+      <div class="rsi-zones"><span>0</span><span>30</span><span>70</span><span>100</span></div>
+      <div style="margin-top:10px">
+        <div class="indicator-row">
+          <span class="ind-label">Status</span>
+          <span class="ind-val" id="rsi-status">—</span>
+        </div>
+        <div class="indicator-row">
+          <span class="ind-label">Divergence</span>
+          <span class="ind-val" id="rsi-div">—</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- MACD -->
+    <div class="card">
+      <div class="card-title">MACD (12, 26, 9)</div>
+      <div class="indicator-row">
+        <span class="ind-label">Direction</span>
+        <span class="ind-val" id="macd-dir">—</span>
+      </div>
+      <div class="indicator-row">
+        <span class="ind-label">MACD Line</span>
+        <span class="ind-val neut" id="macd-line">—</span>
+      </div>
+      <div class="indicator-row">
+        <span class="ind-label">Signal Line</span>
+        <span class="ind-val neut" id="macd-signal">—</span>
+      </div>
+      <div class="indicator-row">
+        <span class="ind-label">Histogram</span>
+        <span class="ind-val" id="macd-hist">—</span>
+      </div>
+    </div>
+
+    <!-- Signal Score -->
+    <div class="card">
+      <div class="card-title">Signal Score</div>
+      <div class="score-wrap" id="score-wrap">
+        <div class="score-circle">
+          <span class="score-num" id="score-num">—</span>
+          <span class="score-denom">/10</span>
+        </div>
+        <div>
+          <div class="verdict-badge" id="verdict-badge">—</div>
+          <div class="verdict-sub" id="verdict-sub">—</div>
+        </div>
+      </div>
+    </div>
+
+  </div><!-- end grid-3 -->
+
+  <!-- Indicator explainer — full-width grid below indicators -->
+  <div class="card" style="padding:16px 20px">
+    <div class="exp-label" style="margin-bottom:14px">Indicator Guide</div>
+    <div class="cal-exp-grid">
+      <div class="cal-exp-item">
+        <div class="exp-term">RSI (14)</div>
+        <div class="exp-def">0–100 momentum scale. Above 70 = overbought (may reverse down). Below 30 = oversold (may bounce). Between 30–70 = neutral, no strong signal.</div>
+      </div>
+      <div class="cal-exp-item">
+        <div class="exp-term">RSI Divergence</div>
+        <div class="exp-def">Price makes a new high but RSI doesn't = bearish divergence (momentum fading, reversal warning). Opposite = bullish. Strong early-warning signal.</div>
+      </div>
+      <div class="cal-exp-item">
+        <div class="exp-term">MACD (12, 26, 9)</div>
+        <div class="exp-def">Measures trend momentum. MACD line above Signal = bullish. Histogram shows the gap — growing bars = trend strengthening, shrinking = losing steam.</div>
+      </div>
+      <div class="cal-exp-item">
+        <div class="exp-term">Signal Score /10</div>
+        <div class="exp-def">Counts how many indicators agree: EMA trend, RSI zone, MACD direction, detected patterns. 7–10 = strong setup. 4–6 = mixed, wait. Below 4 = no trade.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Patterns -->
+  <div class="card">
+    <div class="card-title">Candlestick Patterns — Last 5 Candles</div>
+    <div class="pattern-list" id="pattern-list">
+      <span class="pat-none">Loading...</span>
+    </div>
+  </div>
+
+  <!-- Pattern guide -->
+  <div class="card" style="padding:16px 20px">
+    <div class="exp-label" style="margin-bottom:14px">Pattern Guide</div>
+    <div class="pat-guide-grid">
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Hammer</div>
+        <div class="exp-def">Small body, long lower wick. Appears at lows — buyers stepped in hard. Bullish reversal signal. Stronger after a downtrend.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Shooting Star</div>
+        <div class="exp-def">Small body, long upper wick. Appears at highs — sellers rejected the rally. Bearish reversal. The opposite of a Hammer.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Bullish Engulfing</div>
+        <div class="exp-def">Green candle fully wraps the prior red candle. Buyers overwhelmed sellers in one session. Strong bullish reversal, especially at support.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Bearish Engulfing</div>
+        <div class="exp-def">Red candle fully wraps the prior green candle. Sellers took over completely. Strong bearish reversal, especially at resistance.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Doji</div>
+        <div class="exp-def">Open and close nearly equal — tiny body. Market is undecided. Alone it's neutral; after a trend it can signal exhaustion and reversal.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Morning Star</div>
+        <div class="exp-def">3-candle pattern: red, tiny doji/small candle, then strong green. Reversal from a downtrend. One of the most reliable bullish patterns.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Evening Star</div>
+        <div class="exp-def">3-candle pattern: green, small candle at top, then strong red. Reversal from an uptrend. Bearish counterpart to Morning Star.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Bullish Harami</div>
+        <div class="exp-def">Small green candle inside a larger red candle. Selling momentum is slowing — potential reversal up. Less powerful than Engulfing but worth noting.</div>
+      </div>
+      <div class="pat-guide-item cal-exp-item">
+        <div class="exp-term">Bearish Harami</div>
+        <div class="exp-def">Small red candle inside a larger green candle. Buying momentum is fading — potential reversal down. Watch for confirmation next candle.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- AI Analysis -->
+  <div class="card">
+    <div class="card-title">AI Analysis — DeepSeek via OpenRouter</div>
+    <div class="decision-row" id="decision-row">
+      <div class="dec-cell"><div class="dec-label">Decision</div><div class="dec-val" id="dec-decision">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Confidence</div><div class="dec-val" id="dec-confidence">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Entry</div><div class="dec-val" id="dec-entry">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Stop Loss</div><div class="dec-val" id="dec-sl">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Target 1</div><div class="dec-val" id="dec-t1">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Target 2</div><div class="dec-val" id="dec-t2">—</div></div>
+      <div class="dec-cell"><div class="dec-label">R / R</div><div class="dec-val" id="dec-rr">—</div></div>
+      <div class="dec-cell"><div class="dec-label">Score</div><div class="dec-val" id="dec-score">—</div></div>
+    </div>
+    <div class="analysis-text" id="analysis-text">Awaiting first AI analysis run.</div>
+    <div class="invalidation-text" id="invalidation-text" style="display:none"></div>
+    <div style="font-size:10px;color:var(--muted);margin-top:10px" id="analysis-meta"></div>
+  </div>
+
+  <!-- Forward test: how past AI calls turned out -->
+  <div class="card" id="forecast-card" style="display:none">
+    <div class="card-title">Forward test — how the AI's past calls turned out · <span id="fc-asset"></span></div>
+    <div class="fc-tiles" id="fc-tiles"></div>
+    <div class="fc-all" id="fc-all"></div>
+    <div class="fc-note" id="fc-note"></div>
+    <div class="fc-tbl-wrap" id="fc-table"></div>
+    <div style="font-size:10px;color:var(--muted);margin-top:10px;line-height:1.6">
+      Every daily call is saved and scored against what the market did next. These are the real calls made at the time (rebuilt from the saved history since June 2026), not hindsight.
+      Scored against the price the AI was shown. "Direction" = the close 1 or 5 daily candles later is on the called side. "Plan" = within 5 candles, whether target 1 or the stop was touched first (a day touching both counts as the stop).
+      WAIT is not right or wrong; we only count how often price still moved more than 1 ATR. A "day" is one daily candle as stored. Until 30 Nov 2026 forex and gold data included weekend candles, so older forex and gold calls count 5 calendar days; weekend candles are dropped from then on. The model and prompt changed over this period.
+    </div>
+  </div>
+
+  <!-- Position Size Calculator -->
+  <div class="card">
+    <div class="card-title">Position Size Calculator</div>
+    <div class="calc-grid">
+      <div>
+        <div class="calc-field">
+          <label>Account Balance</label>
+          <div class="calc-input-row">
+            <select class="calc-select" id="calc-currency" onchange="calcPosition()">
+              <option value="usd">USD $</option>
+              <option value="gbp">GBP £</option>
+            </select>
+            <input class="calc-input" type="number" id="calc-balance" value="10000" min="100" step="100" oninput="calcPosition()">
+          </div>
+        </div>
+        <div class="calc-field">
+          <label>Risk per Trade</label>
+          <div class="calc-input-row">
+            <input class="calc-input has-right" type="number" id="calc-risk-pct" value="1" min="0.1" max="10" step="0.1" oninput="calcPosition()">
+            <span class="calc-suffix">%</span>
+          </div>
+        </div>
+        <div class="calc-field">
+          <label>Stop Distance &nbsp;<span id="calc-stop-hint" style="color:var(--accent);font-size:10px;font-weight:600"></span></label>
+          <div class="calc-input-row">
+            <input class="calc-input has-right" type="number" id="calc-stop-pips" min="1" step="1" placeholder="e.g. 50" oninput="calcPosition()">
+            <span class="calc-suffix">pips</span>
+          </div>
+        </div>
+      </div>
+      <div class="calc-results">
+        <div class="calc-result-row">
+          <span class="calc-result-label">Risk Amount</span>
+          <span class="calc-result-val empty" id="calc-out-risk">—</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Position Size</span>
+          <span class="calc-result-val empty" id="calc-out-units">—</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Micro Lots (1K units)</span>
+          <span class="calc-result-val empty" id="calc-out-micro">—</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Mini Lots (10K units)</span>
+          <span class="calc-result-val empty" id="calc-out-mini">—</span>
+        </div>
+        <div class="calc-result-row">
+          <span class="calc-result-label">Standard Lots (100K units)</span>
+          <span class="calc-result-val empty" id="calc-out-lots">—</span>
+        </div>
+      </div>
+    </div>
+    <div style="font-size:11px;color:var(--muted);margin-top:14px" id="calc-note">
+      GBP/USD pip value = $0.0001 per unit &nbsp;·&nbsp; Stop auto-filled from AI analysis when available
+    </div>
+  </div>
+
+  <!-- Copy Prompt -->
+  <div class="card">
+    <div class="card-title">Copy AI Prompt — Pre-filled with Today's Indicators</div>
+    <div class="prompt-wrap">
+      <textarea class="prompt-box" id="prompt-box" readonly>Loading indicators...</textarea>
+      <button class="copy-btn" onclick="copyPrompt()">Copy Prompt</button>
+    </div>
+    <div style="font-size:11px;color:var(--muted);margin-top:8px">
+      Paste into Claude or ChatGPT. Append your OHLC JSON after the last line for chart pattern analysis.
+    </div>
+  </div>
+
+</main>
+</div><!-- /.page-wrap -->
+
+<footer>
+  For research and educational purposes only. Not financial advice. Data auto-updated daily via GitHub Actions.
+  &nbsp;·&nbsp; <a href="https://github.com/KobiLDN/Stocks/tree/main/trading">GitHub</a>
+  &nbsp;·&nbsp; <a href="encyclopedia.html">Encyclopedia</a>
+</footer>
+
+<!-- Legacy GBP/USD files (backward compat — always generated) -->
+<script src="data/prices-data.js"></script>
+<script src="data/analysis-data.js"></script>
+<!-- Asset-specific files (generated by multi-asset pipeline) -->
+<script src="data/prices-data-gbpusd.js"></script>
+<script src="data/prices-data-eurusd.js"></script>
+<script src="data/prices-data-usdjpy.js"></script>
+<script src="data/prices-data-xauusd.js"></script>
+<script src="data/prices-data-xagusd.js"></script>
+<script src="data/prices-data-spx.js"></script>
+<script src="data/prices-data-oil.js"></script>
+<script src="data/analysis-data-gbpusd.js"></script>
+<script src="data/analysis-data-eurusd.js"></script>
+<script src="data/analysis-data-usdjpy.js"></script>
+<script src="data/analysis-data-xauusd.js"></script>
+<script src="data/analysis-data-xagusd.js"></script>
+<script src="data/analysis-data-spx.js"></script>
+<script src="data/analysis-data-oil.js"></script>
+<!-- Economic calendar -->
+<script src="data/calendar-data.js"></script>
+<script src="data/options-data.js"></script>
+<!-- News sentiment -->
+<script src="data/news-data.js"></script>
+<!-- Forward test -->
+<script src="data/forecast-data.js"></script>
+<script>
+// ── Theme ────────────────────────────────────────────────────────────────────
+
+
+// ── Asset switching ───────────────────────────────────────────────────────────
+var CURRENT_ASSET = localStorage.getItem('asset') || 'gbpusd';
+
+var ASSET_LABELS = { gbpusd: 'GBP/USD', eurusd: 'EUR/USD', usdjpy: 'USD/JPY', xauusd: 'XAU/USD', xagusd: 'XAG/USD', spx: 'SPX500', oil: 'WTI Crude' };
+var ASSET_NOTES  = {
+  gbpusd: 'GBP/USD pip value = $0.0001 per unit · Stop auto-filled from AI analysis when available',
+  eurusd: 'EUR/USD pip value = $0.0001 per unit · Stop auto-filled from AI analysis when available',
+  usdjpy: 'USD/JPY pip = 0.01 yen, worth about $0.0000645 per unit at 155 (changes with the price) · Stop auto-filled from AI analysis when available',
+  xauusd: 'XAU/USD point value = $1.00 per oz · Stop auto-filled from AI analysis when available',
+  xagusd: 'XAG/USD point value = $1.00 per oz · Stop auto-filled from AI analysis when available',
+  spx:    'SPX point value = $1.00 per unit · Stop auto-filled from AI analysis when available',
+  oil:    'WTI Crude point value = $1.00 per barrel · Stop auto-filled from AI analysis when available',
+};
+
+function getAssetData(slug) {
+  var up = slug.toUpperCase();
+  // Try slug-specific globals first, fall back to legacy PRICES_DATA for gbpusd
+  var p = window['PRICES_DATA_'   + up] || (slug === 'gbpusd' ? window.PRICES_DATA   : null);
+  var a = window['ANALYSIS_DATA_' + up] || (slug === 'gbpusd' ? window.ANALYSIS_DATA : null);
+  return { prices: p, analysis: a };
+}
+
+function calItem(term, def) {
+  return '<div class="cal-exp-item"><div class="exp-term">' + term + '</div><div class="exp-def">' + def + '</div></div>';
+}
+
+var CAL_EXPLAINERS = {
+  gbpusd: {
+    label: 'GBP/USD',
+    footer: 'USD · GBP · EUR · JPY events only',
+    body:
+      calItem('CPI m/m &amp; y/y',    'Consumer prices vs last month / year. Higher than forecast = inflation rising = USD strengthens, GBP/USD drops.') +
+      calItem('Core CPI',             'CPI with food &amp; energy removed. Fed watches this more than headline. Sticky Core = no rate cuts = stronger USD.') +
+      calItem('PPI m/m',              'Factory-gate prices — leads CPI by a few months. Falling PPI signals inflation is cooling downstream.') +
+      calItem('ECB Rate / Press Conf','European Central Bank decision. Higher rate = stronger EUR. Press conference tone often moves EUR more than the number.') +
+      calItem('GBP GDP m/m',          'UK economic output vs last month. Negative = contraction = GBP weakens directly on release.')
+  },
+  eurusd: {
+    label: 'EUR/USD',
+    footer: 'USD · EUR events only',
+    body:
+      calItem('ECB Rate / Press Conf','The single biggest EUR driver. Higher rates = stronger EUR = EUR/USD rises. Lagarde press conference tone often moves the pair more than the decision itself.') +
+      calItem('CPI m/m &amp; y/y (US)',  'Hot US inflation = hawkish Fed = stronger USD = EUR/USD falls. The market reacts within seconds of the 13:30 UTC release.') +
+      calItem('Eurozone CPI (Flash)', 'Sticky EU inflation = ECB stays hawkish = EUR strengthens. Flash estimate lands ~2 weeks before the final print and moves markets more.') +
+      calItem('Fed Funds Rate / FOMC','Rate differential vs ECB drives the pair long-term. Fed cuts while ECB holds = EUR/USD rallies.') +
+      calItem('German data (Ifo/ZEW/GDP)','Germany is a third of the eurozone economy. Weak German data drags EUR down even when EU-wide numbers hold up.')
+  },
+  usdjpy: {
+    label: 'USD/JPY',
+    footer: 'USD · JPY events only',
+    body:
+      calItem('BoJ Policy Rate / Statement', 'Japan\'s central bank rarely moves, so any hint of a rate rise or a change to its bond-buying surprises the market. Hawkish = stronger yen = USD/JPY falls.') +
+      calItem('Fed Funds Rate / FOMC', 'The gap between US and Japanese interest rates drives this pair. Fed holding rates high = USD/JPY rises; cuts = it falls.') +
+      calItem('CPI &amp; NFP (US)', 'Hot US data lifts US yields and the dollar, so USD/JPY rises. Weak data does the opposite. Both land at 13:30 UTC.') +
+      calItem('Japan CPI', 'Rising Japanese inflation raises the odds of a Bank of Japan rate rise, which strengthens the yen and pushes USD/JPY down.') +
+      calItem('Intervention warnings (Ministry of Finance)', 'When USD/JPY rises very fast, Japanese officials warn about "excessive moves". Actual intervention can drop the pair several yen within minutes.')
+  },
+  xauusd: {
+    label: 'XAU/USD',
+    footer: 'USD events only — gold is priced in dollars',
+    body:
+      calItem('CPI / Core CPI',       'Gold is an inflation hedge — but high CPI also raises Fed rates, increasing the cost of holding gold (no yield). Net effect depends on real yields.') +
+      calItem('Fed Funds Rate / FOMC','Single biggest gold driver. Higher rates = real yields rise = gold falls. Rate cut expectations = gold rallies. Watch Fed language.') +
+      calItem('NFP (Non-Farm Payrolls)','Strong US jobs = hawkish Fed = gold falls. Weak jobs = dovish Fed = gold rises. Released on the first Friday of most months at 13:30 UTC (12:30 in US summer time).') +
+      calItem('USD strength (DXY)',   'Gold is priced in USD — dollar rises = gold gets pricier in other currencies = demand falls. USD up = gold down, and vice versa.') +
+      calItem('Geopolitical risk',    'Not on any calendar, but gold spikes on conflict, banking stress, or safe-haven demand. Watch news headlines alongside the chart.')
+  },
+  xagusd: {
+    label: 'XAG/USD',
+    footer: 'USD events + industrial demand',
+    body:
+      calItem('Fed Funds Rate / FOMC','Like gold, silver pays no yield — higher rates hurt it. But silver amplifies gold: it often moves 1.5–2× gold\'s percentage swing in both directions.') +
+      calItem('CPI / Core CPI',       'Inflation hedge demand. Hot CPI cuts both ways: inflation bid vs rate-hike fear — watch which side wins in the first hour.') +
+      calItem('Industrial data (PMI)','Unlike gold, ~50% of silver demand is industrial (solar panels, electronics). Strong manufacturing PMIs = real demand = silver outperforms gold.') +
+      calItem('USD strength (DXY)',   'Priced in dollars — DXY up = silver down, same as gold but with more violence.') +
+      calItem('Gold/Silver ratio',    'Not a calendar event but the classic signal: ratio above ~85 = silver historically cheap vs gold; below ~65 = expensive. Watch for mean reversion.')
+  },
+  spx: {
+    label: 'SPX (via SPY)',
+    footer: 'USD events — US economy drives S&amp;P 500',
+    body:
+      calItem('FOMC / Fed Funds Rate','Most important event for equities. Lower rates = higher valuations = stocks rally. Rate hikes = sell-off. Dot plot and press conference drive moves.') +
+      calItem('CPI / Core CPI',       'Lower inflation = Fed can cut = stocks rally. Hot CPI = hawkish Fed = stocks drop. Markets now react more to CPI than almost any other release.') +
+      calItem('NFP (Non-Farm Payrolls)','Strong jobs = mixed — good economy but delays rate cuts. Weak jobs = bad growth but may bring cuts forward. Context matters.') +
+      calItem('GDP (Quarterly)',       'Overall US economic growth. Positive = stocks rise. Two consecutive negative quarters = recession = large sell-off risk.') +
+      calItem('Earnings Season',      'Not on this calendar but huge for SPX — Jan, Apr, Jul, Oct. Apple, Nvidia, JPMorgan earnings can gap the index ±2% overnight.')
+  },
+  oil: {
+    label: 'WTI Crude Oil',
+    footer: 'USD events + supply/demand reports',
+    body:
+      calItem('EIA Crude Inventories', 'Published every Wednesday at 15:30 UTC. Surprise build (more supply than expected) = price falls. Surprise draw (less supply) = price rallies. Single biggest weekly event for oil.') +
+      calItem('OPEC+ Production Decisions', 'OPEC+ meetings can swing oil ±5% in a session. Production cuts = supply squeeze = price up. Increased quotas = price down. Dates are irregular — watch headlines.') +
+      calItem('NFP / US Jobs Data',    'Strong US jobs = strong economy = higher oil demand expectations = price up. Weak jobs = recession fear = oil falls.') +
+      calItem('Fed Rate Decisions',    'Rate hikes strengthen USD and slow growth — both bearish for oil. Rate cuts weaken USD and boost growth expectations — bullish for oil.') +
+      calItem('API Crude Inventories', 'American Petroleum Institute report published Tuesday evenings — an unofficial preview of Wednesday\'s EIA number. Moves oil overnight.')
+  }
+};
+
+var ASSET_CONTEXT = {
+  gbpusd: {
+    name: 'GBP/USD', aka: 'CABLE',
+    desc: 'The British pound vs the US dollar — one of the most traded forex pairs, nicknamed "Cable" after the transatlantic telegraph cable used for old price quotes.',
+    drivers: 'UK CPI/inflation, Bank of England rate decisions, US Fed decisions, US jobs data (NFP), GDP figures from both countries, geopolitical risk.',
+    session: 'Most active: London session (08:00–17:00 UTC). Spikes around UK/US news releases.',
+    pip: '1 pip = 0.0001 · £10 per pip on a standard lot (100k units) · Mini lot = £1/pip'
+  },
+  eurusd: {
+    name: 'EUR/USD', aka: 'FIBER',
+    desc: 'The euro vs the US dollar — the most traded currency pair in the world, covering the two largest economic blocs. Tightest spreads and deepest liquidity of any instrument.',
+    drivers: 'ECB rate decisions, Fed decisions, US CPI, eurozone flash CPI, German economic data (Ifo, ZEW, GDP), rate differential expectations.',
+    session: 'Most active: London/NY overlap (13:00\u201317:00 UTC). Big moves on ECB Thursdays and US CPI days.',
+    pip: '1 pip = 0.0001 \u00b7 $10 per pip on a standard lot (100k units) \u00b7 Mini lot = $1/pip'
+  },
+  usdjpy: {
+    name: 'USD/JPY', aka: 'GOPHER',
+    desc: 'The US dollar vs the Japanese yen — the main way to trade the gap between US and Japanese interest rates. The yen is a safe-haven currency, so the pair often falls when markets are scared and rises when they are calm.',
+    drivers: 'US-Japan yield gap (US 10-year Treasury yields), Bank of Japan decisions, Fed decisions, US CPI and NFP, risk sentiment (the yen strengthens in sell-offs), Japanese Ministry of Finance intervention warnings.',
+    session: 'Active in the Tokyo session (00:00\u201309:00 UTC) and the London/NY overlap. Big moves on BoJ meeting days and US data days.',
+    pip: '1 pip = 0.01 yen \u00b7 roughly $6\u20137 per pip on a standard lot (100k units); the dollar value changes with the price \u00b7 Intervention risk: Japan has stepped in before when the yen fell fast'
+  },
+  xauusd: {
+    name: 'XAU/USD', aka: 'SPOT GOLD',
+    desc: 'Gold priced in US dollars per troy ounce. A global safe-haven asset — investors buy gold during uncertainty, inflation fears, or dollar weakness.',
+    drivers: 'US real yields (inverted), Fed rate outlook, USD strength (DXY), inflation data (CPI), geopolitical risk, central bank gold purchases, NFP.',
+    session: 'Trades nearly 24h. Most liquid during London/NY overlap (13:00–17:00 UTC). Large moves on US macro releases.',
+    pip: '1 point = $0.01 · $10 per point on a standard lot (100 oz) · Mini lot = $1/point'
+  },
+  xagusd: {
+    name: 'Silver (via SLV)', aka: 'ISHARES SILVER TRUST PROXY',
+    desc: 'Silver priced in US dollars per troy ounce. Half safe-haven metal, half industrial commodity (solar, electronics) \u2014 which makes it more volatile than gold in both directions.',
+    drivers: 'Fed rate outlook, USD strength (DXY), gold direction (silver amplifies it 1.5\u20132\u00d7), industrial demand / manufacturing PMIs, gold/silver ratio mean reversion.',
+    session: 'Trades nearly 24h. Most liquid during London/NY overlap (13:00\u201317:00 UTC). Sharper spikes and deeper pullbacks than gold.',
+    pip: 'SLV is an ETF holding physical silver \u2014 moves ~1:1 with spot direction \u00b7 1 pt = $1/share \u00b7 Use ATR for stop sizing'
+  },
+  spx: {
+    name: 'SPX (via SPY)', aka: 'S&P 500 ETF PROXY',
+    desc: 'The S&P 500 index tracks the 500 largest US companies. SPY is the ETF proxy — 99.9%+ correlation. The most-watched equity benchmark in the world.',
+    drivers: 'Fed rate decisions (FOMC), CPI/inflation data, NFP jobs report, GDP growth, corporate earnings seasons (especially big tech), VIX volatility index.',
+    session: 'US market hours: 14:30–21:00 UTC. Pre-market moves on big macro prints. Earnings after close can gap the open.',
+    pip: '1 pt = $1 on SPX · SPY moves ~1/10 of SPX · Position sizing via ATR for swing trades'
+  },
+  oil: {
+    name: 'WTI Crude (via USO)', aka: 'US OIL FUND ETF PROXY',
+    desc: 'West Texas Intermediate — the US benchmark for crude oil, priced in USD per barrel. One of the most actively traded commodities in the world, driven by supply/demand dynamics and geopolitics.',
+    drivers: 'OPEC+ production decisions, EIA/API inventory reports, US dollar strength (DXY), global growth expectations, geopolitical risk (Middle East, Russia), refinery demand.',
+    session: 'Trades nearly 24h. Most liquid during US hours (13:00–21:00 UTC). Wednesday 15:30 UTC EIA report is the key weekly event.',
+    pip: 'USO is an ETF tracking WTI front-month futures — moves ~1:1 with oil direction · 1 pt = $1/share · Use ATR for stop sizing'
+  }
+};
+
+function updateAssetContext(slug) {
+  var ctx = ASSET_CONTEXT[slug] || ASSET_CONTEXT.gbpusd;
+  var body = el('asset-ctx-body');
+  if (!body) return;
+  body.innerHTML =
+    '<div class="ctx-name">' + ctx.name + '</div>' +
+    '<div class="ctx-aka">' + ctx.aka + '</div>' +
+    '<div class="ctx-desc">' + ctx.desc + '</div>' +
+    '<div class="ctx-row"><strong>Key drivers</strong><br>' + ctx.drivers + '</div>' +
+    '<div class="ctx-row"><strong>Session</strong><br>' + ctx.session + '</div>' +
+    '<div class="ctx-row"><strong>Pip value</strong><br>' + ctx.pip + '</div>';
+}
+
+function updateVerdictMini() {
+  var body = el('verdict-mini-body');
+  if (!body) return;
+  var a = window.ANALYSIS_DATA;
+  if (!a || !a.decision) {
+    body.innerHTML = '<div class="ctx-desc" style="color:var(--muted);font-size:12px">Analysis runs each weekday morning after the price update.</div>';
+    return;
+  }
+  var dec = (a.decision || '').toUpperCase();
+  var decColor = dec === 'BUY' ? 'var(--green)' : dec === 'SELL' ? 'var(--red)' : 'var(--accent)';
+  function vrow(lbl, val) {
+    return '<div class="verdict-mini-row"><span class="verdict-mini-lbl">' + lbl + '</span><span class="verdict-mini-val">' + (val || '—') + '</span></div>';
+  }
+  body.innerHTML =
+    '<div class="verdict-mini-dec" style="color:' + decColor + '">' + dec + '</div>' +
+    vrow('Confidence', a.confidence) +
+    vrow('Entry', a.entry) +
+    vrow('Stop Loss', a.stop_loss) +
+    vrow('Target 1', a.target_1) +
+    vrow('Risk / Reward', a.risk_reward);
+}
+
+function updateCalendarExplainer(slug) {
+  var cfg = CAL_EXPLAINERS[slug] || CAL_EXPLAINERS.gbpusd;
+  var assetEl  = el('cal-exp-asset');
+  var bodyEl   = el('cal-exp-body');
+  var footerEl = el('cal-footer');
+  if (assetEl)  assetEl.textContent = cfg.label;
+  if (bodyEl)   bodyEl.innerHTML    = cfg.body;
+  if (footerEl) {
+    footerEl.innerHTML = 'This week only: our free source (Forex Factory) doesn\'t publish next week\'s list &nbsp;·&nbsp; ' + cfg.footer + ' &nbsp;·&nbsp; <span style="display:inline-block;width:7px;height:7px;border-radius:50%;background:var(--red);vertical-align:middle;margin-right:3px"></span>High impact &nbsp;·&nbsp; Today\'s events highlighted in amber';
+  }
+}
+
+function switchAsset(slug) {
+  CURRENT_ASSET = slug;
+  localStorage.setItem('asset', slug);
+
+  // Update pill states
+  document.querySelectorAll('.asset-pill').forEach(function(btn) {
+    btn.classList.toggle('active', btn.dataset.asset === slug);
+  });
+
+  updateCalendarExplainer(slug);
+  updateAssetContext(slug);
+
+  // Always swap globals — null means "no data yet for this asset"
+  var data = getAssetData(slug);
+  window.PRICES_DATA   = data.prices;    // null clears stale data from previous asset
+  window.ANALYSIS_DATA = data.analysis;  // null clears stale analysis
+
+  // Update calculator note
+  var noteEl = el('calc-note');
+  if (noteEl) noteEl.textContent = ASSET_NOTES[slug] || '';
+
+  // Reset stop-pips autofill on asset change
+  var stopInput = el('calc-stop-pips');
+  var stopHint  = el('calc-stop-hint');
+  if (stopInput) stopInput.value = '';
+  if (stopHint)  stopHint.textContent = '';
+
+  renderPrices();
+  renderAnalysis();
+  initChart();
+  calcPosition();
+  var labels = { gbpusd: 'GBP/USD', eurusd: 'EUR/USD', usdjpy: 'USD/JPY', xauusd: 'XAU/USD', xagusd: 'XAG/USD', spx: 'SPX', oil: 'WTI Crude Oil' };
+  renderNews(slug, labels[slug] || slug.toUpperCase());
+  renderForecast(slug, labels[slug] || slug.toUpperCase());
+  renderHeatmap(labels[slug] || slug.toUpperCase());
+  renderTrump();
+  renderOptions(slug);
+}
+
+// ── Chart ────────────────────────────────────────────────────────────────────
+var _chart = null;
+
+function chartColors() {
+  var dark = document.documentElement.getAttribute('data-theme') !== 'light';
+  return {
+    bg:     dark ? '#161b22' : '#ffffff',
+    text:   dark ? '#8892a4' : '#64748b',
+    border: dark ? '#2d3748' : '#cbd5e1',
+    grid:   dark ? '#1e253080' : '#e2e8f010',
+  };
+}
+
+function calcEma(candles, period) {
+  var k = 2 / (period + 1);
+  var ema = null;
+  return candles.map(function(c) {
+    ema = ema === null ? c.close : c.close * k + ema * (1 - k);
+    return { time: c.date, value: parseFloat(ema.toFixed(5)) };
+  });
+}
+
+function initChart() {
+  var d = window.PRICES_DATA;
+  var container = document.getElementById('chart-container');
+  if (!d || !d.candles || d.candles.length === 0 || !container) {
+    if (_chart) { _chart.remove(); _chart = null; } // clear stale chart from previous asset
+    return;
+  }
+
+  // Destroy previous instance
+  if (_chart) { _chart.remove(); _chart = null; }
+
+  var col = chartColors();
+
+  if (typeof LightweightCharts === "undefined") return;
+  _chart = LightweightCharts.createChart(container, {
+    width:  container.clientWidth,
+    height: 380,
+    layout: {
+      background: { type: 'solid', color: col.bg },
+      textColor:  col.text,
+      fontFamily: "'JetBrains Mono', monospace",
+      fontSize:   11,
+    },
+    grid: {
+      vertLines: { color: col.border },
+      horzLines: { color: col.border },
+    },
+    crosshair: { mode: LightweightCharts.CrosshairMode.Normal },
+    rightPriceScale: {
+      borderColor: col.border,
+      scaleMargins: { top: 0.08, bottom: 0.08 },
+    },
+    timeScale: {
+      borderColor:     col.border,
+      timeVisible:     true,
+      fixLeftEdge:     true,
+      fixRightEdge:    true,
+    },
+    handleScroll:  true,
+    handleScale:   true,
+  });
+
+  // Candlesticks
+  var candles = _chart.addCandlestickSeries({
+    upColor:         '#22c55e',
+    downColor:       '#ef4444',
+    borderUpColor:   '#22c55e',
+    borderDownColor: '#ef4444',
+    wickUpColor:     '#22c55e',
+    wickDownColor:   '#ef4444',
+  });
+  candles.setData(d.candles.map(function(c) {
+    return { time: c.date, open: c.open, high: c.high, low: c.low, close: c.close };
+  }));
+
+  // EMA 50
+  var ema50 = _chart.addLineSeries({
+    color:            '#00d4ff',
+    lineWidth:        1,
+    priceLineVisible: false,
+    lastValueVisible: false,
+    title:            'EMA50',
+    crosshairMarkerVisible: false,
+  });
+  ema50.setData(calcEma(d.candles, 50));
+
+  // EMA 200
+  var ema200 = _chart.addLineSeries({
+    color:            '#f59e0b',
+    lineWidth:        1,
+    priceLineVisible: false,
+    lastValueVisible: false,
+    title:            'EMA200',
+    crosshairMarkerVisible: false,
+  });
+  ema200.setData(calcEma(d.candles, 200));
+
+  _chart.timeScale().fitContent();
+
+  // Responsive
+  var ro = new ResizeObserver(function() {
+    if (_chart) _chart.applyOptions({ width: container.clientWidth });
+  });
+  ro.observe(container);
+}
+
+// ── Helpers ──────────────────────────────────────────────────────────────────
+function el(id) { return document.getElementById(id); }
+
+function fmt(val, dp) {
+  if (val === null || val === undefined || val === '—') return '—';
+  return typeof val === 'number' ? val.toFixed(dp) : val;
+}
+
+function fmtDate(iso) {
+  if (!iso || iso === '—') return '—';
+  try {
+    return new Date(iso).toLocaleString('en-GB', {
+      day: '2-digit', month: 'short', year: 'numeric',
+      hour: '2-digit', minute: '2-digit', timeZone: 'UTC'
+    }) + ' UTC';
+  } catch(e) { return iso; }
+}
+
+// ── Render prices ─────────────────────────────────────────────────────────────
+function renderPrices() {
+  var d = window.PRICES_DATA;
+  if (!d) {
+    // No data yet for this asset — clear all display elements
+    var label = ASSET_LABELS[CURRENT_ASSET] || CURRENT_ASSET.toUpperCase();
+    el('last-updated').textContent = label + ' — no data yet · pipeline runs Mon–Fri from 05:37 UTC';
+    el('price-val').textContent = '—';
+    el('atr-val').textContent = '—';
+    if (el('atr-label')) el('atr-label').textContent = '—';
+    el('ema50-val').textContent = '—';
+    el('ema200-val').textContent = '—';
+    el('ema-arrow').textContent = '—'; el('ema-arrow').style.color = '';
+    var tb = el('trend-badge');  tb.textContent = '—'; tb.className = 'trend-badge trend-neutral';
+    var rb = el('regime-badge'); if (rb) { rb.textContent = '— REGIME'; rb.className = 'regime-badge regime-ranging'; }
+    el('rsi-big').textContent = '—'; el('rsi-big').style.color = '';
+    el('rsi-status').textContent = '—'; el('rsi-status').className = 'ind-val neut';
+    el('rsi-div').textContent = '—';   el('rsi-div').className = 'ind-val neut';
+    el('macd-dir').textContent = '—';  el('macd-dir').className = 'ind-val neut';
+    el('macd-line').textContent = '—'; el('macd-signal').textContent = '—'; el('macd-hist').textContent = '—';
+    el('score-num').textContent = '—'; el('verdict-badge').textContent = '—'; el('verdict-badge').style.color = '';
+    el('verdict-sub').textContent = 'Trigger the pipeline to populate ' + label;
+    el('score-wrap').className = 'score-wrap';
+    el('pattern-list').innerHTML = '<span class="pat-none">No data yet — GitHub Actions populates this each weekday morning.</span>';
+    if (el('chart-title')) el('chart-title').textContent = 'Daily Chart — ' + label;
+    el('prompt-box').value = label + ' data not yet available.\nTrigger the GitHub Actions workflow manually to generate it.';
+    return;
+  }
+
+  el('last-updated').textContent = d.price
+    ? (ASSET_LABELS[CURRENT_ASSET] || d.symbol) + ' · ' + d.date + ' · Updated ' + fmtDate(d.generated)
+    : 'Awaiting first data fetch — add TWELVE_DATA_API_KEY secret to GitHub';
+
+  // Dynamic chart title
+  var titleEl = el('chart-title');
+  if (titleEl) titleEl.textContent = 'Daily Chart — ' + (d.symbol || ASSET_LABELS[CURRENT_ASSET] || 'GBP/USD');
+
+  // Price (use asset-specific decimal places)
+  var dp = d.decimals || 5;
+  el('price-val').textContent = d.price ? d.price.toFixed(dp) : '—';
+  el('atr-val').textContent   = d.atr_pips || '—';
+  // ATR label (pips / pts)
+  var atrLabel = el('atr-label');
+  if (atrLabel) atrLabel.textContent = d.pip_label || 'pips';
+  el('ema50-val').textContent  = d.ema50  ? d.ema50.toFixed(dp)  : '—';
+  el('ema200-val').textContent = d.ema200 ? d.ema200.toFixed(dp) : '—';
+
+  // EMA arrow
+  var arrow = el('ema-arrow');
+  if (d.ema50 && d.ema200) {
+    if (d.ema50 > d.ema200) { arrow.textContent = '▲'; arrow.style.color = 'var(--green)'; }
+    else                     { arrow.textContent = '▼'; arrow.style.color = 'var(--red)'; }
+  }
+
+  // Trend badge
+  var badge = el('trend-badge');
+  badge.textContent = d.trend || '—';
+  badge.className   = 'trend-badge ' + trendClass(d.trend);
+
+  // Regime badge
+  var regime = calcRegime(d.price, d.ema50, d.ema200);
+  var regimeBadge = el('regime-badge');
+  if (regimeBadge && regime) {
+    regimeBadge.textContent = regime.label;
+    regimeBadge.className   = 'regime-badge ' + regime.cls;
+  }
+
+  // RSI
+  var rsi = d.rsi;
+  if (rsi !== null) {
+    el('rsi-big').textContent = rsi.toFixed(1);
+    el('rsi-big').style.color = rsiColor(rsi);
+    var pct = rsi + '%';
+    el('rsi-bar').style.width       = pct;
+    el('rsi-bar').style.background  = rsiColor(rsi);
+    el('rsi-marker').style.left     = pct;
+    el('rsi-marker').style.background = rsiColor(rsi);
+    el('rsi-status').textContent    = rsiLabel(rsi);
+    el('rsi-status').className      = 'ind-val ' + (rsi > 70 ? 'bear' : rsi < 30 ? 'bull' : 'neut');
+  }
+
+  // Divergence
+  var div = d.divergence || 'None';
+  el('rsi-div').textContent = div === 'None' ? 'None' : div;
+  el('rsi-div').className   = 'ind-val ' + (div === 'BULLISH' ? 'bull' : div === 'BEARISH' ? 'bear' : 'neut');
+
+  // MACD
+  var bull = d.macd_line > d.macd_signal;
+  el('macd-dir').textContent  = d.macd_line !== null ? (bull ? 'Bullish' : 'Bearish') : '—';
+  el('macd-dir').className    = 'ind-val ' + (d.macd_line !== null ? (bull ? 'bull' : 'bear') : 'neut');
+  el('macd-line').textContent   = d.macd_line   !== null ? d.macd_line.toFixed(5)   : '—';
+  el('macd-signal').textContent = d.macd_signal !== null ? d.macd_signal.toFixed(5) : '—';
+  var histEl = el('macd-hist');
+  histEl.textContent  = d.macd_hist !== null ? (d.macd_hist >= 0 ? '+' : '') + d.macd_hist.toFixed(5) : '—';
+  histEl.className    = 'ind-val ' + (d.macd_hist > 0 ? 'bull' : d.macd_hist < 0 ? 'bear' : 'neut');
+
+  // Score
+  var score   = d.score;
+  var verdict = d.verdict || '—';
+  el('score-num').textContent    = score !== null ? score : '—';
+  el('verdict-badge').textContent = verdict;
+  el('verdict-badge').style.color = verdictColor(verdict);
+
+  var wrap = el('score-wrap');
+  wrap.className = 'score-wrap ' + verdictClass(verdict);
+
+  el('verdict-sub').textContent = score !== null
+    ? (score >= 8 ? 'High confluence — enter' : score >= 5 ? 'Partial signal — wait' : 'Insufficient signals')
+    : '—';
+
+  // Patterns
+  var list = el('pattern-list');
+  list.innerHTML = '';
+  if (d.patterns && d.patterns.length > 0) {
+    d.patterns.forEach(function(p) {
+      var isBull = p.signal.includes('BULLISH');
+      var isBear = p.signal.includes('BEARISH');
+      var cls    = isBull ? 'bull' : isBear ? 'bear' : 'neut';
+      var item   = document.createElement('div');
+      item.className = 'pattern-item ' + cls;
+      item.innerHTML =
+        '<div>' +
+          '<div class="pat-name">' + p.name + '</div>' +
+          '<div class="pat-signal">' + p.signal + '</div>' +
+        '</div>' +
+        '<div style="text-align:right">' +
+          '<div class="pat-date">' + p.date + '</div>' +
+          '<div class="pat-strength" style="color:' + (isBull ? 'var(--green)' : isBear ? 'var(--red)' : 'var(--muted)') + '">' +
+            '&#9733;'.repeat(p.strength) +
+          '</div>' +
+        '</div>';
+      list.appendChild(item);
+    });
+  } else {
+    list.innerHTML = '<span class="pat-none">No patterns detected in the last 5 candles.</span>';
+  }
+
+  // Build copy prompt
+  buildPrompt(d);
+}
+
+// ── Render analysis ───────────────────────────────────────────────────────────
+function renderAnalysis() {
+  var a = window.ANALYSIS_DATA;
+  if (!a) {
+    // Clear stale analysis from previous asset
+    ['dec-decision','dec-confidence','dec-entry','dec-sl','dec-t1','dec-t2','dec-rr','dec-score'].forEach(function(id){
+      var e = el(id); if (e) { e.textContent = '—'; e.className = 'dec-val'; }
+    });
+    el('analysis-text').textContent = 'No AI analysis yet for this asset.';
+    el('invalidation-text').style.display = 'none';
+    el('analysis-meta').textContent = '';
+    updateVerdictMini();
+    return;
+  }
+
+  var dec = (a.decision || '').toUpperCase();
+  el('dec-decision').textContent  = dec || '—';
+  el('dec-confidence').textContent = a.confidence || '—';
+  el('dec-entry').textContent     = a.entry || '—';
+  el('dec-sl').textContent        = a.stop_loss || '—';
+  el('dec-t1').textContent        = a.target_1 || '—';
+  el('dec-t2').textContent        = a.target_2 || '—';
+  el('dec-rr').textContent        = a.risk_reward || '—';
+  el('dec-score').textContent     = a.score || '—';
+
+  var decEl = el('dec-decision');
+  decEl.className = 'dec-val ' + (dec === 'BUY' ? 'buy' : dec === 'SELL' ? 'sell' : dec === 'WAIT' ? 'wait' : '');
+
+  el('analysis-text').textContent = a.analysis || '—';
+
+  if (a.invalidation && a.invalidation !== '—') {
+    var inv = el('invalidation-text');
+    inv.textContent = 'Invalidation: ' + a.invalidation;
+    inv.style.display = 'block';
+  }
+
+  if (a.generated && a.generated !== '—') {
+    el('analysis-meta').textContent =
+      'Generated: ' + fmtDate(a.generated) + ' · Model: ' + (a.model || '');
+  }
+
+  updateVerdictMini();
+
+  // Auto-fill stop into position calculator from AI entry/SL
+  if (a.entry && a.stop_loss) {
+    var entryP = parseFloat(a.entry);
+    var slP    = parseFloat(a.stop_loss);
+    if (!isNaN(entryP) && !isNaN(slP) && entryP > 0 && slP > 0) {
+      var pipMult  = (window.PRICES_DATA && window.PRICES_DATA.pip_mult) || 10000;
+      var pipLbl   = (window.PRICES_DATA && window.PRICES_DATA.pip_label) || 'pips';
+      var autoStop = Math.round(Math.abs(entryP - slP) * pipMult);
+      var stopInput = document.getElementById('calc-stop-pips');
+      var stopHint  = document.getElementById('calc-stop-hint');
+      if (stopInput && !stopInput.value) {
+        stopInput.value = autoStop;
+        if (stopHint) stopHint.textContent = '← AI: ' + autoStop + ' ' + pipLbl;
+        calcPosition();
+      }
+    }
+  }
+}
+
+// ── Build prompt ──────────────────────────────────────────────────────────────
+function buildPrompt(d) {
+  if (!d || !d.price) {
+    el('prompt-box').value = 'Indicators not yet available. Run update_prices.py to generate prices-data.js.';
+    return;
+  }
+  var dec      = d.decimals || 5;
+  var rsi      = d.rsi;
+  var rsiLabel = rsi > 70 ? 'OVERBOUGHT (' + rsi.toFixed(1) + ')' : rsi < 30 ? 'OVERSOLD (' + rsi.toFixed(1) + ')' : 'Neutral (' + rsi.toFixed(1) + ')';
+  var macdDir  = d.macd_line > d.macd_signal ? 'Bullish (line above signal)' : 'Bearish (line below signal)';
+  var patterns = d.patterns && d.patterns.length ? d.patterns.map(function(p){ return p.name; }).join(', ') : 'None detected';
+
+  // ── Section 1: Technical indicators ─────────────────────────────────────────
+  var prompt =
+'═══════════════════════════════════════════════\n' +
+(d.symbol || 'GBP/USD') + ' SWING TRADE ANALYSIS — ' + d.date + '\n' +
+'═══════════════════════════════════════════════\n\n' +
+'── TECHNICAL INDICATORS (pre-calculated) ──\n' +
+'  Price:       ' + d.price.toFixed(dec) + '\n' +
+'  ATR(14):     ' + d.atr.toFixed(dec) + ' (' + d.atr_pips + ' ' + (d.pip_label || 'pips') + ') — typical daily range\n' +
+'  EMA 50:      ' + d.ema50.toFixed(dec) + '\n' +
+'  EMA 200:     ' + d.ema200.toFixed(dec) + '\n' +
+'  Trend:       ' + d.trend + '\n' +
+'  RSI(14):     ' + rsiLabel + '\n' +
+'  RSI Div:     ' + (d.divergence || 'None') + '\n' +
+'  MACD:        ' + macdDir + '  |  Histogram: ' + (d.macd_hist >= 0 ? '+' : '') + d.macd_hist.toFixed(5) + '\n' +
+'  Patterns:    ' + patterns + '\n' +
+'  Score:       ' + d.score + '/10\n';
+
+  // ── Section 2: Existing AI verdict ───────────────────────────────────────────
+  var slug = CURRENT_ASSET || 'gbpusd';
+  var ai   = window['ANALYSIS_DATA_' + slug.toUpperCase()] || window.ANALYSIS_DATA;
+  if (ai && ai.decision && ai.decision !== 'N/A') {
+    prompt +=
+'\n── AI VERDICT (DeepSeek, generated ' + (ai.generated || '').slice(0,10) + ') ──\n' +
+'  Decision:    ' + ai.decision + '  (Confidence: ' + ai.confidence + ')\n' +
+'  Entry:       ' + ai.entry + '\n' +
+'  Stop Loss:   ' + ai.stop_loss + '\n' +
+'  Target 1:    ' + ai.target_1 + '\n' +
+'  Target 2:    ' + ai.target_2 + '\n' +
+'  Risk/Reward: ' + ai.risk_reward + '\n' +
+'  Score:       ' + ai.score + '\n' +
+'  Invalidation: ' + ai.invalidation + '\n';
+  }
+
+  // ── Section 3: Economic calendar ────────────────────────────────────────────
+  var cal   = window.CALENDAR_DATA;
+  var today = new Date().toISOString().slice(0, 10);
+  if (cal && cal.events && cal.events.length) {
+    prompt += '\n── HIGH-IMPACT EVENTS (this week) ──\n';
+    cal.events.forEach(function(e) {
+      var todayMark = e.date === today ? ' ← TODAY' : '';
+      var fc = e.forecast ? '  Forecast: ' + e.forecast : '';
+      var pr = e.previous ? '  Previous: ' + e.previous : '';
+      prompt += '  ' + e.date + ' ' + e.time + ' UTC  [' + e.currency + ']  ' + e.event + fc + pr + todayMark + '\n';
+    });
+  }
+
+  // ── Section 4: Recent News ───────────────────────────────────────────────────
+  var news = window.NEWS_DATA;
+  if (news && news.assets) {
+    var newsItems = news.assets[slug] || [];
+    if (newsItems.length) {
+      prompt += '\n── RECENT NEWS (' + (d.symbol || slug.toUpperCase()) + ') ──\n';
+      newsItems.slice(0, 3).forEach(function(a) {
+        prompt += '  • [' + a.time_published + '] ' + a.title + '\n';
+      });
+    }
+  }
+
+  // ── Section 5: Task ──────────────────────────────────────────────────────────
+  prompt +=
+'\n── YOUR TASK ──\n' +
+'Using all the above context:\n' +
+'  1. Identify any chart patterns (triangles, flags, H&S, wedges)\n' +
+'  2. Mark key support and resistance levels\n' +
+'  3. Factor in the calendar events — are any in the next 24–48h?\n' +
+'  4. Consider news sentiment as a confluence factor\n' +
+'  5. Confirm or revise the AI verdict above\n' +
+'  6. Final output: entry, stop loss, target 1, target 2, verdict (BUY/SELL/WAIT)\n\n' +
+'[PASTE YOUR OHLC JSON BELOW THIS LINE IF AVAILABLE]';
+
+  el('prompt-box').value = prompt;
+}
+
+// ── Copy ──────────────────────────────────────────────────────────────────────
+function copyPrompt() {
+  var box = el('prompt-box');
+  navigator.clipboard.writeText(box.value).then(function() {
+    var btn = document.querySelector('.copy-btn');
+    btn.textContent = 'Copied!';
+    btn.classList.add('copied');
+    setTimeout(function(){ btn.textContent = 'Copy Prompt'; btn.classList.remove('copied'); }, 2000);
+  });
+}
+
+// ── Regime ───────────────────────────────────────────────────────────────────
+function calcRegime(price, ema50, ema200) {
+  if (!price || !ema50 || !ema200) return null;
+  var sep     = Math.abs(ema50 - ema200) / price * 100; // EMA separation as % of price
+  var bullish = ema50 > ema200;
+  if (sep >= 0.3) return { label: 'TRENDING ' + (bullish ? '↑' : '↓'), cls: bullish ? 'regime-trending-up' : 'regime-trending-dn' };
+  if (sep <= 0.10) return { label: 'RANGING',        cls: 'regime-ranging' };
+  return             { label: 'CONSOLIDATING',        cls: 'regime-consol' };
+}
+
+// ── Position Size Calculator ──────────────────────────────────────────────────
+function calcPosition() {
+  var currency = document.getElementById('calc-currency').value;
+  var balance  = parseFloat(document.getElementById('calc-balance').value);
+  var riskPct  = parseFloat(document.getElementById('calc-risk-pct').value);
+  var stopPips = parseFloat(document.getElementById('calc-stop-pips').value);
+
+  function setOut(id, val) {
+    var e = document.getElementById(id);
+    if (!e) return;
+    e.textContent = val;
+    e.className = 'calc-result-val' + (val === '—' ? ' empty' : '');
+  }
+
+  if (!balance || !riskPct || !stopPips || stopPips <= 0 || balance <= 0) {
+    ['calc-out-risk','calc-out-units','calc-out-micro','calc-out-mini','calc-out-lots'].forEach(function(id){ setOut(id,'—'); });
+    return;
+  }
+
+  var d        = window.PRICES_DATA || {};
+  var price    = d.price    || 1.3;
+  var pipValue = d.pip_value || 0.0001;  // USD per unit per pip/point
+
+  // Risk in USD
+  var gbpUsd  = (window.PRICES_DATA_GBPUSD && window.PRICES_DATA_GBPUSD.price) || 1.3;   // GBP->USD rate (was wrongly the current asset's price)
+  var riskUSD = currency === 'gbp' ? balance * gbpUsd * riskPct / 100 : balance * riskPct / 100;
+  var units   = riskUSD / (stopPips * pipValue);
+
+  var riskDisp = currency === 'gbp'
+    ? '£' + (balance * riskPct / 100).toFixed(2) + '  ($' + riskUSD.toFixed(2) + ')'
+    : '$' + riskUSD.toFixed(2);
+
+  setOut('calc-out-risk',  riskDisp);
+  setOut('calc-out-units', Math.round(units).toLocaleString() + ' units');
+  setOut('calc-out-micro', (units / 1000).toFixed(2) + ' lots');
+  setOut('calc-out-mini',  (units / 10000).toFixed(2) + ' lots');
+  setOut('calc-out-lots',  (units / 100000).toFixed(3) + ' lots');
+}
+
+// ── Calendar ──────────────────────────────────────────────────────────────────
+function renderCalendar() {
+  var cal = window.CALENDAR_DATA;
+  if (!cal || !cal.events) return;
+
+  var events = cal.events;
+  var today  = new Date().toISOString().slice(0, 10);
+
+  // Warning banner for today's events
+  var todayEvents = events.filter(function(e) { return e.date === today; });
+  var warnDiv = el('calendar-warning');
+  var warnEvts = el('calendar-warning-events');
+  if (todayEvents.length > 0 && warnDiv && warnEvts) {
+    var html = '';
+    todayEvents.forEach(function(e) {
+      html += '<div class="cal-event-row">' +
+        '<span class="cal-time">' + (e.time || '—') + ' UTC</span>' +
+        '<span class="cal-ccy">' + e.currency + '</span>' +
+        '<span class="cal-name">' + e.event + '</span>' +
+        (e.forecast ? '<span style="color:var(--muted);margin-left:6px">F: ' + e.forecast + '</span>' : '') +
+        '</div>';
+    });
+    warnEvts.innerHTML = html;
+    warnDiv.style.display = 'flex';
+  }
+
+  // Calendar table card
+  var card = el('calendar-card');
+  var wrap = el('calendar-table-wrap');
+  if (!wrap) return;
+
+  if (events.length === 0) {
+    wrap.innerHTML = '<span class="cal-empty">No high-impact events this week.</span>';
+    if (card) card.style.display = 'block';
+    return;
+  }
+
+  var ccyCls = { 'USD': 'cal-badge-usd', 'GBP': 'cal-badge-gbp', 'EUR': 'cal-badge-eur', 'JPY': 'cal-badge-jpy' };
+
+  var rows = '';
+  events.forEach(function(e) {
+    var isToday = e.date === today;
+    var isPast  = e.past && !isToday;
+    var cls = isToday ? ' class="cal-today-row"' : (isPast ? ' class="cal-past-row"' : '');
+    var ccy = e.currency || '';
+    var ccySpan = '<span class="' + (ccyCls[ccy] || '') + '">' + ccy + '</span>';
+    rows += '<tr' + cls + '>' +
+      '<td style="white-space:nowrap"><span class="cal-impact-dot"></span>' +
+        (e.date || '') + (isToday ? ' <strong style="color:var(--yellow);font-size:10px">TODAY</strong>' : (isPast ? ' <span style="color:var(--muted);font-size:10px">PAST</span>' : '')) + '</td>' +
+      '<td style="font-family:var(--mono);color:var(--muted)">' + (e.time || '—') + '</td>' +
+      '<td>' + ccySpan + '</td>' +
+      '<td>' + (e.event || '') + '</td>' +
+      '<td style="font-family:var(--mono);color:var(--muted)">' + (e.forecast || '—') + '</td>' +
+      '<td style="font-family:var(--mono);color:var(--muted)">' + (e.previous || '—') + '</td>' +
+    '</tr>';
+  });
+
+  wrap.innerHTML =
+    '<table class="cal-table">' +
+    '<thead><tr>' +
+    '<th>Date</th><th>Time UTC</th><th>CCY</th><th>Event</th><th>Forecast</th><th>Previous</th>' +
+    '</tr></thead><tbody>' + rows + '</tbody></table>';
+
+  if (card) card.style.display = 'block';
+}
+
+// ── News Sentiment ────────────────────────────────────────────────────────────
+function renderNews(slug, label) {
+  var nd   = window.NEWS_DATA;
+  var card = el('news-card');
+  var list = el('news-list');
+  var lbl  = el('news-asset-label');
+  if (!card || !list) return;
+
+  if (lbl) lbl.textContent = label || 'GBP/USD';
+
+  if (!nd || !nd.assets) { card.style.display = 'none'; return; }
+
+  var articles = nd.assets[slug] || [];
+  if (!articles.length) { card.style.display = 'none'; return; }
+
+  var html = '';
+  articles.forEach(function(a) {
+    html +=
+      '<div class="news-item">' +
+        '<div class="news-body">' +
+          '<div class="news-title"><a href="' + a.url + '" target="_blank" rel="noopener">' + a.title + '</a></div>' +
+          '<div class="news-meta">' + a.source + ' &nbsp;·&nbsp; ' + a.time_published + ' UTC</div>' +
+          (a.summary ? '<div class="news-summary">' + a.summary + (a.summary.length >= 298 ? '…' : '') + '</div>' : '') +
+        '</div>' +
+      '</div>';
+  });
+
+  list.innerHTML = html;
+  card.style.display = 'block';
+}
+
+// ── Util ──────────────────────────────────────────────────────────────────────
+function trendClass(t) {
+  if (!t) return 'trend-neutral';
+  t = t.toUpperCase();
+  if (t.includes('STRONG UPTREND'))   return 'trend-strong-up';
+  if (t.includes('STRONG DOWNTREND')) return 'trend-strong-dn';
+  if (t.includes('BULLISH'))          return 'trend-bull';
+  if (t.includes('BEARISH'))          return 'trend-bear';
+  return 'trend-neutral';
+}
+function rsiColor(v) {
+  if (v > 70) return 'var(--red)';
+  if (v < 30) return 'var(--green)';
+  if (v > 60) return 'var(--orange)';
+  return 'var(--accent)';
+}
+function rsiLabel(v) {
+  if (v > 70) return 'OVERBOUGHT';
+  if (v < 30) return 'OVERSOLD';
+  if (v > 60) return 'Elevated';
+  if (v < 40) return 'Depressed';
+  return 'Neutral';
+}
+function verdictColor(v) {
+  if (!v) return 'var(--muted)';
+  v = v.toUpperCase();
+  if (v.includes('BUY'))   return 'var(--green)';
+  if (v.includes('SELL'))  return 'var(--red)';
+  if (v.includes('WATCH')) return 'var(--yellow)';
+  return 'var(--muted)';
+}
+function verdictClass(v) {
+  if (!v) return '';
+  v = v.toUpperCase();
+  if (v.includes('BUY'))   return 'buy';
+  if (v.includes('SELL'))  return 'sell';
+  if (v.includes('WATCH')) return 'watch';
+  return '';
+}
+
+// ── Forward test ────────────────────────────────────────────────────────────
+function fcStats(recs) {
+  var s = { calls: recs.length, buy: 0, sell: 0, wait: 0, n1: 0, ok1: 0, n5: 0, ok5: 0, lv: 0, t1: 0, stop: 0, open: 0, wn: 0, wbig: 0 };
+  recs.forEach(function(r) {
+    if (r.decision === 'BUY') s.buy++; else if (r.decision === 'SELL') s.sell++; else s.wait++;
+    if (r.decision === 'WAIT') {
+      if (r.h1 && r.h1.big_move !== null && r.h1.big_move !== undefined) { s.wn++; if (r.h1.big_move) s.wbig++; }
+      return;
+    }
+    if (r.h1) { s.n1++; if (r.h1.dir_ok) s.ok1++; }
+    if (r.h5) {
+      s.n5++; if (r.h5.dir_ok) s.ok5++;
+      if (r.stop !== null && r.stop !== undefined) {
+        s.lv++;
+        if (r.h5.first === 't1') s.t1++; else if (r.h5.first === 'stop') s.stop++; else s.open++;
+      }
+    }
+  });
+  return s;
+}
+function fcPct(a, b) { return b ? Math.round(a / b * 100) + '%' : '—'; }
+
+function renderForecast(slug, label) {
+  var card = el('forecast-card');
+  var fd = window.FORECAST_DATA;
+  if (!card) return;
+  var recs = (fd && fd.assets && fd.assets[slug]) || [];
+  if (!recs.length) { card.style.display = 'none'; return; }
+
+  el('fc-asset').textContent = label;
+  var s = fcStats(recs);
+  var tiles = [
+    [s.calls + ' calls', s.buy + ' BUY · ' + s.sell + ' SELL · ' + s.wait + ' WAIT', 'saved and scored'],
+    [fcPct(s.ok1, s.n1), s.ok1 + ' of ' + s.n1, 'BUY/SELL right on direction, next day'],
+    [fcPct(s.ok5, s.n5), s.ok5 + ' of ' + s.n5, 'BUY/SELL right on direction, after 5 days'],
+    [s.lv ? s.t1 + ' / ' + s.stop + ' / ' + s.open : '—', 'target / stop / neither', 'which came first within 5 days (' + s.lv + ' calls)'],
+    [fcPct(s.wbig, s.wn), s.wbig + ' of ' + s.wn, 'WAIT days where price still moved over 1 ATR next day']
+  ];
+  el('fc-tiles').innerHTML = tiles.map(function(t) {
+    return '<div class="fc-tile"><div class="fc-tile-num">' + t[0] + '</div><div class="fc-tile-sub">' + t[1] + '</div><div class="fc-tile-lbl">' + t[2] + '</div></div>';
+  }).join('');
+
+  // All assets together
+  var all = [];
+  Object.keys(fd.assets).forEach(function(k) { all = all.concat(fd.assets[k]); });
+  var a = fcStats(all);
+  el('fc-all').innerHTML = '<b>All assets together:</b> ' + fcPct(a.ok1, a.n1) + ' right next day (' + a.ok1 + ' of ' + a.n1 + '), ' + fcPct(a.ok5, a.n5) + ' right after 5 days (' + a.ok5 + ' of ' + a.n5 + '). It said WAIT on ' + fcPct(a.wait, a.calls) + ' of days.';
+
+  var note = 'A coin flip is right 50% of the time.';
+  if (s.n1 < 30) note = 'Too early to read much into this: only ' + s.n1 + ' scored BUY/SELL calls for this asset, and numbers this small are mostly noise. ' + note;
+  else note += ' Even with ' + s.n1 + ' calls, 5-day windows overlap and the assets tend to move together, so treat the percentages as a rough guide, not proof.';
+  el('fc-note').textContent = note;
+
+  // Recent BUY/SELL calls
+  var rows = recs.filter(function(r) { return r.decision !== 'WAIT'; }).slice(-10).reverse();
+  function cell(h) {
+    if (!h) return '<td class="fc-pend">…</td>';
+    var mv = (h.move_pct > 0 ? '+' : '') + h.move_pct.toFixed(2) + '%';
+    return '<td class="' + (h.dir_ok ? 'fc-ok' : 'fc-bad') + '">' + (h.dir_ok ? '✓ ' : '✗ ') + mv + '</td>';
+  }
+  function plan(r) {
+    if (!r.h5) return '<td class="fc-pend">…</td>';
+    if (r.stop === null || r.stop === undefined) return '<td class="fc-pend">—</td>';
+    var f = r.h5.first;
+    if (f === 't1') return '<td class="fc-ok">target first</td>';
+    if (f === 'stop') return '<td class="fc-bad">stop first' + (r.h5.ambiguous ? '*' : '') + '</td>';
+    return '<td class="fc-pend">neither</td>';
+  }
+  var dp = (window.PRICES_DATA && window.PRICES_DATA.decimals) || 5;
+  el('fc-table').innerHTML = rows.length
+    ? '<table class="fc-tbl"><thead><tr><th>Date</th><th>Call</th><th>Conf.</th><th>Score</th><th>Price</th><th>Next day</th><th>5 days</th><th>Plan (5d)</th></tr></thead><tbody>' +
+      rows.map(function(r) {
+        return '<tr><td>' + r.date + '</td><td class="' + (r.decision === 'BUY' ? 'fc-buy' : 'fc-sell') + '">' + r.decision + '</td><td>' + (r.confidence || '—') +
+          '</td><td>' + (r.score === null || r.score === undefined ? '—' : r.score) + '</td><td>' + Number(r.price).toFixed(dp) + '</td>' + cell(r.h1) + cell(r.h5) + plan(r) + '</tr>';
+      }).join('') + '</tbody></table>'
+    : '<div style="font-size:12px;color:var(--muted)">No BUY or SELL calls yet for this asset.</div>';
+  card.style.display = 'block';
+}
+
+// ── Headlines mentioning Trump (#13) ─────────────────────────────────────────
+function renderTrump() {
+  var card = el('trump-card'), list = el('trump-list');
+  var nd = window.NEWS_DATA;
+  if (!card || !list) return;
+  if (!nd || !('trump' in nd)) { card.style.display = 'none'; return; }   // older news file
+  var names = { gbpusd: 'GBP/USD', eurusd: 'EUR/USD', usdjpy: 'USD/JPY', xauusd: 'Gold', xagusd: 'Silver', spx: 'SPX', oil: 'Oil',
+                '^GSPC': 'S&P 500', 'DX-Y.NYB': 'Dollar index', 'CL=F': 'Oil futures' };
+  function esc(t) { return String(t || '').replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;'); }
+  var items = nd.trump || [];
+  if (!items.length) {
+    list.innerHTML = '<div style="font-size:12px;color:var(--muted)">No headlines mentioning him in the last 14 days of these feeds.</div>';
+  } else {
+    list.innerHTML = items.map(function(a) {
+      var tags = (a.feeds || []).map(function(f) { return '<span class="tr-tag">' + esc(names[f] || f) + '</span>'; }).join('');
+      return '<div class="news-item"><div class="news-body">' +
+        '<div class="news-title"><a href="' + esc(a.url) + '" target="_blank" rel="noopener">' + esc(a.title) + '</a></div>' +
+        '<div class="news-meta">' + esc(a.source) + ' &nbsp;·&nbsp; ' + esc(a.time_published) + ' UTC' + tags + '</div>' +
+        '</div></div>';
+    }).join('');
+  }
+  card.style.display = 'block';
+}
+
+// ── Unusual options activity (#16) ───────────────────────────────────────────
+function renderOptions(slug) {
+  var card = el('opt-card');
+  var od = window.OPTIONS_DATA;
+  if (!card) return;
+  var tk = null, t = null;
+  if (od && od.tickers) Object.keys(od.tickers).forEach(function(k) { if (od.tickers[k].slug === slug) { tk = k; t = od.tickers[k]; } });
+  if (!t) { card.style.display = 'none'; return; }   // only SPY (SPX), USO (oil), SLV (silver)
+  el('opt-asset').textContent = tk + ' options';
+  function usd(v) { return v >= 1e6 ? '$' + (v / 1e6).toFixed(1) + 'M' : '$' + Math.round(v / 1000) + 'k'; }
+  function n(v) { return Number(v).toLocaleString('en-GB'); }
+  var rule = od.rule || { vol_oi_ratio: 3, min_volume: 500 };
+  if (!t.ok) {
+    el('opt-summary').textContent = 'Could not fetch ' + tk + "'s option chain on the last run.";
+    el('opt-table').innerHTML = '';
+  } else {
+    el('opt-summary').innerHTML = '<b>' + t.flagged_count + '</b> of ' + n(t.contracts) + ' ' + tk + ' contracts flagged' +
+      (t.flagged_count ? ' · flagged premium: calls ' + usd(t.flagged_call_premium) + ', puts ' + usd(t.flagged_put_premium) : '') +
+      (t.as_of ? ' · data as of ' + t.as_of : '');
+    var rows = t.flagged || [];
+    el('opt-table').innerHTML = rows.length
+      ? '<table class="fc-tbl"><thead><tr><th>Expiry</th><th>Type</th><th>Strike</th><th>Volume</th><th>Open int.</th><th>Vol/OI</th><th>Price</th><th>Premium</th></tr></thead><tbody>' +
+        rows.map(function(x) {
+          return '<tr><td>' + x.expiry + '</td><td class="' + (x.type === 'call' ? 'fc-buy' : 'fc-sell') + '">' + x.type + '</td><td>' + x.strike +
+            '</td><td>' + n(x.volume) + '</td><td>' + n(x.open_interest) + '</td><td>' + (x.ratio === null ? 'new' : x.ratio + '×') +
+            '</td><td>' + x.price.toFixed(2) + '</td><td>' + usd(x.premium) + '</td></tr>';
+        }).join('') + '</tbody></table>'
+      : '<div style="font-size:12px;color:var(--muted)">Nothing met the rule on the last session.</div>';
+  }
+  el('opt-note').textContent = 'Flagged: volume over ' + rule.vol_oi_ratio + '× open interest (mostly new positions), at least ' + n(rule.min_volume) +
+    ' contracts and ' + usd(t.min_premium || 0) + ' premium. Shows where size went, not who traded or whether they bought or sold: a big call print can be someone selling calls. ' +
+    'Previous US session, from CBOE\'s free delayed data; green/red here is call/put, not bullish/bearish.';
+  card.style.display = 'block';
+}
+
+// ── Up/down-day heatmap (#15) ────────────────────────────────────────────────
+// Each weekday's close vs the previous weekday's close, shaded by the size of the
+// move in units of the previous day's ATR. Saturday/Sunday candles are skipped.
+function hmRows(pd) {
+  if (pd.history && pd.history.length) {
+    return { rows: pd.history.map(function(r) { return { date: r[0], close: r[1], atr: r[2] }; }), full: true };
+  }
+  // Older price files have no history yet: fall back to the 100 chart candles,
+  // with ATR(14) worked out the same way as update_prices.py (Wilder smoothing).
+  var c = pd.candles || [], rows = [], atr = null, prev = null;
+  c.forEach(function(k, i) {
+    var tr = prev === null ? k.high - k.low
+      : Math.max(k.high - k.low, Math.abs(k.high - prev), Math.abs(k.low - prev));
+    atr = atr === null ? tr : atr + (tr - atr) / 14;
+    rows.push({ date: k.date, close: k.close, atr: i >= 13 ? atr : null });
+    prev = k.close;
+  });
+  return { rows: rows, full: false };
+}
+
+function hmDow(date) { return new Date(date + 'T12:00:00Z').getUTCDay(); }   // 0 Sun … 6 Sat
+
+function hmDays(rows) {
+  var wk = rows.filter(function(r) { var d = hmDow(r.date); return d >= 1 && d <= 5; });
+  var days = [];
+  for (var i = 1; i < wk.length; i++) {
+    var p = wk[i - 1], r = wk[i], mv = r.close - p.close;
+    days.push({ date: r.date, close: r.close, move: mv, pct: mv / p.close * 100,
+                ratio: p.atr ? mv / p.atr : null });
+  }
+  return { days: days, skipped: rows.length - wk.length };
+}
+
+function hmClass(d) {
+  if (d.move === 0) return 'hm-z';
+  var a = d.ratio === null ? 0.5 : Math.abs(d.ratio);   // no ATR yet: middle shade
+  var lvl = a > 1 ? 3 : a >= 0.3 ? 2 : 1;
+  return (d.move > 0 ? 'hm-g' : 'hm-r') + lvl;
+}
+
+function hmStats(days) {
+  var s = { n: days.length, up: 0, down: 0, flat: 0, sumUp: 0, sumDn: 0, best: null, worst: null,
+            runUp: 0, runDn: 0, runUpEnd: '', runDnEnd: '', cur: 0, curSign: 0 };
+  var run = 0, sign = 0;
+  days.forEach(function(d) {
+    var sg = d.move > 0 ? 1 : d.move < 0 ? -1 : 0;
+    if (sg > 0) { s.up++; s.sumUp += d.pct; } else if (sg < 0) { s.down++; s.sumDn += d.pct; } else s.flat++;
+    if (!s.best || d.pct > s.best.pct) s.best = d;
+    if (!s.worst || d.pct < s.worst.pct) s.worst = d;
+    run = (sg !== 0 && sg === sign) ? run + 1 : (sg !== 0 ? 1 : 0);
+    sign = sg;
+    if (sg > 0 && run > s.runUp) { s.runUp = run; s.runUpEnd = d.date; }
+    if (sg < 0 && run > s.runDn) { s.runDn = run; s.runDnEnd = d.date; }
+  });
+  s.cur = run; s.curSign = sign;
+  return s;
+}
+
+function hmFmtDate(date, withYear) {
+  var d = new Date(date + 'T12:00:00Z');
+  var o = { day: 'numeric', month: 'short', timeZone: 'UTC' };
+  if (withYear) { o.year = 'numeric'; o.weekday = 'short'; }
+  return d.toLocaleDateString('en-GB', o);
+}
+
+function hmMoveText(d, pd) {
+  var pm = pd.pip_mult || 1, lbl = pd.pip_label || 'pts', dp = pd.decimals || 5;
+  var units = d.move * pm;
+  var u = (units > 0 ? '+' : '') + (pm === 1 ? units.toFixed(2) : units.toFixed(1)) + ' ' + lbl;
+  var pc = (d.pct > 0 ? '+' : '') + d.pct.toFixed(2) + '%';
+  var at = d.ratio === null ? '' : ' · ' + Math.abs(d.ratio).toFixed(1) + '× ATR';
+  return hmFmtDate(d.date, true) + ' · close ' + Number(d.close).toFixed(dp) + ' · ' + u + ' (' + pc + ')' + at;
+}
+
+function renderHeatmap(label) {
+  var card = el('hm-card');
+  var pd = window.PRICES_DATA;
+  if (!card) return;
+  if (!pd || !(pd.history || pd.candles)) { card.style.display = 'none'; return; }
+  var src = hmRows(pd), res = hmDays(src.rows), days = res.days;
+  if (days.length < 5) { card.style.display = 'none'; return; }
+  el('hm-asset').textContent = label;
+
+  // Columns = weeks (Mon–Fri), oldest on the left
+  function monday(date) {
+    var d = new Date(date + 'T12:00:00Z');
+    d.setUTCDate(d.getUTCDate() - (d.getUTCDay() + 6) % 7);
+    return d.toISOString().slice(0, 10);
+  }
+  var byDate = {};
+  days.forEach(function(d, i) { byDate[d.date] = i; });
+  var start = new Date(monday(days[0].date) + 'T12:00:00Z');
+  var end = new Date(monday(days[days.length - 1].date) + 'T12:00:00Z');
+  var html = '<div class="hm-col hm-axis"><div class="hm-mon"></div>' +
+    ['Mon', '', 'Wed', '', 'Fri'].map(function(t) { return '<div class="hm-cell">' + t + '</div>'; }).join('') + '</div>';
+  var lastMonth = '';
+  for (var w = new Date(start); w <= end; w.setUTCDate(w.getUTCDate() + 7)) {
+    var col = '', mon = '';
+    for (var k = 0; k < 5; k++) {
+      var dd = new Date(w); dd.setUTCDate(dd.getUTCDate() + k);
+      var ds = dd.toISOString().slice(0, 10);
+      var m = dd.toLocaleDateString('en-GB', { month: 'short', timeZone: 'UTC' });
+      if (k === 0 && m !== lastMonth) { mon = m; lastMonth = m; }
+      if (byDate[ds] !== undefined) {
+        var d = days[byDate[ds]];
+        col += '<button type="button" class="hm-cell ' + hmClass(d) + '" data-i="' + byDate[ds] + '" title="' + hmMoveText(d, pd) + '" aria-label="' + hmMoveText(d, pd) + '"></button>';
+      } else {
+        col += '<div class="hm-cell hm-none" title="' + ds + ': no data"></div>';
+      }
+    }
+    html += '<div class="hm-col"><div class="hm-mon">' + mon + '</div>' + col + '</div>';
+  }
+  var grid = el('hm-grid');
+  grid.innerHTML = html;
+  var detail = el('hm-detail');
+  detail.textContent = 'Tap or hover a day for its close and move. Latest: ' + hmMoveText(days[days.length - 1], pd);
+  grid.onclick = function(e) {
+    var b = e.target.closest('button.hm-cell');
+    if (!b) return;
+    grid.querySelectorAll('.hm-sel').forEach(function(x) { x.classList.remove('hm-sel'); });
+    b.classList.add('hm-sel');
+    detail.textContent = hmMoveText(days[+b.dataset.i], pd);
+  };
+
+  el('hm-legend').innerHTML = '<span class="hm-key">Down <span class="hm-cell hm-r3"></span><span class="hm-cell hm-r2"></span><span class="hm-cell hm-r1"></span>' +
+    '<span class="hm-cell hm-g1"></span><span class="hm-cell hm-g2"></span><span class="hm-cell hm-g3"></span> Up</span>' +
+    '<span>pale: move under 0.3× ATR · mid: 0.3–1× · solid: over 1×</span>';
+
+  var s = hmStats(days);
+  function pc(v) { return (v > 0 ? '+' : '') + v.toFixed(2) + '%'; }
+  var curTxt = s.curSign === 0 ? 'flat' : s.cur + ' ' + (s.curSign > 0 ? 'up' : 'down') + (s.cur === 1 ? ' day' : ' days');
+  var tiles = [
+    [Math.round(s.up / s.n * 100) + '%', s.up + ' up · ' + s.down + ' down' + (s.flat ? ' · ' + s.flat + ' flat' : ''), 'days that closed up'],
+    [curTxt, 'to ' + hmFmtDate(days[days.length - 1].date), 'current run'],
+    [s.runUp + ' / ' + s.runDn, 'up to ' + hmFmtDate(s.runUpEnd) + ' / down to ' + hmFmtDate(s.runDnEnd), 'longest up run / longest down run (days)'],
+    [pc(s.best.pct), hmFmtDate(s.best.date, true), 'best day'],
+    [pc(s.worst.pct), hmFmtDate(s.worst.date, true), 'worst day'],
+    [(s.up ? pc(s.sumUp / s.up) : '—') + ' / ' + (s.down ? pc(s.sumDn / s.down) : '—'), 'average up day / average down day', 'size of a typical up vs down day']
+  ];
+  el('hm-tiles').innerHTML = tiles.map(function(t) {
+    return '<div class="fc-tile"><div class="fc-tile-num">' + t[0] + '</div><div class="fc-tile-sub">' + t[1] + '</div><div class="fc-tile-lbl">' + t[2] + '</div></div>';
+  }).join('');
+
+  var note = 'This shows what happened, not a pattern to trade: runs and "red Mondays" over one window are mostly chance. ' +
+    'Covers ' + s.n + ' trading days, ' + hmFmtDate(days[0].date, true) + ' to ' + hmFmtDate(days[days.length - 1].date, true) + '.';
+  if (!src.full) note += ' Only the last ' + src.rows.length + ' candles are saved so far; a full year appears after the next daily price update.';
+  if (res.skipped) note += ' The data has ' + res.skipped + ' Saturday/Sunday candles; they are left out, so Monday is compared with Friday.';
+  el('hm-note').textContent = note;
+
+  card.style.display = 'block';
+  var sc = el('hm-scroll');
+  sc.scrollLeft = sc.scrollWidth;   // newest weeks in view
+}
+
+// ── Init ──────────────────────────────────────────────────────────────────────
+switchAsset(CURRENT_ASSET);   // loads saved asset, swaps globals, renders everything (incl. news)
+renderCalendar();              // show economic calendar (asset-independent)
+</script>
+<script>
+new MutationObserver(function(){ if (typeof initChart === 'function') initChart(); })
+  .observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+</script>
+</div>
+</div>
+<div class="drawer-overlay" id="drawer-overlay" onclick="if(event.target===this)closeDrawer()">
+  <div class="drawer left-rail"></div>
+</div>
+<script>
+function openDrawer()  { document.getElementById('drawer-overlay').classList.add('open'); }
+function closeDrawer() { document.getElementById('drawer-overlay').classList.remove('open'); }
+</script>
+<script src="../nav.js"></script>
+</body>
+</html>

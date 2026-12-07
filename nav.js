@@ -8,12 +8,13 @@
    (markets/<id>/, sectors/<id>/); themes and All one folder deep. */
 
 const _RAIL_TOP = [
-  { key: 'hub',   label: 'Stock Hub',    icon: '⊞',  path: 'index.html' },
-  { key: 'rss',   label: 'News Feed',    icon: '📰', path: 'news.html' },
-  { key: 'track', label: 'Track Record', icon: '🏁', path: 'track-record.html' },
+  { key: 'hub',     label: 'Stock Hub',    icon: '⊞',  path: 'index.html' },
+  { key: 'trading', label: 'Trading Hub',  icon: '📈', path: 'trading/index.html' },
+  { key: 'rss',     label: 'News Feed',    icon: '📰', path: 'news.html' },
+  { key: 'track',   label: 'Track Record', icon: '🏁', path: 'track-record.html' },
   { key: 'situations', label: 'Situations', icon: '🧭', path: 'situations.html' },
   { key: 'calendar',   label: 'Calendar',   icon: '📅', path: 'calendar.html' },
-  { key: 'all',   label: 'All Stocks',   icon: '🌐', path: 'All/index.html' },
+  { key: 'all',     label: 'All Stocks',   icon: '🌐', path: 'All/index.html' },
 ];
 const _RAIL_SECTIONS = [
   { title: 'Markets', items: [
@@ -62,37 +63,45 @@ const _SECTOR_PAGES = [
   { key: 'charts',     label: 'Charts',    icon: '📈', file: 'charts.html' },
   { key: 'calculator', label: 'What-If',   icon: '🧮', file: 'calculator.html' },
 ];
+const _TRADING_PAGES = [
+  { key: 'overview',     label: 'Overview',     icon: '📊', file: 'index.html' },
+  { key: 'trade-log',    label: 'Trade Log',    icon: '📓', file: 'trade-log.html' },
+  { key: 'encyclopedia', label: 'Encyclopedia', icon: '📚', file: 'encyclopedia.html' },
+  { key: 'traders',      label: 'Traders',      icon: '🏆', file: 'traders.html' },
+];
 // Page types a market/sector group doesn't have (none since #88 PR 8 gave them signal runs)
 const _GROUP_NO_PAGES = [];
 const _THEMES = ['AI', 'Biotech', 'Defence', 'Tech', 'Crypto', 'Energy', 'MegaCap'];
-const _KNOWN_PAGES = ['index', 'metrics', 'news', 'signals', 'heatmap', 'charts', 'calculator'];
+const _KNOWN_PAGES = ['index', 'metrics', 'news', 'signals', 'heatmap', 'charts', 'calculator', 'trade-log', 'encyclopedia', 'traders'];
 
-/* Where am I? { theme, group, inAll, file, root } — handles Cloudflare's clean URLs
-   (/AI/, /AI/metrics, /markets/sp500/heatmap). */
+/* Where am I? { theme, group, inAll, inTrading, file, root } — handles Cloudflare's clean URLs
+   (/AI/, /AI/metrics, /markets/sp500/heatmap, /trading/, /trading/trade-log). */
 function _navWhere() {
   const parts = location.pathname.replace(/^\//, '').split('/').filter(Boolean);
   const theme = _THEMES.find(s => parts[0] === s) || null;
   const inAll = parts[0] === 'All';
+  const inTrading = parts[0] === 'trading';
   const group = (parts[0] === 'markets' || parts[0] === 'sectors') && parts[1] ? parts[0] + '/' + parts[1] : null;
   const raw = parts[parts.length - 1] || '';
   const ext = _KNOWN_PAGES.includes(raw) ? raw + '.html' : raw;
-  const atFolder = !raw || _THEMES.includes(raw) || raw === 'All' || (group && parts.length === 2);
+  const atFolder = !raw || _THEMES.includes(raw) || raw === 'All' || raw === 'trading' || (group && parts.length === 2);
   const file = atFolder ? 'index.html' : ext;
-  const root = group ? '../../' : (theme || inAll) ? '../' : '';
-  return { theme, group, inAll, file, root };
+  const root = group ? '../../' : (theme || inAll || inTrading) ? '../' : '';
+  return { theme, group, inAll, inTrading, file, root };
 }
 
 function buildNav() {
-  const { theme, group, inAll, file, root } = _navWhere();
+  const { theme, group, inAll, inTrading, file, root } = _navWhere();
   const inSection = theme || inAll || group;
-  const isHub = !inSection && file === 'index.html';
-  const isRSS = !inSection && file === 'news.html';
-  const isTrack = !inSection && (file === 'track-record.html' || file === 'track-record');
-  const isSituations = !inSection && (file === 'situations.html' || file === 'situations');
-  const isCalendar = !inSection && (file === 'calendar.html' || file === 'calendar');
-  const isGlossary = !inSection && (file === 'glossary.html' || file === 'glossary');
+  const isHub = !inSection && !inTrading && file === 'index.html';
+  const isRSS = !inSection && !inTrading && file === 'news.html';
+  const isTrack = !inSection && !inTrading && (file === 'track-record.html' || file === 'track-record');
+  const isSituations = !inSection && !inTrading && (file === 'situations.html' || file === 'situations');
+  const isCalendar = !inSection && !inTrading && (file === 'calendar.html' || file === 'calendar');
+  const isGlossary = !inSection && !inTrading && (file === 'glossary.html' || file === 'glossary');
   const groupItem = group && _RAIL_ITEMS.find(p => p.group === group);
-  const activeKey = isHub ? 'hub' : isRSS ? 'rss' : isTrack ? 'track' : isSituations ? 'situations' : isCalendar ? 'calendar' : isGlossary ? 'glossary'
+  const activeKey = inTrading ? 'trading'
+    : isHub ? 'hub' : isRSS ? 'rss' : isTrack ? 'track' : isSituations ? 'situations' : isCalendar ? 'calendar' : isGlossary ? 'glossary'
     : inAll ? ((_RAIL_ITEMS.find(p => p.allTheme && p.allTheme === new URLSearchParams(location.search).get('theme')) || {}).key || 'all')
     : groupItem ? groupItem.key : theme;
   const onSubPage = inSection && file !== 'index.html';
@@ -132,6 +141,15 @@ function buildNav() {
       `<span class="nav-icon">${p.icon}</span><span class="nav-label">${p.label}</span></a>`
     ).join('');
     document.querySelectorAll('.nav-panel').forEach(el => { el.innerHTML = navPanelHTML; });
+  } else if (inTrading) {
+    const TRADING_MAP = { 'index.html': 'overview', 'trade-log.html': 'trade-log',
+      'encyclopedia.html': 'encyclopedia', 'traders.html': 'traders' };
+    const currentPage = TRADING_MAP[file] || 'overview';
+    const navPanelHTML = _TRADING_PAGES.map(p =>
+      `<a class="nav-link${p.key === currentPage ? ' active' : ''}" href="${p.file}">` +
+      `<span class="nav-icon">${p.icon}</span><span class="nav-label">${p.label}</span></a>`
+    ).join('');
+    document.querySelectorAll('.nav-panel, .trading-subnav').forEach(el => { el.innerHTML = navPanelHTML; });
   }
 }
 

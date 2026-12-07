@@ -45,6 +45,9 @@ jobs:
           pip install -q pyyaml requests
           python -m unittest discover -s history -t .
 
+      - name: Trading Hub bot tests
+        run: python -m unittest discover -s trading/bots -p "test_*.py"
+
       - name: Export contract test (fields the portfolio reads)
         run: python -m unittest monitoring/test_export_contract.py
 
