@@ -30,6 +30,7 @@ theme and "on Trading 212" filters kept in the URL.
 | Page | What | URL |
 |---|---|---|
 | Stock Hub | Market overview, group heatmap, top picks | [stocks-4qw.pages.dev](https://stocks-4qw.pages.dev/) |
+| Trading Hub | Swing/FX overview, Futures toolkit (`ES`/`NQ`/`GC`/`CL`/`6E`/`6B`), Options toolkit (`SPY`/`QQQ`/`IWM`/`GLD`/`USO`/`SLV`), Trade Log, Encyclopedia &amp; Traders | [trading/](https://stocks-4qw.pages.dev/trading/) |
 | Situations | Unresolved events with the AI's odds of each outcome; scored after 30 days | [situations.html](https://stocks-4qw.pages.dev/situations.html) |
 | Track Record | Every pick scored at 1 week / 1 month / 3 months vs the S&P 500, in £, vs local indexes, and each AI run vs random | [track-record.html](https://stocks-4qw.pages.dev/track-record.html) |
 | Stock Calendar | Per-stock 12-month green/red trading-day grid built nightly from history DB | [calendar.html](https://stocks-4qw.pages.dev/calendar.html) |
@@ -47,7 +48,8 @@ theme and "on Trading 212" filters kept in the URL.
   - Situations after each price run (`generate-situations.yml`);
   - AI picks Mon / Wed / Fri 08:00 (`generate-signals.yml`: 15 runs — 11 sectors, FTSE 100, AI, Defence,
     Crypto; S&P 500, Nasdaq-100 and Europe pages show the sector runs' picks);
-  - news feed, daily export 21:30, history + track record after the export.
+  - news feed, daily export 21:30, history + track record after the export;
+  - Trading Hub (`trading/`): 3×/day weekday session-open refreshes (`07:30 / 13:30 / 21:30 UTC`, `trading-prices.yml` — FX/macro, futures sessions &amp; CFTC COT, CBOE options analytics &amp; unusual flow), plus daily AI analysis after the London-open run (`trading-analysis.yml`).
 - **History** (Cloudflare D1, `history/`): daily bars (`yahoo_client.py`), every pick and the list each run chose from, quarterly SEC EDGAR fundamentals (weekly local PC job, `#87`), and nightly `calendar/` data.
 - **Pages** are static files on Cloudflare Pages. Repeated pages are generated from templates by
   `site/build.py` (CI fails if a generated page is out of date); a page check loads every page at desktop and
