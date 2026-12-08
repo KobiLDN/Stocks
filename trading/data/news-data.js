@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated": "2026-12-08T20:06:55Z",
+  "generated": "2026-12-08T20:07:43Z",
   "assets": {
     "gbpusd": [
       {

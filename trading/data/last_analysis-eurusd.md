@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
 **Date:** 2026-12-09
-**Generated:** 2026-12-08T20:06:30Z
+**Generated:** 2026-12-08T20:07:25Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -15,27 +15,27 @@
 | **Entry** | 1.08649 |
 | **Stop Loss** | 1.08067 |
 | **Target 1** | 1.09231 |
-| **Target 2** | 1.09800 |
-| **Risk/Reward** | 1:2.3 |
-| **Score** | 7/10 |
+| **Target 2** | 1.09813 |
+| **Risk/Reward** | 1:1.98 |
+| **Score** | 8/10 |
 | **Support** | 1.08067, 1.07485, 1.069 |
-| **Resistance** | 1.09231, 1.098, 1.1045 |
+| **Resistance** | 1.09231, 1.09813, 1.104 |
 
 ---
 
 ## Analysis
 
-The price at 1.08649 is deeply below both the EMA 50 (1.10825) and EMA 200 (1.1378), confirming the STRONG DOWNTREND. However, the RSI at 33.7 is in neutral territory but approaching oversold, and the RSI Divergence is BULLISH — meaning price is making lower lows while RSI is making higher lows, a classic sign of bearish exhaustion. The MACD histogram is positive (+0.000259) and the MACD line is above the signal line, indicating early momentum shift. The Morning Star candlestick pattern (single bullish reversal candle) followed by a Hanging Man (potential bearish continuation) suggests indecision but the Morning Star is the more structurally significant pattern after a downtrend.
+The price at 1.08649 is well below both the EMA 50 (1.10825) and EMA 200 (1.1378), confirming the strong downtrend. However, the RSI at 33.7 is in neutral territory but trending toward oversold, and the RSI divergence is bullish, indicating that momentum may be shifting. The MACD is bullish with the line above the signal and a positive histogram (+0.000259), which directly conflicts with the downtrend. This divergence between price trend and momentum indicators suggests a potential trend exhaustion or reversal setup.
 
-No clear triangle, flag, or double top/bottom patterns are immediately visible. The nearest support is the ATR-based level at 1.08067 (price minus one ATR), with further supports at 1.07485 and 1.06900. Resistance levels above are 1.09231 (price plus one ATR), 1.09800 (psychological round number), and 1.10450 (approaching EMA 50). The RSI and MACD are diverging from the trend — RSI Divergence is bullish and MACD is bullish, while the price trend is bearish. This creates a contrarian setup: the trend says sell, but the momentum indicators say buy. Given the signal score of 8/10, this is a high-probability counter-trend bounce trade.
+The candlestick patterns—Morning Star and Hanging Man—are both reversal signals. A Morning Star at the bottom of a downtrend is a strong bullish reversal indicator, while a Hanging Man (a bearish pattern) appearing after a Morning Star could indicate a failed attempt to break lower, reinforcing the likelihood of a bounce. No clear triangle, flag, or double top/bottom patterns are immediately evident, but the sequence of reversal candles alone is compelling.
 
-The best trade setup is a counter-trend BUY targeting a retracement toward the EMA 50. Entry at 1.08649, stop-loss at 1.08067 (one ATR below), target 1 at 1.09231 (one ATR above), target 2 at 1.09800. Risk/reward is approximately 1:2.3 (58 pips risk vs 134 pips total potential reward). The score is revised to 7/10 because while the indicators are bullish, the strong downtrend adds risk to any long position.
+The confluence of a bullish MACD, bullish RSI divergence, and reversal candlestick patterns against the strong downtrend creates a classic contrarian swing trade setup. The key support level is the ATR-based stop-loss at 1.08067 (price minus ATR), with further support at 1.07485. Resistance levels are set at 1.09231 (price plus ATR) and 1.09813 (price plus 2x ATR). The risk-reward ratio of approximately 1:1.98 favors the long side, as the stop-loss is tight while targets are within a reasonable swing range.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price breaks below 1.08067 (stop-loss) or if the next candle closes as a bearish continuation pattern (e.g., another Hanging Man or Bearish Engulfing) without a prior bullish reversal confirmation.
+This setup is invalidated if the next daily candle closes below 1.08067, confirming the downtrend has resumed with fresh momentum and breaking the reversal candlestick sequence.
 
 ---
 
