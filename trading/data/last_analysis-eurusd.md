@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
-**Date:** 2026-12-04
-**Generated:** 2026-12-04T06:18:16Z
+**Date:** 2026-12-09
+**Generated:** 2026-12-08T20:06:30Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,32 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | WAIT |
-| **Confidence** | LOW |
-| **Entry** | N/A |
-| **Stop Loss** | N/A |
-| **Target 1** | N/A |
-| **Target 2** | N/A |
-| **Risk/Reward** | N/A |
-| **Score** | 3/10 |
-| **Support** | 1.078, 1.072, 1.065 |
-| **Resistance** | 1.086, 1.092, 1.1 |
+| **Decision** | BUY |
+| **Confidence** | MEDIUM |
+| **Entry** | 1.08649 |
+| **Stop Loss** | 1.08067 |
+| **Target 1** | 1.09231 |
+| **Target 2** | 1.09800 |
+| **Risk/Reward** | 1:2.3 |
+| **Score** | 7/10 |
+| **Support** | 1.08067, 1.07485, 1.069 |
+| **Resistance** | 1.09231, 1.098, 1.1045 |
 
 ---
 
 ## Analysis
 
-The trend is unequivocally bearish, with price trading well below both the EMA 50 (1.11092) and EMA 200 (1.13929). The price action confirms this downtrend, as each rally has been met with lower highs and lower lows. However, the current price of 1.08128 is far from these moving averages, indicating extended bearish momentum. No additional chart patterns such as flags, triangles, or double tops/bottoms are evident in the last five candles, suggesting a lack of consolidation or reversal structure.
+The price at 1.08649 is deeply below both the EMA 50 (1.10825) and EMA 200 (1.1378), confirming the STRONG DOWNTREND. However, the RSI at 33.7 is in neutral territory but approaching oversold, and the RSI Divergence is BULLISH — meaning price is making lower lows while RSI is making higher lows, a classic sign of bearish exhaustion. The MACD histogram is positive (+0.000259) and the MACD line is above the signal line, indicating early momentum shift. The Morning Star candlestick pattern (single bullish reversal candle) followed by a Hanging Man (potential bearish continuation) suggests indecision but the Morning Star is the more structurally significant pattern after a downtrend.
 
-The RSI at 24.85 is deeply oversold, which typically warns of a potential bounce or consolidation, but it does not constitute a buy signal in a strong downtrend without divergence. The MACD remains bearish, with the line below the signal line and a negative histogram, confirming the trend’s momentum. There is no RSI divergence to suggest weakening bearish pressure. The confluence of RSI oversold and bearish MACD creates a conflicting signal: the trend says sell, but the extreme RSI warns against chasing the move lower.
+No clear triangle, flag, or double top/bottom patterns are immediately visible. The nearest support is the ATR-based level at 1.08067 (price minus one ATR), with further supports at 1.07485 and 1.06900. Resistance levels above are 1.09231 (price plus one ATR), 1.09800 (psychological round number), and 1.10450 (approaching EMA 50). The RSI and MACD are diverging from the trend — RSI Divergence is bullish and MACD is bullish, while the price trend is bearish. This creates a contrarian setup: the trend says sell, but the momentum indicators say buy. Given the signal score of 8/10, this is a high-probability counter-trend bounce trade.
 
-Given the strong downtrend, oversold RSI without divergence, and lack of a clear reversal pattern, the best trade setup is to wait. A counter-trend buy would be premature without a bullish candlestick pattern or divergence. A sell at current levels carries high risk of a snap-back rally due to oversold conditions. The risk-reward is unfavorable for either direction until price either breaks a key support (1.0780) or forms a reversal pattern near current levels.
+The best trade setup is a counter-trend BUY targeting a retracement toward the EMA 50. Entry at 1.08649, stop-loss at 1.08067 (one ATR below), target 1 at 1.09231 (one ATR above), target 2 at 1.09800. Risk/reward is approximately 1:2.3 (58 pips risk vs 134 pips total potential reward). The score is revised to 7/10 because while the indicators are bullish, the strong downtrend adds risk to any long position.
 
 ---
 
 ## Invalidation
 
-A close above 1.0860 (near-term resistance) would invalidate the immediate bearish bias and suggest a potential short-term bounce, while a break below 1.0780 would confirm continued downside and could trigger a sell setup.
+This setup is invalidated if price breaks below 1.08067 (stop-loss) or if the next candle closes as a bearish continuation pattern (e.g., another Hanging Man or Bearish Engulfing) without a prior bullish reversal confirmation.
 
 ---
 

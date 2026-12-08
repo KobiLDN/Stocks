@@ -1,7 +1,7 @@
 # Last AI Analysis — SPY
 
-**Date:** 2026-12-03
-**Generated:** 2026-12-04T06:18:34Z
+**Date:** 2026-12-08
+**Generated:** 2026-12-08T20:06:48Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -17,27 +17,25 @@
 | **Target 1** | N/A |
 | **Target 2** | N/A |
 | **Risk/Reward** | N/A |
-| **Score** | 2/10 |
-| **Support** | 733.64, 726.0, 720.0 |
-| **Resistance** | 747.41, 752.3, 760.0 |
+| **Score** | 1/10 |
+| **Support** | 712.33, 700.0, 690.0 |
+| **Resistance** | 733.27, 744.83, 757.0 |
 
 ---
 
 ## Analysis
 
-Price at 739.18 sits below the 50 EMA (747.41) but above the 200 EMA (733.64), creating a neutral EMA trend. The price action does not confirm a clear directional bias — the recent Hammer candlestick suggests a potential bullish reversal, but it formed below the 50 EMA, which acts as immediate resistance. Without a decisive close above 747.41, the trend remains sideways to slightly bearish. No additional chart patterns (triangles, flags, double tops/bottoms) are evident on the daily timeframe; the structure is choppy and lacks a clear breakout or breakdown setup.
+The trend is confirmed as bearish-biased, with price (724.75) trading well below both the 50 EMA (744.83) and 200 EMA (733.27). The EMA structure is bearish (50 below 200), and price action has not reclaimed either moving average, reinforcing the downtrend. However, the current candle is attempting to bounce from near-term lows, but no bullish reversal pattern has formed in the last five candles, and the signal score is a weak 1/10, indicating a lack of clear entry triggers.
 
-RSI at 49.64 is neutral, showing no overbought/oversold extremes or divergence. MACD is bullish with the line above the signal line and a positive histogram, but this is a weak bullish signal given the price is below the 50 EMA. The divergence between MACD bullishness and price action below key moving averages reduces confluence. The Hammer pattern adds a minor bullish bias, but the overall signal score of 2/10 reflects low conviction — the setup lacks strong trend alignment, volume confirmation, or a clear risk/reward edge.
+RSI at 43.91 is neutral and not oversold, offering no extreme reading to support a contrarian buy. MACD is bullish (line above signal) with a positive histogram, which conflicts with the bearish EMA trend. This divergence between short-term momentum (MACD) and the larger trend (EMAs) suggests a potential bearish retracement or consolidation rather than a trend reversal. No RSI divergence or candlestick patterns are present to tip the scale.
 
-Key support is the 200 EMA at 733.64, followed by the 726.00 area (prior swing low). Resistance is the 50 EMA at 747.41, then 752.30 (recent high) and 760.00 (psychological round number). The best trade setup would be a long only if price breaks and holds above 747.41 with volume, or a short if price breaks below 733.64 with momentum. Currently, neither trigger is met, so waiting is the prudent action.
-
-Risk assessment: The ATR of 13.15 points indicates moderate daily volatility, but the neutral trend and conflicting signals (bullish MACD vs. bearish EMA alignment) create a high probability of whipsaw. Entering now would risk a false breakout or a continuation of the sideways grind. The Hammer pattern could fail if price closes below its low (around 726), which would invalidate the bullish signal.
+Key support lies near 712.33 (prior swing low) and the psychological 700 level. Resistance is stacked at the 200 EMA (733.27) and 50 EMA (744.83). The price is sandwiched between these zones, with no clear breakout or breakdown. The best trade setup would be a short only if price fails to hold above 720 and breaks below 712.33, but currently, no such trigger exists. A long setup is premature without a confirmed reversal pattern or a reclaim of the 200 EMA.
 
 ---
 
 ## Invalidation
 
-A daily close below 733.64 (200 EMA) would invalidate any bullish bias and shift the trend decisively bearish; a daily close above 747.41 (50 EMA) would invalidate the neutral stance and open a long setup.
+N/A
 
 ---
 
