@@ -1,55 +1,40 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-04T06:17:36Z",
-  "date": "2026-12-03",
-  "price": 41.53,
-  "atr": 1.76,
+  "generated": "2026-12-08T20:05:42Z",
+  "date": "2026-12-08",
+  "price": 40.76,
+  "atr": 1.63,
   "atr_pips": 2,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 46.58,
-  "ema200": 54.43,
-  "rsi": 45.08,
-  "macd_line": -2.548339,
-  "macd_signal": -2.953722,
-  "macd_hist": 0.405383,
+  "ema50": 45.96,
+  "ema200": 54.04,
+  "rsi": 42.88,
+  "macd_line": -1.889698,
+  "macd_signal": -2.506794,
+  "macd_hist": 0.617096,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
     {
-      "date": "2026-11-27",
-      "name": "Hammer",
-      "signal": "BULLISH REVERSAL",
-      "strength": 3
+      "date": "2026-12-04",
+      "name": "Bullish Engulfing",
+      "signal": "STRONG BULLISH",
+      "strength": 4
+    },
+    {
+      "date": "2026-12-08",
+      "name": "Evening Star",
+      "signal": "STRONG BEARISH REVERSAL",
+      "strength": 5
     }
   ],
-  "score": 2,
+  "score": 4,
   "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-15",
-      "open": 52.71,
-      "high": 52.9,
-      "low": 51.19,
-      "close": 52.21
-    },
-    {
-      "date": "2026-07-16",
-      "open": 50.91,
-      "high": 51.08,
-      "low": 50.02,
-      "close": 50.39
-    },
-    {
-      "date": "2026-07-17",
-      "open": 49.7,
-      "high": 50.82,
-      "low": 49.61,
-      "close": 50.78
-    },
     {
       "date": "2026-07-20",
       "open": 51.2,
@@ -728,29 +713,30 @@ window.PRICES_DATA_XAGUSD = {
       "high": 42.24,
       "low": 41.48,
       "close": 41.53
+    },
+    {
+      "date": "2026-12-04",
+      "open": 40.82,
+      "high": 41.93,
+      "low": 40.66,
+      "close": 41.72
+    },
+    {
+      "date": "2026-12-07",
+      "open": 40.67,
+      "high": 41.12,
+      "low": 40.28,
+      "close": 40.89
+    },
+    {
+      "date": "2026-12-08",
+      "open": 40.88,
+      "high": 41.23,
+      "low": 40.55,
+      "close": 40.76
     }
   ],
   "history": [
-    [
-      "2025-12-02",
-      53.13,
-      1.48
-    ],
-    [
-      "2025-12-03",
-      53.07,
-      1.44
-    ],
-    [
-      "2025-12-04",
-      51.76,
-      1.48
-    ],
-    [
-      "2025-12-05",
-      52.95,
-      1.52
-    ],
     [
       "2025-12-08",
       52.71,
@@ -1995,6 +1981,21 @@ window.PRICES_DATA_XAGUSD = {
       "2026-12-03",
       41.53,
       1.76
+    ],
+    [
+      "2026-12-04",
+      41.72,
+      1.72
+    ],
+    [
+      "2026-12-07",
+      40.89,
+      1.7
+    ],
+    [
+      "2026-12-08",
+      40.76,
+      1.63
     ]
   ]
 };
