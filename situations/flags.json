@@ -1725,5 +1725,27 @@
 "p_up": 0.7,
 "expected_move": 1.7,
 "lean": "up"
+},
+{
+"id": "SMCI:results",
+"date": "2026-12-08",
+"ticker": "SMCI",
+"type": "results",
+"price_usd": 22.28,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": -2.5,
+"lean": "either way"
+},
+{
+"id": "PL:results",
+"date": "2026-12-08",
+"ticker": "PL",
+"type": "results",
+"price_usd": 10.82,
+"p_big": 0.6,
+"p_up": 0.65,
+"expected_move": -1.7,
+"lean": "up"
 }
 ]

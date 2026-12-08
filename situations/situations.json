@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 15:40",
+ "updated": "2026-12-08 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 23,
+ "count": 25,
  "situations": [
   {
    "ticker": "DOT",
@@ -144,33 +144,56 @@
    "type": "trial",
    "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
    "title": "AstraZeneca weight-loss pill Phase 3 tolerability test",
-   "summary": "AstraZeneca's oral weight-loss drug faces a tolerability test in Phase 3; positive results could boost the stock, while failures could lead to a sharp drop.",
+   "summary": "Phase 3 trial results for AZN's weight-loss drug will test tolerability; outcome could significantly impact stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Positive tolerability, progress",
+     "label": "Passes tolerability test",
+     "probability": 0.65,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Fails tolerability test",
+     "probability": 0.35,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.65,
+   "expected_move": 2.6,
+   "lean": "up",
+   "id": "AZN:trial",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 189.3
+  },
+  {
+   "ticker": "SMCI",
+   "type": "results",
+   "source": "Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First”",
+   "title": "Nvidia's delayed 10-Q filing due Wednesday",
+   "summary": "Nvidia's 10-Q, due Dec 10, may contain details about blocked deals with Super Micro over China fears. The outcome could clarify the extent of regulatory risk for SMCI's business with Nvidia.",
+   "key_date": "2026-12-10",
+   "outcomes": [
+    {
+     "label": "Filing reveals no further SMCI issues",
      "probability": 0.5,
      "move_pct": 10.0
     },
     {
-     "label": "Negative tolerability, program setback",
-     "probability": 0.3,
+     "label": "Filing reveals more blocked deals or regulatory concerns",
+     "probability": 0.5,
      "move_pct": -15.0
-    },
-    {
-     "label": "Mixed tolerability, moderate reaction",
-     "probability": 0.2,
-     "move_pct": -2.0
     }
    ],
-   "p_big": 0.8,
+   "p_big": 1.0,
    "p_up": 0.5,
-   "expected_move": 0.1,
+   "expected_move": -2.5,
    "lean": "either way",
-   "id": "AZN:trial",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 189.3
+   "id": "SMCI:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 22.28
   },
   {
    "ticker": "AZN",
@@ -239,39 +262,6 @@
    "price_at_flag": 74.37
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "Dutch trade minister heads to Washington to lobby against U.S. bill targeting ASML",
-   "title": "US MATCH bill targeting ASML exports",
-   "summary": "Dutch trade minister lobbies against US bill that could restrict ASML's chip equipment exports to China. Outcome uncertain.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bill fails or weakened",
-     "probability": 0.45,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Moderate restrictions",
-     "probability": 0.35,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Severe restrictions",
-     "probability": 0.2,
-     "move_pct": -18.0
-    }
-   ],
-   "p_big": 0.65,
-   "p_up": 0.45,
-   "expected_move": -1.0,
-   "lean": "either way",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 1330.29
-  },
-  {
    "ticker": "NVDA",
    "type": "regulatory",
    "source": null,
@@ -305,37 +295,37 @@
    "price_at_flag": 131.11
   },
   {
-   "ticker": "AVGO",
+   "ticker": "PL",
    "type": "results",
-   "source": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-   "title": "Broadcom Q4 Earnings",
-   "summary": "Broadcom reports fiscal Q4 earnings; key AI and networking demand in focus.",
+   "source": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?",
+   "title": "Planet Labs Q3 Earnings Report Due",
+   "summary": "Planet Labs reports Q3 earnings soon; after a 45% YTD decline, the results could significantly impact the stock price given high expectations for growth and profitability.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "In line",
+     "label": "In-line results with mixed outlook",
      "probability": 0.4,
-     "move_pct": 1.0
+     "move_pct": 2.0
     },
     {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
-     "move_pct": 10.0
+     "label": "Miss on revenue or guidance cut",
+     "probability": 0.35,
+     "move_pct": -18.0
     },
     {
-     "label": "Miss and lower guidance",
-     "probability": 0.3,
-     "move_pct": -10.0
+     "label": "Beat expectations with strong guidance",
+     "probability": 0.25,
+     "move_pct": 15.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.4,
+   "p_up": 0.65,
+   "expected_move": -1.7,
    "lean": "up",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
+   "id": "PL:results",
+   "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
-   "price_at_flag": 301.08
+   "price_at_flag": 10.82
   },
   {
    "ticker": "ORCL",
@@ -402,39 +392,6 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 676.23
-  },
-  {
-   "ticker": "ADBE",
-   "type": "results",
-   "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
-   "title": "Adobe Q4 Earnings",
-   "summary": "Adobe reports fiscal Q4 earnings; stock down 37% YTD, focus on AI monetization and guidance.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "In line",
-     "probability": 0.45,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Miss and weak guidance",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Beat and strong guidance",
-     "probability": 0.25,
-     "move_pct": 12.0
-    }
-   ],
-   "p_big": 0.55,
-   "p_up": 0.7,
-   "expected_move": 0.9,
-   "lean": "up",
-   "id": "ADBE:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 214.91
   },
   {
    "ticker": "LULU",
@@ -602,6 +559,39 @@
    "price_at_flag": 132.01
   },
   {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "US MATCH Act targeting ASML China servicing",
+   "summary": "The bipartisan MATCH Act in the US defense bill would tighten export controls on ASML's DUV lithography machines to China, including a ban on servicing installed machines. Passage is uncertain and could significantly impact ASML's China revenue (~1/3 of sales) and high-margin service revenue.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "MATCH Act passes with watered-down provisions",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "MATCH Act passes with strict provisions",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "MATCH Act fails to pass",
+     "probability": 0.3,
+     "move_pct": 8.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.3,
+   "expected_move": -4.1,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 1330.29
+  },
+  {
    "ticker": "SPCX",
    "type": "other",
    "source": null,
@@ -633,6 +623,72 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 130.49
+  },
+  {
+   "ticker": "ADBE",
+   "type": "results",
+   "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
+   "title": "Adobe fiscal Q4 earnings report",
+   "summary": "Adobe reports quarterly earnings; results will show if subscription growth and AI features offset decline.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Earnings in line",
+     "probability": 0.4,
+     "move_pct": 1.0
+    },
+    {
+     "label": "Earnings beat expectations",
+     "probability": 0.3,
+     "move_pct": 7.0
+    },
+    {
+     "label": "Earnings miss",
+     "probability": 0.3,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -1.1,
+   "lean": "up",
+   "id": "ADBE:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 214.91
+  },
+  {
+   "ticker": "AVGO",
+   "type": "results",
+   "source": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
+   "title": "Broadcom Q4 earnings report",
+   "summary": "Broadcom reports Q4 fiscal 2026 earnings; results will indicate demand for networking chips and AI spending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Earnings in line with expectations",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Earnings beat expectations",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Earnings miss expectations",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": 0.2,
+   "lean": "up",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 301.08
   },
   {
    "ticker": "FFIV",
