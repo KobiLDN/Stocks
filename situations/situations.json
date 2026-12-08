@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 20:38",
+ "updated": "2026-12-08 07:50",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 16,
+ "count": 19,
  "situations": [
   {
    "ticker": "NBIS",
@@ -343,6 +343,39 @@
    "price_at_flag": 97.52
   },
   {
+   "ticker": "AVAV",
+   "type": "results",
+   "source": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A ‘Bonus’ Ahead Of Earnings",
+   "title": "AeroVironment Q2 earnings and Air Force deal",
+   "summary": "AeroVironment reports earnings Dec 8 after the close. A $13M Air Force deal announced ahead of earnings could boost revenue guidance. RBC sees potential for guidance increase from recent bookings.",
+   "key_date": "2026-12-08",
+   "outcomes": [
+    {
+     "label": "In-line, deal already priced in",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Beat, raise guidance on deal",
+     "probability": 0.35,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss, deal not enough",
+     "probability": 0.25,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.35,
+   "expected_move": -0.3,
+   "lean": "down",
+   "id": "AVAV:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 99.59
+  },
+  {
    "ticker": "MU",
    "type": "results",
    "source": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
@@ -508,6 +541,39 @@
    "price_at_flag": 130.49
   },
   {
+   "ticker": "ADBE",
+   "type": "results",
+   "source": "Key earnings reports to watch this week: Broadcom, Adobe and more",
+   "title": "Adobe Q4 earnings: AI revenue growth test",
+   "summary": "Adobe reports after-hours Dec 9. Investors focus on whether AI features are driving revenue growth and on guidance. Jefferies noted cautious 2027 outlook and deepening discounts.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "In-line results, cautious guidance",
+     "probability": 0.5,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Strong AI-driven beat, raised guidance",
+     "probability": 0.25,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Miss, discounting pressures worsen",
+     "probability": 0.25,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.25,
+   "p_up": 0.25,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "ADBE:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 214.91
+  },
+  {
    "ticker": "FFIV",
    "type": "regulatory",
    "source": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
@@ -539,6 +605,39 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 396.41
+  },
+  {
+   "ticker": "AZO",
+   "type": "results",
+   "source": null,
+   "title": "AutoZone Q1 earnings with CFO transition",
+   "summary": "AutoZone reports Q1 earnings before the bell on Dec 8. The CFO resigned in late November, and the DIY consumer is under pressure from fuel prices. The stock has a history of mixed earnings reactions.",
+   "key_date": "2026-12-08",
+   "outcomes": [
+    {
+     "label": "In-line with soft DIY commentary",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Miss and cut outlook",
+     "probability": 0.3,
+     "move_pct": -8.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.3,
+   "expected_move": -1.7,
+   "lean": "down",
+   "id": "AZO:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 3237.06
   }
  ]
 }

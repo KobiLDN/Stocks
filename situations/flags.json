@@ -1648,5 +1648,38 @@
 "p_up": 0.95,
 "expected_move": 1.2,
 "lean": "up"
+},
+{
+"id": "AZO:results",
+"date": "2026-12-08",
+"ticker": "AZO",
+"type": "results",
+"price_usd": 3237.06,
+"p_big": 0,
+"p_up": 0.3,
+"expected_move": -1.7,
+"lean": "down"
+},
+{
+"id": "ADBE:results",
+"date": "2026-12-08",
+"ticker": "ADBE",
+"type": "results",
+"price_usd": 214.91,
+"p_big": 0.25,
+"p_up": 0.25,
+"expected_move": -2.0,
+"lean": "down"
+},
+{
+"id": "AVAV:results",
+"date": "2026-12-08",
+"ticker": "AVAV",
+"type": "results",
+"price_usd": 99.59,
+"p_big": 0.6,
+"p_up": 0.35,
+"expected_move": -0.3,
+"lean": "down"
 }
 ]
