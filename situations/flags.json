@@ -1681,5 +1681,49 @@
 "p_up": 0.35,
 "expected_move": -0.3,
 "lean": "down"
+},
+{
+"id": "DGE.L:other",
+"date": "2026-12-08",
+"ticker": "DGE.L",
+"type": "other",
+"price_usd": 26.25,
+"p_big": 0.5,
+"p_up": 0.7,
+"expected_move": 2.9,
+"lean": "up"
+},
+{
+"id": "DOT:regulatory",
+"date": "2026-12-08",
+"ticker": "DOT",
+"type": "regulatory",
+"price_usd": 0.526671,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -15.0,
+"lean": "down"
+},
+{
+"id": "BAC:policy",
+"date": "2026-12-08",
+"ticker": "BAC",
+"type": "policy",
+"price_usd": 46.44,
+"p_big": 0,
+"p_up": 0.35,
+"expected_move": 0.1,
+"lean": "down"
+},
+{
+"id": "EQNR:other",
+"date": "2026-12-08",
+"ticker": "EQNR",
+"type": "other",
+"price_usd": 39.59,
+"p_big": 0,
+"p_up": 0.7,
+"expected_move": 1.7,
+"lean": "up"
 }
 ]

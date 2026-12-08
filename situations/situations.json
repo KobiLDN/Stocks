@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 07:50",
+ "updated": "2026-12-08 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,36 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 19,
+ "count": 23,
  "situations": [
+  {
+   "ticker": "DOT",
+   "type": "regulatory",
+   "source": "4 Altcoins Tumble After Binance Announces December Delisting",
+   "title": "Polkadot faces Binance delisting",
+   "summary": "Binance announced the delisting of Polkadot and other altcoins in December, an unresolved event that threatens liquidity and price stability.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Delisted as scheduled",
+     "probability": 0.7,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Delisting postponed/canceled",
+     "probability": 0.3,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -15.0,
+   "lean": "down",
+   "id": "DOT:regulatory",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 0.526671
+  },
   {
    "ticker": "NBIS",
    "type": "regulatory",
@@ -79,6 +107,39 @@
    "price_at_flag": 94.24
   },
   {
+   "ticker": "SMCI",
+   "type": "regulatory",
+   "source": "Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First”",
+   "title": "Super Micro 10-Q Filing Due",
+   "summary": "Super Micro must file delayed 10-Q by Dec 10; filing could reveal financial health and accounting issues.",
+   "key_date": "2026-12-10",
+   "outcomes": [
+    {
+     "label": "File on time, clean audit",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "File on time, material weaknesses",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Delay or miss filing",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "SMCI:regulatory",
+   "first_flagged": "2026-12-02",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 25.73
+  },
+  {
    "ticker": "AZN",
    "type": "trial",
    "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
@@ -110,39 +171,6 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 189.3
-  },
-  {
-   "ticker": "SMCI",
-   "type": "regulatory",
-   "source": "Super Micro Falls 4% as Taiwan Probes AI Server Shipments to China: Ministry “Highly Concerned”",
-   "title": "Taiwan probe into SMCI server shipments to China",
-   "summary": "Taiwan is investigating AI server shipments to China, with SMCI potentially exposed. Outcome could lead to fines or restrictions.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Violations found",
-     "probability": 0.5,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Cleared",
-     "probability": 0.25,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Ongoing",
-     "probability": 0.25,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.75,
-   "p_up": 0.25,
-   "expected_move": -8.8,
-   "lean": "down",
-   "id": "SMCI:regulatory",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 25.73
   },
   {
    "ticker": "AZN",
@@ -279,101 +307,68 @@
   {
    "ticker": "AVGO",
    "type": "results",
-   "source": "Broadcom Reports Dec. 9. History Says What the Stock Usually Does the Month After Its December Report.",
-   "title": "Broadcom Q4 earnings and AI demand outlook",
-   "summary": "Broadcom reports Dec 9 after Fed decision. Stock fell on OpenAI revenue concerns and unconfirmed Google TPU order cut. Key: Jan quarter guide, AI revenue target ($115B for FY2027), and comments on customer demand.",
-   "key_date": "2026-12-09",
+   "source": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
+   "title": "Broadcom Q4 Earnings",
+   "summary": "Broadcom reports fiscal Q4 earnings; key AI and networking demand in focus.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "In-line results, cautious on AI outlook",
+     "label": "In line",
      "probability": 0.4,
-     "move_pct": -3.0
+     "move_pct": 1.0
     },
     {
-     "label": "Strong guide, AI demand intact",
+     "label": "Beat and raise guidance",
      "probability": 0.3,
      "move_pct": 10.0
     },
     {
-     "label": "Weak guide or negative AI commentary",
+     "label": "Miss and lower guidance",
      "probability": 0.3,
-     "move_pct": -12.0
+     "move_pct": -10.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -1.8,
-   "lean": "down",
+   "p_up": 0.7,
+   "expected_move": 0.4,
+   "lean": "up",
    "id": "AVGO:results",
    "first_flagged": "2026-11-25",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-08",
    "price_at_flag": 301.08
   },
   {
    "ticker": "ORCL",
    "type": "results",
-   "source": "ORCL Dips To Over 3-Year Low: Debt Fears Rise Ahead Of Q2 Results As OpenAI Growth Concerns Rattle Investors",
-   "title": "Oracle Q2 earnings amid debt and OpenAI fears",
-   "summary": "Oracle reports Q2 results on Dec 14. Stock at 3-year low, CDS at record high after OpenAI revenue miss. Investors will assess if massive AI infrastructure spend is translating into revenue and if debt concerns are overblown.",
-   "key_date": "2026-12-14",
+   "source": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
+   "title": "Oracle Q2 Earnings Report",
+   "summary": "Oracle reports fiscal Q2 results; stock down 50% YTD, earnings could determine near-term direction.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "In-line results, cautious outlook",
+     "label": "In line with guidance",
      "probability": 0.4,
-     "move_pct": -3.0
+     "move_pct": 2.0
     },
     {
-     "label": "Weak results or guidance, debt fears persist",
+     "label": "Miss and lower guidance",
      "probability": 0.35,
      "move_pct": -12.0
     },
     {
-     "label": "Strong results and guidance, debt fears ease",
+     "label": "Beat and raise guidance",
      "probability": 0.25,
      "move_pct": 15.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.25,
-   "expected_move": -1.6,
-   "lean": "down",
+   "p_up": 0.65,
+   "expected_move": 0.4,
+   "lean": "up",
    "id": "ORCL:results",
    "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 97.52
-  },
-  {
-   "ticker": "AVAV",
-   "type": "results",
-   "source": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A ‘Bonus’ Ahead Of Earnings",
-   "title": "AeroVironment Q2 earnings and Air Force deal",
-   "summary": "AeroVironment reports earnings Dec 8 after the close. A $13M Air Force deal announced ahead of earnings could boost revenue guidance. RBC sees potential for guidance increase from recent bookings.",
-   "key_date": "2026-12-08",
-   "outcomes": [
-    {
-     "label": "In-line, deal already priced in",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Beat, raise guidance on deal",
-     "probability": 0.35,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Miss, deal not enough",
-     "probability": 0.25,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.35,
-   "expected_move": -0.3,
-   "lean": "down",
-   "id": "AVAV:results",
-   "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
-   "price_at_flag": 99.59
+   "price_at_flag": 97.52
   },
   {
    "ticker": "MU",
@@ -409,6 +404,39 @@
    "price_at_flag": 676.23
   },
   {
+   "ticker": "ADBE",
+   "type": "results",
+   "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
+   "title": "Adobe Q4 Earnings",
+   "summary": "Adobe reports fiscal Q4 earnings; stock down 37% YTD, focus on AI monetization and guidance.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In line",
+     "probability": 0.45,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Miss and weak guidance",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Beat and strong guidance",
+     "probability": 0.25,
+     "move_pct": 12.0
+    }
+   ],
+   "p_big": 0.55,
+   "p_up": 0.7,
+   "expected_move": 0.9,
+   "lean": "up",
+   "id": "ADBE:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 214.91
+  },
+  {
    "ticker": "LULU",
    "type": "results",
    "source": "Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LULU Stock",
@@ -440,6 +468,72 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 97.27
+  },
+  {
+   "ticker": "DGE.L",
+   "type": "other",
+   "source": "FTSE emergency as latest stock market giant heads for exit",
+   "title": "Diageo considers FTSE exit",
+   "summary": "Diageo is reportedly considering leaving the FTSE index, an unresolved decision that could dramatically alter its investor base and valuation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Denies exit, remains listed",
+     "probability": 0.5,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Confirms FTSE exit plan",
+     "probability": 0.3,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Acquired by another giant",
+     "probability": 0.2,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 2.9,
+   "lean": "up",
+   "id": "DGE.L:other",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 26.25
+  },
+  {
+   "ticker": "AVAV",
+   "type": "results",
+   "source": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A ‘Bonus’ Ahead Of Earnings",
+   "title": "AeroVironment Q2 Earnings",
+   "summary": "AeroVironment reports fiscal Q2 earnings; stock down 58% YTD, recent contract wins may boost results.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In line",
+     "probability": 0.5,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Miss and weak guidance",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Beat and strong guidance",
+     "probability": 0.2,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "AVAV:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 99.59
   },
   {
    "ticker": "LEU",
@@ -541,39 +635,6 @@
    "price_at_flag": 130.49
   },
   {
-   "ticker": "ADBE",
-   "type": "results",
-   "source": "Key earnings reports to watch this week: Broadcom, Adobe and more",
-   "title": "Adobe Q4 earnings: AI revenue growth test",
-   "summary": "Adobe reports after-hours Dec 9. Investors focus on whether AI features are driving revenue growth and on guidance. Jefferies noted cautious 2027 outlook and deepening discounts.",
-   "key_date": "2026-12-09",
-   "outcomes": [
-    {
-     "label": "In-line results, cautious guidance",
-     "probability": 0.5,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Strong AI-driven beat, raised guidance",
-     "probability": 0.25,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Miss, discounting pressures worsen",
-     "probability": 0.25,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.25,
-   "p_up": 0.25,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "ADBE:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 214.91
-  },
-  {
    "ticker": "FFIV",
    "type": "regulatory",
    "source": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
@@ -638,6 +699,72 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 3237.06
+  },
+  {
+   "ticker": "EQNR",
+   "type": "other",
+   "source": "Equinor (OB:EQNR) Said To Eye Up To 40% In India Refinery Project",
+   "title": "Equinor eyes India refinery stake",
+   "summary": "Equinor is reportedly considering acquiring up to a 40% stake in an Indian refinery project, a pending decision with significant capital allocation implications.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal falls through",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Deal confirmed",
+     "probability": 0.3,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Larger strategic pivot announced",
+     "probability": 0.2,
+     "move_pct": 8.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.7,
+   "expected_move": 1.7,
+   "lean": "up",
+   "id": "EQNR:other",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 39.59
+  },
+  {
+   "ticker": "BAC",
+   "type": "policy",
+   "source": "Why the Fed’s Dot Plot Could Steal the Show Tomorrow",
+   "title": "Fed dot plot decision tomorrow",
+   "summary": "The Federal Reserve's dot plot release tomorrow will signal the path of interest rates, an unresolved policy event that directly impacts Bank of America's net interest margin and valuation.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "Hawkish dot plot (higher for longer)",
+     "probability": 0.35,
+     "move_pct": -6.0
+    },
+    {
+     "label": "Dovish dot plot (rate cuts signaled)",
+     "probability": 0.35,
+     "move_pct": 7.0
+    },
+    {
+     "label": "Mixed / no clear signal",
+     "probability": 0.3,
+     "move_pct": -1.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.35,
+   "expected_move": 0.1,
+   "lean": "down",
+   "id": "BAC:policy",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-08",
+   "price_at_flag": 46.44
   }
  ]
 }
