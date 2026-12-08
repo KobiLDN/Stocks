@@ -4,11 +4,15 @@
    groups, .nav-pill links become options), so it never drifts from the menu.
    Shown only below 780px (styles in ../styles/site.css). */
 (function () {
-  // Height of the sticky bars above the dropdown: the site header, plus the
-  // Encyclopedia's search bar where there is one.
+  var scroller = document.querySelector('.page-main');
+  var usesPageMain = !!(scroller && (getComputedStyle(scroller).overflowY === 'auto' || getComputedStyle(scroller).overflowY === 'scroll'));
+
+  // Height of the sticky bars inside the scroll container above the dropdown:
+  // when inside Stocks .page-main, <header> sits outside .page-main, so only count .search-bar.
   function stickyTop() {
     var h = 0;
-    ['header', '.search-bar'].forEach(function (q) {
+    var sels = usesPageMain ? ['.search-bar'] : ['header', '.search-bar'];
+    sels.forEach(function (q) {
       var e = document.querySelector(q);
       if (e && getComputedStyle(e).display !== 'none') h += e.offsetHeight;
     });
@@ -50,8 +54,14 @@
       var t = sel.value && document.getElementById(sel.value);
       if (!t) return;
       var offset = stickyTop() + wrap.offsetHeight + 8;
-      var y = t.getBoundingClientRect().top + window.pageYOffset - offset;
-      window.scrollTo({ top: y, behavior: 'smooth' });
+      if (usesPageMain) {
+        var scTop = scroller.getBoundingClientRect().top;
+        var y = t.getBoundingClientRect().top - scTop + scroller.scrollTop - offset;
+        scroller.scrollTo({ top: y, behavior: 'smooth' });
+      } else {
+        var yw = t.getBoundingClientRect().top + window.pageYOffset - offset;
+        window.scrollTo({ top: yw, behavior: 'smooth' });
+      }
       if (history.replaceState) history.replaceState(null, '', '#' + sel.value);
     });
 
@@ -70,14 +80,16 @@
     function sync() {
       ticking = false;
       if (getComputedStyle(wrap).display === 'none') return;
-      var line = stickyTop() + wrap.offsetHeight + 24, current = '';
+      var baseTop = usesPageMain ? scroller.getBoundingClientRect().top : 0;
+      var line = baseTop + stickyTop() + wrap.offsetHeight + 24, current = '';
       ids.forEach(function (id) {
         var t = document.getElementById(id);
         if (t && t.getBoundingClientRect().top <= line) current = id;
       });
       if (sel.value !== current) sel.value = current;
     }
-    window.addEventListener('scroll', function () {
+    var scrollTarget = usesPageMain ? scroller : window;
+    scrollTarget.addEventListener('scroll', function () {
       if (!ticking) { ticking = true; requestAnimationFrame(sync); }
     }, { passive: true });
     sync();
