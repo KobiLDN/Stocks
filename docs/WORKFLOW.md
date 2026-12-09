@@ -141,7 +141,7 @@ Use a short `type/description` slug:
 Update these in the same commit (or a final commit before opening the PR):
 
 1. **`docs/CHANGELOG.md`** — prepend one row (newest first): date (BST), AI Name, Where, what changed
-2. **`docs/FEATURES.md`** — move completed item from Backlog → Done, or add new Done entry
+2. **`ISSUES.md` in `KobiLDN/stock-desk`** — the manager marks the item done and updates the Desk (builders say so in their notes)
 
 ## Going live
 

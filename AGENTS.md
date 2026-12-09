@@ -1,8 +1,17 @@
 # AGENTS.md
 
 Rules for **every AI assistant** (Claude, Antigravity, Codex, etc.) working in `KobiLDN/Stocks`.
+
+**First, follow the shared rules:** `C:\ai\Programs\default-documentation\RULES.md`
+(in a cloud session: `RULES.md` in the GitHub repo `KobiLDN/default-documentation`).
+Where this file says something different, this file wins for this project.
+
 Read `README.md` for the overview, `docs/ARCHITECTURE.md` for deep technical details (site structure, data/price pipelines, templates, styling, history DB, export, monitoring), `docs/WORKFLOW.md` for shipping/bot rules, and `docs/RUNBOOK.md` for incident/rollback procedures.
-Multi-AI coordination, Decision Desk (`desk/stock-decision-desk.html`), System Atlas (`desk/stock-system-atlas.html`), `DECISIONS.md`, `ISSUES.md`, and `MANAGER.md` live in the private repo `KobiLDN/stock-desk`.
+
+## Where things live (differs from the shared layout, because this repo is public)
+- Private repo `KobiLDN/stock-desk`: Decision Desk (`desk/stock-decision-desk.html`), System Atlas (`desk/stock-system-atlas.html`), `DECISIONS.md`, `ISSUES.md`, `MANAGER.md`. Don't create copies of these here.
+- Public notes stay in `notes/` at the root, not `docs/notes/`.
+- `docs/CHANGELOG.md` is a dated table with no "Unreleased" section, because merging to `main` is the release.
 
 ## Live site & links
 - Production: [stocks-4qw.pages.dev](https://stocks-4qw.pages.dev) (Cloudflare Pages, deployed automatically from `main`).
@@ -21,9 +30,7 @@ Multi-AI coordination, Decision Desk (`desk/stock-decision-desk.html`), System A
 - Before changing `generate_export.py` or signal meaning, log the change in `notes/from-stocks-builder.md` so the manager can notify `KobiLDN/portfolio-private` first.
 - `"check notes"` (#142): pull `main`, read `notes/from-manager.md` and `notes/from-stocks-builder.md`, act on items for this session, update the handover at the top of `notes/from-stocks-builder.md`, and push.
 - `"sync"`: pull `KobiLDN/stock-desk`, read `AGENTS.md`, `MANAGER.md`, `DECISIONS.md`, `ISSUES.md`, and `notes/from-*.md`, refresh any rendered Desk/Atlas mirror if `desk/*.html` changed, and summarize in 2–3 lines (read-only).
-- `"show me dd"` / `"show me atlas"`: always open or render `stock-decision-desk.html` / `stock-system-atlas.html` as a live webpage — never show raw HTML code.
-- After structural changes (new modules, pipelines, workflows, or folder moves), update `docs/ARCHITECTURE.md` and `stock-desk/desk/stock-system-atlas.html` (plus refresh rendered mirrors).
-- `"update docs"`: check all project docs (`README.md`, `AGENTS.md`, `docs/ARCHITECTURE.md`, `docs/CHANGELOG.md`, `docs/RUNBOOK.md`, and `KobiLDN/stock-desk` records/Desk/Atlas/notes), update any that are stale, and refresh mirrors.
+- `"update docs"` and structural changes cover the `KobiLDN/stock-desk` records, Desk, Atlas and notes as well as this repo's docs.
 - **Agora mode (`"agora"` / `"discuss only"`):** deliberation only — no implementation or offers to implement until the owner calls the vote (see `docs/WORKFLOW.md`).
 
 ## Commands & checks
