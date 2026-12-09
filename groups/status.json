@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-09 07:35",
+ "updated": "2026-12-09 15:35",
  "fx": {
-  "USD": 1.3009483814239502,
-  "EUR": 1.1978000402450562,
-  "JPY": 209.84300231933594,
-  "CHF": 1.1138299703598022,
-  "CAD": 1.8542399406433105,
-  "AUD": 1.976770043373108,
-  "HKD": 10.1850004196167
+  "USD": 1.3050570487976074,
+  "EUR": 1.1983000040054321,
+  "JPY": 210.24600219726562,
+  "CHF": 1.1141899824142456,
+  "CAD": 1.863360047340393,
+  "AUD": 1.9762400388717651,
+  "HKD": 10.21500015258789
  },
  "groups": {
   "sp500": {
@@ -948,28 +948,28 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-09T07:46:40Z",
+  "checked_at": "2026-12-09T15:39:56Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
    {
-    "file": "markets/europe/prices-data.js",
-    "ticker": "BBVA.MC",
-    "check": "behind",
-    "detail": "price from 2026-12-07, BME has 2026-12-08"
+    "file": "Defence/prices-data.js",
+    "ticker": "AVAV",
+    "check": "wild_move",
+    "detail": "1-day move +29.45%"
    },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
     "check": "behind",
-    "detail": "price from 2026-12-01, NYSE has 2026-12-08"
+    "detail": "price from 2026-12-01, NYSE has 2026-12-09"
    },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "TECH",
     "check": "behind",
-    "detail": "price from 2026-12-02, NASDAQ has 2026-12-08"
+    "detail": "price from 2026-12-02, NASDAQ has 2026-12-09"
    },
    {
     "file": "groups/status.json",
