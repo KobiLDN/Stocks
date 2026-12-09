@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 07:47",
+ "updated": "2026-12-09 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 29,
+ "count": 32,
  "situations": [
   {
    "ticker": "DOT",
@@ -44,6 +44,39 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 0.526671
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Melrose Industries takeover bid by Advent",
+   "summary": "Advent has proposed an $11.44 billion takeover of Melrose Industries. The board has signaled openness but no decision has been made. The outcome could significantly affect the share price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted at proposed terms",
+     "probability": 0.5,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Bid rejected, no other bid",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.2,
+     "move_pct": 35.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 13.5,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 8.57
   },
   {
    "ticker": "NBIS",
@@ -229,6 +262,39 @@
    "price_at_flag": 178.39
   },
   {
+   "ticker": "RXRX",
+   "type": "regulatory",
+   "source": "Recursion Pharmaceuticals Targets First Pivotal Trial Next Year After FDA Alignment",
+   "title": "FDA alignment for pivotal trial of REC-4881",
+   "summary": "Recursion aligned with FDA on Phase 3 design for REC-4881 in FAP. Trial launch and enrollment are pending, with no results date set. Success could lead to first approved drug.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Trial launches and enrolls well",
+     "probability": 0.6,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Trial delayed or enrollment struggles",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Negative safety or efficacy signal emerges",
+     "probability": 0.1,
+     "move_pct": -40.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": -1.0,
+   "lean": "up",
+   "id": "RXRX:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 3.16
+  },
+  {
    "ticker": "AZN",
    "type": "product",
    "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
@@ -295,65 +361,98 @@
    "price_at_flag": 74.37
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": null,
-   "title": "Nvidia 10-Q delay and investigation outcomes",
-   "summary": "Nvidia delayed 10-Q due to material weaknesses linked to CEO conduct; board investigation, DOJ probe, and congressional hearing pending. Outcome could lead to restatement or clearance.",
+   "ticker": "AVGO",
+   "type": "results",
+   "source": "Is Broadcom stock a buy near its 52-week low ahead of earnings today?",
+   "title": "Broadcom Q4 earnings report due today",
+   "summary": "Broadcom reports fiscal Q4 results after close on Dec 9. The stock is near 52-week low; results and AI demand outlook could swing shares significantly.",
    "key_date": "2026-12-09",
    "outcomes": [
     {
-     "label": "Mixed outcome",
+     "label": "Beat expectations with strong AI demand",
+     "probability": 0.4,
+     "move_pct": 12.0
+    },
+    {
+     "label": "In-line results, steady guidance",
+     "probability": 0.35,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Miss on revenue or weak outlook",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.65,
+   "p_up": 0.75,
+   "expected_move": 1.8,
+   "lean": "up",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 301.08
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
+   "title": "Potential new China export controls on Nvidia",
+   "summary": "Congress is moving to tighten China chip export controls amid scrutiny of Nvidia. The outcome could impose new restrictions on Nvidia's sales, significantly impacting its revenue and stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "New controls imposed",
+     "probability": 0.4,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Controls less severe",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Unfavorable resolution",
-     "probability": 0.35,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Favorable resolution",
-     "probability": 0.25,
-     "move_pct": 20.0
+     "label": "No new controls",
+     "probability": 0.2,
+     "move_pct": 10.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.25,
-   "expected_move": -5.8,
+   "p_up": 0.2,
+   "expected_move": -12.0,
    "lean": "down",
    "id": "NVDA:regulatory",
    "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
+   "last_seen": "2026-12-09",
    "price_at_flag": 131.11
   },
   {
    "ticker": "MU",
    "type": "results",
-   "source": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
-   "title": "Micron earnings due Dec 17",
-   "summary": "Micron reports fiscal Q1 results on Dec 17; market expects impact from AI memory demand and guidance, stock volatile.",
+   "source": "Micron investors could be in for a massive $130 billion surprise",
+   "title": "Micron fiscal Q1 earnings on Dec 17",
+   "summary": "Micron reports Q1 results on Dec 17. Memory pricing concerns and AI demand are key. Stock already down on downgrade; earnings could confirm or alleviate fears.",
    "key_date": "2026-12-17",
    "outcomes": [
     {
-     "label": "Beat and raise guidance",
+     "label": "In-line results, cautious outlook",
      "probability": 0.4,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Strong results, AI demand offsets pricing fears",
+     "probability": 0.35,
      "move_pct": 15.0
     },
     {
-     "label": "In-line results with steady guidance",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Miss and lower guidance",
-     "probability": 0.2,
-     "move_pct": -20.0
+     "label": "Miss on margins or weak guidance",
+     "probability": 0.25,
+     "move_pct": -12.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.8,
-   "expected_move": 2.8,
+   "p_up": 0.75,
+   "expected_move": 3.5,
    "lean": "up",
    "id": "MU:results",
    "first_flagged": "2026-12-07",
@@ -392,6 +491,44 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 10.82
+  },
+  {
+   "ticker": "NVDA",
+   "type": "results",
+   "source": "Nvidia stock poised to snap 5-day losing streak as investors await financial 10-Q report",
+   "title": "Nvidia 10-Q report pending",
+   "summary": "Nvidia's 10-Q report is due, with uncertainty about filing and financial details. The market awaits the report, which could reveal impacts from export controls and legal issues, potentially moving the stock significantly.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In line with expectations",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Better than expected",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Worse than expected",
+     "probability": 0.2,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Filing delayed or missed",
+     "probability": 0.1,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": -1.2,
+   "lean": "up",
+   "id": "NVDA:results",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 132.48
   },
   {
    "ticker": "ORCL",
@@ -755,39 +892,6 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 214.91
-  },
-  {
-   "ticker": "AVGO",
-   "type": "results",
-   "source": "AVGO Set to Report Q4 Earnings: Buy, Sell or Hold Broadcom Stock?",
-   "title": "Broadcom Q4 earnings report",
-   "summary": "Broadcom reports Q4 fiscal 2026 earnings; results will indicate demand for networking chips and AI spending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Earnings in line with expectations",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Earnings beat expectations",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Earnings miss expectations",
-     "probability": 0.3,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": 0.2,
-   "lean": "up",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 301.08
   },
   {
    "ticker": "FFIV",

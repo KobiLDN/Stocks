@@ -1791,5 +1791,38 @@
 "p_up": 0.6,
 "expected_move": -0.2,
 "lean": "up"
+},
+{
+"id": "NVDA:results",
+"date": "2026-12-09",
+"ticker": "NVDA",
+"type": "results",
+"price_usd": 132.48,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": -1.2,
+"lean": "up"
+},
+{
+"id": "MRO.L:takeover",
+"date": "2026-12-09",
+"ticker": "MRO.L",
+"type": "takeover",
+"price_usd": 8.57,
+"p_big": 1.0,
+"p_up": 0.7,
+"expected_move": 13.5,
+"lean": "up"
+},
+{
+"id": "RXRX:regulatory",
+"date": "2026-12-09",
+"ticker": "RXRX",
+"type": "regulatory",
+"price_usd": 3.16,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": -1.0,
+"lean": "up"
 }
 ]
