@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08 20:37",
+ "updated": "2026-12-09 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 25,
+ "count": 29,
  "situations": [
   {
    "ticker": "DOT",
@@ -196,6 +196,39 @@
    "price_at_flag": 22.28
   },
   {
+   "ticker": "CHTR",
+   "type": "takeover",
+   "source": "Charter Communications (CHTR) Joins Telco Rally as Merger Buzz Heats Up",
+   "title": "Merger speculation heats up for Charter Communications",
+   "summary": "Unresolved whether Charter will be acquired amid telco consolidation buzz; no formal bid yet, stock up 11% on speculation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid, speculation fades",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Acquisition bid materializes",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Regulatory hurdles block deal",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "CHTR:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 178.39
+  },
+  {
    "ticker": "AZN",
    "type": "product",
    "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
@@ -295,6 +328,39 @@
    "price_at_flag": 131.11
   },
   {
+   "ticker": "MU",
+   "type": "results",
+   "source": "Prediction: This Artificial Intelligence (AI) Memory Stock Will Go Parabolic After Dec. 17",
+   "title": "Micron earnings due Dec 17",
+   "summary": "Micron reports fiscal Q1 results on Dec 17; market expects impact from AI memory demand and guidance, stock volatile.",
+   "key_date": "2026-12-17",
+   "outcomes": [
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "In-line results with steady guidance",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Miss and lower guidance",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.8,
+   "expected_move": 2.8,
+   "lean": "up",
+   "id": "MU:results",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 676.23
+  },
+  {
    "ticker": "PL",
    "type": "results",
    "source": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?",
@@ -361,39 +427,6 @@
    "price_at_flag": 97.52
   },
   {
-   "ticker": "MU",
-   "type": "results",
-   "source": "Sandisk Sinks 12% as Bernstein Warns Memory Prices Will “Peak in 6/12 Months”",
-   "title": "Micron Technology Q1 FY2027 Earnings Report",
-   "summary": "Micron reports earnings on Dec 17 after market close. The report will provide updates on DRAM/NAND pricing, demand, and guidance amid recent downgrade and memory cycle concerns.",
-   "key_date": "2026-12-17",
-   "outcomes": [
-    {
-     "label": "In-line results, mixed guidance",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Miss and lower guidance",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": 0.1,
-   "lean": "down",
-   "id": "MU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 676.23
-  },
-  {
    "ticker": "LULU",
    "type": "results",
    "source": "Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LULU Stock",
@@ -425,6 +458,39 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 97.27
+  },
+  {
+   "ticker": "APP",
+   "type": "activist",
+   "source": "AppLovin shares volatile after Culper Research short report",
+   "title": "Short seller challenges AppLovin's e-commerce growth quality",
+   "summary": "Culper Research alleges AppLovin's e-commerce surge is driven by scam storefronts. AppLovin denies. Resolution likely with Q4 results in Feb 2027, but near-term volatility remains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Partial impact, some advertiser churn",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Allegations debunked, growth confirmed",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Major fraud confirmed, revenue hit",
+     "probability": 0.2,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "APP:activist",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 433.38
   },
   {
    "ticker": "DGE.L",
@@ -524,6 +590,39 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 83.5
+  },
+  {
+   "ticker": "SMCI",
+   "type": "legal",
+   "source": null,
+   "title": "Former executives indicted in chip smuggling case",
+   "summary": "Unresolved legal proceedings against former Super Micro executives for allegedly conspiring to ship Nvidia servers to China; company not charged but faces risk of expanded investigation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Company cleared, no further action",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "DOJ expands investigation to company",
+     "probability": 0.2,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Settlement or fines imposed",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.6,
+   "expected_move": -3.0,
+   "lean": "up",
+   "id": "SMCI:legal",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 22.34
   },
   {
    "ticker": "SPCX",
@@ -788,6 +887,34 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 39.59
+  },
+  {
+   "ticker": "REGN",
+   "type": "regulatory",
+   "source": null,
+   "title": "FDA decision on Eylea HD prefilled syringes pending",
+   "summary": "FDA decision on prefilled syringes for Eylea HD expected by year-end; approval could boost convenience and sales growth, while delay or rejection would pressure the franchise.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "FDA approves prefilled syringes",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "FDA delays or rejects",
+     "probability": 0.4,
+     "move_pct": -8.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.6,
+   "expected_move": -0.2,
+   "lean": "up",
+   "id": "REGN:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 1060.48
   },
   {
    "ticker": "BAC",

@@ -1747,5 +1747,49 @@
 "p_up": 0.65,
 "expected_move": -1.7,
 "lean": "up"
+},
+{
+"id": "SMCI:legal",
+"date": "2026-12-09",
+"ticker": "SMCI",
+"type": "legal",
+"price_usd": 22.34,
+"p_big": 0.4,
+"p_up": 0.6,
+"expected_move": -3.0,
+"lean": "up"
+},
+{
+"id": "CHTR:takeover",
+"date": "2026-12-09",
+"ticker": "CHTR",
+"type": "takeover",
+"price_usd": 178.39,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -2.0,
+"lean": "down"
+},
+{
+"id": "APP:activist",
+"date": "2026-12-09",
+"ticker": "APP",
+"type": "activist",
+"price_usd": 433.38,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": -3.0,
+"lean": "down"
+},
+{
+"id": "REGN:regulatory",
+"date": "2026-12-09",
+"ticker": "REGN",
+"type": "regulatory",
+"price_usd": 1060.48,
+"p_big": 0,
+"p_up": 0.6,
+"expected_move": -0.2,
+"lean": "up"
 }
 ]
