@@ -1824,5 +1824,49 @@
 "p_up": 0.6,
 "expected_move": -1.0,
 "lean": "up"
+},
+{
+"id": "LDOS:regulatory",
+"date": "2026-12-09",
+"ticker": "LDOS",
+"type": "regulatory",
+"price_usd": 141.34,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": -0.7,
+"lean": "up"
+},
+{
+"id": "STLAP.PA:leadership",
+"date": "2026-12-09",
+"ticker": "STLAP.PA",
+"type": "leadership",
+"price_usd": 3.26,
+"p_big": 0.65,
+"p_up": 0.75,
+"expected_move": 5.2,
+"lean": "up"
+},
+{
+"id": "TM:regulatory",
+"date": "2026-12-09",
+"ticker": "TM",
+"type": "regulatory",
+"price_usd": 208.79,
+"p_big": 0,
+"p_up": 0.5,
+"expected_move": 0.6,
+"lean": "either way"
+},
+{
+"id": "ASML.AS:regulatory",
+"date": "2026-12-09",
+"ticker": "ASML.AS",
+"type": "regulatory",
+"price_usd": 1305.72,
+"p_big": 0.4,
+"p_up": 0.2,
+"expected_move": -3.6,
+"lean": "down"
 }
 ]

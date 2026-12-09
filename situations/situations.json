@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 15:40",
+ "updated": "2026-12-09 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 32,
+ "count": 36,
  "situations": [
   {
    "ticker": "DOT",
@@ -44,39 +44,6 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 0.526671
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Melrose Considering $11.44 Billion Takeover Proposal From Advent",
-   "title": "Melrose Industries takeover bid by Advent",
-   "summary": "Advent has proposed an $11.44 billion takeover of Melrose Industries. The board has signaled openness but no decision has been made. The outcome could significantly affect the share price.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bid accepted at proposed terms",
-     "probability": 0.5,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Bid rejected, no other bid",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Higher bid emerges",
-     "probability": 0.2,
-     "move_pct": 35.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 13.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 8.57
   },
   {
    "ticker": "NBIS",
@@ -361,37 +328,37 @@
    "price_at_flag": 74.37
   },
   {
-   "ticker": "AVGO",
-   "type": "results",
-   "source": "Is Broadcom stock a buy near its 52-week low ahead of earnings today?",
-   "title": "Broadcom Q4 earnings report due today",
-   "summary": "Broadcom reports fiscal Q4 results after close on Dec 9. The stock is near 52-week low; results and AI demand outlook could swing shares significantly.",
-   "key_date": "2026-12-09",
+   "ticker": "STLAP.PA",
+   "type": "leadership",
+   "source": "Peugeot heir calls for Stellantis leadership overhaul – report",
+   "title": "Stellantis Leadership Showdown",
+   "summary": "Peugeot heir calls for Stellantis leadership overhaul, signaling potential CEO or board changes. The unresolved power struggle could reshape strategy and investor confidence.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Beat expectations with strong AI demand",
+     "label": "CEO replaced or major board shakeup",
      "probability": 0.4,
-     "move_pct": 12.0
+     "move_pct": 15.0
     },
     {
-     "label": "In-line results, steady guidance",
+     "label": "Compromise with minor changes",
      "probability": 0.35,
-     "move_pct": 2.0
+     "move_pct": 5.0
     },
     {
-     "label": "Miss on revenue or weak outlook",
+     "label": "No change, status quo continues",
      "probability": 0.25,
-     "move_pct": -15.0
+     "move_pct": -10.0
     }
    ],
    "p_big": 0.65,
    "p_up": 0.75,
-   "expected_move": 1.8,
+   "expected_move": 5.2,
    "lean": "up",
-   "id": "AVGO:results",
-   "first_flagged": "2026-11-25",
+   "id": "STLAP.PA:leadership",
+   "first_flagged": "2026-12-09",
    "last_seen": "2026-12-09",
-   "price_at_flag": 301.08
+   "price_at_flag": 3.26
   },
   {
    "ticker": "NVDA",
@@ -531,6 +498,39 @@
    "price_at_flag": 132.48
   },
   {
+   "ticker": "LDOS",
+   "type": "regulatory",
+   "source": "Leidos CEO Sees Orders Picking Up as Veterans Health Contract Faces 2027 Reset",
+   "title": "Veterans Health Contract Recompete Decision",
+   "summary": "Leidos faces a key recompete of its VA medical disability exam contract, with awards expected in spring 2027. The new structure divides work into six groups with 2-4 awardees each, creating uncertainty about Leidos' share.",
+   "key_date": "2027-03-01",
+   "outcomes": [
+    {
+     "label": "Leidos wins moderate share (1-2 groups)",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Leidos wins large share (3+ groups)",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Leidos wins small share or loses contract",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": -0.7,
+   "lean": "up",
+   "id": "LDOS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 141.34
+  },
+  {
    "ticker": "ORCL",
    "type": "results",
    "source": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
@@ -663,6 +663,39 @@
    "price_at_flag": 26.25
   },
   {
+   "ticker": "AVGO",
+   "type": "results",
+   "source": "Wall Street Now Discounts Broadcom’s AI Pipeline. Its December 9 Report Has to Show the Cash",
+   "title": "Broadcom December 9 Report on AI Pipeline Cash Flow",
+   "summary": "Broadcom's report due today on AI pipeline cash generation is highly anticipated; the market is discounting its AI prospects and the report needs to demonstrate strong cash flows to restore confidence. The outcome could significantly impact the stock price.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "In-line results meet expectations",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Strong cash generation beats expectations",
+     "probability": 0.25,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Weak cash generation disappoints",
+     "probability": 0.25,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.75,
+   "expected_move": 1.8,
+   "lean": "up",
+   "id": "AVGO:results",
+   "first_flagged": "2026-11-25",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 301.08
+  },
+  {
    "ticker": "AVAV",
    "type": "results",
    "source": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A ‘Bonus’ Ahead Of Earnings",
@@ -727,6 +760,39 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-07",
    "price_at_flag": 83.5
+  },
+  {
+   "ticker": "ASML.AS",
+   "type": "regulatory",
+   "source": "Update: Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
+   "title": "MATCH Act Impact on Export Controls",
+   "summary": "ASML warns the MATCH Act will have a broader impact on the semiconductor ecosystem. The pending U.S. export control legislation could restrict ASML's sales to China, affecting revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Strict controls enacted",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Moderate controls enacted",
+     "probability": 0.4,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Controls weakened or delayed",
+     "probability": 0.2,
+     "move_pct": 8.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.2,
+   "expected_move": -3.6,
+   "lean": "down",
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 1305.72
   },
   {
    "ticker": "SMCI",
@@ -894,6 +960,39 @@
    "price_at_flag": 214.91
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Melrose receives conditional £8.8bn takeover proposal from Advent/Bain consortium",
+   "summary": "Melrose received a conditional cash offer of up to 705.4p/share from Advent and Bain. The board is minded to recommend if a firm offer is made. The consortium has until Jan 6, 2027 to announce a firm intention or walk away.",
+   "key_date": "2027-01-06",
+   "outcomes": [
+    {
+     "label": "Firm offer at 705.4p or higher",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Revised lower offer or extended talks",
+     "probability": 0.25,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Consortium walks away",
+     "probability": 0.15,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.6,
+   "expected_move": -1.2,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 8.57
+  },
+  {
    "ticker": "FFIV",
    "type": "regulatory",
    "source": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
@@ -991,6 +1090,39 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 39.59
+  },
+  {
+   "ticker": "TM",
+   "type": "regulatory",
+   "source": "Congress is set to move today toward banning Chinese cars until at least 2042",
+   "title": "Congressional Ban on Chinese Cars",
+   "summary": "Congress is set to move today toward banning Chinese cars until at least 2042. This could impact Toyota's competitive landscape in the U.S. if Chinese automakers are excluded, but also risks retaliation.",
+   "key_date": "2026-12-09",
+   "outcomes": [
+    {
+     "label": "Ban passes, benefits Toyota",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Ban fails or is delayed",
+     "probability": 0.3,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Ban passes with retaliation risk",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.5,
+   "expected_move": 0.6,
+   "lean": "either way",
+   "id": "TM:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-09",
+   "price_at_flag": 208.79
   },
   {
    "ticker": "REGN",
