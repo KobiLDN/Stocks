@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,238 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2f5e42253ac1",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +155.76%, 1M +50.11%, analyst buy consensus with an_score 1.64; NSA post-quantum push and Mizuho target raise to $510 (10% upside) drive strong momentum despite high P/E of 798.",
+      "drivers": [
+        "YTD +155.76%",
+        "1M +50.11%",
+        "NSA encryption catalyst",
+        "Mizuho target $510"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.622
+    },
+    {
+      "rank": 2,
+      "ticker": "CRWD",
+      "signal": "buy",
+      "confidence": 0.82,
+      "rationale": "YTD +119.50%, 1M +18.59%, analyst buy (an_score 1.59); 28% organic revenue growth with 6th straight acceleration, Mizuho target raised to $300, and post-quantum tailwind.",
+      "drivers": [
+        "YTD +119.50%",
+        "28% organic revenue growth",
+        "Mizuho target $300",
+        "post-quantum catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NET",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +90.72%, 1M +39.91%, analyst buy (an_score 1.91); 39% organic revenue growth, GAAP profitability pulled forward, Mizuho target $415, and CEO moved post-quantum target to 2027.",
+      "drivers": [
+        "YTD +90.72%",
+        "39% organic revenue growth",
+        "Mizuho target $415",
+        "post-quantum acceleration"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +132.41%, 1M +55.30%, analyst hold (an_score 2.86); NSA tailwind and Mizuho target $140 but Underperform rating, stretched valuation at P/E 60.31 and 20% revenue growth.",
+      "drivers": [
+        "YTD +132.41%",
+        "1M +55.30%",
+        "NSA catalyst",
+        "Mizuho target $140"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.529
+    },
+    {
+      "rank": 5,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "YTD +54.71%, 1M +24.68%, no analyst rating; strong networking demand, P/E 31.12, 1.52% dividend yield, and post-quantum encryption upgrade cycle supports multiyear spending.",
+      "drivers": [
+        "YTD +54.71%",
+        "1M +24.68%",
+        "P/E 31.12",
+        "post-quantum cycle"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "FFIV",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +61.61%, 1M +32.71%, analyst hold (an_score 2.77); strong short-term momentum from post-quantum demand, but P/E 32.95 and no dividend yield limit upside.",
+      "drivers": [
+        "YTD +61.61%",
+        "1M +32.71%",
+        "post-quantum tailwind",
+        "P/E 32.95"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "YTD +158.44%, 1M +32.47%, analyst buy (an_score 1.67); identity security demand from post-quantum push, but P/E 99.76 and high short interest 4.51% warrant caution.",
+      "drivers": [
+        "YTD +158.44%",
+        "1M +32.47%",
+        "identity security catalyst",
+        "P/E 99.76"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.633
+    },
+    {
+      "rank": 8,
+      "ticker": "AKAM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.22%, 1M +36.74%, analyst buy (an_score 2.0); edge security and CDN demand from encryption upgrades, P/E 41.77, but high short interest 18.0% signals risk.",
+      "drivers": [
+        "YTD +30.22%",
+        "1M +36.74%",
+        "edge security catalyst",
+        "short interest 18.0%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "YTD +38.08%, 1M +20.38%, analyst strong_buy (an_score 1.47); government IT and cybersecurity exposure, P/E 30.2, low beta 0.559, and post-quantum spending cycle benefits.",
+      "drivers": [
+        "YTD +38.08%",
+        "1M +20.38%",
+        "strong_buy consensus",
+        "post-quantum govt spending"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "YTD +24.88%, 1M +19.55%, analyst buy (an_score 1.52); photonics and datacom demand from AI/cloud, P/E 49.46, but beta 2.164 and recent 1W -13.30% pullback add risk.",
+      "drivers": [
+        "YTD +24.88%",
+        "1M +19.55%",
+        "AI/photonics demand",
+        "beta 2.164"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.806,
+      "ytd": 201.96,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 201.96 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 201.96 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.697,
+      "ytd": 174.54,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 174.54 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 174.54 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.679,
+      "ytd": 170.04,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 170.04 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 170.04 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.558,
+      "ytd": 139.64,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 139.64 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 139.64 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.532,
+      "ytd": 133.22,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 133.22 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 133.22 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NET",
@@ -175,235 +404,6 @@
         "+14.08% 1M",
         "defensive growth",
         "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.979,
-      "ytd": 245.3,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 245.3 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 245.3 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.739,
-      "ytd": 185.13,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 185.13 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 185.13 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.664,
-      "ytd": 166.21,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 166.21 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 166.21 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.619,
-      "ytd": 154.94,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 154.94 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 154.94 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "CRWD",
-      "signal": "buy",
-      "confidence": 0.512,
-      "ytd": 128.1,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 128.1 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 128.1 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ANET",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy consensus (score 1.30), +53.5% YTD, +22.7% 1W, P/E 53.4, benefiting from AI networking demand and a multi-year encryption upgrade cycle.",
-      "drivers": [
-        "strong_buy consensus",
-        "+53.5% YTD",
-        "AI networking catalyst",
-        "encryption upgrade cycle"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Surged +11.3% on Dec 3 as TD Cowen highlighted strong product fit for post-quantum encryption; +107% YTD, P/E 54.3, with accelerating momentum (+28.5% 1M).",
-      "drivers": [
-        "encryption catalyst",
-        "+107% YTD",
-        "strong product fit",
-        "+28.5% 1M"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NET",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Jumped +13.2% on quantum encryption warning; +89.5% YTD, +36.6% 1M, but no P/E (negative earnings) tempers conviction; analyst buy (score 1.89).",
-      "drivers": [
-        "quantum encryption catalyst",
-        "+89.5% YTD",
-        "+36.6% 1M",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Hit 52-week high after earnings beat ($1.05 vs $0.97) and +39.2% revenue growth; +151% YTD, +31.9% 1M, but P/E 830 is extreme; analyst buy (score 1.64).",
-      "drivers": [
-        "earnings beat",
-        "+151% YTD",
-        "encryption beneficiary",
-        "high P/E risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.602
-    },
-    {
-      "rank": 5,
-      "ticker": "COHR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong momentum with +46.3% YTD, +30.2% 1M, +37.6% 1W; P/E 55.9, analyst buy (score 1.52); optical/datacom demand supports growth.",
-      "drivers": [
-        "+46.3% YTD",
-        "+30.2% 1M",
-        "optical demand",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Soared +15% on quantum encryption news, but DA Davidson cut PT to $230 citing light Q4 guide; +169% YTD, P/E 146, analyst buy (score 1.67).",
-      "drivers": [
-        "quantum encryption catalyst",
-        "+169% YTD",
-        "light Q4 guide",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.673
-    },
-    {
-      "rank": 7,
-      "ticker": "CDW",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Solid value play with +35.7% YTD, P/E 20.5, dividend yield 1.57%, and buy consensus (score 1.80); steady IT spending tailwind.",
-      "drivers": [
-        "P/E 20.5",
-        "+35.7% YTD",
-        "dividend 1.57%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AKAM",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Up +6.8% on cybersecurity rally, +16.3% YTD, P/E 40.4, buy consensus (score 2.08); high short interest (18%) could fuel further upside.",
-      "drivers": [
-        "cybersecurity rally",
-        "short interest 18%",
-        "buy consensus",
-        "+16.3% YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MSI",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Steady performer with +48.8% YTD, +15.2% 1M, P/E 45.3, buy consensus (score 1.64); mission-critical communications demand remains strong.",
-      "drivers": [
-        "+48.8% YTD",
-        "buy consensus",
-        "mission-critical demand",
-        "steady momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "FFIV",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "Spiked +18.1% on Dec 3 amid cybersecurity surge, +53.5% YTD, P/E 30.6, but hold consensus (score 2.69) limits conviction; momentum may be short-lived.",
-      "drivers": [
-        "+18.1% 1D",
-        "+53.5% YTD",
-        "hold consensus",
-        "short-term momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

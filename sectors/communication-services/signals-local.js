@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,183 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong buy analyst (an_score 1.41), +10.50% 1-month move, and catalysts from Florida deal and UBS conference highlighting 20% revenue growth and $0.80 dividend.",
+      "drivers": [
+        "strong_buy analyst (1.41)",
+        "+10.50% 1-month",
+        "Florida/UBS catalysts",
+        "$0.80 dividend"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy analyst (an_score 1.40), +8.27% 1-month move, and dominant position in digital advertising with $1.69T market cap.",
+      "drivers": [
+        "strong_buy analyst (1.40)",
+        "+8.27% 1-month",
+        "dominant ad platform",
+        "low short interest 2.71%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy analyst (an_score 1.56), +25% 1-year return, +17.86% YTD, and strong content portfolio driving subscriber growth.",
+      "drivers": [
+        "buy analyst (1.56)",
+        "+25% 1-year",
+        "+17.86% YTD",
+        "content strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "LYV",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy analyst (an_score 1.64), +39% 1-year return, +34.98% YTD, and leadership in live events with strong demand.",
+      "drivers": [
+        "buy analyst (1.64)",
+        "+39% 1-year",
+        "+34.98% YTD",
+        "live events demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "VZ",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy analyst (an_score 2.25), +27% 1-year return, +28.39% YTD, low beta 0.238, and high dividend yield 5.81%.",
+      "drivers": [
+        "buy analyst (2.25)",
+        "+27% 1-year",
+        "+28.39% YTD",
+        "low beta 0.238",
+        "high dividend 5.81%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Upgraded to buy by Wolfe Research, +11.97% 1-month move, low P/E 7.96, high dividend 5.25%, and catalyst from AT&T's broadband stumble.",
+      "drivers": [
+        "Wolfe upgrade to buy",
+        "+11.97% 1-month",
+        "low P/E 7.96",
+        "high dividend 5.25%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Catalyst from AT&T stumble driving +51.09% 1-month and +11.48% 1-day moves, but hold analyst consensus and high short interest 39.79%.",
+      "drivers": [
+        "AT&T catalyst",
+        "+51.09% 1-month",
+        "+11.48% 1-day",
+        "high short interest 39.79%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong buy consensus per BTIG with $705 target, +11.40% 1-day move, but -37% 1-year return; advertising recovery play.",
+      "drivers": [
+        "strong_buy consensus",
+        "+11.40% 1-day",
+        "advertising recovery",
+        "price target $705"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PUB.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy analyst (an_score 1.62), +29% 1-year return, +25.09% YTD, solid P/E 16.69, and 3.54% dividend yield in advertising.",
+      "drivers": [
+        "buy analyst (1.62)",
+        "+29% 1-year",
+        "+25.09% YTD",
+        "P/E 16.69"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy analyst (an_score 1.69), +17% 1-year return, very low P/E 3.81, high dividend 4.88%, and low beta 0.248 in telecom.",
+      "drivers": [
+        "buy analyst (1.69)",
+        "+17% 1-year",
+        "low P/E 3.81",
+        "high dividend 4.88%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TKO",
@@ -178,179 +352,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "P/E of 3.7 is extremely low, YTD +12.23%, dividend yield 4.92%, low beta 0.27, and analyst consensus is buy.",
-      "drivers": [
-        "P/E 3.7",
-        "YTD +12.23%",
-        "dividend yield 4.92%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "YTD +24.20%, P/E 12.14, dividend yield 5.92%, low beta 0.26, and analyst buy rating.",
-      "drivers": [
-        "YTD +24.20%",
-        "P/E 12.14",
-        "dividend yield 5.92%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +15.10%, 1M +13.81%, P/E 23.1, analyst buy rating with strong momentum.",
-      "drivers": [
-        "YTD +15.10%",
-        "1M +13.81%",
-        "P/E 23.1",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "TMUS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "1M +10.04%, P/E 16.54, low beta 0.38, analyst buy, and a quarterly dividend of $1.17 per share was declared on Dec 3, 2026 [investor.t-mobile.com].",
-      "drivers": [
-        "1M +10.04%",
-        "P/E 16.54",
-        "low beta 0.38",
-        "dividend declared"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy analyst consensus, 1M +8.95%, 1W +6.54%, short interest 10.61%, and a $0.80 quarterly dividend was declared on Dec 3, 2026 [investor.tkogrp.com].",
-      "drivers": [
-        "strong_buy",
-        "1M +8.95%",
-        "dividend declared",
-        "short 10.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "TTWO",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy with best analyst score of 1.21, 1M +17.54%, low short 5.06%, and YTD -10.48% offers a recovery play.",
-      "drivers": [
-        "strong_buy",
-        "analyst score 1.21",
-        "1M +17.54%",
-        "low short 5.06%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "GOOGL",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy, P/E 15.15, 1W +6.81%, YTD -6.62% but recovering, low beta 1.23.",
-      "drivers": [
-        "strong_buy",
-        "P/E 15.15",
-        "1W +6.81%",
-        "low beta 1.23"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy, P/E 20.82, 1W +2.89%, YTD -4.69%, low short 2.71%.",
-      "drivers": [
-        "strong_buy",
-        "P/E 20.82",
-        "1W +2.89%",
-        "low short 2.71%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "DTE.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "P/E 14.39, low beta 0.34, dividend yield 3.66%, analyst buy, 1M +6.19%.",
-      "drivers": [
-        "P/E 14.39",
-        "low beta 0.34",
-        "dividend 3.66%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P/E 12.39, dividend yield 4.82%, 1M +7.01%, analyst buy, despite YTD -3.45%.",
-      "drivers": [
-        "P/E 12.39",
-        "dividend yield 4.82%",
-        "1M +7.01%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

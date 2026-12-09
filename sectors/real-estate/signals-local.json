@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "HST",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +55.51%, P/E 19.29, analyst buy (1.90) \u2014 strong momentum with reasonable valuation and travel demand tailwinds.",
+      "drivers": [
+        "+55.5% YTD",
+        "P/E 19.3",
+        "analyst buy 1.90",
+        "1M +5.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +39.02%, 1W +5.13%, analyst buy (1.55) \u2014 healthcare REIT benefiting from aging demographics and strong occupancy trends.",
+      "drivers": [
+        "+39.0% YTD",
+        "1W +5.1%",
+        "analyst buy 1.55",
+        "healthcare demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SGRO.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +29.98%, 1M +2.47%, P/E 42.3 \u2014 strong operational update with 32% higher new rent and data centre JV catalyst.",
+      "drivers": [
+        "+30.0% YTD",
+        "1M +2.5%",
+        "data centre catalyst",
+        "occupancy 94.7%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +27.91%, 1W +2.27%, analyst buy (2.19) \u2014 self-storage demand remains resilient with solid price power.",
+      "drivers": [
+        "+27.9% YTD",
+        "1W +2.3%",
+        "analyst buy 2.19",
+        "P/E 32.7"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +28.99%, P/E 16.65, analyst buy (2.48) \u2014 low valuation for a top mall REIT with strong leasing momentum.",
+      "drivers": [
+        "+29.0% YTD",
+        "P/E 16.7",
+        "analyst buy 2.48",
+        "retail strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "KIM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.49%, P/E 23.64, analyst buy (2.42) \u2014 grocery-anchored retail REIT with stable cash flows and dividend growth.",
+      "drivers": [
+        "+30.5% YTD",
+        "P/E 23.6",
+        "analyst buy 2.42",
+        "div 4.44%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +32.82%, div 6.0%, analyst buy (2.41) \u2014 healthcare REIT with high yield and strong total return.",
+      "drivers": [
+        "+32.8% YTD",
+        "div 6.0%",
+        "analyst buy 2.41",
+        "P/E 37.3"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "URW.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "P/E 8.74, div 4.71%, analyst buy (1.67) \u2014 deeply undervalued European retail REIT with improving footfall and asset sales.",
+      "drivers": [
+        "P/E 8.7",
+        "div 4.71%",
+        "analyst buy 1.67",
+        "1W +3.1%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "LAND.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +11.56%, P/E 10.53, div 8.74%, analyst buy (1.94) \u2014 attractive yield and low P/E with London office recovery.",
+      "drivers": [
+        "div 8.74%",
+        "P/E 10.5",
+        "analyst buy 1.94",
+        "1M +2.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CSGP",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "1M +13.22%, 1W +7.72%, forward P/E 19.6, analyst buy (2.18) \u2014 recent rebound after Vexcel acquisition and raised EBITDA guidance.",
+      "drivers": [
+        "1M +13.2%",
+        "forward P/E 19.6",
+        "acquisition catalyst",
+        "insider buying"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "WELL",
@@ -175,178 +348,6 @@
         "1Y +22%",
         "analyst an_score 1.89",
         "low short interest 0.05%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "42% 1Y return, +35.42% YTD, strong_buy consensus (score 1.47) and data-center tailwinds from AI demand.",
-      "drivers": [
-        "+42% 1Y return",
-        "+35.42% YTD",
-        "strong_buy analyst consensus",
-        "data-center demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "37.02% YTD, +4.33% 1M, buy rating (score 1.55) with healthcare REIT exposure benefiting from aging demographics.",
-      "drivers": [
-        "+37.02% YTD",
-        "+4.33% 1M",
-        "buy analyst consensus",
-        "healthcare REIT tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "28.73% YTD, P/E 16.75, buy rating (score 2.48) with strong retail fundamentals and low valuation.",
-      "drivers": [
-        "+28.73% YTD",
-        "P/E 16.75",
-        "buy analyst consensus",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "35.59% YTD, +5.60% 1M, buy rating (score 2.41) and 5.95% dividend yield in healthcare REITs.",
-      "drivers": [
-        "+35.59% YTD",
-        "+5.60% 1M",
-        "buy analyst consensus",
-        "5.95% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "12.96% YTD, strong_buy consensus (score 1.41) and data-center REIT benefiting from cloud/AI growth.",
-      "drivers": [
-        "+12.96% YTD",
-        "strong_buy analyst consensus",
-        "data-center demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "27.63% YTD, +2.82% 1M, buy rating (score 2.19) with self-storage demand and 4.07% dividend.",
-      "drivers": [
-        "+27.63% YTD",
-        "+2.82% 1M",
-        "buy analyst consensus",
-        "self-storage demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "UDR",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "5.60% YTD, +3.59% 1M, P/E 17.35, buy rating (score 2.36) with multi-family residential exposure.",
-      "drivers": [
-        "+3.59% 1M",
-        "P/E 17.35",
-        "buy analyst consensus",
-        "multi-family residential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "FRT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "16.26% YTD, P/E 22.33, buy rating (score 1.89) and near-zero short interest (0.05%) in retail REITs.",
-      "drivers": [
-        "+16.26% YTD",
-        "P/E 22.33",
-        "buy analyst consensus",
-        "0.05% short interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VMRK",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "8.61% YTD, +5.48% 1M, merger synergies raised to $135M and core FFO per share up 5.1% YoY [businesswire.com](https://investors.vivmarkresidential.com/news-events/press-releases/detail/119/vivmark-residential-reports-third-quarter-2026-results-and-provides-fourth-quarter-and-full-year-2026-guidance).",
-      "drivers": [
-        "+5.48% 1M",
-        "merger synergies $135M",
-        "core FFO +5.1% YoY",
-        "multi-family residential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "6.71% YTD, P/E 25.64, strong_buy consensus (score 1.5) with tower REIT stability and 3.91% dividend.",
-      "drivers": [
-        "+6.71% YTD",
-        "P/E 25.64",
-        "strong_buy analyst consensus",
-        "tower REIT stability"
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",

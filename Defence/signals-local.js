@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:01",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "LMT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record $292B backlog, +31.9% YTD, PE 21.95, positive news sentiment 0.225, and recent $1.8B Navy helicopter contract and $827M testing contract [investing.com](https://www.investing.com/news/stock-market-news/washington-defense-spending-is-climbingand-lifting-lockheed-to-618-5069893) [tradingview.com](https://www.tradingview.com/news/stocktwits:e50d8b411094b:0-lockheed-martin-amentum-landed-multi-billion-dollar-contracts-this-week-but-one-stock-outshone-them-a-look-at-the-latest-defense-deals/).",
+      "drivers": [
+        "+31.9% YTD",
+        "PE 21.95",
+        "record $292B backlog",
+        "positive news sentiment 0.225"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Landed $6B Pan European CV90 vehicle deal, +20.97% YTD, +12.3% 1M, news sentiment 0.288, and analyst buy rating.",
+      "drivers": [
+        "$6B CV90 deal",
+        "+20.97% YTD",
+        "+12.3% 1M",
+        "news sentiment 0.288"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong momentum with +38.08% YTD, +20.38% 1M, analyst strong_buy (score 1.47), news sentiment 0.259, and $11.09B in DoD contracts over 5 years.",
+      "drivers": [
+        "+38.08% YTD",
+        "analyst strong_buy 1.47",
+        "news sentiment 0.259",
+        "$11.09B DoD contracts"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Analyst strong_buy (score 1.47), +19.66% YTD, +9.1% 1M, named by Deutsche Bank as a top European defence stock for 2027 [seekingalpha.com](https://seekingalpha.com/news/4677377-aerospace-and-defense-stocks-rally-but-bofa-targets-show-uneven-upside).",
+      "drivers": [
+        "analyst strong_buy 1.47",
+        "+19.66% YTD",
+        "Deutsche Bank top pick",
+        "+9.1% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "NOC",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Attractive PE 18.11, +9.79% 1M, analyst buy (score 1.93), BofA sees 34% upside, and $65.48B in DoD contracts over 5 years.",
+      "drivers": [
+        "PE 18.11",
+        "+9.79% 1M",
+        "BofA 34% upside",
+        "$65.48B DoD contracts"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "RTX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Large DoD contracts ($13.72B in last 12 months), +12.64% YTD, +7.83% 1M, analyst buy (score 1.96), news sentiment 0.254.",
+      "drivers": [
+        "$13.72B DoD obligations",
+        "+12.64% YTD",
+        "analyst buy 1.96",
+        "news sentiment 0.254"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Extremely strong momentum with +33.32% YTD, +28.82% 1M, PE 16.96, news sentiment 0.315, though analyst hold and short interest 6.27% add risk.",
+      "drivers": [
+        "+33.32% YTD",
+        "+28.82% 1M",
+        "PE 16.96",
+        "news sentiment 0.315"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Strong momentum +18.81% YTD, +17.93% 1M, analyst buy (score 1.92), news sentiment 0.385, but negative earnings (PE null) add risk.",
+      "drivers": [
+        "+18.81% YTD",
+        "+17.93% 1M",
+        "analyst buy 1.92",
+        "news sentiment 0.385"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Recent momentum strong (+26.97% 1M, +13.08% 1W), analyst buy (score 1.71), news sentiment 0.284, but high PE 122.28 and Q3 miss due to Dedrone delays [uk.investing.com](https://uk.investing.com/news/stock-market-news/axon-shares-fall-as-rbc-cuts-price-target-on-federal-deal-delays-93CH-4965186).",
+      "drivers": [
+        "+26.97% 1M",
+        "analyst buy 1.71",
+        "news sentiment 0.284",
+        "Dedrone delays risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SAIC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Exceptional YTD return +68.18%, PE 18.26, +14.18% 1M, but analyst hold (score 2.8), short interest 5.8%, and low news sentiment 0.018 suggest caution.",
+      "drivers": [
+        "+68.18% YTD",
+        "PE 18.26",
+        "+14.18% 1M",
+        "short interest 5.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CACI",
@@ -172,179 +345,6 @@ window.SIGNALS_DATA = {
         "buy consensus",
         "space defence exposure",
         "positive sentiment 0.131"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CACI",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "CACI shows +32.38% YTD, +13.92% 1W momentum, P/E 28.34, analyst strong_buy, and positive news sentiment 0.362, boosted by SAIC guidance raise and federal IT budget resilience.",
-      "drivers": [
-        "+32.38% YTD",
-        "+13.92% 1W",
-        "strong_buy analyst",
-        "news_s 0.362"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "BAH has +19.72% YTD, +11.34% 1D and +13.46% 1M momentum, P/E 15.05, dividend yield 2.68%, and catalysts from SAIC earnings beat and NSA post-quantum encryption push.",
-      "drivers": [
-        "+19.72% YTD",
-        "+11.34% 1D",
-        "P/E 15.05",
-        "NSA encryption catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "MRCY delivers +20.09% YTD, +19.99% 1W momentum, news sentiment 0.487, analyst buy, and is well-positioned for a surge per recent analysis.",
-      "drivers": [
-        "+20.09% YTD",
-        "+19.99% 1W",
-        "news_s 0.487",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RKLB",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "RKLB shows +27.88% 1W momentum, +10.47% 1M, analyst buy, news sentiment 0.126, and outperforms SpaceX news despite high beta 3.176.",
-      "drivers": [
-        "+27.88% 1W",
-        "+10.47% 1M",
-        "analyst buy",
-        "space momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "RR.L has +19.56% YTD, +9.88% 1W, analyst strong_buy with score 1.5, news sentiment 0.341, but P/E 39.56 is elevated.",
-      "drivers": [
-        "+19.56% YTD",
-        "+9.88% 1W",
-        "strong_buy analyst",
-        "news_s 0.341"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "NOC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "NOC has +4.42% YTD, +6.89% 1M momentum, P/E 18.17, beta -0.136, analyst buy, news sentiment 0.326, and is listed among defense stocks to watch.",
-      "drivers": [
-        "+6.89% 1M",
-        "P/E 18.17",
-        "beta -0.136",
-        "news_s 0.326"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "LMT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "LMT has +30.92% YTD, +42% 1Y, P/E 21.88, beta 0.081, analyst buy, news sentiment 0.195, with strong prime contractor fundamentals.",
-      "drivers": [
-        "+30.92% YTD",
-        "beta 0.081",
-        "P/E 21.88",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LDOS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "LDOS has -21.21% YTD but recent recovery with +6.71% 1D and +7.82% 1W, P/E 12.55 low, analyst buy, and benefits from SAIC guidance raise and new GPS-denied navigation contract.",
-      "drivers": [
-        "+6.71% 1D",
-        "+7.82% 1W",
-        "P/E 12.55",
-        "recovery play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "RTX",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "RTX has +13.69% YTD, +24% 1Y, P/E 32.6, beta 0.282, analyst buy, news sentiment 0.235, solid prime with backlog strength.",
-      "drivers": [
-        "+13.69% YTD",
-        "beta 0.282",
-        "analyst buy",
-        "news_s 0.235"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SAIC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "SAIC has +70.32% YTD, +12.78% 1D, +14.00% 1W, P/E 19.94, raised fiscal guidance and strong earnings beat, despite analyst hold.",
-      "drivers": [
-        "+70.32% YTD",
-        "+14.00% 1W",
-        "raised guidance",
-        "P/E 19.94"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

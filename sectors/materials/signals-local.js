@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Nucor has strong momentum (+68% 1Y, +63% YTD), a consensus strong_buy rating (score 1.47), and a reasonable P/E of 16.8. Recent analyst upgrades and a positive Q4 outlook support continued gains.",
+      "drivers": [
+        "+68% 1-year return",
+        "strong_buy consensus",
+        "P/E 16.8",
+        "positive Q4 outlook"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "AI.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Air Liquide shows strong momentum (+34% 1Y, +36.7% YTD) with a strong_buy consensus (score 1.45). Its low beta (0.59) and solid fundamentals make it a defensive growth pick.",
+      "drivers": [
+        "+36.7% YTD",
+        "strong_buy consensus",
+        "beta 0.59",
+        "P/E 34.9"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Croda International has exceptional momentum (+50% 1Y, +50.4% YTD, +10.6% 1M) and a buy consensus (score 1.71). The P/E of 71.3 is high but justified by strong earnings growth.",
+      "drivers": [
+        "+50.4% YTD",
+        "+10.6% 1-month",
+        "buy consensus",
+        "strong earnings growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "HEI.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Heidelberg Materials has a buy consensus (score 1.78), a reasonable P/E of 16.4, and recent positive momentum (+8.3% 1M). BofA sees European building sector growth in 2026, supporting demand.",
+      "drivers": [
+        "P/E 16.4",
+        "buy consensus",
+        "+8.3% 1-month",
+        "European building sector growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "ArcelorMittal has strong momentum (+57% 1Y, +47.4% YTD, +4.3% 1M) and a buy consensus (score 1.57). The P/E of 48.3 is elevated but reflects strong earnings recovery.",
+      "drivers": [
+        "+57% 1-year return",
+        "+47.4% YTD",
+        "buy consensus",
+        "strong earnings recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "GIVN.SW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Givaudan has strong momentum (+33% 1Y, +39.5% YTD, +5.3% 1M) and a hold consensus (score 2.56). Its high P/E of 41.6 is supported by consistent earnings growth in specialty chemicals.",
+      "drivers": [
+        "+39.5% YTD",
+        "+5.3% 1-month",
+        "consistent earnings growth",
+        "specialty chemicals leader"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SIKA.SW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Sika AG has solid momentum (+26% 1Y, +22.2% YTD, +4.3% 1M) and a buy consensus (score 2.0). The P/E of 29.8 is reasonable for a specialty chemicals company with strong pricing power.",
+      "drivers": [
+        "+22.2% YTD",
+        "+4.3% 1-month",
+        "buy consensus",
+        "P/E 29.8"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MLM",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Martin Marietta Materials has a buy consensus (score 1.75) and recent positive momentum (+3.4% 1M). The P/E of 40.2 is high but reflects strong pricing in construction materials.",
+      "drivers": [
+        "buy consensus",
+        "+3.4% 1-month",
+        "construction materials pricing",
+        "infrastructure demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HOLN.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Holcim has a buy consensus (score 1.89) and recent positive momentum (+4.2% 1M). The P/E of 109 is very high, but the company benefits from European building sector growth and M&A optionality.",
+      "drivers": [
+        "buy consensus",
+        "+4.2% 1-month",
+        "European building sector growth",
+        "M&A optionality"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AMRZ.SW",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Amrize AG has a hold consensus (score 2.75) but shows recent positive momentum (+5.6% 1M) and a reasonable P/E of 20.5. The stock is attractively valued with potential for recovery.",
+      "drivers": [
+        "+5.6% 1-month",
+        "P/E 20.5",
+        "attractive valuation",
+        "potential recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -175,176 +348,6 @@ window.SIGNALS_DATA = {
         "analyst buy",
         "P/E 35.12",
         "low beta 0.663"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +35.54%, P/E 35.07, strong_buy consensus (score 1.45) with low beta 0.618.",
-      "drivers": [
-        "YTD +35.54%",
-        "P/E 35.07",
-        "strong_buy consensus",
-        "low beta 0.618"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +62.51%, P/E 16.58, strong_buy (1.47) with robust steel demand.",
-      "drivers": [
-        "YTD +62.51%",
-        "P/E 16.58",
-        "strong_buy consensus",
-        "low P/E"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "SIKA.SW",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +23.79%, 1M +6.91%, P/E 30.21, buy rating; recent nine-month sales growth of 4.8% and acquisitions support outlook [sika.com](https://www.sika.com/en/media/media-releases.html).",
-      "drivers": [
-        "YTD +23.79%",
-        "1M +6.91%",
-        "P/E 30.21",
-        "positive catalysts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +19.92%, P/E 42.39, strong_buy (1.42) with consistent growth.",
-      "drivers": [
-        "YTD +19.92%",
-        "P/E 42.39",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +47.06%, P/E 70.25, buy (1.71); Q3 organic sales up 6.6% driven by Beauty [rttnews.com](https://www.rttnews.com/3710259/croda-q3-sales-up-6-6-on-organic-basis-fy26-outlook-unchanged.aspx).",
-      "drivers": [
-        "YTD +47.06%",
-        "Q3 sales +6.6% organic",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SW",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "YTD +13.42%, P/E 48.19, strong_buy (1.31) with high dividend yield 4.39%.",
-      "drivers": [
-        "YTD +13.42%",
-        "strong_buy consensus",
-        "dividend yield 4.39%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD -21.53% but P/E 17.75, strong_buy (1.35) offers value; 1M +3.54%.",
-      "drivers": [
-        "P/E 17.75",
-        "strong_buy consensus",
-        "value play",
-        "1M +3.54%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "EDV.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD -9.26%, P/E 13.43, strong_buy (1.45); 1W +11.99% on gold strength.",
-      "drivers": [
-        "P/E 13.43",
-        "strong_buy consensus",
-        "1W +11.99%",
-        "low valuation"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "LIN",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +25.47%, P/E 35.11, buy (1.66) with low beta 0.68.",
-      "drivers": [
-        "YTD +25.47%",
-        "P/E 35.11",
-        "buy consensus",
-        "low beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "HEI.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD -16.07% but 1M +17.21%, P/E 16.25, buy (1.78) as building materials rebound.",
-      "drivers": [
-        "1M +17.21%",
-        "P/E 16.25",
-        "buy consensus",
-        "recent momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "08a53ee8abd4",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "HAS",
+      "signal": "strong_buy",
+      "confidence": 0.95,
+      "rationale": "+46.9% YTD, +48% 1Y, P/E 17.5, beta 0.38, strong_buy analyst consensus.",
+      "drivers": [
+        "+46.9% YTD return",
+        "+48% 1-year return",
+        "P/E 17.5",
+        "beta 0.38"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DRI",
+      "signal": "buy",
+      "confidence": 0.9,
+      "rationale": "+34.3% YTD, +37% 1Y, P/E 23.3, beta 0.59, buy analyst.",
+      "drivers": [
+        "+34.3% YTD",
+        "+37% 1-year",
+        "P/E 23.3",
+        "beta 0.59"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CPG.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "+18.5% YTD, +11.7% 1M, P/E 27.8, beta 0.59, buy analyst.",
+      "drivers": [
+        "+18.5% YTD",
+        "+11.7% 1-month",
+        "P/E 27.8",
+        "beta 0.59"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "+12.4% YTD, +14% 1Y, P/E 21, strong_buy consensus.",
+      "drivers": [
+        "+12.4% YTD",
+        "+14% 1-year",
+        "P/E 21",
+        "strong_buy analyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "YUM",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+13.6% YTD, +21% 1Y, P/E 13.6, beta 0.5, price target raised by Citigroup.",
+      "drivers": [
+        "+13.6% YTD",
+        "+21% 1-year",
+        "P/E 13.6",
+        "price target increase"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "IAG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+9.9% YTD, +18% 1Y, P/E 8.1, dividend increased, buyback ongoing.",
+      "drivers": [
+        "+9.9% YTD",
+        "+18% 1-year",
+        "P/E 8.1",
+        "dividend increase"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+13.4% YTD, +19% 1Y, +5% 1M, P/E 18.9, buy analyst.",
+      "drivers": [
+        "+13.4% YTD",
+        "+19% 1-year",
+        "+5% 1-month",
+        "P/E 18.9"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RCL",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+20.2% YTD, +33% 1Y, P/E 19.5, an_score 1.52, buy analyst.",
+      "drivers": [
+        "+20.2% YTD",
+        "+33% 1-year",
+        "P/E 19.5",
+        "strong analyst score"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MAR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "+40.4% YTD, +51% 1Y, P/E 43.1, strong travel demand.",
+      "drivers": [
+        "+40.4% YTD",
+        "+51% 1-year",
+        "P/E 43.1",
+        "travel demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RL",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "+11.8% YTD, +11% 1Y, +4.1% 1M, P/E 22.5, an_score 1.58.",
+      "drivers": [
+        "+11.8% YTD",
+        "+11% 1-year",
+        "+4.1% 1-month",
+        "P/E 22.5"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TM",
@@ -175,178 +348,6 @@ window.SIGNALS_DATA = {
         "Low beta 0.614",
         "Buy analyst consensus",
         "Turnaround potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ABNB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong Q3 beat with revenue +19% YoY, EPS $3.16 vs $2.21, and a new $12B buyback; YTD +34.23%, 1M +9.12%, analyst consensus Buy with an_score 1.88.",
-      "drivers": [
-        "+34% YTD",
-        "Q3 revenue +19% YoY",
-        "$12B buyback",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CMG",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "1M +16.06% momentum, YTD +4.32%, P/E 35.2 reasonable for growth, analyst consensus Buy (an_score 1.83), benefiting from resilient fast-casual demand.",
-      "drivers": [
-        "+16% 1M",
-        "P/E 35.2",
-        "analyst consensus Buy",
-        "resilient consumer demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DRI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +36.79%, 1Y +42%, 1M +11.21%, low beta 0.634, P/E 23.5, analyst consensus Buy (an_score 1.86), supported by strong casual dining traffic.",
-      "drivers": [
-        "+37% YTD",
-        "low beta 0.634",
-        "P/E 23.5",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BBY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +62.20%, 1Y +48%, 1M +11.25%, P/E 14.96, dividend yield 3.7%, analyst consensus Hold (an_score 2.81) but momentum and value are compelling.",
-      "drivers": [
-        "+62% YTD",
-        "P/E 14.96",
-        "dividend 3.7%",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DPZ",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +10.33%, P/E 19.4, dividend yield 2.27%, analyst consensus Buy (an_score 2.23), benefiting from value positioning and delivery demand.",
-      "drivers": [
-        "+10% 1M",
-        "P/E 19.4",
-        "dividend 2.27%",
-        "value positioning"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LOW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +11.58%, YTD +0.89%, P/E 20.03, dividend yield 2.11%, low beta 0.811, analyst consensus Buy (an_score 1.91), supported by housing repair/remodel demand.",
-      "drivers": [
-        "+12% 1M",
-        "P/E 20.03",
-        "low beta 0.811",
-        "housing demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TM",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1M +9.90%, P/E 9.64, dividend yield 2.96%, very low beta 0.335, short interest 0.12%, attractive value in auto sector with stable demand.",
-      "drivers": [
-        "+10% 1M",
-        "P/E 9.64",
-        "dividend 2.96%",
-        "low short interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "NCLH",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "1W +12.59%, 1M +9.87%, P/E 9.62, analyst consensus Buy (an_score 2.31), benefiting from strong cruise demand and travel recovery.",
-      "drivers": [
-        "+13% 1W",
-        "P/E 9.62",
-        "cruise demand",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TPR",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "1M +9.02%, YTD +4.23%, P/E 16.88, dividend yield 1.41%, analyst consensus Buy (an_score 1.77), supported by luxury accessories demand.",
-      "drivers": [
-        "+9% 1M",
-        "P/E 16.88",
-        "analyst consensus Buy",
-        "luxury demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BRBY.L",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "1M +11.03%, YTD -6.78%, P/E 80.13 high but analyst consensus Buy (an_score 2.32), turnaround potential in luxury sector.",
-      "drivers": [
-        "+11% 1M",
-        "analyst consensus Buy",
-        "turnaround potential"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

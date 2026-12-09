@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "6adaf3180793",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NEAR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "NEAR is the only asset in the universe with positive YTD (+90.57%) and 1-year (+59%) returns, and Fidelity filed for a NEAR ETF (ticker FNEA) on Dec 4, 2026, providing a major institutional catalyst. [coinstats.app](https://coinstats.app/ai/a/latest-news-for-near)",
+      "drivers": [
+        "+90.57% YTD",
+        "Fidelity NEAR ETF filing",
+        "positive news sentiment 0.147",
+        "NEAR Intents $504.8M daily volume"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "ALGO",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "ALGO surged +17% in the past week and +5.17% in the past month, driven by the quantum-resistant narrative and a 61% weekly gain reported on Dec 7, 2026, despite a -14.12% 1-day pullback. [tokenpost.com](https://www.tokenpost.com/news/technology/69619)",
+      "drivers": [
+        "+17% 1-week momentum",
+        "quantum-resistant narrative",
+        "1.24M quantum-resistant transactions",
+        "61% weekly gain per Ambcrypto"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NMR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "NMR shows strong short-term momentum with +5.51% 1-day and +7.93% 1-week gains, while its YTD loss of -19.51% is relatively mild compared to peers, and its small market cap ($0.059B) offers high beta potential.",
+      "drivers": [
+        "+5.51% 1-day gain",
+        "+7.93% 1-week gain",
+        "small market cap $0.059B",
+        "mild YTD decline -19.51%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PEPE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "PEPE gained +8.44% in the past week and +2.23% in the past day, bucking the broader market selloff, with a YTD decline of only -7.38% and positive news sentiment 0.026. [coinstats.app](https://coinstats.app/ai/a/latest-news-for-near)",
+      "drivers": [
+        "+8.44% 1-week gain",
+        "YTD -7.38% (resilient)",
+        "positive news sentiment 0.026",
+        "gained during quantum panic"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "TRX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "TRX has the best 1-year return in the universe at -5% and a YTD of -5.37%, with a 1-day gain of +1.08%, supported by a mandatory node upgrade (java-tron v4.8.3) and DEX volume surging 79.24% to $786.63M. [tronweekly.com](https://www.tronweekly.com/tron-upgrades-java-tron-as-trx-price-faces/)",
+      "drivers": [
+        "-5% 1-year return (best in universe)",
+        "java-tron v4.8.3 upgrade",
+        "DEX volume +79.24%",
+        "Tron Inc. bought 189,224 TRX"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "XLM",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "XLM shows relative strength with a 1-week decline of only -1.18% and a YTD of -39.38%, better than most peers, and positive news sentiment of 0.202, the highest among payment tokens.",
+      "drivers": [
+        "-1.18% 1-week (resilient)",
+        "positive news sentiment 0.202",
+        "YTD -39.38% (better than XRP)",
+        "payments category strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BTC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Bitcoin gained +1.45% in the past day and has positive news sentiment 0.126, with the SEC proposing new rules for brokerages to hold crypto alongside stocks, though macro headwinds persist with YTD -44.84%.",
+      "drivers": [
+        "+1.45% 1-day gain",
+        "positive news sentiment 0.126",
+        "SEC crypto custody proposal",
+        "largest market cap $971B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SOL",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "SOL gained +1.79% in the past day and Robinhood launched crypto perpetual futures for US users with up to 10x leverage, providing a positive catalyst, though YTD is -51.53%.",
+      "drivers": [
+        "+1.79% 1-day gain",
+        "Robinhood perpetual futures launch",
+        "positive news sentiment 0.039",
+        "layer1 ecosystem strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ADA",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "ADA shows a 1-week decline of only -13.02% and a 1-month decline of -25.09%, better than many peers, with a market cap of $4.749B and a Grok AI price prediction for 2028 providing speculative interest.",
+      "drivers": [
+        "-13.02% 1-week (relatively mild)",
+        "market cap $4.749B",
+        "Grok AI price prediction",
+        "layer1 diversification"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MINA",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "MINA has a 1-week decline of only -5.43%, better than most emerging tokens, and a tiny market cap of $0.051B offering high beta potential, though YTD is -48.39%.",
+      "drivers": [
+        "-5.43% 1-week (resilient)",
+        "tiny market cap $0.051B",
+        "high beta potential",
+        "emerging category"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NEAR",
@@ -163,171 +336,6 @@ window.SIGNALS_DATA = {
       "drivers": [
         "stable YTD",
         "market cap $25.2B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ALGO",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "ALGO surged +15.39% 1d and +18.63% 1w on quantum-safe narrative; OI jumped to 570M ALGO and spot inflows hit $593K, per [fxstreet.com](https://www.fxstreet.com/cryptocurrencies/news/algorand-price-forecast-algo-rallies-as-post-quantum-panic-triggers-broader-crypto-sell-off-202612031053).",
-      "drivers": [
-        "+15.39% 1d",
-        "+18.63% 1w",
-        "quantum-safe narrative",
-        "OI surge to 570M ALGO"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "NEAR",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "NEAR gained +7.16% 1d and +6.70% 1w, with YTD +118.63%; spot NEAR ETFs recorded $24.5M inflow (2nd highest since launch) and long/short ratio at 1.18, per [fxstreet.com](https://www.fxstreet.com/cryptocurrencies/news/near-protocol-price-forecast-recovery-boost-as-etf-inflows-hit-second-highest-level-since-launch-202612030518).",
-      "drivers": [
-        "+7.16% 1d",
-        "YTD +118.63%",
-        "ETF inflow $24.5M",
-        "long/short ratio 1.18"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DOGE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "DOGE showed relative resilience with +0.83% 1d and -3.68% 1w, and positive news sentiment of 0.202, the highest among major tokens.",
-      "drivers": [
-        "+0.83% 1d",
-        "news sentiment +0.202",
-        "least negative 1w among memes"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "FET",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "FET bounced +1.47% 1d despite -6.03% 1w, and is an AI token with neutral news sentiment 0.0, potentially benefiting from AI narrative.",
-      "drivers": [
-        "+1.47% 1d",
-        "AI sector exposure",
-        "neutral sentiment"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SUI",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "SUI rose +2.55% 1d and -5.81% 1w, showing strong daily momentum among emerging L1s with a market cap of $2.675B.",
-      "drivers": [
-        "+2.55% 1d",
-        "emerging L1 momentum",
-        "market cap $2.675B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SOL",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "SOL gained +1.92% 1d and set a post-quantum date for March 2027, with a large market cap of $40.14B providing relative stability.",
-      "drivers": [
-        "+1.92% 1d",
-        "post-quantum roadmap",
-        "large cap $40.14B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ARKM",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "ARKM rose +1.50% 1d with -5.57% 1w, a small-cap AI token ($0.015B) showing positive daily momentum in a down market.",
-      "drivers": [
-        "+1.50% 1d",
-        "small-cap AI",
-        "positive daily momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ADA",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "ADA edged +0.17% 1d and -8.39% 1w, with a market cap of $5.155B and neutral news sentiment 0.0, offering a large-cap entry.",
-      "drivers": [
-        "+0.17% 1d",
-        "large cap $5.155B",
-        "neutral sentiment"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PEPE",
-      "signal": "buy",
-      "confidence": 0.35,
-      "rationale": "PEPE gained +1.18% 1d with -8.90% 1w, a meme token with high beta and a market cap of $1.357B, showing speculative bounce.",
-      "drivers": [
-        "+1.18% 1d",
-        "meme token",
-        "market cap $1.357B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AVAX",
-      "signal": "buy",
-      "confidence": 0.3,
-      "rationale": "AVAX rose +0.11% 1d and -9.57% 1w, a layer-1 with market cap $2.73B, showing marginal positive daily momentum.",
-      "drivers": [
-        "+0.11% 1d",
-        "layer-1",
-        "market cap $2.73B"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

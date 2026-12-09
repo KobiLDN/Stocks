@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,1224 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "note": "Picks from the 11 sector runs that are members of the S&P 500; no separate AI run (too many stocks for one prompt).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "HAS",
+      "signal": "strong_buy",
+      "confidence": 0.95,
+      "rationale": "+46.9% YTD, +48% 1Y, P/E 17.5, beta 0.38, strong_buy analyst consensus.",
+      "drivers": [
+        "+46.9% YTD return",
+        "+48% 1-year return",
+        "P/E 17.5",
+        "beta 0.38"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "CBOE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +56.40%, 1M +10.31%, record Q3 EPS $4.08 and raised revenue guidance to 'high teens' [finance.yahoo.com](https://finance.yahoo.com/quote/CBOE/news/). P/E 27.67, beta 0.34.",
+      "drivers": [
+        "YTD +56%",
+        "record EPS & raised guidance",
+        "low beta 0.34",
+        "strong trading volumes"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Nucor has strong momentum (+68% 1Y, +63% YTD), a consensus strong_buy rating (score 1.47), and a reasonable P/E of 16.8. Recent analyst upgrades and a positive Q4 outlook support continued gains.",
+      "drivers": [
+        "+68% 1-year return",
+        "strong_buy consensus",
+        "P/E 16.8",
+        "positive Q4 outlook"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 1
+    },
+    {
+      "rank": 4,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong buy analyst (an_score 1.41), +10.50% 1-month move, and catalysts from Florida deal and UBS conference highlighting 20% revenue growth and $0.80 dividend.",
+      "drivers": [
+        "strong_buy analyst (1.41)",
+        "+10.50% 1-month",
+        "Florida/UBS catalysts",
+        "$0.80 dividend"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 1
+    },
+    {
+      "rank": 5,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +73.74%, 1M +18.91%, P/E 27.84; pending Kinetik acquisition and multiple price target raises to $372 signal strong upside.",
+      "drivers": [
+        "+73.74% YTD",
+        "+18.91% 1M",
+        "Kinetik acquisition catalyst",
+        "Strong Buy analyst consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 1
+    },
+    {
+      "rank": 6,
+      "ticker": "DRI",
+      "signal": "buy",
+      "confidence": 0.9,
+      "rationale": "+34.3% YTD, +37% 1Y, P/E 23.3, beta 0.59, buy analyst.",
+      "drivers": [
+        "+34.3% YTD",
+        "+37% 1-year",
+        "P/E 23.3",
+        "beta 0.59"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 2
+    },
+    {
+      "rank": 7,
+      "ticker": "HST",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +55.51%, P/E 19.29, analyst buy (1.90) \u2014 strong momentum with reasonable valuation and travel demand tailwinds.",
+      "drivers": [
+        "+55.5% YTD",
+        "P/E 19.3",
+        "analyst buy 1.90",
+        "1M +5.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 1
+    },
+    {
+      "rank": 8,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +155.76%, 1M +50.11%, analyst buy consensus with an_score 1.64; NSA post-quantum push and Mizuho target raise to $510 (10% upside) drive strong momentum despite high P/E of 798.",
+      "drivers": [
+        "YTD +155.76%",
+        "1M +50.11%",
+        "NSA encryption catalyst",
+        "Mizuho target $510"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.622,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 1
+    },
+    {
+      "rank": 9,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy analyst (an_score 1.40), +8.27% 1-month move, and dominant position in digital advertising with $1.69T market cap.",
+      "drivers": [
+        "strong_buy analyst (1.40)",
+        "+8.27% 1-month",
+        "dominant ad platform",
+        "low short interest 2.71%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 2
+    },
+    {
+      "rank": 10,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +25.02%, 1M +14.75%, P/E 28.39; strong_buy analyst score of 1.4 reflects solid midstream outlook.",
+      "drivers": [
+        "+14.75% 1M",
+        "strong_buy consensus (1.4)",
+        "midstream growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 2
+    },
+    {
+      "rank": 11,
+      "ticker": "CRWD",
+      "signal": "buy",
+      "confidence": 0.82,
+      "rationale": "YTD +119.50%, 1M +18.59%, analyst buy (an_score 1.59); 28% organic revenue growth with 6th straight acceleration, Mizuho target raised to $300, and post-quantum tailwind.",
+      "drivers": [
+        "YTD +119.50%",
+        "28% organic revenue growth",
+        "Mizuho target $300",
+        "post-quantum catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 2
+    },
+    {
+      "rank": 12,
+      "ticker": "PG",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "TD Cowen upgraded to Buy citing operational turnaround; +7.06% 1M, +27.15% YTD, P/E 26.67, and only 47% analyst Buys leave room for upgrades.",
+      "drivers": [
+        "+7.06% 1M",
+        "analyst upgrade to Buy",
+        "P/E 26.67",
+        "turnaround momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 2
+    },
+    {
+      "rank": 13,
+      "ticker": "BIIB",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Q3 beat ($2.62 vs $1.99) and Argus upgrade to Buy with $280 PT citing rare disease strength; +71% YTD, +21% 1M, pipeline catalysts litifilimab and felzartamab due 2026-2027 [investing.com](https://uk.investing.com/news/stock-market-news/argus-upgrades-biogen-stock-rating-on-rare-disease-strength-93CH-4942137).",
+      "drivers": [
+        "Q3 earnings beat",
+        "Argus upgrade to Buy",
+        "+71% YTD, +21% 1M",
+        "Rare disease pipeline catalysts"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 2
+    },
+    {
+      "rank": 14,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +39.02%, 1W +5.13%, analyst buy (1.55) \u2014 healthcare REIT benefiting from aging demographics and strong occupancy trends.",
+      "drivers": [
+        "+39.0% YTD",
+        "1W +5.1%",
+        "analyst buy 1.55",
+        "healthcare demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 2
+    },
+    {
+      "rank": 15,
+      "ticker": "CME",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +22.15%, 1M +5.46%, RBC and UBS raised PT to $330, launched tungsten futures [app.ultralayer.ai](https://app.ultralayer.ai/wire/CME). P/E 26.44, beta 0.168.",
+      "drivers": [
+        "YTD +22%",
+        "PT raises to $330",
+        "new product launch",
+        "low beta 0.17"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 3
+    },
+    {
+      "rank": 16,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy analyst (an_score 1.56), +25% 1-year return, +17.86% YTD, and strong content portfolio driving subscriber growth.",
+      "drivers": [
+        "buy analyst (1.56)",
+        "+25% 1-year",
+        "+17.86% YTD",
+        "content strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 3
+    },
+    {
+      "rank": 17,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +33.65%, 1M +9.86%, P/E 14.53, dividend yield 4.65%; attractive valuation and income.",
+      "drivers": [
+        "+33.65% YTD",
+        "low P/E 14.53",
+        "high dividend 4.65%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 3
+    },
+    {
+      "rank": 18,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "+12.4% YTD, +14% 1Y, P/E 21, strong_buy consensus.",
+      "drivers": [
+        "+12.4% YTD",
+        "+14% 1-year",
+        "P/E 21",
+        "strong_buy analyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 4
+    },
+    {
+      "rank": 19,
+      "ticker": "LYV",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy analyst (an_score 1.64), +39% 1-year return, +34.98% YTD, and leadership in live events with strong demand.",
+      "drivers": [
+        "buy analyst (1.64)",
+        "+39% 1-year",
+        "+34.98% YTD",
+        "live events demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 4
+    },
+    {
+      "rank": 20,
+      "ticker": "YUM",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+13.6% YTD, +21% 1Y, P/E 13.6, beta 0.5, price target raised by Citigroup.",
+      "drivers": [
+        "+13.6% YTD",
+        "+21% 1-year",
+        "P/E 13.6",
+        "price target increase"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 5
+    },
+    {
+      "rank": 21,
+      "ticker": "DVN",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "YTD +20.67%, P/E 10.18, strong_buy analyst score 1.32; compelling value with strong consensus.",
+      "drivers": [
+        "low P/E 10.18",
+        "strong_buy consensus (1.32)",
+        "value play"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 6
+    },
+    {
+      "rank": 22,
+      "ticker": "PCG",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "P/E 10.59, 1M +10.25%, low beta 0.147, analyst buy (score 2.06); web search shows options surge, short interest down 20%, and JP Morgan raised target to $19 (38% upside).",
+      "drivers": [
+        "P/E 10.59",
+        "+10.25% 1M",
+        "beta 0.147",
+        "JP Morgan target $19"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 4
+    },
+    {
+      "rank": 23,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "YTD +54.71%, 1M +24.68%, no analyst rating; strong networking demand, P/E 31.12, 1.52% dividend yield, and post-quantum encryption upgrade cycle supports multiyear spending.",
+      "drivers": [
+        "YTD +54.71%",
+        "1M +24.68%",
+        "P/E 31.12",
+        "post-quantum cycle"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 5
+    },
+    {
+      "rank": 24,
+      "ticker": "TGT",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Exceptional +83.86% YTD and +10.41% 1M, P/E 16.14 remains reasonable; retail momentum and margin recovery drive continued upside.",
+      "drivers": [
+        "+83.86% YTD",
+        "+10.41% 1M",
+        "P/E 16.14",
+        "retail momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 4
+    },
+    {
+      "rank": 25,
+      "ticker": "PWR",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Quanta Services has +47.26% YTD and a strong_buy analyst consensus (score 1.44). The company benefits from infrastructure and energy transition spending, with strong momentum (+14.82% 1M).",
+      "drivers": [
+        "+47% YTD",
+        "Strong_buy consensus",
+        "+14.8% 1M",
+        "Infrastructure spending tailwind"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 3
+    },
+    {
+      "rank": 26,
+      "ticker": "REGN",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Dupixent sales +35% to $6.54B in Q3, Argus raises PT to $1,050; +38% YTD, +17% 1M, P/E 23.4x, pipeline cenvacibart with $2-4B peak potential [investing.com](https://uk.investing.com/news/stock-market-news/argus-raises-regeneron-stock-price-target-on-dupixent-strength-93CH-4995686).",
+      "drivers": [
+        "Dupixent sales +35%",
+        "Argus PT $1,050",
+        "+38% YTD, +17% 1M",
+        "P/E 23.4x"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 3
+    },
+    {
+      "rank": 27,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +27.91%, 1W +2.27%, analyst buy (2.19) \u2014 self-storage demand remains resilient with solid price power.",
+      "drivers": [
+        "+27.9% YTD",
+        "1W +2.3%",
+        "analyst buy 2.19",
+        "P/E 32.7"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 4
+    },
+    {
+      "rank": 28,
+      "ticker": "NDAQ",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +21.00%, 1M +8.61%, analyst buy (score 1.83), strong fee income momentum. P/E 31.7, beta 0.938.",
+      "drivers": [
+        "YTD +21%",
+        "1M +8.6%",
+        "buy consensus",
+        "exchange volume growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 4
+    },
+    {
+      "rank": 29,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong buy consensus (score 1.41), P/E 16.97, 1M rebound +9.94%, despite -38.14% YTD; turnaround potential with data center demand.",
+      "drivers": [
+        "strong_buy 1.41",
+        "P/E 16.97",
+        "+9.94% 1M",
+        "data center catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 5
+    },
+    {
+      "rank": 30,
+      "ticker": "VZ",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy analyst (an_score 2.25), +27% 1-year return, +28.39% YTD, low beta 0.238, and high dividend yield 5.81%.",
+      "drivers": [
+        "buy analyst (2.25)",
+        "+27% 1-year",
+        "+28.39% YTD",
+        "low beta 0.238",
+        "high dividend 5.81%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 5
+    },
+    {
+      "rank": 31,
+      "ticker": "DLTR",
+      "signal": "buy",
+      "confidence": 0.74,
+      "rationale": "Strong +21.86% YTD and +14.31% 1M, P/E 18.17; discount retail tailwinds and value positioning support further gains.",
+      "drivers": [
+        "+14.31% 1M",
+        "+21.86% YTD",
+        "P/E 18.17",
+        "discount retail tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 5
+    },
+    {
+      "rank": 32,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.74,
+      "rationale": "Strong buy consensus (score 1.36), P/E 17.45, 1M +5.01%, low short interest 3.16%; benefiting from data center power demand.",
+      "drivers": [
+        "strong_buy 1.36",
+        "P/E 17.45",
+        "+5.01% 1M",
+        "data center demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 6
+    },
+    {
+      "rank": 33,
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "YTD +158.44%, 1M +32.47%, analyst buy (an_score 1.67); identity security demand from post-quantum push, but P/E 99.76 and high short interest 4.51% warrant caution.",
+      "drivers": [
+        "YTD +158.44%",
+        "1M +32.47%",
+        "identity security catalyst",
+        "P/E 99.76"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.633,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 7
+    },
+    {
+      "rank": 34,
+      "ticker": "GNRC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Generac has +55.96% YTD, a P/E of 41.95, and a buy analyst consensus (score 1.64). The stock has strong momentum (+20.31% 1M) driven by demand for backup power and grid resilience.",
+      "drivers": [
+        "+56% YTD",
+        "+20.3% 1M",
+        "Buy consensus",
+        "Backup power demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 4
+    },
+    {
+      "rank": 35,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +28.99%, P/E 16.65, analyst buy (2.48) \u2014 low valuation for a top mall REIT with strong leasing momentum.",
+      "drivers": [
+        "+29.0% YTD",
+        "P/E 16.7",
+        "analyst buy 2.48",
+        "retail strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 5
+    },
+    {
+      "rank": 36,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Upgraded to buy by Wolfe Research, +11.97% 1-month move, low P/E 7.96, high dividend 5.25%, and catalyst from AT&T's broadband stumble.",
+      "drivers": [
+        "Wolfe upgrade to buy",
+        "+11.97% 1-month",
+        "low P/E 7.96",
+        "high dividend 5.25%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 6
+    },
+    {
+      "rank": 37,
+      "ticker": "KIM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.49%, P/E 23.64, analyst buy (2.42) \u2014 grocery-anchored retail REIT with stable cash flows and dividend growth.",
+      "drivers": [
+        "+30.5% YTD",
+        "P/E 23.6",
+        "analyst buy 2.42",
+        "div 4.44%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 6
+    },
+    {
+      "rank": 38,
+      "ticker": "WTW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +10.71%, 1M +9.49%, analyst buy (score 1.76), P/E 21.9, beta 0.397.",
+      "drivers": [
+        "1M +9.5%",
+        "buy consensus",
+        "low beta 0.40",
+        "insurance brokerage strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 6
+    },
+    {
+      "rank": 39,
+      "ticker": "CLX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Strong +18.17% YTD and +13.44% 1M, P/E 20.39 with a 4.4% dividend yield; household products demand and cost efficiencies drive recovery.",
+      "drivers": [
+        "+13.44% 1M",
+        "+18.17% YTD",
+        "P/E 20.39",
+        "dividend 4.4%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 7
+    },
+    {
+      "rank": 40,
+      "ticker": "EQT",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD -4.73% but 1M +2.15%, P/E 11.9, strong_buy 1.48; permitting reforms could spark pipeline demand.",
+      "drivers": [
+        "strong_buy consensus (1.48)",
+        "low P/E 11.9",
+        "permitting reform catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 7
+    },
+    {
+      "rank": 41,
+      "ticker": "AKAM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.22%, 1M +36.74%, analyst buy (an_score 2.0); edge security and CDN demand from encryption upgrades, P/E 41.77, but high short interest 18.0% signals risk.",
+      "drivers": [
+        "YTD +30.22%",
+        "1M +36.74%",
+        "edge security catalyst",
+        "short interest 18.0%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 8
+    },
+    {
+      "rank": 42,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong buy consensus per BTIG with $705 target, +11.40% 1-day move, but -37% 1-year return; advertising recovery play.",
+      "drivers": [
+        "strong_buy consensus",
+        "+11.40% 1-day",
+        "advertising recovery",
+        "price target $705"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 8
+    },
+    {
+      "rank": 43,
+      "ticker": "FANG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +23.32%, P/E 24.24, buy consensus 1.53; disciplined capital returns and production growth.",
+      "drivers": [
+        "+23.32% YTD",
+        "buy consensus (1.53)",
+        "capital discipline"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 8
+    },
+    {
+      "rank": 44,
+      "ticker": "RCL",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+20.2% YTD, +33% 1Y, P/E 19.5, an_score 1.52, buy analyst.",
+      "drivers": [
+        "+20.2% YTD",
+        "+33% 1-year",
+        "P/E 19.5",
+        "strong analyst score"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 8
+    },
+    {
+      "rank": 45,
+      "ticker": "EIX",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Very low P/E 6.74, high dividend yield 5.49%, 1M +6.87%, YTD +11.66%; analyst hold (score 3.19) but valuation attractive.",
+      "drivers": [
+        "P/E 6.74",
+        "div 5.49%",
+        "+6.87% 1M",
+        "low valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 8
+    },
+    {
+      "rank": 46,
+      "ticker": "TSN",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Solid +12.96% YTD and +8.13% 1M, P/E 50.0 but improving protein margins and volume recovery support the buy thesis.",
+      "drivers": [
+        "+8.13% 1M",
+        "+12.96% YTD",
+        "improving protein margins",
+        "volume recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 8
+    },
+    {
+      "rank": 47,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "YTD +24.88%, 1M +19.55%, analyst buy (an_score 1.52); photonics and datacom demand from AI/cloud, P/E 49.46, but beta 2.164 and recent 1W -13.30% pullback add risk.",
+      "drivers": [
+        "YTD +24.88%",
+        "1M +19.55%",
+        "AI/photonics demand",
+        "beta 2.164"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 10
+    },
+    {
+      "rank": 48,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +132.41%, 1M +55.30%, analyst hold (an_score 2.86); NSA tailwind and Mizuho target $140 but Underperform rating, stretched valuation at P/E 60.31 and 20% revenue growth.",
+      "drivers": [
+        "YTD +132.41%",
+        "1M +55.30%",
+        "NSA catalyst",
+        "Mizuho target $140"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.529,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 4
+    },
+    {
+      "rank": 49,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Axon Enterprise has -30.02% YTD but a strong 1M rebound of +26.97% and a buy analyst consensus (score 1.71). Software growth accelerated to 43% and future contracted bookings rose 39% to $15.8B, suggesting a bottom.",
+      "drivers": [
+        "+27% 1M rebound",
+        "Buy consensus",
+        "43% software growth",
+        "$15.8B contracted bookings"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 6
+    },
+    {
+      "rank": 50,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +32.82%, div 6.0%, analyst buy (2.41) \u2014 healthcare REIT with high yield and strong total return.",
+      "drivers": [
+        "+32.8% YTD",
+        "div 6.0%",
+        "analyst buy 2.41",
+        "P/E 37.3"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 7
+    },
+    {
+      "rank": 51,
+      "ticker": "MLM",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Martin Marietta Materials has a buy consensus (score 1.75) and recent positive momentum (+3.4% 1M). The P/E of 40.2 is high but reflects strong pricing in construction materials.",
+      "drivers": [
+        "buy consensus",
+        "+3.4% 1-month",
+        "construction materials pricing",
+        "infrastructure demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 8
+    },
+    {
+      "rank": 52,
+      "ticker": "TRV",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +42.42%, 1M +3.37%, P/E 10.74, beta 0.392, strong underwriting results.",
+      "drivers": [
+        "YTD +42%",
+        "P/E 10.7",
+        "low beta 0.39",
+        "P&C insurance momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 8
+    },
+    {
+      "rank": 53,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +25.59%, 1M +11.05%, dividend 3.6%, buy consensus 2.04; dividend increase supports income.",
+      "drivers": [
+        "+11.05% 1M",
+        "dividend 3.6%",
+        "dividend increase catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 9
+    },
+    {
+      "rank": 54,
+      "ticker": "MAR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "+40.4% YTD, +51% 1Y, P/E 43.1, strong travel demand.",
+      "drivers": [
+        "+40.4% YTD",
+        "+51% 1-year",
+        "P/E 43.1",
+        "travel demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 9
+    },
+    {
+      "rank": 55,
+      "ticker": "SYY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Steady +15.30% YTD and +7.43% 1M, P/E 21.96; foodservice demand recovery and operational leverage drive consistent performance.",
+      "drivers": [
+        "+7.43% 1M",
+        "+15.30% YTD",
+        "P/E 21.96",
+        "foodservice demand recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 9
+    },
+    {
+      "rank": 56,
+      "ticker": "FFIV",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +61.61%, 1M +32.71%, analyst hold (an_score 2.77); strong short-term momentum from post-quantum demand, but P/E 32.95 and no dividend yield limit upside.",
+      "drivers": [
+        "YTD +61.61%",
+        "1M +32.71%",
+        "post-quantum tailwind",
+        "P/E 32.95"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 6
+    },
+    {
+      "rank": 57,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Catalyst from AT&T stumble driving +51.09% 1-month and +11.48% 1-day moves, but hold analyst consensus and high short interest 39.79%.",
+      "drivers": [
+        "AT&T catalyst",
+        "+51.09% 1-month",
+        "+11.48% 1-day",
+        "high short interest 39.79%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 7
+    },
+    {
+      "rank": 58,
+      "ticker": "CHRW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "C.H. Robinson has -8.40% YTD, a P/E of 26.41, and a strong buy analyst consensus (score 1.61). The stock has strong momentum (+16.20% 1M) driven by improving freight market conditions and cost-cutting initiatives.",
+      "drivers": [
+        "+16.2% 1M",
+        "Strong buy consensus",
+        "Improving freight market",
+        "Cost-cutting initiatives"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 8
+    },
+    {
+      "rank": 59,
+      "ticker": "RL",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "+11.8% YTD, +11% 1Y, +4.1% 1M, P/E 22.5, an_score 1.58.",
+      "drivers": [
+        "+11.8% YTD",
+        "+11% 1-year",
+        "+4.1% 1-month",
+        "P/E 22.5"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 10
+    },
+    {
+      "rank": 60,
+      "ticker": "COR",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Pharma distributor with +8% YTD, +9% 1M, P/E 19.9x, 0.7% yield; analyst score 1.79 (buy) and stable cash flows from drug distribution.",
+      "drivers": [
+        "+8% YTD, +9% 1M",
+        "P/E 19.9x",
+        "Stable distribution cash flows",
+        "Analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 9
+    },
+    {
+      "rank": 61,
+      "ticker": "CSGP",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "1M +13.22%, 1W +7.72%, forward P/E 19.6, analyst buy (2.18) \u2014 recent rebound after Vexcel acquisition and raised EBITDA guidance.",
+      "drivers": [
+        "1M +13.2%",
+        "forward P/E 19.6",
+        "acquisition catalyst",
+        "insider buying"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 10
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -1357,1401 +2575,6 @@ window.SIGNALS_DATA = {
       "momentum_score": null,
       "from_group": "health-care",
       "from_group_name": "Health Care",
-      "group_rank": 10
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "42% 1Y return, +35.42% YTD, strong_buy consensus (score 1.47) and data-center tailwinds from AI demand.",
-      "drivers": [
-        "+42% 1Y return",
-        "+35.42% YTD",
-        "strong_buy analyst consensus",
-        "data-center demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 1
-    },
-    {
-      "rank": 2,
-      "ticker": "UPS",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "YTD +27.67%, P/E 21.83, dividend 5.57%, and positive holiday volume outlook from CEO with raised full-year guidance.",
-      "drivers": [
-        "YTD +27.67%",
-        "P/E 21.83",
-        "Dividend 5.57%",
-        "Holiday volume catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 1
-    },
-    {
-      "rank": 3,
-      "ticker": "ABNB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong Q3 beat with revenue +19% YoY, EPS $3.16 vs $2.21, and a new $12B buyback; YTD +34.23%, 1M +9.12%, analyst consensus Buy with an_score 1.88.",
-      "drivers": [
-        "+34% YTD",
-        "Q3 revenue +19% YoY",
-        "$12B buyback",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 1
-    },
-    {
-      "rank": 4,
-      "ticker": "ANET",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy consensus (score 1.30), +53.5% YTD, +22.7% 1W, P/E 53.4, benefiting from AI networking demand and a multi-year encryption upgrade cycle.",
-      "drivers": [
-        "strong_buy consensus",
-        "+53.5% YTD",
-        "AI networking catalyst",
-        "encryption upgrade cycle"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 1
-    },
-    {
-      "rank": 5,
-      "ticker": "CPAY",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "CPAY has strong momentum (+55% 1Y, +54% YTD, +14% 1M), P/E 25.34, analyst buy (1.69), and recent catalysts: UBS reiterated $465 PT, acquisition of BILL with TPG, Q3 beat with 11% organic growth and raised guidance [investing.com](https://www.investing.com/news/analyst-ratings/corpay-stock-gets-465-price-target-reiterated-by-ubs-on-growth-outlook-93CH-5060970).",
-      "drivers": [
-        "+55% 1Y return",
-        "+14% 1M momentum",
-        "BILL acquisition catalyst",
-        "analyst buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 1
-    },
-    {
-      "rank": 6,
-      "ticker": "TGT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+86% YTD, +14.76% 1M, P/E 16.04, analyst buy. Exceptional momentum with reasonable valuation and listed among past-month gainers.",
-      "drivers": [
-        "+86% YTD",
-        "+14.76% 1M",
-        "P/E 16.04",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 1
-    },
-    {
-      "rank": 7,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "WMB shows strong momentum (+25.53% YTD, +11.11% 1W) and a strong_buy consensus (an_score 1.40). Stifel named it a top pick citing its AI-linked power platform and durable cash flows.",
-      "drivers": [
-        "strong_buy consensus",
-        "strong 1W momentum",
-        "AI/data center catalyst",
-        "top pick at Stifel"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 1
-    },
-    {
-      "rank": 8,
-      "ticker": "NRG",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "NRG announced a $4B asset sale to LS Power, boosting share repurchases to $3B and debt reduction, while Q3 2026 adjusted EPS was $4.68; YTD -34.43% but 1W +11.92%, strong_buy consensus with analyst score 1.41.",
-      "drivers": [
-        "$4B asset sale",
-        "Q3 adj. EPS $4.68",
-        "1W +11.92%",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 2
-    },
-    {
-      "rank": 9,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +62.51%, P/E 16.58, strong_buy (1.47) with robust steel demand.",
-      "drivers": [
-        "YTD +62.51%",
-        "P/E 16.58",
-        "strong_buy consensus",
-        "low P/E"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 2
-    },
-    {
-      "rank": 10,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "YTD +24.20%, P/E 12.14, dividend yield 5.92%, low beta 0.26, and analyst buy rating.",
-      "drivers": [
-        "YTD +24.20%",
-        "P/E 12.14",
-        "dividend yield 5.92%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 2
-    },
-    {
-      "rank": 11,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "37.02% YTD, +4.33% 1M, buy rating (score 1.55) with healthcare REIT exposure benefiting from aging demographics.",
-      "drivers": [
-        "+37.02% YTD",
-        "+4.33% 1M",
-        "buy analyst consensus",
-        "healthcare REIT tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 2
-    },
-    {
-      "rank": 12,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "28.73% YTD, P/E 16.75, buy rating (score 2.48) with strong retail fundamentals and low valuation.",
-      "drivers": [
-        "+28.73% YTD",
-        "P/E 16.75",
-        "buy analyst consensus",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 3
-    },
-    {
-      "rank": 13,
-      "ticker": "DAL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy consensus, P/E 16.58, YTD +22.33%, robust air travel demand and cost discipline.",
-      "drivers": [
-        "Strong_buy consensus",
-        "P/E 16.58",
-        "YTD +22.33%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 8
-    },
-    {
-      "rank": 14,
-      "ticker": "BIIB",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Soared +75.15% YTD and +18.71% 1D on mixed lupus drug data from Phase 3 litifilimab program, with analyst buy rating (an_score 1.81) and low beta 0.086 [seekingalpha.com](https://seekingalpha.com/market-news/biotech-stocks).",
-      "drivers": [
-        "+75.15% YTD",
-        "+18.71% 1D",
-        "Phase 3 lupus data",
-        "low beta 0.086"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 2
-    },
-    {
-      "rank": 15,
-      "ticker": "CMG",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "1M +16.06% momentum, YTD +4.32%, P/E 35.2 reasonable for growth, analyst consensus Buy (an_score 1.83), benefiting from resilient fast-casual demand.",
-      "drivers": [
-        "+16% 1M",
-        "P/E 35.2",
-        "analyst consensus Buy",
-        "resilient consumer demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 2
-    },
-    {
-      "rank": 16,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Surged +11.3% on Dec 3 as TD Cowen highlighted strong product fit for post-quantum encryption; +107% YTD, P/E 54.3, with accelerating momentum (+28.5% 1M).",
-      "drivers": [
-        "encryption catalyst",
-        "+107% YTD",
-        "strong product fit",
-        "+28.5% 1M"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 2
-    },
-    {
-      "rank": 17,
-      "ticker": "TRGP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "TRGP has outstanding momentum (+67.38% YTD, +6.15% 1W) and was named a top pick by Stifel for its Permian presence and integrated operations. P/E of 27.14 is elevated but justified by growth.",
-      "drivers": [
-        "strong YTD return",
-        "Stifel top pick",
-        "Permian exposure",
-        "strong 1W momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 2
-    },
-    {
-      "rank": 18,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +15.10%, 1M +13.81%, P/E 23.1, analyst buy rating with strong momentum.",
-      "drivers": [
-        "YTD +15.10%",
-        "1M +13.81%",
-        "P/E 23.1",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 3
-    },
-    {
-      "rank": 19,
-      "ticker": "GNRC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional YTD +72.16%, 1W +15.09%, and buy consensus (score 1.64) reflecting strong demand for backup power.",
-      "drivers": [
-        "YTD +72.16%",
-        "1W +15.09%",
-        "Buy consensus 1.64"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 3
-    },
-    {
-      "rank": 20,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "35.59% YTD, +5.60% 1M, buy rating (score 2.41) and 5.95% dividend yield in healthcare REITs.",
-      "drivers": [
-        "+35.59% YTD",
-        "+5.60% 1M",
-        "buy analyst consensus",
-        "5.95% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 4
-    },
-    {
-      "rank": 21,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +19.92%, P/E 42.39, strong_buy (1.42) with consistent growth.",
-      "drivers": [
-        "YTD +19.92%",
-        "P/E 42.39",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 4
-    },
-    {
-      "rank": 22,
-      "ticker": "TMUS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "1M +10.04%, P/E 16.54, low beta 0.38, analyst buy, and a quarterly dividend of $1.17 per share was declared on Dec 3, 2026 [investor.t-mobile.com].",
-      "drivers": [
-        "1M +10.04%",
-        "P/E 16.54",
-        "low beta 0.38",
-        "dividend declared"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 4
-    },
-    {
-      "rank": 23,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "12.96% YTD, strong_buy consensus (score 1.41) and data-center REIT benefiting from cloud/AI growth.",
-      "drivers": [
-        "+12.96% YTD",
-        "strong_buy analyst consensus",
-        "data-center demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 5
-    },
-    {
-      "rank": 24,
-      "ticker": "TTWO",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy with best analyst score of 1.21, 1M +17.54%, low short 5.06%, and YTD -10.48% offers a recovery play.",
-      "drivers": [
-        "strong_buy",
-        "analyst score 1.21",
-        "1M +17.54%",
-        "low short 5.06%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 6
-    },
-    {
-      "rank": 25,
-      "ticker": "CDW",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Solid value play with +35.7% YTD, P/E 20.5, dividend yield 1.57%, and buy consensus (score 1.80); steady IT spending tailwind.",
-      "drivers": [
-        "P/E 20.5",
-        "+35.7% YTD",
-        "dividend 1.57%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 7
-    },
-    {
-      "rank": 26,
-      "ticker": "GEV",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus, YTD +29.05%, P/E 22.36, energy transition and electrification tailwinds.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +29.05%",
-        "P/E 22.36"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 9
-    },
-    {
-      "rank": 27,
-      "ticker": "HON",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Low P/E 11.51, YTD +17.93%, buy consensus, diversified industrial with margin expansion potential.",
-      "drivers": [
-        "P/E 11.51",
-        "YTD +17.93%",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 10
-    },
-    {
-      "rank": 28,
-      "ticker": "CBOE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CBOE has exceptional momentum (+47% 1Y, +48.75% YTD, +7.66% 1M), P/E 26.36, and catalysts: Q3 record EPS of $4.08 (+43%), raised 2026 organic revenue growth target to 'high teens', and extended S&P license through 2051 [cboe.com](https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Results-for-Third-Quarter-2026/default.aspx).",
-      "drivers": [
-        "+48.75% YTD return",
-        "record Q3 EPS",
-        "raised revenue guidance",
-        "S&P license extension"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 3
-    },
-    {
-      "rank": 29,
-      "ticker": "DRI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +36.79%, 1Y +42%, 1M +11.21%, low beta 0.634, P/E 23.5, analyst consensus Buy (an_score 1.86), supported by strong casual dining traffic.",
-      "drivers": [
-        "+37% YTD",
-        "low beta 0.634",
-        "P/E 23.5",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 3
-    },
-    {
-      "rank": 30,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "KMI offers steady momentum (+24.98% YTD, +4.48% 1W) with a solid 3.55% dividend yield and a buy consensus. Its midstream assets provide stable cash flows in a tight supply environment.",
-      "drivers": [
-        "stable YTD return",
-        "attractive dividend yield",
-        "midstream stability",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 3
-    },
-    {
-      "rank": 31,
-      "ticker": "COHR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong momentum with +46.3% YTD, +30.2% 1M, +37.6% 1W; P/E 55.9, analyst buy (score 1.52); optical/datacom demand supports growth.",
-      "drivers": [
-        "+46.3% YTD",
-        "+30.2% 1M",
-        "optical demand",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 5
-    },
-    {
-      "rank": 32,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy analyst consensus, 1M +8.95%, 1W +6.54%, short interest 10.61%, and a $0.80 quarterly dividend was declared on Dec 3, 2026 [investor.tkogrp.com].",
-      "drivers": [
-        "strong_buy",
-        "1M +8.95%",
-        "dividend declared",
-        "short 10.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 5
-    },
-    {
-      "rank": 33,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "27.63% YTD, +2.82% 1M, buy rating (score 2.19) with self-storage demand and 4.07% dividend.",
-      "drivers": [
-        "+27.63% YTD",
-        "+2.82% 1M",
-        "buy analyst consensus",
-        "self-storage demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 6
-    },
-    {
-      "rank": 34,
-      "ticker": "PG",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+25.76% YTD, +8.08% 1M, P/E 26.22, analyst buy. Consistent performer with good momentum and low short interest.",
-      "drivers": [
-        "+25.76% YTD",
-        "+8.08% 1M",
-        "P/E 26.22",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 6
-    },
-    {
-      "rank": 35,
-      "ticker": "SW",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "YTD +13.42%, P/E 48.19, strong_buy (1.31) with high dividend yield 4.39%.",
-      "drivers": [
-        "YTD +13.42%",
-        "strong_buy consensus",
-        "dividend yield 4.39%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 6
-    },
-    {
-      "rank": 36,
-      "ticker": "GOOGL",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy, P/E 15.15, 1W +6.81%, YTD -6.62% but recovering, low beta 1.23.",
-      "drivers": [
-        "strong_buy",
-        "P/E 15.15",
-        "1W +6.81%",
-        "low beta 1.23"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 7
-    },
-    {
-      "rank": 37,
-      "ticker": "PCAR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "1M +11.23%, P/E 21.7, buy consensus, benefiting from strong truck demand and infrastructure spending.",
-      "drivers": [
-        "1M +11.23%",
-        "P/E 21.7",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 7
-    },
-    {
-      "rank": 38,
-      "ticker": "LIN",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +25.47%, P/E 35.11, buy (1.66) with low beta 0.68.",
-      "drivers": [
-        "YTD +25.47%",
-        "P/E 35.11",
-        "buy consensus",
-        "low beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 9
-    },
-    {
-      "rank": 39,
-      "ticker": "BBY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +62.20%, 1Y +48%, 1M +11.25%, P/E 14.96, dividend yield 3.7%, analyst consensus Hold (an_score 2.81) but momentum and value are compelling.",
-      "drivers": [
-        "+62% YTD",
-        "P/E 14.96",
-        "dividend 3.7%",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 4
-    },
-    {
-      "rank": 40,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "OKE has strong YTD performance (+29.43% YTD, +4.84% 1W) and a compelling 4.69% dividend yield. Its P/E of 14.11 is reasonable for the midstream sector.",
-      "drivers": [
-        "strong YTD return",
-        "high dividend yield",
-        "reasonable P/E",
-        "positive 1W momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 4
-    },
-    {
-      "rank": 41,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Hit 52-week high after earnings beat ($1.05 vs $0.97) and +39.2% revenue growth; +151% YTD, +31.9% 1M, but P/E 830 is extreme; analyst buy (score 1.64).",
-      "drivers": [
-        "earnings beat",
-        "+151% YTD",
-        "encryption beneficiary",
-        "high P/E risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.602,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 4
-    },
-    {
-      "rank": 42,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD -21.53% but P/E 17.75, strong_buy (1.35) offers value; 1M +3.54%.",
-      "drivers": [
-        "P/E 17.75",
-        "strong_buy consensus",
-        "value play",
-        "1M +3.54%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 7
-    },
-    {
-      "rank": 43,
-      "ticker": "KMB",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+12.78% YTD, +4.88% 1M, P/E 20.46, div 4.69%, analyst buy. Defensive with high yield and reasonable valuation.",
-      "drivers": [
-        "+12.78% YTD",
-        "+4.88% 1M",
-        "P/E 20.46",
-        "div 4.69%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 7
-    },
-    {
-      "rank": 44,
-      "ticker": "UDR",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "5.60% YTD, +3.59% 1M, P/E 17.35, buy rating (score 2.36) with multi-family residential exposure.",
-      "drivers": [
-        "+3.59% 1M",
-        "P/E 17.35",
-        "buy analyst consensus",
-        "multi-family residential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 7
-    },
-    {
-      "rank": 45,
-      "ticker": "FRT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "16.26% YTD, P/E 22.33, buy rating (score 1.89) and near-zero short interest (0.05%) in retail REITs.",
-      "drivers": [
-        "+16.26% YTD",
-        "P/E 22.33",
-        "buy analyst consensus",
-        "0.05% short interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 8
-    },
-    {
-      "rank": 46,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy, P/E 20.82, 1W +2.89%, YTD -4.69%, low short 2.71%.",
-      "drivers": [
-        "strong_buy",
-        "P/E 20.82",
-        "1W +2.89%",
-        "low short 2.71%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 8
-    },
-    {
-      "rank": 47,
-      "ticker": "STZ",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+7.9% YTD, +4.69% 1M, P/E 13.15, analyst buy. Low valuation with positive momentum.",
-      "drivers": [
-        "+7.9% YTD",
-        "+4.69% 1M",
-        "P/E 13.15",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 8
-    },
-    {
-      "rank": 48,
-      "ticker": "MSI",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Steady performer with +48.8% YTD, +15.2% 1M, P/E 45.3, buy consensus (score 1.64); mission-critical communications demand remains strong.",
-      "drivers": [
-        "+48.8% YTD",
-        "buy consensus",
-        "mission-critical demand",
-        "steady momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 9
-    },
-    {
-      "rank": 49,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "6.71% YTD, P/E 25.64, strong_buy consensus (score 1.5) with tower REIT stability and 3.91% dividend.",
-      "drivers": [
-        "+6.71% YTD",
-        "P/E 25.64",
-        "strong_buy analyst consensus",
-        "tower REIT stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 10
-    },
-    {
-      "rank": 50,
-      "ticker": "DPZ",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +10.33%, P/E 19.4, dividend yield 2.27%, analyst consensus Buy (an_score 2.23), benefiting from value positioning and delivery demand.",
-      "drivers": [
-        "+10% 1M",
-        "P/E 19.4",
-        "dividend 2.27%",
-        "value positioning"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 5
-    },
-    {
-      "rank": 51,
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Soared +15% on quantum encryption news, but DA Davidson cut PT to $230 citing light Q4 guide; +169% YTD, P/E 146, analyst buy (score 1.67).",
-      "drivers": [
-        "quantum encryption catalyst",
-        "+169% YTD",
-        "light Q4 guide",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.673,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 6
-    },
-    {
-      "rank": 52,
-      "ticker": "EIX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Edison International offers deep value with a P/E of 6.83 and a high dividend yield of 5.52%, while YTD +12.98% and 1M +7.68% show positive momentum despite a hold rating (3.19).",
-      "drivers": [
-        "P/E 6.83",
-        "div yield 5.52%",
-        "YTD +12.98%",
-        "1M +7.68%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 7
-    },
-    {
-      "rank": 53,
-      "ticker": "EOG",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "EOG has strong YTD performance (+47.14% YTD) and a low P/E of 9.77 with a 2.87% dividend yield. Its low beta of 0.269 provides stability.",
-      "drivers": [
-        "strong YTD return",
-        "low P/E",
-        "low beta",
-        "solid dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 8
-    },
-    {
-      "rank": 54,
-      "ticker": "VMRK",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "8.61% YTD, +5.48% 1M, merger synergies raised to $135M and core FFO per share up 5.1% YoY [businesswire.com](https://investors.vivmarkresidential.com/news-events/press-releases/detail/119/vivmark-residential-reports-third-quarter-2026-results-and-provides-fourth-quarter-and-full-year-2026-guidance).",
-      "drivers": [
-        "+5.48% 1M",
-        "merger synergies $135M",
-        "core FFO +5.1% YoY",
-        "multi-family residential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "real-estate",
-      "from_group_name": "Real Estate",
-      "group_rank": 9
-    },
-    {
-      "rank": 55,
-      "ticker": "CLX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+16.71% YTD, +19.39% 1M, P/E 20.75, div 4.54%. Strong recent momentum and Q1 FY2027 earnings beat with sales up 33%.",
-      "drivers": [
-        "+19.39% 1M",
-        "P/E 20.75",
-        "div 4.54%",
-        "Q1 earnings beat"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 10
-    },
-    {
-      "rank": 56,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P/E 12.39, dividend yield 4.82%, 1M +7.01%, analyst buy, despite YTD -3.45%.",
-      "drivers": [
-        "P/E 12.39",
-        "dividend yield 4.82%",
-        "1M +7.01%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 10
-    },
-    {
-      "rank": 57,
-      "ticker": "LOW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +11.58%, YTD +0.89%, P/E 20.03, dividend yield 2.11%, low beta 0.811, analyst consensus Buy (an_score 1.91), supported by housing repair/remodel demand.",
-      "drivers": [
-        "+12% 1M",
-        "P/E 20.03",
-        "low beta 0.811",
-        "housing demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 6
-    },
-    {
-      "rank": 58,
-      "ticker": "AKAM",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Up +6.8% on cybersecurity rally, +16.3% YTD, P/E 40.4, buy consensus (score 2.08); high short interest (18%) could fuel further upside.",
-      "drivers": [
-        "cybersecurity rally",
-        "short interest 18%",
-        "buy consensus",
-        "+16.3% YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 8
-    },
-    {
-      "rank": 59,
-      "ticker": "PCG",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "PG&E has a low P/E of 10.78 and low beta of 0.177, with recent 1M +10.16% recovery; analyst rating is buy (2.06) and YTD -7.99% suggests potential upside.",
-      "drivers": [
-        "P/E 10.78",
-        "low beta 0.177",
-        "1M +10.16%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 8
-    },
-    {
-      "rank": 60,
-      "ticker": "STE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Gaining +10.94% 1M with P/E 30.02 and 1.07% dividend yield; steady demand for sterilization and infection prevention services supports +2.11% YTD.",
-      "drivers": [
-        "+10.94% 1M",
-        "P/E 30.02",
-        "1.07% dividend yield",
-        "infection prevention demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 8
-    },
-    {
-      "rank": 61,
-      "ticker": "WTW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "WTW has good momentum (+13% 1Y, +8.61% YTD, +7.81% 1M), P/E 21.39, and analyst buy (1.76). Insurance broker with steady growth and margin expansion potential.",
-      "drivers": [
-        "+7.81% 1M momentum",
-        "analyst buy consensus",
-        "steady growth",
-        "insurance broker"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 8
-    },
-    {
-      "rank": 62,
-      "ticker": "EXE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "EXE has a low P/E of 7.41 and a 2.62% dividend yield. Despite negative YTD (-20.10%), its low valuation and buy consensus (an_score 1.62) offer a contrarian opportunity.",
-      "drivers": [
-        "low P/E",
-        "buy consensus",
-        "dividend yield",
-        "contrarian value"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 9
-    },
-    {
-      "rank": 63,
-      "ticker": "VST",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Vistra has a strong_buy consensus (analyst score 1.36) and a 1W +10.22% bounce, with P/E 18.32; YTD -16.75% reflects prior weakness but catalysts from data center demand may drive recovery.",
-      "drivers": [
-        "strong_buy consensus",
-        "1W +10.22%",
-        "P/E 18.32",
-        "data center demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 9
-    },
-    {
-      "rank": 64,
-      "ticker": "APO",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "APO has a recent bounce (+9.97% 1M, +3.15% 1W) despite negative YTD (-12.65%), analyst buy (1.74). Asset manager with strong fee income and capital deployment potential.",
-      "drivers": [
-        "+9.97% 1M bounce",
-        "analyst buy consensus",
-        "asset management",
-        "turnaround potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 9
-    },
-    {
-      "rank": 65,
-      "ticker": "EW",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Up +10.26% 1M and +23.12% YTD with buy consensus (an_score 1.53); structural heart market leader with P/E 60.47 reflecting premium for TAVR growth.",
-      "drivers": [
-        "+23.12% YTD",
-        "+10.26% 1M",
-        "buy consensus",
-        "TAVR market leader"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 9
-    },
-    {
-      "rank": 66,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Constellation Energy has a strong buy rating (analyst score 1.72) and a 1W +11.99% surge, with P/E 21.38; YTD -24.97% offers a potential turnaround play on nuclear and data center growth.",
-      "drivers": [
-        "analyst score 1.72",
-        "1W +11.99%",
-        "P/E 21.38",
-        "nuclear/data center"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 10
-    },
-    {
-      "rank": 67,
-      "ticker": "NCLH",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "1W +12.59%, 1M +9.87%, P/E 9.62, analyst consensus Buy (an_score 2.31), benefiting from strong cruise demand and travel recovery.",
-      "drivers": [
-        "+13% 1W",
-        "P/E 9.62",
-        "cruise demand",
-        "analyst consensus Buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 8
-    },
-    {
-      "rank": 68,
-      "ticker": "ARES",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "ARES shows recent momentum (+8.69% 1M, +4.63% 1W) despite -10% 1Y, analyst buy (1.9). High P/E (111.26) and short interest (14.08%) add risk, but strong fee income and alternative asset growth.",
-      "drivers": [
-        "+8.69% 1M momentum",
-        "analyst buy consensus",
-        "alternative assets",
-        "high short interest risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 10
-    },
-    {
-      "rank": 69,
-      "ticker": "TPR",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "1M +9.02%, YTD +4.23%, P/E 16.88, dividend yield 1.41%, analyst consensus Buy (an_score 1.77), supported by luxury accessories demand.",
-      "drivers": [
-        "+9% 1M",
-        "P/E 16.88",
-        "analyst consensus Buy",
-        "luxury demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 9
-    },
-    {
-      "rank": 70,
-      "ticker": "FFIV",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "Spiked +18.1% on Dec 3 amid cybersecurity surge, +53.5% YTD, P/E 30.6, but hold consensus (score 2.69) limits conviction; momentum may be short-lived.",
-      "drivers": [
-        "+18.1% 1D",
-        "+53.5% YTD",
-        "hold consensus",
-        "short-term momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
       "group_rank": 10
     }
   ]

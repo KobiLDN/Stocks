@@ -1,13 +1,231 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:01",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "a6e04ed12f02",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VIAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "VIAV has strong momentum (+77.78% YTD, +11.28% 1M, +5.53% 1D) and positive news sentiment (0.282). Web search reveals successful Open RAN testing with Samsung and analyst upgrades citing AI data center demand, with some banks seeing up to 80% upside.",
+      "drivers": [
+        "+77.78% YTD",
+        "+11.28% 1M",
+        "Open RAN catalyst",
+        "analyst upgrades"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "P",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "P shows strong momentum (+67.78% YTD, +16.21% 1M, +3.91% 1D) with the highest news sentiment (0.309) in the memory sector. Despite a high P/E of 130.73, the strong price action and analyst buy rating support the pick.",
+      "drivers": [
+        "+67.78% YTD",
+        "+16.21% 1M",
+        "news sentiment 0.309",
+        "buy rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BWXT",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "BWXT has strong 1M momentum (+10.15%) and positive news sentiment (0.284). Web search shows TD Cowen named it a top 2027 pick with a $180 target, and the company completed its medical business sale and expanded its nuclear facility.",
+      "drivers": [
+        "+10.15% 1M",
+        "TD Cowen top pick",
+        "nuclear facility expansion",
+        "news sentiment 0.284"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "BEP offers a strong combination of momentum (+31.84% YTD, +10.24% 1M) and a high dividend yield (4.54%), with the lowest short interest (0.69%) in the universe. News sentiment is positive at 0.375.",
+      "drivers": [
+        "+31.84% YTD",
+        "dividend yield 4.54%",
+        "short interest 0.69%",
+        "news sentiment 0.375"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "RR.",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Rolls-Royce has solid momentum (+19.66% YTD, +9.10% 1M) and a strong buy rating from analysts (score 1.47). Web search shows Deutsche Bank named it a top European aerospace and defence stock to buy for 2027.",
+      "drivers": [
+        "+19.66% YTD",
+        "+9.10% 1M",
+        "strong_buy rating",
+        "Deutsche Bank top pick"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "STX",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Seagate has strong YTD performance (+87.18%) and 1M momentum (+11.45%), with a strong_buy analyst consensus (score 1.5) and positive news sentiment (0.151). The P/E of 26.94 is reasonable for the sector.",
+      "drivers": [
+        "+87.18% YTD",
+        "+11.45% 1M",
+        "strong_buy consensus",
+        "P/E 26.94"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "WDC",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Western Digital has strong YTD gains (+73.56%) and 1M momentum (+13.23%), with a strong_buy rating (score 1.5) and a reasonable P/E of 10.51. News sentiment is slightly positive (0.056).",
+      "drivers": [
+        "+73.56% YTD",
+        "+13.23% 1M",
+        "P/E 10.51",
+        "strong_buy rating"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Kioxia has strong YTD performance (+170.04%) and 1M momentum (+12.95%), with a buy rating (score 1.62) and positive news sentiment (0.033). Web search highlights a 2.2 trillion yen buyback and U.S. listing plan.",
+      "drivers": [
+        "+170.04% YTD",
+        "+12.95% 1M",
+        "buyback catalyst",
+        "U.S. listing plan"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.679
+    },
+    {
+      "rank": 9,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Coherent has strong 1M momentum (+19.55%) and positive YTD (+24.88%), with a buy rating (score 1.52) and positive news sentiment (0.153). The P/E of 49.46 reflects growth expectations in fibre-optical.",
+      "drivers": [
+        "+19.55% 1M",
+        "+24.88% YTD",
+        "buy rating",
+        "news sentiment 0.153"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Powell Industries has strong YTD performance (+50.03%) and 1M momentum (+19.60%), with positive news sentiment (0.265). Web search shows the power infrastructure theme is strong, though JPMorgan recently downgraded it to Neutral.",
+      "drivers": [
+        "+50.03% YTD",
+        "+19.60% 1M",
+        "power infrastructure theme",
+        "news sentiment 0.265"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.806,
+      "ytd": 201.96,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 201.96 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 201.96 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.697,
+      "ytd": 174.54,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 174.54 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 174.54 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.558,
+      "ytd": 139.64,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 139.64 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 139.64 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.532,
+      "ytd": 133.22,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 133.22 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 133.22 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "HUT",
@@ -177,224 +395,6 @@ window.SIGNALS_DATA = {
       "post_momentum_label": "buy",
       "momentum_label": "buy",
       "momentum_score": 0.767
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.979,
-      "ytd": 245.3,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 245.3 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 245.3 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.739,
-      "ytd": 185.13,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 185.13 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 185.13 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.664,
-      "ytd": 166.21,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 166.21 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 166.21 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.619,
-      "ytd": 154.94,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 154.94 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 154.94 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "COHR",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Up 37.6% in a week and 30.2% in a month, with a director buying $50M+ and a $2B buyback; forward P/E ~23x per [tikr.com](https://www.tikr.com/blog/coherent-soars-33-in-a-week-as-ai-optics-rebound-and-a-director-buys-more-than-50-million-of-stock).",
-      "drivers": [
-        "+37.6% 1W momentum",
-        "director insider buying $50M+",
-        "$2B buyback authorized",
-        "forward P/E ~23x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "GOOGL",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "P/E of 15.15 is attractive, analyst strong_buy, news sentiment 0.279, and Baird raised PT to $383 on TPU sales outlook per [investing.com](https://www.investing.com/news/analyst-ratings/baird-raises-alphabet-stock-price-target-to-383-on-tpu-sales-outlook-93CH-5061069).",
-      "drivers": [
-        "low P/E 15.15",
-        "strong_buy consensus",
-        "news sentiment 0.279",
-        "Baird PT raise to $383"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "P/E 20.8, strong_buy consensus, YTD +12.11%, and Amazon signed 120-launch deal with Blue Origin for 5,000+ satellites per [aboutamazon.com](https://www.aboutamazon.com/news/amazon-leo/amazon-leo-blue-origin-launch-deal).",
-      "drivers": [
-        "P/E 20.8",
-        "strong_buy consensus",
-        "YTD +12.11%",
-        "120-launch Blue Origin deal"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MTSI",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Up 24% in a week and 44.7% YTD, strong_buy consensus, news sentiment 0.176, with strong AI-driven demand for DSP semiconductors.",
-      "drivers": [
-        "+24% 1W momentum",
-        "+44.7% YTD",
-        "strong_buy consensus",
-        "news sentiment 0.176"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RR.",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus, news sentiment 0.341, P/E 39.56, YTD +19.56%, benefiting from nuclear operations demand for AI data centers.",
-      "drivers": [
-        "strong_buy consensus",
-        "news sentiment 0.341",
-        "P/E 39.56",
-        "YTD +19.56%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Dividend yield 4.54%, low beta 0.955, buy consensus, news sentiment 0.41, YTD +33.84%, offering income and momentum.",
-      "drivers": [
-        "dividend yield 4.54%",
-        "low beta 0.955",
-        "news sentiment 0.41",
-        "YTD +33.84%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "POWL",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Up 18.1% in a week and 72.7% YTD, P/E 31.04, buy consensus, benefiting from power infrastructure demand for AI.",
-      "drivers": [
-        "+18.1% 1W momentum",
-        "+72.7% YTD",
-        "P/E 31.04",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy consensus, up 13.3% in a week and 11.5% in a month, short interest 12.4% could fuel squeeze, news sentiment 0.189.",
-      "drivers": [
-        "strong_buy consensus",
-        "+13.3% 1W momentum",
-        "short interest 12.4%",
-        "news sentiment 0.189"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VIAV",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Up 21.3% in a week and 85.3% YTD, news sentiment 0.312, strong cash flow growth, though P/E 129.77 is elevated.",
-      "drivers": [
-        "+21.3% 1W momentum",
-        "+85.3% YTD",
-        "news sentiment 0.312",
-        "strong cash flow growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "KEYS",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy consensus, up 13.2% in a week and 49.1% YTD, P/E 31.58, news sentiment 0.196, benefiting from test equipment demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "+13.2% 1W momentum",
-        "P/E 31.58",
-        "news sentiment 0.196"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
     }
   ]
 };

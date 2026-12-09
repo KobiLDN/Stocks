@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-07 08:02",
+  "updated": "2026-12-09 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "3463cabfdaa7",
+  "code_commit": "5b37088e2def",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "LSEG.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "LSEG.L shows strong momentum with +18.5% YTD and +12.1% 1-month, backed by strong_buy analyst consensus (score 1.5) and a catalyst from the Octus acquisition.",
+      "drivers": [
+        "+18.5% YTD",
+        "+12.1% 1M",
+        "strong_buy analyst",
+        "Octus acquisition catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "BBY.L has exceptional +33.4% YTD and +34% 1-year returns, strong_buy analyst (score 1.4), and a reasonable P/E of 18.4.",
+      "drivers": [
+        "+33.4% YTD",
+        "+34% 1Y",
+        "strong_buy analyst",
+        "P/E 18.4"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "CTEC.L delivers strong_buy consensus (score 1.4) with +19.4% YTD and +15.9% 1-month, indicating accelerating momentum.",
+      "drivers": [
+        "+19.4% YTD",
+        "+15.9% 1M",
+        "strong_buy analyst",
+        "accelerating momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "CRDA.L leads with +50.4% YTD and +50% 1-year, buy analyst (score 1.71), though P/E is elevated at 71.3.",
+      "drivers": [
+        "+50.4% YTD",
+        "+50% 1Y",
+        "buy analyst",
+        "P/E 71.3"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "BA.L gains from a $6bn CV90 deal catalyst, +21% YTD, +12.3% 1-month, and buy analyst (score 2.25).",
+      "drivers": [
+        "+21% YTD",
+        "+12.3% 1M",
+        "CV90 deal catalyst",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "BAB.L's record \u00a38.7bn Gateway contract drives +15.8% 1-month, buy analyst (score 2.08), despite -6.3% YTD.",
+      "drivers": [
+        "+15.8% 1M",
+        "\u00a38.7bn Gateway contract",
+        "buy analyst",
+        "share buyback"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CPG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "CPG.L shows consistent strength with +18.5% YTD, +11.7% 1-month, and buy analyst (score 1.8).",
+      "drivers": [
+        "+18.5% YTD",
+        "+11.7% 1M",
+        "buy analyst",
+        "P/E 27.8"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "RR.L has strong_buy analyst (score 1.47), +19.7% YTD, +9.1% 1-month, but high P/E of 38.5.",
+      "drivers": [
+        "+19.7% YTD",
+        "+9.1% 1M",
+        "strong_buy analyst",
+        "P/E 38.5"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "HSX.L boasts +41.4% YTD and +53% 1-year, buy analyst (score 1.92), with a low P/E of 14.2.",
+      "drivers": [
+        "+41.4% YTD",
+        "+53% 1Y",
+        "buy analyst",
+        "P/E 14.2"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "UU.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "UU.L offers +36.2% YTD, +5.4% 1-month, buy analyst (score 2.36), and a solid dividend yield of 3.3%.",
+      "drivers": [
+        "+36.2% YTD",
+        "+5.4% 1M",
+        "buy analyst",
+        "dividend 3.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "IMB.L",
@@ -165,179 +338,6 @@ window.SIGNALS_DATA = {
         "Strong YTD",
         "Good 1M momentum",
         "Stable consumer staple"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Strong_buy with +19.1% YTD and +11.93% 1M; recent directorate changes and Octus acquisition reinforce growth trajectory.",
-      "drivers": [
-        "+19.1% YTD",
-        "+11.93% 1M",
-        "strong_buy consensus",
-        "acquisition catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IAG.L",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Buy-rated with +9.42% YTD and +8.47% 1M; Q3 operating profit of \u20ac1.7bn and 10% dividend increase confirm robust cash flow.",
-      "drivers": [
-        "+8.47% 1M",
-        "\u20ac1.7bn Q3 profit",
-        "10% dividend hike",
-        "P/E 8.11"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy with +31.25% YTD and +6.63% 1M; P/E 18.17 and low beta 0.552 indicate solid value.",
-      "drivers": [
-        "+31.25% YTD",
-        "+6.63% 1M",
-        "P/E 18.17",
-        "strong_buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy with +19.56% YTD and +7.73% 1M; 1-year return +31% and beta 1.291 reflect strong defence demand.",
-      "drivers": [
-        "+19.56% YTD",
-        "+31% 1Y",
-        "+7.73% 1M",
-        "strong_buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy with +14.91% YTD and exceptional +13.76% 1M; healthcare sector tailwinds support momentum.",
-      "drivers": [
-        "+13.76% 1M",
-        "+14.91% YTD",
-        "strong_buy",
-        "healthcare"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "HSX.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Buy with +39.95% YTD and +50% 1Y; low P/E 13.97 and beta 0.369 suggest undervalued insurer.",
-      "drivers": [
-        "+39.95% YTD",
-        "+50% 1Y",
-        "P/E 13.97",
-        "low beta 0.369"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Buy with +24.60% YTD and +10.63% 1M; beta 0.37 and strong dividend yield 2.28% support consumer staples resilience.",
-      "drivers": [
-        "+24.60% YTD",
-        "+10.63% 1M",
-        "beta 0.37",
-        "dividend 2.28%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "SSE.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy with +24.81% YTD and +4.50% 1M; P/E 24.03 and regulated utility status provide steady outlook.",
-      "drivers": [
-        "+24.81% YTD",
-        "+4.50% 1M",
-        "P/E 24.03",
-        "utility stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "UU.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy with +34.37% YTD and +4.09% 1M; P/E 15.31 and 3.35% dividend yield attract income-focused investors.",
-      "drivers": [
-        "+34.37% YTD",
-        "+4.09% 1M",
-        "P/E 15.31",
-        "3.35% dividend"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy with +8.24% 1M and +10.37% 1W; RBC cites 72% upside after positive trading update, despite -12.46% YTD.",
-      "drivers": [
-        "+8.24% 1M",
-        "+10.37% 1W",
-        "RBC 72% upside",
-        "trading update catalyst"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
