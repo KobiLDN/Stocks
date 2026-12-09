@@ -1,34 +1,34 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-09T06:00:50Z",
-  "date": "2026-12-08",
-  "price": 724.36,
-  "atr": 12.43,
+  "generated": "2026-12-09T22:42:00Z",
+  "date": "2026-12-09",
+  "price": 724.63,
+  "atr": 12.47,
   "atr_pips": 12,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 744.82,
-  "ema200": 733.27,
-  "rsi": 43.71,
-  "macd_line": -6.846033,
-  "macd_signal": -7.956364,
-  "macd_hist": 1.110331,
+  "ema50": 744.03,
+  "ema200": 733.25,
+  "rsi": 43.86,
+  "macd_line": -6.726656,
+  "macd_signal": -7.710422,
+  "macd_hist": 0.983766,
   "trend": "BEARISH BIAS",
   "divergence": "None",
-  "patterns": [],
-  "score": 1,
-  "verdict": "NO TRADE",
-  "candles": [
+  "patterns": [
     {
-      "date": "2026-07-20",
-      "open": 747.06,
-      "high": 748.73,
-      "low": 741.51,
-      "close": 742.09
-    },
+      "date": "2026-12-09",
+      "name": "Morning Star",
+      "signal": "STRONG BULLISH REVERSAL",
+      "strength": 5
+    }
+  ],
+  "score": 5,
+  "verdict": "WATCH",
+  "candles": [
     {
       "date": "2026-07-21",
       "open": 746.29,
@@ -721,6 +721,13 @@ window.PRICES_DATA_SPX = {
       "high": 725.82,
       "low": 719.36,
       "close": 724.36
+    },
+    {
+      "date": "2026-12-09",
+      "open": 723.25,
+      "high": 727.64,
+      "low": 714.54,
+      "close": 724.63
     }
   ],
   "history": [
@@ -1983,6 +1990,11 @@ window.PRICES_DATA_SPX = {
       "2026-12-08",
       724.36,
       12.43
+    ],
+    [
+      "2026-12-09",
+      724.63,
+      12.47
     ]
   ]
 };

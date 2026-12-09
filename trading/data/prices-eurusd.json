@@ -1,41 +1,58 @@
 {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-09T05:59:43Z",
-  "date": "2026-12-09",
-  "price": 1.08626,
-  "atr": 0.0059,
-  "atr_pips": 59,
+  "generated": "2026-12-09T22:40:53Z",
+  "date": "2026-12-10",
+  "price": 1.08925,
+  "atr": 0.00617,
+  "atr_pips": 62,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.10824,
-  "ema200": 1.1378,
-  "rsi": 33.49,
-  "macd_line": -0.007839,
-  "macd_signal": -0.008084,
-  "macd_hist": 0.000245,
+  "ema50": 1.10757,
+  "ema200": 1.13733,
+  "rsi": 38.41,
+  "macd_line": -0.007133,
+  "macd_signal": -0.007868,
+  "macd_hist": 0.000735,
   "trend": "STRONG DOWNTREND",
-  "divergence": "BULLISH",
+  "divergence": "None",
   "patterns": [
     {
       "date": "2026-12-07",
       "name": "Morning Star",
       "signal": "STRONG BULLISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Hanging Man",
+      "signal": "BEARISH REVERSAL",
+      "strength": 3
+    },
+    {
+      "date": "2026-12-09",
+      "name": "Bullish Engulfing",
+      "signal": "STRONG BULLISH",
+      "strength": 4
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Hanging Man",
+      "signal": "BEARISH REVERSAL",
+      "strength": 3
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Morning Star",
+      "signal": "STRONG BULLISH REVERSAL",
+      "strength": 5
     }
   ],
-  "score": 8,
-  "verdict": "BUY/SELL",
+  "score": 4,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-23",
-      "open": 1.14126,
-      "high": 1.14363,
-      "low": 1.13645,
-      "close": 1.13779
-    },
     {
       "date": "2026-07-24",
       "open": 1.13778,
@@ -725,17 +742,19 @@
     {
       "date": "2026-12-09",
       "open": 1.08652,
-      "high": 1.08705,
-      "low": 1.08567,
-      "close": 1.08626
+      "high": 1.08925,
+      "low": 1.08147,
+      "close": 1.08825
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1.08828,
+      "high": 1.08956,
+      "low": 1.08581,
+      "close": 1.08925
     }
   ],
   "history": [
-    [
-      "2025-12-08",
-      1.16398,
-      0.00487
-    ],
     [
       "2025-12-09",
       1.1628,
@@ -2043,8 +2062,13 @@
     ],
     [
       "2026-12-09",
-      1.08626,
-      0.0059
+      1.08825,
+      0.00636
+    ],
+    [
+      "2026-12-10",
+      1.08925,
+      0.00617
     ]
   ]
 }

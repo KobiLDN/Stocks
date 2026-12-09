@@ -1,21 +1,21 @@
 window.PRICES_DATA = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-09T05:59:42Z",
-  "date": "2026-12-09",
-  "price": 1.30146,
-  "atr": 0.00658,
-  "atr_pips": 66,
+  "generated": "2026-12-09T22:40:53Z",
+  "date": "2026-12-10",
+  "price": 1.30493,
+  "atr": 0.00689,
+  "atr_pips": 69,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.32032,
-  "ema200": 1.33384,
-  "rsi": 35.05,
-  "macd_line": -0.007693,
-  "macd_signal": -0.007511,
-  "macd_hist": -0.000182,
+  "ema50": 1.31984,
+  "ema200": 1.33358,
+  "rsi": 40.22,
+  "macd_line": -0.00689,
+  "macd_signal": -0.007345,
+  "macd_hist": 0.000456,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -24,18 +24,17 @@ window.PRICES_DATA = {
       "name": "Morning Star",
       "signal": "STRONG BULLISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-10",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
     }
   ],
-  "score": 8,
-  "verdict": "BUY/SELL",
+  "score": 7,
+  "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-23",
-      "open": 1.3376,
-      "high": 1.33937,
-      "low": 1.33003,
-      "close": 1.3315
-    },
     {
       "date": "2026-07-24",
       "open": 1.3315,
@@ -725,17 +724,19 @@ window.PRICES_DATA = {
     {
       "date": "2026-12-09",
       "open": 1.30121,
-      "high": 1.30248,
-      "low": 1.30082,
-      "close": 1.30146
+      "high": 1.30628,
+      "low": 1.29723,
+      "close": 1.30472
+    },
+    {
+      "date": "2026-12-10",
+      "open": 1.30477,
+      "high": 1.30591,
+      "low": 1.30186,
+      "close": 1.30493
     }
   ],
   "history": [
-    [
-      "2025-12-08",
-      1.33267,
-      0.007
-    ],
     [
       "2025-12-09",
       1.33017,
@@ -2043,8 +2044,13 @@ window.PRICES_DATA = {
     ],
     [
       "2026-12-09",
-      1.30146,
-      0.00658
+      1.30472,
+      0.00711
+    ],
+    [
+      "2026-12-10",
+      1.30493,
+      0.00689
     ]
   ]
 };

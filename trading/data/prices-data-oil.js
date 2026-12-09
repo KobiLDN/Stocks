@@ -1,30 +1,24 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-09T06:00:51Z",
-  "date": "2026-12-08",
-  "price": 137.17,
-  "atr": 4.62,
-  "atr_pips": 5,
+  "generated": "2026-12-09T22:42:01Z",
+  "date": "2026-12-09",
+  "price": 137.23,
+  "atr": 4.48,
+  "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 144.39,
-  "ema200": 129.38,
-  "rsi": 42.93,
-  "macd_line": -3.105918,
-  "macd_signal": -3.364248,
-  "macd_hist": 0.25833,
+  "ema50": 144.11,
+  "ema200": 129.5,
+  "rsi": 43.01,
+  "macd_line": -3.050876,
+  "macd_signal": -3.301573,
+  "macd_hist": 0.250698,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-02",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    },
     {
       "date": "2026-12-03",
       "name": "Evening Star",
@@ -41,13 +35,6 @@ window.PRICES_DATA_OIL = {
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-20",
-      "open": 123.78,
-      "high": 126.57,
-      "low": 123.44,
-      "close": 125.51
-    },
     {
       "date": "2026-07-21",
       "open": 128.92,
@@ -740,6 +727,13 @@ window.PRICES_DATA_OIL = {
       "high": 137.42,
       "low": 135.59,
       "close": 137.17
+    },
+    {
+      "date": "2026-12-09",
+      "open": 137.96,
+      "high": 138.96,
+      "low": 136.23,
+      "close": 137.23
     }
   ],
   "history": [
@@ -2002,6 +1996,11 @@ window.PRICES_DATA_OIL = {
       "2026-12-08",
       137.17,
       4.62
+    ],
+    [
+      "2026-12-09",
+      137.23,
+      4.48
     ]
   ]
 };
