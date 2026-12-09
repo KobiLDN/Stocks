@@ -1,7 +1,7 @@
 # Last AI Analysis — GBP/USD
 
 **Date:** 2026-12-09
-**Generated:** 2026-12-08T20:07:22Z
+**Generated:** 2026-12-09T06:01:50Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -12,32 +12,32 @@
 |-------|-------|
 | **Decision** | BUY |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.3010 |
-| **Stop Loss** | 1.2945 |
-| **Target 1** | 1.3100 |
-| **Target 2** | 1.3203 |
-| **Risk/Reward** | 1:1.6 (to T1) / 1:3.1 (to T2) |
+| **Entry** | 1.30146 |
+| **Stop Loss** | 1.29488 |
+| **Target 1** | 1.31000 |
+| **Target 2** | 1.32032 |
+| **Risk/Reward** | 1.29 |
 | **Score** | 7/10 |
 | **Support** | 1.295, 1.29, 1.285 |
-| **Resistance** | 1.31, 1.3203, 1.3338 |
+| **Resistance** | 1.31, 1.32032, 1.33384 |
 
 ---
 
 ## Analysis
 
-The dominant trend is a strong downtrend, confirmed by price trading well below both the EMA 50 (1.3203) and EMA 200 (1.3338). However, the price action over the last five candles shows a Morning Star candlestick pattern, a classic bullish reversal formation that has formed near the 1.2950 support zone. This pattern suggests selling pressure is exhausting and buyers are stepping in, creating a potential short-term trend shift despite the longer-term bearish EMA alignment.
+The dominant trend is a strong downtrend, confirmed by price trading well below both the EMA 50 (1.32032) and EMA 200 (1.33384). However, price action over the last five candles shows a Morning Star candlestick pattern, a classic bullish reversal formation that suggests selling pressure is exhausting near the 1.30146 level. This pattern provides a short-term counter-trend signal within the larger bearish structure, warranting a cautious buy setup rather than a continuation sell.
 
-The RSI at 34.53 is in neutral territory but close to oversold, and the RSI divergence is bullish — meaning price made a lower low while RSI made a higher low. This divergence often precedes a reversal. The MACD remains bearish (line below signal, negative histogram), but the histogram is flattening, hinting at weakening downside momentum. The confluence of a bullish candlestick pattern and bullish RSI divergence against the bearish MACD creates a mixed but leaning-positive short-term signal.
+No clear triangle, flag, or double top/bottom patterns are immediately evident on the daily chart. However, the Morning Star pattern itself implies a potential double bottom-like structure if price holds above the recent swing low near 1.29500. Key support levels below current price are 1.29500 (recent low) and 1.29000 (psychological round number). Resistance levels above are 1.31000 (round number and prior support-turned-resistance) and the EMA 50 at 1.32032.
 
-Key support is at 1.2950 (recent swing low and pattern low of the Morning Star), with further support at 1.2900 and 1.2850. Resistance is at 1.3100 (round number and prior minor swing high), then the EMA 50 at 1.3203, and finally the EMA 200 at 1.3338. The best trade setup is a counter-trend buy, targeting a bounce back toward the EMA 50, with a tight stop below the recent low to manage risk in the prevailing downtrend.
+The RSI at 35.05 is in neutral territory but near oversold, and the bullish RSI divergence (price making lower lows while RSI made higher lows) adds credibility to a potential reversal. The MACD remains bearish with the line below the signal line and a negative histogram, but the histogram is very close to zero (-0.000182), indicating that bearish momentum is fading. This creates a mixed but leaning-bullish confluence: RSI divergence and candlestick pattern suggest a bounce, while MACD still lags bearish. The overall signal score is revised down to 7/10 due to the strong downtrend context, which reduces confidence in the reversal’s sustainability.
 
-Risk assessment: This is a counter-trend trade in a strong downtrend, so risk is elevated. The ATR of 65 pips suggests normal daily volatility. The stop loss at 1.2945 is placed just below the 1.2950 support and the Morning Star low, risking 65 pips. The reward to T1 (1.3100) is 90 pips, and to T2 (1.3203) is 193 pips, offering favorable risk-reward ratios if the reversal holds. However, failure to break above 1.3100 quickly would weaken the bullish case.
+The single best trade setup is a counter-trend buy at current price, targeting a retracement to the EMA 50 at 1.32032, with a stop loss below the recent swing low at 1.29488 (ATR-based buffer of 66 pips). The risk-reward ratio is approximately 1.29, which is acceptable for a swing trade but not ideal. This is a high-risk, medium-conviction trade given the strong downtrend; traders should be prepared for a quick exit if price fails to hold above 1.30000.
 
 ---
 
 ## Invalidation
 
-A daily close below 1.2945 (below the Morning Star low) would invalidate the bullish reversal setup and confirm continued downtrend momentum.
+This setup is invalidated if price breaks and closes below the 1.29488 stop-loss level, confirming the downtrend has resumed and the Morning Star pattern has failed.
 
 ---
 

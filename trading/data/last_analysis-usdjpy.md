@@ -1,7 +1,7 @@
 # Last AI Analysis — USD/JPY
 
 **Date:** 2026-12-09
-**Generated:** 2026-12-08T20:07:27Z
+**Generated:** 2026-12-09T06:02:11Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -17,25 +17,27 @@
 | **Target 1** | N/A |
 | **Target 2** | N/A |
 | **Risk/Reward** | N/A |
-| **Score** | 3/10 confirmed |
-| **Support** | 160.008, 159.126, 158.427 |
-| **Resistance** | 161.564, 162.342, 163.1 |
+| **Score** | 2/10 |
+| **Support** | 160.316, 159.139, 158.43 |
+| **Resistance** | 161.5, 162.0, 162.5 |
 
 ---
 
 ## Analysis
 
-The trend is confirmed as a strong uptrend. Price at 160.786 sits well above both the EMA 50 (159.126) and EMA 200 (158.427), with a positive spread of +1.66 and +2.36 respectively, indicating sustained bullish momentum. The MACD histogram reading of +0.073954 and the line-above-signal configuration both align with the uptrend. However, the RSI at 63.21 is neutral and shows no divergence, meaning there is no extreme overbought signal, but also no fresh momentum spike. The presence of a Doji candlestick pattern in the last 5 candles suggests indecision and potential consolidation at current levels, which weakens the conviction for an immediate entry.
+The trend structure is undeniably bullish, with price trading well above both the EMA 50 (159.139) and EMA 200 (158.430), and the EMA 50 is above the EMA 200, confirming a strong uptrend. However, the current price of 161.125 is only marginally above the prior day’s close, and the appearance of a Doji candlestick in the last five candles signals indecision and potential exhaustion after a sustained move. The ATR of 81 pips suggests normal volatility, but the Doji at elevated levels warns of a possible pause or reversal.
 
-Additional chart patterns are limited given only the last 5 candles, but a Doji cluster near a round number like 160.80 often precedes a minor reversal or sideways drift. There is no clear triangle, flag, or double top/bottom visible from the data provided. The key support levels are the EMA 50 at 159.126 and the prior swing low near 160.008 (estimated from ATR context). Resistance levels are less defined but can be inferred at 161.564 (price + 1 ATR) and 162.342 (price + 2 ATR). The signal score of 3/10 is appropriately low, reflecting the conflicting signals: strong trend but weak immediate setup.
+No clear chart patterns such as flags, triangles, or double tops/bottoms are evident on the daily timeframe near current price. The Doji itself is a neutral pattern, but in the context of a strong uptrend, it can act as a reversal warning if confirmed by a bearish follow-through candle. The nearest resistance is likely psychological at 161.500 (a round number and prior swing high area), while support lies at 160.316 (recent minor low) and then the EMA 50 at 159.139.
 
-The single best trade setup right now is not actionable. A buy would require a breakout above the Doji range with a confirming bullish candle, while a sell would contradict the strong uptrend and MACD. The risk of entering long here is that the Doji pattern could extend into a pullback toward the EMA 50, while entering short would be fighting the dominant trend. The risk/reward is unfavorable for either direction until the Doji resolves.
+The RSI at 65.64 is neutral and not overbought, which does not contradict the uptrend. The MACD remains bullish with the line above the signal and a positive histogram, confirming momentum. However, the signal score of 2/10 is very low, indicating that despite the bullish trend, the immediate risk/reward for a new long entry is poor due to the Doji indecision and proximity to resistance. There is no RSI divergence to suggest an imminent reversal, but the lack of a clear entry trigger makes a buy unattractive here.
+
+Given the Doji at resistance, the low signal score, and the absence of a confirmed breakout or pullback to support, the best course is to wait. A buy would only become attractive on a pullback to the EMA 50 (159.139) with a bullish reversal candle, or on a decisive breakout above 161.500 with strong momentum. A short is not justified in a strong uptrend without a confirmed reversal pattern.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if the next candle closes decisively above 161.000 (breakout buy signal) or below 160.000 (breakdown sell signal), as either would break the Doji indecision and provide a clear directional bias.
+A close above 161.500 with a strong bullish candle would invalidate the wait stance and turn the setup into a potential buy-on-breakout opportunity.
 
 ---
 

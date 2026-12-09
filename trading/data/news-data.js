@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated": "2026-12-08T20:07:43Z",
+  "generated": "2026-12-09T06:02:45Z",
   "assets": {
     "gbpusd": [
       {
@@ -119,18 +119,18 @@ window.NEWS_DATA = {
     ],
     "usdjpy": [
       {
+        "title": "BC-Nikkei 225 Futures",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013597.html?.tsrc=rss",
+        "time_published": "2026-12-08 23:30",
+        "source": "Finance",
+        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Tuesday, December 08.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
+      },
+      {
         "title": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
         "url": "https://247wallst.com/investing/etf/2026/12/07/currency-not-the-stocks-left-efa-holders-118770-behind-its-hedged-twin-on-300000-over-five-years/?.tsrc=rss",
         "time_published": "2026-12-07 23:33",
         "source": "247wallst",
         "summary": "Two ETFs hold virtually the same international stocks, yet five years later one left investors with far less. The culprit hides in a place most fund buyers never check, and it never shows up on the expense line."
-      },
-      {
-        "title": "BC-Nikkei 225 Futures",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013594.html?.tsrc=rss",
-        "time_published": "2026-12-07 23:30",
-        "source": "Finance",
-        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Monday, December 07.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
       },
       {
         "title": "Toyota Stock and Other Japanese Exporters in Focus as a Weak Yen Lifts Earnings",
@@ -154,13 +154,6 @@ window.NEWS_DATA = {
         "summary": "Investing.com -- The Bank of Japan (BOJ) has informed the government of its intention to raise its benchmark interest rate to 1.5% from 1.25%, Kyodo News reported Sunday."
       },
       {
-        "title": "Yen Boost Is Good News for Treasuries",
-        "url": "https://finance.yahoo.com/m/62c19dfd-d1cf-33ff-a72b-b918947f98e7/yen-boost-is-good-news-for.html?.tsrc=rss",
-        "time_published": "2026-12-04 17:22",
-        "source": "Finance",
-        "summary": "A weaker-than-expected jobs report has triggered a rally in U.S. government debt, but bond traders must also thank the yen for their good fortune."
-      },
-      {
         "title": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
         "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-mixed-dollar-firms-043520175.html?.tsrc=rss",
         "time_published": "2026-12-08 04:35",
@@ -173,64 +166,71 @@ window.NEWS_DATA = {
         "time_published": "2026-12-07 11:09",
         "source": "Finance",
         "summary": "Japanese markets are absorbing a weaker yen and the prospect of a Bank of Japan rate hike in December, which puts balance sheet strength back in the spotlight. Currency swings and shifting policy tend to punish fragile borrowers and reward rock solid finances. This is where low risk Japanese leaders"
+      },
+      {
+        "title": "3 Japanese Growth Stocks With At Least 22% Earnings Growth",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-growth-stocks-least-070716856.html?.tsrc=rss",
+        "time_published": "2026-12-07 07:07",
+        "source": "Finance",
+        "summary": "Japan\u2019s recent yen weakness has sharpened global attention on Japanese assets, as currency moves and coordinated action with the US keep investors watching Tokyo closely. That spotlight can create interest in local businesses that analysts expect to grow earnings solidly while keeping balance sheets"
       }
     ],
     "xauusd": [
       {
-        "title": "China Nears Historic Gold Milestone Amid Price Slump",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/china-nears-historic-gold-milestone-174155840.html?.tsrc=rss",
-        "time_published": "2026-12-08 17:41",
+        "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html?.tsrc=rss",
+        "time_published": "2026-12-09 02:07",
         "source": "Finance",
-        "summary": "A global financial powerhouse continues to defy market sentiment."
+        "summary": "Investing.com -- Gold prices advanced on Wednesday, recovering from the previous session\u2019s losses as investors positioned ahead of the Federal Reserve\u2019s final policy decision of the year, with attention focused on policymakers\u2019 signals on the interest-rate outlook for 2027."
       },
       {
-        "title": "Value per Security",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/value-per-security-154400140.html?.tsrc=rss",
-        "time_published": "2026-12-08 15:44",
+        "title": "Northern Star shares slide after Gold Fields withdraws $25.9 bln takeover bid",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html?.tsrc=rss",
+        "time_published": "2026-12-09 00:53",
         "source": "Finance",
-        "summary": "LONDON, December 08, 2026-- DB ETC PLC"
+        "summary": "Investing.com-- Shares in Australia's Northern Star Resources (ASX:NST) fell on Wednesday after South African miner Gold Fields (JO:GFIJ) withdrew its A$39.3 billion ($25.9 billion) takeover proposal, ending its latest attempt to acquire the country's biggest gold producer."
       },
       {
-        "title": "Largest gold ETFs by market cap: fees, returns and key differences",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/largest-gold-etfs-market-cap-151050945.html?.tsrc=rss",
-        "time_published": "2026-12-08 15:10",
+        "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
+        "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/?.tsrc=rss",
+        "time_published": "2026-12-09 00:49",
+        "source": "Beincrypto",
+        "summary": "Bloomberg's Mike McGlone says gold and Bitcoin may have peaked as the Fed tightens. Here is why he sees more risk ahead."
+      },
+      {
+        "title": "Benz Mining Stock Is Up 7.0% Has The Bull Case Changed After New Gold Discovery?",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/benz-mining-stock-7-0-001607486.html?.tsrc=rss",
+        "time_published": "2026-12-09 00:16",
         "source": "Finance",
-        "summary": "Investing.com -- One fund dominates. SPDR Gold Shares (GLD) holds about $125.3B in market cap, more than twice the next fund. iShares Gold Trust (IAU) comes second at $55.9B. Both track physical gold, so their returns are almost identical. The real differences are cost and size."
+        "summary": "Benz Mining reported results from 208 reverse circulation holes at the Glenburgh Gold Project, confirming a second major mineralised centre at Icon East. This almost doubles the Icon camp\u2019s down plunge extent and supports work toward a maiden Mineral Resource Estimate. The company highlighted that t"
       },
       {
-        "title": "Gold prices have plunged 30%. Is now the time to buy the dip?",
-        "url": "https://www.usatoday.com/story/money/money-management/investing/2026/12/08/buying-gold-when-prices-drop/93135369007/?.tsrc=rss",
-        "time_published": "2026-12-08 15:03",
-        "source": "Usatoday",
-        "summary": "Gold prices have fallen about 30% from their highs. Is now a good time to buy? Experts explain when to invest and how to buy gold while prices are low."
-      },
-      {
-        "title": "BC-Gold Futures",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150130880.html?.tsrc=rss",
-        "time_published": "2026-12-08 15:01",
+        "title": "Alkane Drills 73.3m @ 2.7g/t Gold, Extending the Gold-Antimony Mineral System at Nagambie, Victoria",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/alkane-drills-73-3m-2-000400424.html?.tsrc=rss",
+        "time_published": "2026-12-09 00:04",
         "source": "Finance",
-        "summary": "NEW YORK (AP) \u2014 Prices as of 10:00:00 AM Tuesday, December 08.Contract Open High Low Last Change Today's Volume Monday's Volume  Dec 26 3785."
+        "summary": "PERTH, Western Australia, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Alkane Resources Limited (ASX: ALK; TSX: ALK; OTCQX: ALKRY) (\u2018Alkane\u2019) is pleased to announce further exploration results from an earn-in period in which Alkane has agreed to spend a total of $12.5M on exploration and evaluation activities"
       },
       {
-        "title": "Canada\u2019s trade surplus shrinks as aircraft and gold exports drive October decline",
-        "url": "https://finance.yahoo.com/economy/policy/articles/canada-trade-surplus-shrinks-aircraft-143210251.html?.tsrc=rss",
-        "time_published": "2026-12-08 14:32",
+        "title": "Priority Follow-up Gold Exploration Targets Identified at the Northern Lights Project, Quebec",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/priority-gold-exploration-targets-identified-235400231.html?.tsrc=rss",
+        "time_published": "2026-12-08 23:54",
         "source": "Finance",
-        "summary": "Investing.com -- Canada\u2019s trade surplus narrowed for a second consecutive month in October as weaker exports of aircraft, gold and other goods outweighed relatively stable imports, highlighting the uneven performance of the country\u2019s trade sector amid persistent U.S. tariff pressures."
+        "summary": "Reconnaissance till sampling defines a coherent gold-grain anomaly just 6km from the former Eastmain Gold Mine, with a second area of interest also identifiedHIGHLIGHTSCoherent gold-grain anomaly identified in the northwest of the 2026 till sampling survey area across the Chateaufort Property, part"
       },
       {
-        "title": "Energy minister invites international gold mining companies to invest in Turkey",
-        "url": "https://www.intellinews.com/energy-minister-invites-international-gold-mining-companies-to-invest-in-turkey/?.tsrc=rss",
-        "time_published": "2026-12-08 14:21",
-        "source": "Intellinews",
-        "summary": "Energy and Natural Resources Minister Alparslan Bayraktar has invited World Gold Council members and leading international mining companies to invest in Turkey, with the country aiming to increase domestic gold production. Speaking at the Gold Mining in Turkey Symposium, Bayraktar said Turkey was se"
+        "title": "Alkane Resources drills 73.3 metres at 2.7g/t gold at Nagambie",
+        "url": "https://www.proactiveinvestors.com/companies/news/1103192/alkane-resources-drills-73-3-metres-at-2-7g-t-gold-at-nagambie-1103192.html?.tsrc=rss",
+        "time_published": "2026-12-08 23:39",
+        "source": "Proactiveinvestors",
+        "summary": "Alkane Resources Ltd (ASX:ALK, OTC:ALKEF) has returned 73.3 metres at 2.7g/t gold and 0.2% antimony from 141.4 metres at the Nagambie Gold-Antimony Project in central Victoria. The result from hole ADD007 included 4.5 metres at 6.4g/t gold and 0.5% antimony and represents an estimated true..."
       },
       {
-        "title": "Canada\u2019s trade surplus narrows as aircraft exports plunge",
-        "url": "https://financialpost.com/economy/canadas-trade-surplus-narrows-as-aircraft-exports-plunge/?.tsrc=rss",
-        "time_published": "2026-12-08 14:18",
-        "source": "Financialpost",
-        "summary": "Total exports fell by 1.6 per cent in October with declines reported in six sectors"
+        "title": "Gold Gets a Second Look Amid Crypto Jitters",
+        "url": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
+        "time_published": "2026-12-08 23:06",
+        "source": "Finance",
+        "summary": "In this weekly newsletter for financial advisors, we examine the diverging fortunes of gold and Bitcoin and review stories of interest for advisors."
       }
     ],
     "xagusd": [
@@ -293,6 +293,13 @@ window.NEWS_DATA = {
     ],
     "spx": [
       {
+        "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
+        "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
+        "time_published": "2026-12-08 20:05",
+        "source": "Fool",
+        "summary": "It's here: 23-hour trading, five days per week, has arrived for Nasdaq and NYSE Arca."
+      },
+      {
         "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
         "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
         "time_published": "2026-12-08 14:10",
@@ -314,39 +321,32 @@ window.NEWS_DATA = {
         "summary": "Nike looks cheap on a low P/E and a fat dividend, but a credit downgrade, a one-time tariff windfall, and rising rates complicate the math. One date later this month could reveal whether the bargain is real."
       },
       {
+        "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
+        "url": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss",
+        "time_published": "2026-12-09 03:06",
+        "source": "Finance",
+        "summary": "President Donald Trump pressed Federal Reserve board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike Message to Fed Board Members In the post addressed to the Fed on Tuesday, Trump said, \u201cThese Numbers are not sustainable for the Un"
+      },
+      {
+        "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision \u2014 NVDA, ANT, TSLA, LULU In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
+        "time_published": "2026-12-09 01:35",
+        "source": "Stocktwits",
+        "summary": "U.S. Department of Justice accused a man of working on behalf of Megaspeed International to divert Nvidia chips to China."
+      },
+      {
+        "title": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday\u2019s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
+        "url": "https://247wallst.com/personal-finance/2026/12/08/he-hits-sell-on-his-900000-401k-at-10-p-m-sunday-now-that-stocks-trade-overnight-his-plan-fills-the-order-at-mondays-4-p-m-close-and-a-2-slide-by-then-costs-him-18000/?.tsrc=rss",
+        "time_published": "2026-12-08 22:05",
+        "source": "247wallst",
+        "summary": "Stocks now trade nearly around the clock, so a Sunday night panic click feels like it locks in a price. Your 401(k) plays by an older rulebook, and the gap between those two clocks can quietly drain a retirement account."
+      },
+      {
         "title": "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
         "url": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss",
         "time_published": "2026-12-08 19:17",
         "source": "247wallst",
         "summary": "A toxic derailment, a stock slump, and a blockbuster merger bid all landed on Norfolk Southern in the past decade. Somehow the railroad still outran the S&P 500, but one number should give income investors pause."
-      },
-      {
-        "title": "Warren Buffett Bought Coca-Cola in 1988 and Never Sold\u2014Here\u2019s What $10,000 Invested Over 25 Years Ago Is Worth Today",
-        "url": "https://247wallst.com/investing/2026/12/08/warren-buffett-bought-coca-cola-in-1988-and-never-sold-heres-what-10000-invested-over-25-years-ago-is-worth-today/?.tsrc=rss",
-        "time_published": "2026-12-08 18:17",
-        "source": "247wallst",
-        "summary": "Buffett has held 400 million Coke shares without trimming a single one, yet the stock's best stretch came with a catch that long-term holders rarely mention. A new CEO, a hot 2026 rally, and a rich valuation raise one question about buying now."
-      },
-      {
-        "title": "Is $2 Million Enough To Retire At 60? Timing Decides",
-        "url": "https://www.trefis.com/stock/spy/articles/631965/is-2-million-enough-to-retire-at-60-timing-decides/2026-12-08?.tsrc=rss",
-        "time_published": "2026-12-08 17:51",
-        "source": "Trefis",
-        "summary": "If you are in your 50s with about $2 million saved, you may hope to stop working at 60. The question is whether $80,000 a year, or 4% of your savings, can keep coming out. Since 2000, the answer has turned on what the market did in the first few years."
-      },
-      {
-        "title": "SPY And The 4% Rule: Your Start Year Decides",
-        "url": "https://www.trefis.com/stock/spy/articles/632217/does-the-4-rule-still-work-1-million-since-2000/2026-12-08?.tsrc=rss",
-        "time_published": "2026-12-08 16:11",
-        "source": "Trefis",
-        "summary": "If you are retired or close to it, you have probably heard of the 4% rule. Take that share of your savings in the first year, raise the amount with prices after that, and the money should last a whole retirement. We tested a simpler version on an S&P 500 fund, which holds the largest US companies: $"
-      },
-      {
-        "title": "S&P 500 Today: What Investors Need to Know Before the Stock Market Opens",
-        "url": "https://247wallst.com/investing/2026/12/08/sp-500-today-what-investors-need-to-know-before-the-stock-market-opens-3/?.tsrc=rss",
-        "time_published": "2026-12-08 14:21",
-        "source": "247wallst",
-        "summary": "A Fed hike is nearly baked in, yet one Wall Street voice calls it a looming blunder. Meanwhile, a chip giant's leadership drama and a 5% bond yield are quietly testing how safe your index fund really is."
       }
     ],
     "oil": [
@@ -409,6 +409,36 @@ window.NEWS_DATA = {
     ]
   },
   "trump": [
+    {
+      "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
+      "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",
+      "time_published": "2026-12-09 04:05",
+      "source": "Finance",
+      "summary": "The major indexes face key support and resistance. A Fed rate hike and, probably, Nvidia's 10-Q filing are on tap.",
+      "feeds": [
+        "^GSPC"
+      ]
+    },
+    {
+      "title": "Dow, S&P 500, Nasdaq Futures Slip Ahead Of Fed Rate Decision \u2014 Trump Demands \u2018Lowest Interest Rate Of Any Country\u2019",
+      "url": "https://stocktwits.com/news-articles/markets/equity/dow-s-and-p-500-nasdaq-futures-slip-ahead-of-fed-rate-decision-trump-demands-lowest-interest-rate-of-any-country/cN5j1SYR9va?.tsrc=rss",
+      "time_published": "2026-12-09 03:52",
+      "source": "Stocktwits",
+      "summary": "The biggest catalyst this week for markets is the Federal Reserve\u2019s policy decision, expected on Wednesday, as markets widely anticipate a 25 bps rate hike.",
+      "feeds": [
+        "^GSPC"
+      ]
+    },
+    {
+      "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
+      "url": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss",
+      "time_published": "2026-12-09 03:06",
+      "source": "Finance",
+      "summary": "President Donald Trump pressed Federal Reserve board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike Message to Fed Board Members In the post addressed to the Fed on Tuesday, Trump said, \u201cThese Numbers are not sustainable for the Un",
+      "feeds": [
+        "spx"
+      ]
+    },
     {
       "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
       "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",

@@ -1,7 +1,7 @@
 # Last AI Analysis — USO
 
 **Date:** 2026-12-08
-**Generated:** 2026-12-08T20:07:43Z
+**Generated:** 2026-12-09T06:02:45Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -17,25 +17,25 @@
 | **Target 1** | N/A |
 | **Target 2** | N/A |
 | **Risk/Reward** | N/A |
-| **Score** | 5/10 confirmed |
-| **Support** | 129.38, 132.3, 134.5 |
-| **Resistance** | 138.0, 140.5, 144.38 |
+| **Score** | 5/10 |
+| **Support** | 133.0, 131.5, 129.38 |
+| **Resistance** | 139.0, 144.39, 147.0 |
 
 ---
 
 ## Analysis
 
-The EMA structure shows price (136.92) sitting between the EMA 50 (144.38) and EMA 200 (129.38), with the 50-day EMA acting as overhead resistance and the 200-day EMA as underlying support. This neutral trend classification is accurate — price is not clearly riding either EMA, and the 14-period ATR of 4.62 suggests moderate daily volatility but no strong directional momentum. The recent candlestick patterns (Doji, Evening Star, Bearish Engulfing) indicate indecision followed by a failed bullish push and then a bearish rejection, which aligns with a market that is chopping sideways rather than trending.
+The EMA structure shows price (137.17) sitting between the EMA 50 (144.39) and EMA 200 (129.38), with the EMA 50 sloping downward relative to the EMA 200. This creates a neutral trend zone, not a clear bull or bear alignment. The price is currently below the EMA 50, which typically indicates bearish pressure, but the MACD histogram is positive (+0.258330) and the MACD line is above the signal line, suggesting short-term bullish momentum. This divergence between the EMA trend (neutral-to-bearish) and MACD (bullish) is a classic sign of a potential false breakout or consolidation phase, not a high-conviction entry point.
 
-The MACD is bullish (line above signal, positive histogram of +0.242), but the RSI at 42.58 is neutral and leaning slightly toward oversold territory, creating a divergence. The MACD suggests underlying bullish momentum is building, while the RSI shows price is still in a weak position relative to recent closes. This lack of confluence means any trade entered now would be fighting conflicting signals — the MACD could be a false positive if price continues to reject higher levels, and the RSI could drift lower into oversold. The signal score of 5/10 is appropriate given this ambiguity.
+The candlestick patterns over the last five candles are bearish in aggregate: a Doji (indecision), followed by an Evening Star (bearish reversal), and then a Bearish Engulfing candle. This sequence suggests sellers have recently regained control after a brief pause. The RSI at 42.93 is neutral but leaning toward oversold, yet there is no RSI divergence, meaning price and RSI are moving in sync. Without a clear divergence or extreme reading, the RSI offers no actionable edge. The signal score of 5/10 accurately reflects this mixed, low-conviction setup.
 
-Key support is the EMA 200 at 129.38, with intermediate support near 132.30 (a prior reaction level) and 134.50 (recent swing low). Resistance begins at 138.00 (psychological round number), then 140.50 (prior rejection zone), and finally the EMA 50 at 144.38. Until price can reclaim the 138–140 area with conviction, the path of least resistance remains downward. The best trade setup is no trade — waiting for either a confirmed break above 138 with bullish RSI confirmation or a flush to the 129–132 support zone for a mean-reversion buy.
+Key support is the EMA 200 at 129.38, with intermediate support near 133.00 and 131.50. Resistance sits at the EMA 50 (144.39) and a local level near 139.00. The price is trapped in a no-man’s-land between these two major EMAs, with no clear flag, triangle, or double-top/bottom pattern visible in the immediate vicinity. The best trade setup would be to wait for either a break above 139.00 with MACD acceleration (bullish entry) or a break below 133.00 with histogram deepening (bearish entry). Neither condition is met now.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price closes above 138.00 with RSI rising above 50, or if price breaks below 134.50 with increasing bearish volume, either of which would clarify direction and allow a confident entry.
+This wait setup is invalidated if price closes above 139.00 with a bullish MACD histogram expansion, or if price closes below 133.00 with a bearish histogram contraction and a bearish engulfing continuation.
 
 ---
 

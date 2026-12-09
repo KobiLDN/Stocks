@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
 **Date:** 2026-12-09
-**Generated:** 2026-12-08T20:07:25Z
+**Generated:** 2026-12-09T06:02:02Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -12,30 +12,32 @@
 |-------|-------|
 | **Decision** | BUY |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.08649 |
-| **Stop Loss** | 1.08067 |
-| **Target 1** | 1.09231 |
-| **Target 2** | 1.09813 |
-| **Risk/Reward** | 1:1.98 |
+| **Entry** | 1.08626 |
+| **Stop Loss** | 1.08036 |
+| **Target 1** | 1.09500 |
+| **Target 2** | 1.10200 |
+| **Risk/Reward** | 1:1.6 |
 | **Score** | 8/10 |
-| **Support** | 1.08067, 1.07485, 1.069 |
-| **Resistance** | 1.09231, 1.09813, 1.104 |
+| **Support** | 1.082, 1.0765, 1.07 |
+| **Resistance** | 1.095, 1.102, 1.10824 |
 
 ---
 
 ## Analysis
 
-The price at 1.08649 is well below both the EMA 50 (1.10825) and EMA 200 (1.1378), confirming the strong downtrend. However, the RSI at 33.7 is in neutral territory but trending toward oversold, and the RSI divergence is bullish, indicating that momentum may be shifting. The MACD is bullish with the line above the signal and a positive histogram (+0.000259), which directly conflicts with the downtrend. This divergence between price trend and momentum indicators suggests a potential trend exhaustion or reversal setup.
+The price action does not confirm the EMA trend. While the EMA 50 (1.10824) and EMA 200 (1.1378) are both well above current price, indicating a strong downtrend on a longer timeframe, the recent price action shows a clear rejection of the lows. The Morning Star candlestick pattern over the last five candles is a powerful bullish reversal signal, suggesting that selling momentum has exhausted near the 1.08200 support zone. This divergence between the lagging EMA trend and the immediate price action is a key reason to consider a counter-trend trade.
 
-The candlestick patterns—Morning Star and Hanging Man—are both reversal signals. A Morning Star at the bottom of a downtrend is a strong bullish reversal indicator, while a Hanging Man (a bearish pattern) appearing after a Morning Star could indicate a failed attempt to break lower, reinforcing the likelihood of a bounce. No clear triangle, flag, or double top/bottom patterns are immediately evident, but the sequence of reversal candles alone is compelling.
+The RSI at 33.49 is near oversold territory, and the bullish RSI divergence (price making lower lows while RSI made higher lows) adds significant weight to a reversal scenario. The MACD confirms this shift: the line is above the signal line, and the histogram is positive (+0.000245), indicating that bullish momentum is building. This confluence between RSI divergence and MACD bullish crossover is a strong technical signal that often precedes a meaningful bounce, even within a larger downtrend.
 
-The confluence of a bullish MACD, bullish RSI divergence, and reversal candlestick patterns against the strong downtrend creates a classic contrarian swing trade setup. The key support level is the ATR-based stop-loss at 1.08067 (price minus ATR), with further support at 1.07485. Resistance levels are set at 1.09231 (price plus ATR) and 1.09813 (price plus 2x ATR). The risk-reward ratio of approximately 1:1.98 favors the long side, as the stop-loss is tight while targets are within a reasonable swing range.
+No clear triangle, flag, or double top/bottom patterns are visible on the daily chart, but the Morning Star pattern itself is a reliable reversal structure. Key support is at 1.08200 (recent swing low), with further support at 1.07650 and 1.07000. Resistance is clustered at 1.09500 (prior minor swing high), then 1.10200, and finally the EMA 50 at 1.10824, which will act as a major barrier. The trade targets the first resistance zone, with a secondary target near the EMA 50.
+
+The single best trade setup is a long entry at current price (1.08626) with a stop loss placed just below the recent swing low at 1.08036 (1.08626 - 0.0059 ATR = 1.08036). This provides a risk of 59 pips. Target 1 is 1.09500 (87 pips), and Target 2 is 1.10200 (157 pips). The risk-reward ratio to Target 1 is approximately 1:1.5, and to Target 2 is 1:2.7, which is acceptable for a counter-trend trade with a high signal score.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if the next daily candle closes below 1.08067, confirming the downtrend has resumed with fresh momentum and breaking the reversal candlestick sequence.
+This setup is invalidated if price breaks and closes below the 1.08000 support level, as that would negate the Morning Star pattern and confirm the continuation of the downtrend.
 
 ---
 
