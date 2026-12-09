@@ -1,21 +1,21 @@
 window.PRICES_DATA_USDJPY = {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-09T00:12:42Z",
+  "generated": "2026-12-09T05:59:43Z",
   "date": "2026-12-09",
-  "price": 160.801,
-  "atr": 0.787,
-  "atr_pips": 79,
+  "price": 161.125,
+  "atr": 0.809,
+  "atr_pips": 81,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.21887e-05,
+  "pip_value": 6.20638e-05,
   "decimals": 3,
-  "ema50": 159.126,
-  "ema200": 158.427,
-  "rsi": 63.32,
-  "macd_line": 0.593666,
-  "macd_signal": 0.518751,
-  "macd_hist": 0.074915,
+  "ema50": 159.139,
+  "ema200": 158.43,
+  "rsi": 65.64,
+  "macd_line": 0.619473,
+  "macd_signal": 0.523912,
+  "macd_hist": 0.09556,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -24,15 +24,9 @@ window.PRICES_DATA_USDJPY = {
       "name": "Doji",
       "signal": "INDECISION",
       "strength": 2
-    },
-    {
-      "date": "2026-12-09",
-      "name": "Hanging Man",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
     }
   ],
-  "score": 3,
+  "score": 2,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -731,9 +725,9 @@ window.PRICES_DATA_USDJPY = {
     {
       "date": "2026-12-09",
       "open": 160.785,
-      "high": 160.813,
+      "high": 161.132,
       "low": 160.676,
-      "close": 160.801
+      "close": 161.125
     }
   ],
   "history": [
@@ -2049,8 +2043,8 @@ window.PRICES_DATA_USDJPY = {
     ],
     [
       "2026-12-09",
-      160.801,
-      0.787
+      161.125,
+      0.809
     ]
   ]
 };

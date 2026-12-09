@@ -1,5 +1,5 @@
 window.OPTIONS_DATA = {
-  "generated": "2026-12-09T00:13:54Z",
+  "generated": "2026-12-09T06:00:55Z",
   "source": "CBOE delayed quotes (previous session totals)",
   "rule": {
     "vol_oi_ratio": 3,
@@ -8,12 +8,12 @@ window.OPTIONS_DATA = {
   },
   "tickers": {
     "SPY": {
-      "price": 721.6314,
+      "price": 722.63,
       "price_change": 3.22,
       "price_change_pct": 0.45,
       "iv30": 17.68,
       "iv30_change": 0.0,
-      "as_of": "2026-12-09 00:13:03",
+      "as_of": "2026-12-09 01:05:05",
       "contracts": 13846,
       "total_call_oi": 6461679,
       "total_put_oi": 10021225,
@@ -26,37 +26,37 @@ window.OPTIONS_DATA = {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-14",
           "dte": 5,
-          "atm_strike": 722.0,
-          "straddle": 14.82,
-          "expected_move": 12.59,
-          "expected_move_pct": 1.75,
-          "upper": 734.22,
-          "lower": 709.04,
-          "atm_iv": 19.9
+          "atm_strike": 723.0,
+          "straddle": 14.61,
+          "expected_move": 12.41,
+          "expected_move_pct": 1.72,
+          "upper": 735.04,
+          "lower": 710.22,
+          "atm_iv": 19.7
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 30,
-          "atm_strike": 722.0,
-          "straddle": 30.39,
-          "expected_move": 25.84,
-          "expected_move_pct": 3.58,
-          "upper": 747.47,
-          "lower": 695.8,
-          "atm_iv": 17.9
+          "atm_strike": 723.0,
+          "straddle": 30.17,
+          "expected_move": 25.64,
+          "expected_move_pct": 3.55,
+          "upper": 748.27,
+          "lower": 696.99,
+          "atm_iv": 17.8
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 72,
-          "atm_strike": 720.0,
-          "straddle": 47.75,
-          "expected_move": 40.59,
-          "expected_move_pct": 5.62,
-          "upper": 762.22,
-          "lower": 681.04,
-          "atm_iv": 18.2
+          "atm_strike": 725.0,
+          "straddle": 46.22,
+          "expected_move": 39.28,
+          "expected_move_pct": 5.44,
+          "upper": 761.91,
+          "lower": 683.35,
+          "atm_iv": 17.7
         }
       ],
       "walls": {
@@ -119,37 +119,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 715.0,
-            "net_gex": -1631181361,
+            "net_gex": -1635698972,
             "call_oi": 14699,
             "put_oi": 157382
           },
           {
             "strike": 700.0,
-            "net_gex": -843341574,
+            "net_gex": -845677237,
             "call_oi": 26099,
             "put_oi": 213783
           },
           {
             "strike": 730.0,
-            "net_gex": -819789685,
+            "net_gex": -822060120,
             "call_oi": 54491,
             "put_oi": 139013
           },
           {
             "strike": 705.0,
-            "net_gex": -732841046,
+            "net_gex": -734870674,
             "call_oi": 16914,
             "put_oi": 165581
           },
           {
             "strike": 710.0,
-            "net_gex": -687713418,
+            "net_gex": -689618063,
             "call_oi": 18999,
             "put_oi": 125577
           },
           {
             "strike": 720.0,
-            "net_gex": -580239187,
+            "net_gex": -581846179,
             "call_oi": 37785,
             "put_oi": 102170
           }
@@ -286,12 +286,12 @@ window.OPTIONS_DATA = {
       ]
     },
     "QQQ": {
-      "price": 646.29,
+      "price": 648.15,
       "price_change": 5.57,
       "price_change_pct": 0.86,
       "iv30": 26.92,
       "iv30_change": 0.0,
-      "as_of": "2026-12-09 00:13:03",
+      "as_of": "2026-12-09 01:05:05",
       "contracts": 12754,
       "total_call_oi": 6877014,
       "total_put_oi": 7707680,
@@ -304,37 +304,37 @@ window.OPTIONS_DATA = {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-14",
           "dte": 5,
-          "atm_strike": 646.0,
-          "straddle": 20.7,
-          "expected_move": 17.59,
-          "expected_move_pct": 2.72,
-          "upper": 663.88,
-          "lower": 628.69,
-          "atm_iv": 30.9
+          "atm_strike": 648.0,
+          "straddle": 20.31,
+          "expected_move": 17.26,
+          "expected_move_pct": 2.66,
+          "upper": 665.41,
+          "lower": 630.89,
+          "atm_iv": 30.5
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 30,
-          "atm_strike": 646.0,
-          "straddle": 41.52,
-          "expected_move": 35.29,
-          "expected_move_pct": 5.46,
-          "upper": 681.58,
-          "lower": 611.0,
-          "atm_iv": 27.4
+          "atm_strike": 648.0,
+          "straddle": 41.13,
+          "expected_move": 34.96,
+          "expected_move_pct": 5.39,
+          "upper": 683.11,
+          "lower": 613.19,
+          "atm_iv": 27.2
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 72,
-          "atm_strike": 645.0,
-          "straddle": 62.11,
-          "expected_move": 52.79,
-          "expected_move_pct": 8.17,
-          "upper": 699.08,
-          "lower": 593.5,
-          "atm_iv": 26.7
+          "atm_strike": 650.0,
+          "straddle": 61.14,
+          "expected_move": 51.97,
+          "expected_move_pct": 8.02,
+          "upper": 700.12,
+          "lower": 596.18,
+          "atm_iv": 26.3
         }
       ],
       "walls": {
@@ -397,37 +397,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 635.0,
-            "net_gex": -459719185,
+            "net_gex": -462369104,
             "call_oi": 10732,
             "put_oi": 123576
           },
           {
             "strike": 650.0,
-            "net_gex": -437270603,
+            "net_gex": -439791124,
             "call_oi": 59953,
             "put_oi": 169443
           },
           {
             "strike": 620.0,
-            "net_gex": -427305212,
+            "net_gex": -429768290,
             "call_oi": 15525,
             "put_oi": 164828
           },
           {
             "strike": 640.0,
-            "net_gex": -419594515,
+            "net_gex": -422013147,
             "call_oi": 24147,
             "put_oi": 119545
           },
           {
             "strike": 630.0,
-            "net_gex": -412144081,
+            "net_gex": -414519768,
             "call_oi": 19399,
             "put_oi": 139263
           },
           {
             "strike": 625.0,
-            "net_gex": -315476905,
+            "net_gex": -317295381,
             "call_oi": 8729,
             "put_oi": 113120
           }
@@ -564,12 +564,12 @@ window.OPTIONS_DATA = {
       ]
     },
     "IWM": {
-      "price": 269.75,
+      "price": 270.23,
       "price_change": -0.95,
       "price_change_pct": -0.35,
       "iv30": 20.7,
       "iv30_change": 0.0,
-      "as_of": "2026-12-09 00:12:54",
+      "as_of": "2026-12-09 01:04:56",
       "contracts": 5184,
       "total_call_oi": 3145627,
       "total_put_oi": 7254704,
@@ -585,9 +585,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 270.0,
           "straddle": 6.46,
           "expected_move": 5.49,
-          "expected_move_pct": 2.04,
-          "upper": 275.24,
-          "lower": 264.26,
+          "expected_move_pct": 2.03,
+          "upper": 275.72,
+          "lower": 264.74,
           "atm_iv": 23.3
         },
         {
@@ -597,9 +597,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 270.0,
           "straddle": 13.13,
           "expected_move": 11.16,
-          "expected_move_pct": 4.14,
-          "upper": 280.91,
-          "lower": 258.59,
+          "expected_move_pct": 4.13,
+          "upper": 281.39,
+          "lower": 259.07,
           "atm_iv": 20.8
         },
         {
@@ -609,9 +609,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 270.0,
           "straddle": 20.24,
           "expected_move": 17.21,
-          "expected_move_pct": 6.38,
-          "upper": 286.96,
-          "lower": 252.54,
+          "expected_move_pct": 6.37,
+          "upper": 287.44,
+          "lower": 253.02,
           "atm_iv": 20.9
         }
       ],
@@ -675,37 +675,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 270.0,
-            "net_gex": -426518512,
+            "net_gex": -428037778,
             "call_oi": 43629,
             "put_oi": 208390
           },
           {
             "strike": 260.0,
-            "net_gex": -318316318,
+            "net_gex": -319450166,
             "call_oi": 30784,
             "put_oi": 234182
           },
           {
             "strike": 265.0,
-            "net_gex": -227603949,
+            "net_gex": -228414678,
             "call_oi": 39583,
             "put_oi": 155362
           },
           {
             "strike": 255.0,
-            "net_gex": -178902809,
+            "net_gex": -179540064,
             "call_oi": 7587,
             "put_oi": 175028
           },
           {
             "strike": 269.0,
-            "net_gex": -169926359,
+            "net_gex": -170531639,
             "call_oi": 3452,
             "put_oi": 50609
           },
           {
             "strike": 275.0,
-            "net_gex": -154197244,
+            "net_gex": -154746498,
             "call_oi": 75670,
             "put_oi": 141422
           }
@@ -806,12 +806,12 @@ window.OPTIONS_DATA = {
       ]
     },
     "GLD": {
-      "price": 343.8,
+      "price": 345.333,
       "price_change": -1.77,
       "price_change_pct": -0.51,
       "iv30": 26.59,
       "iv30_change": 0.0,
-      "as_of": "2026-12-09 00:12:53",
+      "as_of": "2026-12-09 01:04:55",
       "contracts": 8222,
       "total_call_oi": 3547138,
       "total_put_oi": 1490794,
@@ -824,24 +824,24 @@ window.OPTIONS_DATA = {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-14",
           "dte": 5,
-          "atm_strike": 344.0,
-          "straddle": 10.4,
-          "expected_move": 8.84,
-          "expected_move_pct": 2.57,
-          "upper": 352.64,
-          "lower": 334.96,
-          "atm_iv": 29.5
+          "atm_strike": 345.0,
+          "straddle": 10.35,
+          "expected_move": 8.8,
+          "expected_move_pct": 2.55,
+          "upper": 354.13,
+          "lower": 336.54,
+          "atm_iv": 29.3
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 30,
-          "atm_strike": 344.0,
-          "straddle": 21.43,
-          "expected_move": 18.21,
-          "expected_move_pct": 5.3,
-          "upper": 362.01,
-          "lower": 325.59,
+          "atm_strike": 345.0,
+          "straddle": 21.4,
+          "expected_move": 18.19,
+          "expected_move_pct": 5.27,
+          "upper": 363.52,
+          "lower": 327.14,
           "atm_iv": 26.6
         },
         {
@@ -851,9 +851,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 345.0,
           "straddle": 32.12,
           "expected_move": 27.31,
-          "expected_move_pct": 7.94,
-          "upper": 371.11,
-          "lower": 316.49,
+          "expected_move_pct": 7.91,
+          "upper": 372.64,
+          "lower": 318.03,
           "atm_iv": 26.0
         }
       ],
@@ -917,37 +917,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 335.0,
-            "net_gex": -105657314,
+            "net_gex": -106601664,
             "call_oi": 6681,
             "put_oi": 78120
           },
           {
             "strike": 330.0,
-            "net_gex": -104278753,
+            "net_gex": -105210782,
             "call_oi": 8883,
             "put_oi": 84693
           },
           {
             "strike": 355.0,
-            "net_gex": -38626257,
+            "net_gex": -38971493,
             "call_oi": 14537,
             "put_oi": 40680
           },
           {
             "strike": 353.0,
-            "net_gex": 36612369,
+            "net_gex": 36939605,
             "call_oi": 20062,
             "put_oi": 989
           },
           {
             "strike": 320.0,
-            "net_gex": -31909135,
+            "net_gex": -32194334,
             "call_oi": 6430,
             "put_oi": 38687
           },
           {
             "strike": 370.0,
-            "net_gex": 30658040,
+            "net_gex": 30932057,
             "call_oi": 48049,
             "put_oi": 20158
           }
@@ -1012,12 +1012,12 @@ window.OPTIONS_DATA = {
       ]
     },
     "USO": {
-      "price": 137.17,
+      "price": 137.0,
       "price_change": 1.7,
       "price_change_pct": 1.25,
       "iv30": 35.05,
       "iv30_change": -1.32,
-      "as_of": "2026-12-09 00:13:05",
+      "as_of": "2026-12-09 01:05:07",
       "contracts": 5652,
       "total_call_oi": 630629,
       "total_put_oi": 757069,
@@ -1033,9 +1033,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 137.0,
           "straddle": 5.72,
           "expected_move": 4.86,
-          "expected_move_pct": 3.54,
-          "upper": 142.03,
-          "lower": 132.31,
+          "expected_move_pct": 3.55,
+          "upper": 141.86,
+          "lower": 132.14,
           "atm_iv": 35.2
         },
         {
@@ -1045,9 +1045,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 137.0,
           "straddle": 11.25,
           "expected_move": 9.56,
-          "expected_move_pct": 6.97,
-          "upper": 146.73,
-          "lower": 127.61,
+          "expected_move_pct": 6.98,
+          "upper": 146.56,
+          "lower": 127.44,
           "atm_iv": 35.3
         },
         {
@@ -1057,9 +1057,9 @@ window.OPTIONS_DATA = {
           "atm_strike": 135.0,
           "straddle": 18.1,
           "expected_move": 15.39,
-          "expected_move_pct": 11.22,
-          "upper": 152.55,
-          "lower": 121.78,
+          "expected_move_pct": 11.23,
+          "upper": 152.38,
+          "lower": 121.61,
           "atm_iv": 37.1
         }
       ],
@@ -1123,37 +1123,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 145.0,
-            "net_gex": 10650459,
+            "net_gex": 10624076,
             "call_oi": 23419,
             "put_oi": 3130
           },
           {
             "strike": 130.0,
-            "net_gex": -9902457,
+            "net_gex": -9877928,
             "call_oi": 2635,
             "put_oi": 23232
           },
           {
             "strike": 140.0,
-            "net_gex": 7746699,
+            "net_gex": 7727509,
             "call_oi": 12673,
             "put_oi": 7888
           },
           {
             "strike": 135.0,
-            "net_gex": -5423846,
+            "net_gex": -5410410,
             "call_oi": 3889,
             "put_oi": 8649
           },
           {
             "strike": 152.0,
-            "net_gex": 5405117,
+            "net_gex": 5391727,
             "call_oi": 20666,
             "put_oi": 556
           },
           {
             "strike": 148.0,
-            "net_gex": 3398379,
+            "net_gex": 3389961,
             "call_oi": 11440,
             "put_oi": 824
           }
@@ -1194,12 +1194,12 @@ window.OPTIONS_DATA = {
       ]
     },
     "SLV": {
-      "price": 40.44,
+      "price": 40.78,
       "price_change": -0.17,
       "price_change_pct": -0.42,
       "iv30": 49.12,
       "iv30_change": -0.18,
-      "as_of": "2026-12-09 00:13:00",
+      "as_of": "2026-12-09 01:05:02",
       "contracts": 4936,
       "total_call_oi": 4271049,
       "total_put_oi": 1586970,
@@ -1212,37 +1212,37 @@ window.OPTIONS_DATA = {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-14",
           "dte": 5,
-          "atm_strike": 40.5,
-          "straddle": 2.32,
-          "expected_move": 1.97,
+          "atm_strike": 41.0,
+          "straddle": 2.34,
+          "expected_move": 1.99,
           "expected_move_pct": 4.88,
-          "upper": 42.41,
-          "lower": 38.47,
-          "atm_iv": 55.7
+          "upper": 42.77,
+          "lower": 38.79,
+          "atm_iv": 55.6
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 30,
-          "atm_strike": 40.5,
-          "straddle": 4.65,
-          "expected_move": 3.96,
-          "expected_move_pct": 9.78,
-          "upper": 44.4,
-          "lower": 36.48,
+          "atm_strike": 41.0,
+          "straddle": 4.68,
+          "expected_move": 3.98,
+          "expected_move_pct": 9.75,
+          "upper": 44.76,
+          "lower": 36.8,
           "atm_iv": 49.3
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 72,
-          "atm_strike": 40.0,
-          "straddle": 6.92,
-          "expected_move": 5.89,
-          "expected_move_pct": 14.56,
-          "upper": 46.33,
-          "lower": 34.55,
-          "atm_iv": 48.0
+          "atm_strike": 41.0,
+          "straddle": 6.95,
+          "expected_move": 5.91,
+          "expected_move_pct": 14.49,
+          "upper": 46.69,
+          "lower": 34.87,
+          "atm_iv": 47.9
         }
       ],
       "walls": {
@@ -1305,37 +1305,37 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 43.0,
-            "net_gex": 3004799,
+            "net_gex": 3055537,
             "call_oi": 43650,
             "put_oi": 15873
           },
           {
             "strike": 41.0,
-            "net_gex": 2351017,
+            "net_gex": 2390715,
             "call_oi": 22590,
             "put_oi": 11889
           },
           {
             "strike": 35.0,
-            "net_gex": -2282302,
+            "net_gex": -2320840,
             "call_oi": 25580,
             "put_oi": 70278
           },
           {
             "strike": 42.0,
-            "net_gex": 2201905,
+            "net_gex": 2239086,
             "call_oi": 29630,
             "put_oi": 20322
           },
           {
             "strike": 44.0,
-            "net_gex": 2129372,
+            "net_gex": 2165328,
             "call_oi": 26995,
             "put_oi": 6796
           },
           {
             "strike": 36.5,
-            "net_gex": -2107487,
+            "net_gex": -2143074,
             "call_oi": 523,
             "put_oi": 28956
           }
