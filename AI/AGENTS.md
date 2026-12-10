@@ -9,7 +9,7 @@ This file is for any AI or human contributor working in this repo.
 1. `AGENTS.md` (this file)
 2. `../WORKFLOW.md` (repo structure + single-folder shipping process)
 3. `CHANGELOG.md` (newest entry is first row under the header)
-4. `FEATURES.md` (backlog of planned work)
+4. `ISSUES.md` in `KobiLDN/stock-desk` (backlog of planned work)
 
 ## Repo structure & workflow (READ THIS)
 

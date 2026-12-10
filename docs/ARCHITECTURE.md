@@ -34,12 +34,12 @@ Worktrees are disabled (`"worktree": false` in `.claude/settings.json`).
 2. `docs/ARCHITECTURE.md` (this file — deep technical reference)
 3. `docs/WORKFLOW.md` (repo structure + single-folder shipping process)
 4. `docs/CHANGELOG.md` (newest entry is first row under the header)
-5. `docs/FEATURES.md` (backlog of planned work)
+5. `ISSUES.md` in `KobiLDN/stock-desk` (backlog of planned work)
 6. **GitHub Project board** — [github.com/KobiLDN/Stocks/projects](https://github.com/KobiLDN/Stocks/projects) (issues + task tracking)
 
 ## Workflow
 
-Changes are developed via feature branches + PRs from `stocks-cloud` (Antigravity cloud) or `stocks-local` (Antigravity on the owner's PC; Claude optional). Local clones live at `C:\ai\Stocks-antigravity` and `C:\Stocks`.
+Changes are developed via feature branches + PRs from `stocks-cloud` (Antigravity cloud) or `ag-local` (Antigravity on the owner's PC; Claude optional). Local clones live under `C:\ai\` (owner rule): `C:\ai\Stocks-antigravity` (Antigravity) and `C:\ai\Stocks-claude` (Claude, session `1stocks/local`). `C:\Stocks` only hosts the weekly SEC earnings task until it moves (stock-desk I14).
 
 ### The 3-step workflow for code changes
 
@@ -91,7 +91,7 @@ Stocks/
 ├── site/                 ← templates + build.py (generated pages; CI checks they are current)
 ├── history/              ← D1 history: snapshot, bars, fundamentals (#87 PC), calendar_data, import_signals, track_record, backup
 ├── calendar/, situations/, exports/, groups/, index_members/   ← bot outputs
-├── docs/                 ← ARCHITECTURE.md, CHANGELOG.md, RUNBOOK.md, WORKFLOW.md, DESIGN.md, FEATURES.md, MIGRATION.md, fundamentals-local.md
+├── docs/                 ← ARCHITECTURE.md, CHANGELOG.md, RUNBOOK.md, WORKFLOW.md, DESIGN.md, MIGRATION.md, fundamentals-local.md
 ├── functions/health.js   ← /health (rules in monitoring/freshness.js)
 └── monitoring/           ← page check, export contract test, freshness rules
 ```
@@ -210,7 +210,7 @@ When adding a new sector, complete every item in this checklist — in order:
 7. Run `add_sector_switcher.py` (or equivalent batch edit) to add the new sector's card to all existing sector pages
 
 **Docs**
-8. Add row to `CHANGELOG.md`; update `FEATURES.md` (move from Backlog → Done, update description)
+8. Add row to `CHANGELOG.md`; mark the item done in `KobiLDN/stock-desk` `ISSUES.md` (the manager updates the Desk)
 
 ## Page templates (generated pages)
 
