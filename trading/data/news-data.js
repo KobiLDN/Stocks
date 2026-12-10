@@ -1,7 +1,14 @@
 window.NEWS_DATA = {
-  "generated": "2026-12-09T06:02:45Z",
+  "generated": "2026-12-10T09:55:24Z",
   "assets": {
     "gbpusd": [
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070401327.html?.tsrc=rss",
+        "time_published": "2026-12-09 07:04",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 104.64 pivot before the Fed\u2019s dot plot, with EUR/USD capped below 1.0876 and GBP/USD testing the 1.3022 pivot."
+      },
       {
         "title": "US Dollar Price Forecast: DXY Holds 104.56 Before the Fed as EUR/USD, GBP/USD Stall",
         "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500110.html?.tsrc=rss",
@@ -50,16 +57,16 @@ window.NEWS_DATA = {
         "time_published": "2026-11-30 06:58",
         "source": "Finance",
         "summary": "US dollar price forecast: DXY holds the 104.10 pivot near a 20-month high while EUR/USD slips below 1.0943 and GBP/USD eyes the 1.3055 support."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Slips Below 103.86 as EUR/USD, GBP/USD Weigh ECB, BoE",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064317496.html?.tsrc=rss",
-        "time_published": "2026-11-27 06:43",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY slips below the 103.86 pivot before a near-certain Fed hike as EUR/USD eyes 1.0999 and GBP/USD tests the 1.3131 pivot."
       }
     ],
     "eurusd": [
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070401327.html?.tsrc=rss",
+        "time_published": "2026-12-09 07:04",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 104.64 pivot before the Fed\u2019s dot plot, with EUR/USD capped below 1.0876 and GBP/USD testing the 1.3022 pivot."
+      },
       {
         "title": "US Dollar Price Forecast: DXY Holds 104.56 Before the Fed as EUR/USD, GBP/USD Stall",
         "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500110.html?.tsrc=rss",
@@ -108,22 +115,29 @@ window.NEWS_DATA = {
         "time_published": "2026-11-30 07:00",
         "source": "Finance",
         "summary": "EUR/USD weekly forecast: the euro trades near 1.0918 below the 1.0955 pivot, with the bias bearish below 1.1025 as hot PCE and Fed hike bets back the dollar."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Eyes 104.40 Near 20-Month High as EUR/USD, GBP/USD Slip",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065831433.html?.tsrc=rss",
-        "time_published": "2026-11-30 06:58",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.10 pivot near a 20-month high while EUR/USD slips below 1.0943 and GBP/USD eyes the 1.3055 support."
       }
     ],
     "usdjpy": [
       {
-        "title": "BC-Nikkei 225 Futures",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013597.html?.tsrc=rss",
-        "time_published": "2026-12-08 23:30",
+        "title": "Asia FX: Yen steadies near 161 as dollar firms after Fed hike",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-yen-hovers-near-043506131.html?.tsrc=rss",
+        "time_published": "2026-12-10 04:35",
         "source": "Finance",
-        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Tuesday, December 08.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
+        "summary": "Investing.com -- Asian currencies were mixed on Thursday as the U.S. dollar held near a 21-month high following the Federal Reserve\u2019s rate increase, while the Japanese yen recovered modestly but remained close to levels that have raised intervention concerns."
+      },
+      {
+        "title": "Japan PPI rises more than expected in Nov to 4-mth high",
+        "url": "https://finance.yahoo.com/economy/articles/japan-ppi-rises-more-expected-003023047.html?.tsrc=rss",
+        "time_published": "2026-12-10 00:30",
+        "source": "Finance",
+        "summary": "Investing.com-- Japan\u2019s producer inflation grew more than expected to a four-month high in November as high energy prices and AI-related spending kept business costs elevated."
+      },
+      {
+        "title": "BC-Nikkei 225 Futures",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233014729.html?.tsrc=rss",
+        "time_published": "2026-12-09 23:30",
+        "source": "Finance",
+        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Wednesday, December 09.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
       },
       {
         "title": "Currency, Not the Stocks, Left EFA Holders $118,770 Behind Its Hedged Twin on $300,000 Over Five Years",
@@ -133,25 +147,18 @@ window.NEWS_DATA = {
         "summary": "Two ETFs hold virtually the same international stocks, yet five years later one left investors with far less. The culprit hides in a place most fund buyers never check, and it never shows up on the expense line."
       },
       {
-        "title": "Toyota Stock and Other Japanese Exporters in Focus as a Weak Yen Lifts Earnings",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/toyota-stock-other-japanese-exporters-211146825.html?.tsrc=rss",
-        "time_published": "2026-12-07 21:11",
+        "title": "East Japan Railway (TSE:9020) Stock Looks Undervalued Based On Its Earnings",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/east-japan-railway-tse-9020-211435995.html?.tsrc=rss",
+        "time_published": "2026-12-09 21:14",
         "source": "Finance",
-        "summary": "Japan is stepping into rare territory as the Bank of Japan considers a policy rate of 1.5% and keeps the yen weak against the dollar, and that mix is quietly reshaping the risk and reward profile of export-heavy giants. Currency swings, shifting borrowing costs, and overseas earnings translation are"
+        "summary": "East Japan Railway has delivered a strong 79.1% share price gain over the past 5 years, which naturally raises a question for anyone looking at the stock today. Is the current valuation still grounded in what the company actually earns, or is the recent history asking too much of its profits? The 79"
       },
       {
-        "title": "Ito En (TSE:2593) Stock Looks Fully Priced On Earnings",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/ito-en-tse-2593-stock-020944711.html?.tsrc=rss",
-        "time_published": "2026-12-07 02:09",
+        "title": "U.S. dollar jumps after Fed hikes key interest rate",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/asian-currencies-hold-steady-kiwi-034812988.html?.tsrc=rss",
+        "time_published": "2026-12-09 03:48",
         "source": "Finance",
-        "summary": "Ito En has climbed in the short term, yet its longer track record has been more mixed, which raises a clear question for you as an investor. Is the current share price properly supported by the earnings power of the business or has the stock moved away from what its profit stream can justify? Over t"
-      },
-      {
-        "title": "Bank of Japan informs government of plans to raise rates to 1.5% - Kyodo",
-        "url": "https://finance.yahoo.com/economy/policy/articles/bank-japan-informs-government-plans-093502175.html?.tsrc=rss",
-        "time_published": "2026-12-06 09:35",
-        "source": "Finance",
-        "summary": "Investing.com -- The Bank of Japan (BOJ) has informed the government of its intention to raise its benchmark interest rate to 1.5% from 1.25%, Kyodo News reported Sunday."
+        "summary": "Investing.com -- The U.S. dollar climbed on Wednesday after the Federal Reserve delivered a 25-basis-point interest rate hike, while investors looked to updated economic projections and Chair Kevin Warsh\u2019s comments for clues on how much further the central bank could tighten monetary policy."
       },
       {
         "title": "Dollar clings near 21-month peak ahead of Fed; Aussie hovers near 1-year low",
@@ -161,76 +168,69 @@ window.NEWS_DATA = {
         "summary": "Investing.com - The U.S. dollar edged higher on Tuesday, staying tightly coiled near a 21-month peak as investors clung to safe-haven assets ahead of a pivotal Federal Reserve policy verdict, leaving the Australian dollar, the euro, and the yen struggling under their own domestic headwinds."
       },
       {
-        "title": "3 Japanese Defensive Stocks To Own In December 2026",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-defensive-stocks-own-110944044.html?.tsrc=rss",
-        "time_published": "2026-12-07 11:09",
+        "title": "BC-US-Foreign Exchange",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/bc-us-foreign-exchange-150025069.html?.tsrc=rss",
+        "time_published": "2026-12-09 15:00",
         "source": "Finance",
-        "summary": "Japanese markets are absorbing a weaker yen and the prospect of a Bank of Japan rate hike in December, which puts balance sheet strength back in the spotlight. Currency swings and shifting policy tend to punish fragile borrowers and reward rock solid finances. This is where low risk Japanese leaders"
-      },
-      {
-        "title": "3 Japanese Growth Stocks With At Least 22% Earnings Growth",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-growth-stocks-least-070716856.html?.tsrc=rss",
-        "time_published": "2026-12-07 07:07",
-        "source": "Finance",
-        "summary": "Japan\u2019s recent yen weakness has sharpened global attention on Japanese assets, as currency moves and coordinated action with the US keep investors watching Tokyo closely. That spotlight can create interest in local businesses that analysts expect to grow earnings solidly while keeping balance sheets"
+        "summary": "NEW YORK (AP) \u2014 Foreign Exchange, New York prices.Rates for trades of $1 million minimum."
       }
     ],
     "xauusd": [
       {
-        "title": "Gold prices rise as investors await Fed decision, assess rate outlook",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-steady-traders-await-020738467.html?.tsrc=rss",
-        "time_published": "2026-12-09 02:07",
+        "title": "iMetal Resources Engages TK Diamond Drilling for Phase 4A at Gowganda West",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/imetal-resources-engages-tk-diamond-080500738.html?.tsrc=rss",
+        "time_published": "2026-12-10 08:05",
         "source": "Finance",
-        "summary": "Investing.com -- Gold prices advanced on Wednesday, recovering from the previous session\u2019s losses as investors positioned ahead of the Federal Reserve\u2019s final policy decision of the year, with attention focused on policymakers\u2019 signals on the interest-rate outlook for 2027."
+        "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 10, 2026) - iMetal Resources Inc. (TSXV: IMR) (OTCQB: IMRFF) (FSE: A7VA) (\"iMetal\" or the \"Company\") is pleased to announce the engagement of TK Diamond Drilling (\"TK\") to complete the first of potentially four phases of drilling in its 2027 Ph"
       },
       {
-        "title": "Northern Star shares slide after Gold Fields withdraws $25.9 bln takeover bid",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/northern-star-shares-slide-gold-005336358.html?.tsrc=rss",
-        "time_published": "2026-12-09 00:53",
+        "title": "Gold prices mixed as Fed signals further rate hikes, investors await CPI data",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-mixed-fed-signals-015912115.html?.tsrc=rss",
+        "time_published": "2026-12-10 01:59",
         "source": "Finance",
-        "summary": "Investing.com-- Shares in Australia's Northern Star Resources (ASX:NST) fell on Wednesday after South African miner Gold Fields (JO:GFIJ) withdrew its A$39.3 billion ($25.9 billion) takeover proposal, ending its latest attempt to acquire the country's biggest gold producer."
+        "summary": "Investing.com -- Gold prices were mixed on Thursday, with spot bullion extending losses while U.S. futures edged higher, as investors weighed the Federal Reserve\u2019s signals for further interest-rate increases next year against a more measured assessment of inflation from its chairman."
       },
       {
-        "title": "Bitcoin Could Lead a Wider Crash in Gold and Stocks, Bloomberg Analyst Warns",
-        "url": "https://beincrypto.com/bloomberg-mcglone-gold-bitcoin-peak-fed/?.tsrc=rss",
-        "time_published": "2026-12-09 00:49",
+        "title": "Horizon Gold targets first gold at Gum Creek in 2028",
+        "url": "https://finance.yahoo.com/video/horizon-gold-targets-first-gold-015031227.html?.tsrc=rss",
+        "time_published": "2026-12-10 01:50",
+        "source": "Finance",
+        "summary": "Horizon Gold general manager of projects Sam Mizzi talked with Proactive about the development of the Gum Creek Gold Project in Western Australia, outlining the company's procurement strategy, project milestones and pathway towards first gold in the second half of 2028. Mizzi discussed what attracte"
+      },
+      {
+        "title": "Peter Schiff Reveals Why Gold and Silver Are Up Despite the Most Hawkish Fed",
+        "url": "https://beincrypto.com/peter-schiff-gold-silver-hawkish-fed/?.tsrc=rss",
+        "time_published": "2026-12-09 22:03",
         "source": "Beincrypto",
-        "summary": "Bloomberg's Mike McGlone says gold and Bitcoin may have peaked as the Fed tightens. Here is why he sees more risk ahead."
+        "summary": "Gold and silver rose after a hawkish Fed rate hike. Peter Schiff says traders are betting on a coming Fed reversal."
       },
       {
-        "title": "Benz Mining Stock Is Up 7.0% Has The Bull Case Changed After New Gold Discovery?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/benz-mining-stock-7-0-001607486.html?.tsrc=rss",
-        "time_published": "2026-12-09 00:16",
+        "title": "Popular gaming platform stops accepting new U.S. users",
+        "url": "https://www.thestreet.com/crypto/markets/popular-gaming-platform-stops-accepting-new-u-s-users?.tsrc=rss",
+        "time_published": "2026-12-09 22:00",
+        "source": "Thestreet",
+        "summary": "A nationwide policy change signals the platform\u2019s U.S. ambitions may be fading."
+      },
+      {
+        "title": "Artemis Gold Continues to Extend Gold Mineralization Beyond the Blackwater Reserve Pit and Provides First Phase Exploration Drilling Results at Top Lake",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/artemis-gold-continues-extend-gold-220000652.html?.tsrc=rss",
+        "time_published": "2026-12-09 22:00",
         "source": "Finance",
-        "summary": "Benz Mining reported results from 208 reverse circulation holes at the Glenburgh Gold Project, confirming a second major mineralised centre at Icon East. This almost doubles the Icon camp\u2019s down plunge extent and supports work toward a maiden Mineral Resource Estimate. The company highlighted that t"
+        "summary": "Artemis Gold Inc. (TSXV: ARTG) (\"Artemis Gold\" or the \"Company\") provides an inaugural quarterly update on the Company's ongoing resource expansion and exploration drilling programs."
       },
       {
-        "title": "Alkane Drills 73.3m @ 2.7g/t Gold, Extending the Gold-Antimony Mineral System at Nagambie, Victoria",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/alkane-drills-73-3m-2-000400424.html?.tsrc=rss",
-        "time_published": "2026-12-09 00:04",
+        "title": "3 Australian Growth Stocks With At Least 21% Earnings Growth",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-australian-growth-stocks-least-061329534.html?.tsrc=rss",
+        "time_published": "2026-12-10 06:13",
         "source": "Finance",
-        "summary": "PERTH, Western Australia, Dec. 08, 2026 (GLOBE NEWSWIRE) -- Alkane Resources Limited (ASX: ALK; TSX: ALK; OTCQX: ALKRY) (\u2018Alkane\u2019) is pleased to announce further exploration results from an earn-in period in which Alkane has agreed to spend a total of $12.5M on exploration and evaluation activities"
+        "summary": "The Federal Reserve just lifted interest rates again and signalled borrowing costs may stay elevated, which puts real pressure on companies with weak finances. Australian high growth stocks that already show solid balance sheets and strong earnings potential can appear more appealing in this environ"
       },
       {
-        "title": "Priority Follow-up Gold Exploration Targets Identified at the Northern Lights Project, Quebec",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/priority-gold-exploration-targets-identified-235400231.html?.tsrc=rss",
-        "time_published": "2026-12-08 23:54",
+        "title": "Kingfisher Mining extends Copper Blow mineralisation",
+        "url": "https://finance.yahoo.com/video/kingfisher-mining-extends-copper-blow-051022015.html?.tsrc=rss",
+        "time_published": "2026-12-10 05:10",
         "source": "Finance",
-        "summary": "Reconnaissance till sampling defines a coherent gold-grain anomaly just 6km from the former Eastmain Gold Mine, with a second area of interest also identifiedHIGHLIGHTSCoherent gold-grain anomaly identified in the northwest of the 2026 till sampling survey area across the Chateaufort Property, part"
-      },
-      {
-        "title": "Alkane Resources drills 73.3 metres at 2.7g/t gold at Nagambie",
-        "url": "https://www.proactiveinvestors.com/companies/news/1103192/alkane-resources-drills-73-3-metres-at-2-7g-t-gold-at-nagambie-1103192.html?.tsrc=rss",
-        "time_published": "2026-12-08 23:39",
-        "source": "Proactiveinvestors",
-        "summary": "Alkane Resources Ltd (ASX:ALK, OTC:ALKEF) has returned 73.3 metres at 2.7g/t gold and 0.2% antimony from 141.4 metres at the Nagambie Gold-Antimony Project in central Victoria. The result from hole ADD007 included 4.5 metres at 6.4g/t gold and 0.5% antimony and represents an estimated true..."
-      },
-      {
-        "title": "Gold Gets a Second Look Amid Crypto Jitters",
-        "url": "https://finance.yahoo.com/m/2204836e-7e4a-3ed8-a581-e0162eb9242e/gold-gets-a-second-look-amid.html?.tsrc=rss",
-        "time_published": "2026-12-08 23:06",
-        "source": "Finance",
-        "summary": "In this weekly newsletter for financial advisors, we examine the diverging fortunes of gold and Bitcoin and review stories of interest for advisors."
+        "summary": "Kingfisher Mining managing director Chris Bittar talked with Proactive about the latest diamond and reverse circulation drilling results at the company's Copper Blow Copper-Gold Project near Broken Hill in New South Wales, its potential development pathway and exploration plans for 2027. Bittar high"
       }
     ],
     "xagusd": [
@@ -293,60 +293,60 @@ window.NEWS_DATA = {
     ],
     "spx": [
       {
-        "title": "The Stock Market Now Trades Almost Around the Clock. 3 Ways to Prepare Your Portfolio.",
-        "url": "https://www.fool.com/investing/2026/12/08/the-stock-market-now-trades-almost-around-the-clock-3-ways-to-prepare-your-portfolio/?.tsrc=rss",
-        "time_published": "2026-12-08 20:05",
-        "source": "Fool",
-        "summary": "It's here: 23-hour trading, five days per week, has arrived for Nasdaq and NYSE Arca."
+        "title": "Jim Cramer Says the Fed\u2019s Rate Hike Is \u201cNot Going to Work\u201d",
+        "url": "https://247wallst.com/investing/2026/12/09/jim-cramer-says-the-feds-rate-hike-is-not-going-to-work/?.tsrc=rss",
+        "time_published": "2026-12-09 17:07",
+        "source": "247wallst",
+        "summary": "Wall Street expects the Fed to hike again Wednesday, but Jim Cramer says tariffs and Iran war oil costs sit beyond its reach. Homebuilders already feel the squeeze, and one big name just posted a troubling signal."
       },
       {
-        "title": "Exchange-Traded Funds, Equity Futures Higher Pre-Bell Tuesday as Chip Stocks Rebound",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-141030673.html?.tsrc=rss",
-        "time_published": "2026-12-08 14:10",
-        "source": "Finance",
-        "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was up 0.4% and the actively trad"
-      },
-      {
-        "title": "Is DIA's Smaller Fall Worth $120,000 Of Gains?",
-        "url": "https://www.trefis.com/stock/dia/articles/631924/is-dia-s-smaller-fall-worth-120-000-of-gains/2026-12-07?.tsrc=rss",
-        "time_published": "2026-12-07 18:28",
+        "title": "Was JEPI's Calm 2022 Worth About $242,000?",
+        "url": "https://www.trefis.com/stock/jepi/articles/632339/was-jepi-s-calm-2022-worth-about-242-000/2026-12-09?.tsrc=rss",
+        "time_published": "2026-12-09 21:15",
         "source": "Trefis",
-        "summary": "If you had put $1 million into the SPDR Dow Jones Industrial Average ETF (DIA) five years ago and reinvested every dividend, you would have had about $1.6 million at Friday's close. That's a solid result, but the same money in an S&P 500 fund would have grown about $120,000 more. What you got in ret"
+        "summary": "Say you put $1 million into the JPMorgan Equity Premium Income ETF, known as JEPI, five years ago and reinvested every monthly payout. You would have about $1.4 million today. That's a solid result, and JEPI gave you a much gentler ride through the 2022 slump than the stock market did. But the same"
       },
       {
-        "title": "Nike Stock Is Down 80% From Its Record. Is It Time to Buy the Dip?",
-        "url": "https://247wallst.com/investing/2026/12/07/nike-stock-is-down-80-from-its-record-is-it-time-to-buy-the-dip/?.tsrc=rss",
-        "time_published": "2026-12-07 17:07",
+        "title": "S&P 500 Today: What Investors Need to Know as Stock Market Awaits NVIDIA Filing",
+        "url": "https://247wallst.com/investing/2026/12/09/sp-500-today-what-investors-need-to-know-as-stock-market-awaits-nvidia-filing/?.tsrc=rss",
+        "time_published": "2026-12-09 15:16",
         "source": "247wallst",
-        "summary": "Nike looks cheap on a low P/E and a fat dividend, but a credit downgrade, a one-time tariff windfall, and rising rates complicate the math. One date later this month could reveal whether the bargain is real."
+        "summary": "Two high-stakes events collide on Wednesday for Wall Street: a central bank decision and a deadline that could confirm or deepen doubts about the market's biggest chip giant. Index investors have reason to watch both closely."
       },
       {
-        "title": "'Disaster Should Not Be an Option': Trump Presses Fed Board for Lower Rates Even as Markets Price Another Hike",
-        "url": "https://finance.yahoo.com/economy/policy/articles/disaster-not-option-trump-presses-030627723.html?.tsrc=rss",
-        "time_published": "2026-12-09 03:06",
+        "title": "Exchange-Traded Funds, Equity Futures Lower Pre-Bell Wednesday Ahead of Fed Policy Decision",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-equity-futures-142048229.html?.tsrc=rss",
+        "time_published": "2026-12-09 14:20",
         "source": "Finance",
-        "summary": "President Donald Trump pressed Federal Reserve board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike Message to Fed Board Members In the post addressed to the Fed on Tuesday, Trump said, \u201cThese Numbers are not sustainable for the Un"
+        "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.2% and the actively tr"
       },
       {
-        "title": "S&P 500, Nasdaq, Dow Stage Mild Comeback As Investors Brace For Fed Decision \u2014 NVDA, ANT, TSLA, LULU In Focus",
-        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-nasdaq-dow-stage-mild-comeback-as-investors-brace-for-fed-decision-nvda-ant-tsla-lulu-in-focus/cN5jWvGR9vT?.tsrc=rss",
-        "time_published": "2026-12-09 01:35",
-        "source": "Stocktwits",
-        "summary": "U.S. Department of Justice accused a man of working on behalf of Megaspeed International to divert Nvidia chips to China."
+        "title": "Stock Market: Will S&P 500 Open Up or Down Today?",
+        "url": "https://www.benzinga.com/markets/equities/26/12/64022042/stock-market-will-sp-500-open-up-or-down-today-92?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral&.tsrc=rss",
+        "time_published": "2026-12-10 06:17",
+        "source": "Benzinga",
+        "summary": "U.S. stock futures are sliding early Thursday as Wall Street digests the Federal Reserve\u2019s unanimous quarter-point rate hike and hawkish 2027 projections, while bracing for November\u2019s Consumer Price Index (CPI) inflation report and Nvidia Corp. (NASDAQ:NVDA) CEO Jensen Huang\u2019s House..."
       },
       {
-        "title": "He Hits Sell on His $900,000 401(k) at 10 p.m. Sunday, Now That Stocks Trade Overnight. His Plan Fills the Order at Monday\u2019s 4 p.m. Close, and a 2% Slide by Then Costs Him $18,000",
-        "url": "https://247wallst.com/personal-finance/2026/12/08/he-hits-sell-on-his-900000-401k-at-10-p-m-sunday-now-that-stocks-trade-overnight-his-plan-fills-the-order-at-mondays-4-p-m-close-and-a-2-slide-by-then-costs-him-18000/?.tsrc=rss",
-        "time_published": "2026-12-08 22:05",
+        "title": "ETF League Tables: $6B in Outflows Hit SPDR ETFs",
+        "url": "http://www.etf.com/sections/etf-league-tables/etf-league-tables-6b-outflows-hit-spdr-etfs?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+        "time_published": "2026-12-09 23:42",
+        "source": "Etf",
+        "summary": "Table below reflects daily flows on December 8, 2026 and asset totals as of that date."
+      },
+      {
+        "title": "Michael Platt\u2019s BlueCrest Reported More Than 300 Positions Worth About $2.8 Billion. Here\u2019s Why Options Make That Number Misleading.",
+        "url": "https://247wallst.com/investing/2026/12/09/michael-platts-bluecrest-reported-more-than-300-positions-worth-about-2-8-billion-heres-why-options-make-that-number-misleading/?.tsrc=rss",
+        "time_published": "2026-12-09 19:27",
         "source": "247wallst",
-        "summary": "Stocks now trade nearly around the clock, so a Sunday night panic click feels like it locks in a price. Your 401(k) plays by an older rulebook, and the gap between those two clocks can quietly drain a retirement account."
+        "summary": "A hedge fund giant's latest 13F looks like a $2.8 billion bet on American stocks, but the filing hides what Michael Platt actually paid and which way he's leaning. The way one line item gets counted changes everything."
       },
       {
-        "title": "Norfolk Southern Has Paid Dividends Since 1982. Here\u2019s What $1,000 Invested 10 Years Ago Is Worth Today",
-        "url": "https://247wallst.com/investing/2026/12/08/norfolk-southern-has-paid-dividends-since-1982-heres-what-1000-invested-10-years-ago-is-worth-today/?.tsrc=rss",
-        "time_published": "2026-12-08 19:17",
+        "title": "Warren Buffett Never Touched His American Express Stock Since 1995\u2014Here\u2019s What $10,000 Invested 25 Years Ago Is Worth Today",
+        "url": "https://247wallst.com/investing/2026/12/09/warren-buffett-never-touched-his-american-express-stock-since-1995-heres-what-10000-invested-25-years-ago-is-worth-today/?.tsrc=rss",
+        "time_published": "2026-12-09 18:56",
         "source": "247wallst",
-        "summary": "A toxic derailment, a stock slump, and a blockbuster merger bid all landed on Norfolk Southern in the past decade. Somehow the railroad still outran the S&P 500, but one number should give income investors pause."
+        "summary": "Buffett has outlasted hundreds of stock picks, yet American Express remains among the few he never let go. After a rough year, can the premium card strategy keep rewarding patient holders, or are rising expenses about to bite?"
       }
     ],
     "oil": [
@@ -400,15 +400,35 @@ window.NEWS_DATA = {
         "summary": "Energy stocks were declining pre-bell Monday, with the State Street Energy Select Sector SPDR ETF (X"
       },
       {
-        "title": "Sector Update: Energy Stocks Rise Pre-Bell Tuesday",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-pre-142717665.html?.tsrc=rss",
-        "time_published": "2026-12-08 14:27",
-        "source": "Finance",
-        "summary": "Energy stocks were rising pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF (XLE"
+        "title": "Iran\u2019s Islamic Republic Has Collected Oil Money Since 1979. Treasury Secretary Bessent Says It Ends By The End Of December, A First In 47 Years",
+        "url": "https://247wallst.com/investing/2026/12/09/irans-islamic-republic-has-collected-oil-money-since-1979-treasury-secretary-bessent-says-it-ends-by-the-end-of-december-a-first-in-47-years/?.tsrc=rss",
+        "time_published": "2026-12-09 10:51",
+        "source": "247wallst",
+        "summary": "Washington says Iran's oil income hits zero within weeks, yet tankers keep slipping past the blockade and crude prices are sliding anyway. Why are traders and drivers shrugging at a forecast that should rattle markets?"
       }
     ]
   },
   "trump": [
+    {
+      "title": "Trump Tells the Fed \u201cThere Is No Inflation\u201d Before Expected Rate Hike",
+      "url": "https://247wallst.com/investing/2026/12/09/trump-tells-the-fed-there-is-no-inflation-before-expected-rate-hike/?.tsrc=rss",
+      "time_published": "2026-12-09 16:27",
+      "source": "247wallst",
+      "summary": "The president says growth should never be stifled, but the bond market keeps its own score. While the Fed weighs its next move, long-term Treasury holders may be the ones who pay for any pressure from the White House.",
+      "feeds": [
+        "spx"
+      ]
+    },
+    {
+      "title": "Trump Wants Rate Cuts. After 1972, Stocks Fell 48%",
+      "url": "https://www.trefis.com/stock/spy/articles/632294/trump-wants-rate-cuts-after-1972-stocks-fell-48/2026-12-09?.tsrc=rss",
+      "time_published": "2026-12-09 14:52",
+      "source": "Trefis",
+      "summary": "Today's big story: Fed Hike, Shutdown Risk: Last Time, Stocks Fell 8.",
+      "feeds": [
+        "spx"
+      ]
+    },
     {
       "title": "Dow Jones Futures Fall; Trump Makes This Demand With Fed Rate Hike Ahead",
       "url": "https://finance.yahoo.com/m/07fba4a0-6912-3eae-ac22-c1448333b503/dow-jones-futures-fall%3B-trump.html?.tsrc=rss",

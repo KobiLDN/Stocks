@@ -1,7 +1,7 @@
 # Last AI Analysis — XAU/USD
 
-**Date:** 2026-12-09
-**Generated:** 2026-12-09T06:02:19Z
+**Date:** 2026-12-10
+**Generated:** 2026-12-10T09:55:10Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | SELL |
-| **Confidence** | MEDIUM |
-| **Entry** | 3756.58 |
-| **Stop Loss** | 3855.00 |
-| **Target 1** | 3658.00 |
-| **Target 2** | 3560.00 |
-| **Risk/Reward** | 1:1.9 |
-| **Score** | 4/10 confirmed |
-| **Support** | 3658.0, 3560.0, 3460.0 |
-| **Resistance** | 3855.0, 3899.78, 4165.39 |
+| **Decision** | WAIT |
+| **Confidence** | LOW |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 5/10 confirmed |
+| **Support** | 3663.7, 3560.0, 3450.0 |
+| **Resistance** | 3895.8, 4161.8, 4300.0 |
 
 ---
 
 ## Analysis
 
-The price action strongly confirms the EMA trend. At 3756.58, price is well below both the EMA 50 (3899.78) and EMA 200 (4165.39), with a clear gap of -143.20 and -408.81 respectively. This is a textbook STRONG DOWNTREND configuration — the shorter-term moving average is below the longer-term, and price is trading below both. The ATR of 98.55 indicates high volatility, which is typical during trend reversals or capitulation phases. The Hanging Man and Evening Star candlestick patterns in the last 5 candles are bearish reversal signals, suggesting the downtrend may be accelerating or consolidating near a local low.
+The dominant trend remains a strong downtrend, confirmed by price trading well below both the EMA 50 (3895.77) and EMA 200 (4161.76). Price action aligns with this bearish EMA structure, as the current level of 3766.6 is significantly lower than both moving averages, with no signs of a sustained reversal yet. However, the recent candlestick patterns—specifically the Evening Star followed by a Morning Star—indicate short-term indecision and potential for a bounce, which conflicts with the overarching downtrend. No clear chart patterns like flags or double tops/bottoms are evident near current price, suggesting a lack of a well-defined consolidation structure.
 
-No clear triangle, flag, or double top/bottom patterns are immediately visible from the given data, but the Evening Star pattern (a bearish reversal after an uptrend) implies that any recent minor bounce has already failed. The Hanging Man (a small-bodied candle with a long lower wick) reinforces selling pressure and rejection of higher prices. The nearest resistance levels are the EMA 50 at 3899.78 and the prior swing high near 3855.00 (inferred from ATR range). Support lies at the next psychological round number and previous swing low near 3658.00, then 3560.00.
+The RSI at 48.1 is neutral, offering no strong directional bias, while the MACD shows a bullish crossover (line above signal) with a positive histogram of +31.8. This MACD divergence from the price downtrend suggests weakening downside momentum and a possible short-term bullish correction. However, this bullish MACD signal is not yet confirmed by price action breaking above key resistance levels, and the neutral RSI indicates the market is not oversold enough to warrant a high-confidence counter-trend trade. The mixed signals—strong downtrend versus nascent bullish momentum—create a low-conviction environment.
 
-RSI at 47.34 is neutral, showing no overbought or oversold condition — this removes the risk of a contrarian bounce from extreme readings. However, the MACD is bullish (line above signal, positive histogram of +30.70), which diverges from the bearish EMA trend and candlestick patterns. This is a critical divergence: MACD is lagging and still showing upward momentum in its cross, while price is falling. This reduces confidence and suggests the downtrend may be contested or that a short-term countertrend move is possible. The signal score of 4/10 correctly reflects this mixed picture.
-
-The single best trade setup right now is a short sell targeting the next major support zone near 3658.00, with a secondary target at 3560.00. The stop-loss should be placed just above the EMA 50 at 3855.00 to allow for a failed breakdown or a MACD-driven squeeze higher. The risk/reward is approximately 1:1.9, which is acceptable but not exceptional. Given the MACD bullish divergence, this is not a high-conviction trade — it is a tactical short on a confirmed downtrend with a cautious stop.
+Given the conflicting indicators, the best trade setup is to wait for further confirmation. A short entry would be premature as the MACD is bullish and price could bounce toward the EMA 50 (3895.8). A long entry is risky because the trend is strongly bearish and the RSI is not oversold. The pre-calculated signal score of 5/10 accurately reflects this ambiguity. Key support below is at 3663.7 (recent swing low) and 3560.0 (prior major low), while resistance is at 3895.8 (EMA 50) and 4161.8 (EMA 200).
 
 ---
 
 ## Invalidation
 
-A daily close above 3855.00 or a bullish MACD cross below the signal line would invalidate this sell setup, as it would signal trend exhaustion or reversal.
+A decisive daily close above the EMA 50 (3895.8) would invalidate the bearish trend bias and shift the outlook to neutral/bullish, while a break below 3663.7 would confirm continued downside.
 
 ---
 

@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
-**Date:** 2026-12-09
-**Generated:** 2026-12-09T06:02:02Z
+**Date:** 2026-12-10
+**Generated:** 2026-12-10T09:55:04Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -12,32 +12,32 @@
 |-------|-------|
 | **Decision** | BUY |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.08626 |
-| **Stop Loss** | 1.08036 |
-| **Target 1** | 1.09500 |
-| **Target 2** | 1.10200 |
-| **Risk/Reward** | 1:1.6 |
-| **Score** | 8/10 |
-| **Support** | 1.082, 1.0765, 1.07 |
-| **Resistance** | 1.095, 1.102, 1.10824 |
+| **Entry** | 1.08663 |
+| **Stop Loss** | 1.07993 |
+| **Target 1** | 1.09700 |
+| **Target 2** | 1.10747 |
+| **Risk/Reward** | 1:1.65 |
+| **Score** | 6/10 |
+| **Support** | 1.08, 1.072, 1.065 |
+| **Resistance** | 1.09, 1.097, 1.10747 |
 
 ---
 
 ## Analysis
 
-The price action does not confirm the EMA trend. While the EMA 50 (1.10824) and EMA 200 (1.1378) are both well above current price, indicating a strong downtrend on a longer timeframe, the recent price action shows a clear rejection of the lows. The Morning Star candlestick pattern over the last five candles is a powerful bullish reversal signal, suggesting that selling momentum has exhausted near the 1.08200 support zone. This divergence between the lagging EMA trend and the immediate price action is a key reason to consider a counter-trend trade.
+The trend is undeniably bearish based on the EMA structure, with price trading well below both the 50 EMA (1.10747) and 200 EMA (1.13731). However, the price action over the last five candles shows a clear divergence from this downtrend. The formation of a Morning Star followed by a Bullish Engulfing pattern, despite a Hanging Man in between, indicates strong buying pressure near the 1.08600 area. This suggests a potential short-term reversal or at least a significant bounce, as sellers have failed to push price lower despite the overarching bearish EMA alignment.
 
-The RSI at 33.49 is near oversold territory, and the bullish RSI divergence (price making lower lows while RSI made higher lows) adds significant weight to a reversal scenario. The MACD confirms this shift: the line is above the signal line, and the histogram is positive (+0.000245), indicating that bullish momentum is building. This confluence between RSI divergence and MACD bullish crossover is a strong technical signal that often precedes a meaningful bounce, even within a larger downtrend.
+The RSI at 35.08 is in neutral territory but approaching oversold, and the MACD has crossed bullishly with a rising histogram. This is a classic bullish divergence between momentum and price trend — the MACD is turning up while price is still making lower lows relative to the EMAs. The candlestick patterns provide additional confirmation of a local bottom. The signal score of 4/10 likely reflects the weak trend context, but the confluence of bullish candlestick patterns and MACD crossover upgrades the actionable score to 6/10 for a counter-trend long.
 
-No clear triangle, flag, or double top/bottom patterns are visible on the daily chart, but the Morning Star pattern itself is a reliable reversal structure. Key support is at 1.08200 (recent swing low), with further support at 1.07650 and 1.07000. Resistance is clustered at 1.09500 (prior minor swing high), then 1.10200, and finally the EMA 50 at 1.10824, which will act as a major barrier. The trade targets the first resistance zone, with a secondary target near the EMA 50.
+The single best trade setup here is a counter-trend buy, targeting a retracement to the 50 EMA at 1.10747. Key resistance lies at 1.09000 (psychological round number) and then 1.09700 (recent swing high). Support is firm at 1.08000 (round number and prior demand zone). The ATR of 63 pips suggests a stop loss of approximately 1 ATR below entry, placed at 1.07993 to allow for normal volatility. The risk-reward ratio of 1:1.65 is acceptable for a counter-trend trade, with T1 at 1.09700 and T2 at the 50 EMA.
 
-The single best trade setup is a long entry at current price (1.08626) with a stop loss placed just below the recent swing low at 1.08036 (1.08626 - 0.0059 ATR = 1.08036). This provides a risk of 59 pips. Target 1 is 1.09500 (87 pips), and Target 2 is 1.10200 (157 pips). The risk-reward ratio to Target 1 is approximately 1:1.5, and to Target 2 is 1:2.7, which is acceptable for a counter-trend trade with a high signal score.
+Risk assessment: This is a counter-trend trade in a strong downtrend, so the primary risk is that the bounce fails and price resumes its decline. The Hanging Man pattern within the recent bullish cluster warns of potential selling pressure. The trade relies on the MACD and candlestick confluence overcoming the dominant EMA trend. If price breaks below 1.08000, the bullish setup is invalidated and the downtrend resumes.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price breaks and closes below the 1.08000 support level, as that would negate the Morning Star pattern and confirm the continuation of the downtrend.
+A daily close below 1.08000 would invalidate this bullish setup, confirming the downtrend has resumed and the reversal patterns have failed.
 
 ---
 
