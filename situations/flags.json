@@ -1868,5 +1868,49 @@
 "p_up": 0.2,
 "expected_move": -3.6,
 "lean": "down"
+},
+{
+"id": "NVDA:legal",
+"date": "2026-12-10",
+"ticker": "NVDA",
+"type": "legal",
+"price_usd": 132.82,
+"p_big": 0.5,
+"p_up": 0.25,
+"expected_move": -5.0,
+"lean": "down"
+},
+{
+"id": "RXRX:trial",
+"date": "2026-12-10",
+"ticker": "RXRX",
+"type": "trial",
+"price_usd": 3.12,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": -11.0,
+"lean": "either way"
+},
+{
+"id": "D:regulatory",
+"date": "2026-12-10",
+"ticker": "D",
+"type": "regulatory",
+"price_usd": 67.25,
+"p_big": 0.1,
+"p_up": 0.7,
+"expected_move": 2.1,
+"lean": "up"
+},
+{
+"id": "COIN:policy",
+"date": "2026-12-10",
+"ticker": "COIN",
+"type": "policy",
+"price_usd": 107.39,
+"p_big": 0.6,
+"p_up": 0.4,
+"expected_move": 0.8,
+"lean": "down"
 }
 ]

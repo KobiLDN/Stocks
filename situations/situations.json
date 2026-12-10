@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 20:37",
+ "updated": "2026-12-10 07:48",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 36,
+ "count": 31,
  "situations": [
   {
    "ticker": "DOT",
@@ -46,65 +46,70 @@
    "price_at_flag": 0.526671
   },
   {
-   "ticker": "NBIS",
-   "type": "regulatory",
-   "source": "Vineland Residents Sued Over “62 Gas Generators.” Nebius Has a $17.4 Billion Microsoft Deal Riding on the Site",
-   "title": "Nebius faces lawsuit over data center site",
-   "summary": "Vineland residents sue over 62 gas generators at Nebius site, which is critical for a $17.4B Microsoft deal. Legal outcome could delay or derail the project, impacting AI cloud revenue growth.",
+   "ticker": "RXRX",
+   "type": "trial",
+   "source": "Recursion Pharmaceuticals Targets First Pivotal Trial Next Year After FDA Alignment",
+   "title": "Recursion Pharmaceuticals targets first pivotal trial in 2027",
+   "summary": "Recursion Pharmaceuticals has aligned with the FDA on a pivotal trial planned for next year. The design and outcome of this trial are unresolved and will determine the company's future.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Lawsuit dismissed or settled quickly",
-     "probability": 0.4,
-     "move_pct": 10.0
+     "label": "Trial proceeds, positive sentiment",
+     "probability": 0.5,
+     "move_pct": 20.0
     },
     {
-     "label": "Prolonged legal battle, project delayed",
-     "probability": 0.4,
-     "move_pct": -10.0
+     "label": "Trial design faces challenges",
+     "probability": 0.3,
+     "move_pct": -30.0
     },
     {
-     "label": "Injunction halts construction",
+     "label": "Trial cancelled or blocked",
      "probability": 0.2,
-     "move_pct": -25.0
+     "move_pct": -60.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "NBIS:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 101.65
+   "p_up": 0.5,
+   "expected_move": -11.0,
+   "lean": "either way",
+   "id": "RXRX:trial",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 3.12
   },
   {
-   "ticker": "ORCL",
-   "type": "legal",
-   "source": "Lawsuit Accuses Larry Ellison and Safra Catz of Pumping Oracle Stock With AI Hype",
-   "title": "Oracle lawsuit over AI hype allegations",
-   "summary": "Lawsuit accuses Ellison and Catz of pumping Oracle stock with AI hype. Pending legal outcome could affect reputation and finances.",
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Melrose Industries considers £8.8bn takeover bid from Advent",
+   "summary": "Melrose Industries is evaluating an £8.8 billion takeover proposal from Advent. The board's decision on whether to accept, reject, or negotiate a higher bid is pending and will significantly impact the share price.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Dismissed or settled",
-     "probability": 0.55,
-     "move_pct": 10.0
+     "label": "Bid accepted at premium",
+     "probability": 0.4,
+     "move_pct": 15.0
     },
     {
-     "label": "Adverse ruling",
-     "probability": 0.45,
-     "move_pct": -20.0
+     "label": "Bid rejected, stock falls back",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.2,
+     "move_pct": 25.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.55,
-   "expected_move": -3.5,
-   "lean": "either way",
-   "id": "ORCL:legal",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 94.24
+   "p_up": 0.6,
+   "expected_move": 5.0,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 8.57
   },
   {
    "ticker": "SMCI",
@@ -262,70 +267,37 @@
    "price_at_flag": 3.16
   },
   {
-   "ticker": "AZN",
-   "type": "product",
-   "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
-   "title": "AstraZeneca weight-loss pill Phase 3 tolerability",
-   "summary": "AstraZeneca's oral weight-loss drug faces Phase 3 tolerability test. Readout could determine its viability in competitive obesity market.",
+   "ticker": "LDOS",
+   "type": "regulatory",
+   "source": "Leidos CEO Sees Orders Picking Up as Veterans Health Contract Faces 2027 Reset",
+   "title": "Leidos Veterans Health contract faces 2027 reset",
+   "summary": "Leidos' major Veterans Health contract is up for reset in 2027. The outcome of this contract renewal or restructuring is a key unresolved event that could significantly impact revenue and stock price.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Negative data",
-     "probability": 0.4,
+     "label": "Contract renewed on favorable terms",
+     "probability": 0.5,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Contract lost or significantly reduced",
+     "probability": 0.3,
      "move_pct": -25.0
     },
     {
-     "label": "Positive data",
-     "probability": 0.35,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Mixed data",
-     "probability": 0.25,
+     "label": "Contract restructured with moderate changes",
+     "probability": 0.2,
      "move_pct": -5.0
     }
    ],
-   "p_big": 0.75,
-   "p_up": 0.35,
-   "expected_move": -4.2,
-   "lean": "down",
-   "id": "AZN:product",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 188.47
-  },
-  {
-   "ticker": "LEU",
-   "type": "results",
-   "source": "Centrus Stock Is Down 65% in a Year—The Questions Its Investor Day Has to Answer Monday",
-   "title": "Centrus Energy Investor Day",
-   "summary": "Centrus holds investor day on Dec 7 to address revenue, capacity expansion, and DOE HALEU contract. Stock down 65% YTD; event could clarify path forward.",
-   "key_date": "2026-12-07",
-   "outcomes": [
-    {
-     "label": "Negative guidance",
-     "probability": 0.45,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Neutral",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Positive guidance",
-     "probability": 0.25,
-     "move_pct": 30.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.55,
-   "expected_move": -2.2,
+   "p_big": 0.8,
+   "p_up": 0.5,
+   "expected_move": -1.0,
    "lean": "either way",
-   "id": "LEU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 74.37
+   "id": "LDOS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 141.34
   },
   {
    "ticker": "STLAP.PA",
@@ -498,37 +470,37 @@
    "price_at_flag": 132.48
   },
   {
-   "ticker": "LDOS",
-   "type": "regulatory",
-   "source": "Leidos CEO Sees Orders Picking Up as Veterans Health Contract Faces 2027 Reset",
-   "title": "Veterans Health Contract Recompete Decision",
-   "summary": "Leidos faces a key recompete of its VA medical disability exam contract, with awards expected in spring 2027. The new structure divides work into six groups with 2-4 awardees each, creating uncertainty about Leidos' share.",
-   "key_date": "2027-03-01",
+   "ticker": "COIN",
+   "type": "policy",
+   "source": null,
+   "title": "Bitcoin developers to propose quantum-resistant migration in January",
+   "summary": "Bitcoin developers plan to propose a migration to quantum-resistant algorithms in January 2027. The outcome could affect crypto security confidence and Coinbase's business.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Leidos wins moderate share (1-2 groups)",
+     "label": "Proposal released and well-received",
      "probability": 0.4,
-     "move_pct": 2.0
+     "move_pct": 12.0
     },
     {
-     "label": "Leidos wins large share (3+ groups)",
-     "probability": 0.3,
-     "move_pct": 10.0
+     "label": "Proposal delayed or contentious",
+     "probability": 0.4,
+     "move_pct": -5.0
     },
     {
-     "label": "Leidos wins small share or loses contract",
-     "probability": 0.3,
-     "move_pct": -15.0
+     "label": "Proposal not released",
+     "probability": 0.2,
+     "move_pct": -10.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": -0.7,
-   "lean": "up",
-   "id": "LDOS:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 141.34
+   "p_up": 0.4,
+   "expected_move": 0.8,
+   "lean": "down",
+   "id": "COIN:policy",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 107.39
   },
   {
    "ticker": "ORCL",
@@ -564,37 +536,70 @@
    "price_at_flag": 97.52
   },
   {
-   "ticker": "LULU",
-   "type": "results",
-   "source": "Lululemon Q3 Earnings Preview: Here’s What Options Traders and Analysts Expect from LULU Stock",
-   "title": "Lululemon Q3 Earnings Report",
-   "summary": "Lululemon reports Q3 FY26 earnings on Dec 8 after market close. Revenue and EPS expected to decline sharply. Options imply 11.31% move. New CEO Heidi O'Neill will hold first earnings call. Guidance for Q4 and FY27 will be key.",
-   "key_date": "2026-12-08",
+   "ticker": "ASML.AS",
+   "type": "regulatory",
+   "source": "Major Chip Stock Sounds Alarm on Looming U.S. Export Controls",
+   "title": "ASML warns of looming U.S. export controls under MATCH Act",
+   "summary": "ASML has flagged the MATCH Act as a major risk, warning that looming U.S. export controls could significantly restrict its business. The specific rules and their impact are unresolved.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "In line with muted guidance",
+     "label": "Moderate controls, manageable impact",
      "probability": 0.5,
      "move_pct": -5.0
     },
     {
-     "label": "Miss and cut guidance",
-     "probability": 0.35,
+     "label": "Strict controls enacted, severe impact",
+     "probability": 0.3,
      "move_pct": -20.0
     },
     {
-     "label": "Strong beat and positive outlook",
-     "probability": 0.15,
+     "label": "Controls blocked or weakened",
+     "probability": 0.2,
      "move_pct": 15.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.15,
-   "expected_move": -7.2,
+   "p_up": 0.2,
+   "expected_move": -5.5,
    "lean": "down",
-   "id": "LULU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 97.27
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 1305.72
+  },
+  {
+   "ticker": "NVDA",
+   "type": "legal",
+   "source": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
+   "title": "Nvidia faces unresolved SEC/DOJ probes and shareholder lawsuits",
+   "summary": "Nvidia's delayed 10-Q revealed multiple government probes (SEC, DOJ, Commerce) and shareholder lawsuits over governance, export controls, and CEO conduct. The outcome of these investigations and litigation is unresolved and could lead to material penalties or leadership changes.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Settlement and moderate fines",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Major penalties and governance overhaul",
+     "probability": 0.25,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Minimal impact, company moves on",
+     "probability": 0.25,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.25,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "NVDA:legal",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 132.82
   },
   {
    "ticker": "APP",
@@ -729,72 +734,6 @@
    "price_at_flag": 99.59
   },
   {
-   "ticker": "LEU",
-   "type": "other",
-   "source": "Centrus Stock Is Down 65% in a Year—The Questions Its Investor Day Has to Answer Monday",
-   "title": "Centrus Energy investor day amid 65% decline",
-   "summary": "Centrus holds investor day on Dec 7. Stock down 65% in a year. Key questions: HALEU production progress, contract pipeline, and path to profitability. Outcome could reset expectations.",
-   "key_date": "2026-12-07",
-   "outcomes": [
-    {
-     "label": "Mixed updates, no major catalysts",
-     "probability": 0.5,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Strong updates on HALEU and contracts",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Disappointing outlook or delays",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": 0.5,
-   "lean": "down",
-   "id": "LEU:other",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 83.5
-  },
-  {
-   "ticker": "ASML.AS",
-   "type": "regulatory",
-   "source": "Update: Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
-   "title": "MATCH Act Impact on Export Controls",
-   "summary": "ASML warns the MATCH Act will have a broader impact on the semiconductor ecosystem. The pending U.S. export control legislation could restrict ASML's sales to China, affecting revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Strict controls enacted",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Moderate controls enacted",
-     "probability": 0.4,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Controls weakened or delayed",
-     "probability": 0.2,
-     "move_pct": 8.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.2,
-   "expected_move": -3.6,
-   "lean": "down",
-   "id": "ASML.AS:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 1305.72
-  },
-  {
    "ticker": "SMCI",
    "type": "legal",
    "source": null,
@@ -826,39 +765,6 @@
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-09",
    "price_at_flag": 22.34
-  },
-  {
-   "ticker": "SPCX",
-   "type": "financing",
-   "source": null,
-   "title": "IPO Lockup Expiration on Dec 8",
-   "summary": "797.6 million shares (6% of outstanding) become free to sell after 180-day lockup, potentially causing selling pressure. Stock already below IPO price.",
-   "key_date": "2026-12-08",
-   "outcomes": [
-    {
-     "label": "Moderate selling, price dips",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Heavy selling drives price down",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Limited impact, price holds",
-     "probability": 0.3,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "SPCX:financing",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 132.01
   },
   {
    "ticker": "ASML",
@@ -894,39 +800,6 @@
    "price_at_flag": 1330.29
   },
   {
-   "ticker": "SPCX",
-   "type": "other",
-   "source": null,
-   "title": "SpaceX lock-up expiration on Dec 8",
-   "summary": "Up to 797.6M shares (6% of outstanding) become eligible for sale after lock-up expiry on Dec 8, potentially creating selling pressure.",
-   "key_date": "2026-12-08",
-   "outcomes": [
-    {
-     "label": "Moderate selling, modest decline",
-     "probability": 0.4,
-     "move_pct": -4.0
-    },
-    {
-     "label": "Heavy selling, sharp decline",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "No notable selling, stable or up",
-     "probability": 0.3,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -4.0,
-   "lean": "down",
-   "id": "SPCX:other",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 130.49
-  },
-  {
    "ticker": "ADBE",
    "type": "results",
    "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
@@ -960,70 +833,37 @@
    "price_at_flag": 214.91
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Melrose receives conditional £8.8bn takeover proposal from Advent/Bain consortium",
-   "summary": "Melrose received a conditional cash offer of up to 705.4p/share from Advent and Bain. The board is minded to recommend if a firm offer is made. The consortium has until Jan 6, 2027 to announce a firm intention or walk away.",
-   "key_date": "2027-01-06",
+   "ticker": "D",
+   "type": "regulatory",
+   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+   "title": "Dominion Energy merger approval pending",
+   "summary": "The $66.8B merger with NextEra Energy requires approval from South Carolina PSC, with final order expected by Jan 29, 2027. The merger would create the largest US utility, but faces opposition from PJM market monitor.",
+   "key_date": "2027-01-29",
    "outcomes": [
     {
-     "label": "Firm offer at 705.4p or higher",
-     "probability": 0.6,
-     "move_pct": 5.0
+     "label": "Approved by all regulators",
+     "probability": 0.7,
+     "move_pct": 8.0
     },
     {
-     "label": "Revised lower offer or extended talks",
-     "probability": 0.25,
+     "label": "Approved with significant concessions",
+     "probability": 0.2,
      "move_pct": -5.0
     },
     {
-     "label": "Consortium walks away",
-     "probability": 0.15,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.15,
-   "p_up": 0.6,
-   "expected_move": -1.2,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 8.57
-  },
-  {
-   "ticker": "FFIV",
-   "type": "regulatory",
-   "source": "F5 (FFIV) Buys Zenity For $700 Million And Deepens Its AI Security Push",
-   "title": "F5 Zenity acquisition regulatory approval",
-   "summary": "F5's $700M acquisition of Zenity requires HSR antitrust clearance; deal expected to close in Q2 FY2027 but HSR waiting period expires in January.",
-   "key_date": "2027-01-02",
-   "outcomes": [
-    {
-     "label": "HSR clearance granted",
-     "probability": 0.95,
-     "move_pct": 2.0
-    },
-    {
-     "label": "HSR delay or challenge",
-     "probability": 0.04,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.01,
+     "label": "Denied by regulators",
+     "probability": 0.1,
      "move_pct": -25.0
     }
    ],
-   "p_big": 0.05,
-   "p_up": 0.95,
-   "expected_move": 1.2,
+   "p_big": 0.1,
+   "p_up": 0.7,
+   "expected_move": 2.1,
    "lean": "up",
-   "id": "FFIV:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-07",
-   "price_at_flag": 396.41
+   "id": "D:regulatory",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 67.25
   },
   {
    "ticker": "AZO",
