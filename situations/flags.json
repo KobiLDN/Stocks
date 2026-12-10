@@ -1912,5 +1912,16 @@
 "p_up": 0.4,
 "expected_move": 0.8,
 "lean": "down"
+},
+{
+"id": "LITE:takeover",
+"date": "2026-12-10",
+"ticker": "LITE",
+"type": "takeover",
+"price_usd": 575.84,
+"p_big": 0.15,
+"p_up": 0.85,
+"expected_move": -1.3,
+"lean": "up"
 }
 ]

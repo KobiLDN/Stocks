@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 07:48",
+ "updated": "2026-12-10 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 31,
+ "count": 32,
  "situations": [
   {
    "ticker": "DOT",
@@ -79,37 +79,37 @@
    "price_at_flag": 3.12
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-   "title": "Melrose Industries considers £8.8bn takeover bid from Advent",
-   "summary": "Melrose Industries is evaluating an £8.8 billion takeover proposal from Advent. The board's decision on whether to accept, reject, or negotiate a higher bid is pending and will significantly impact the share price.",
+   "ticker": "RXRX",
+   "type": "regulatory",
+   "source": "Recursion Pharmaceuticals Targets First Pivotal Trial Next Year After FDA Alignment",
+   "title": "FDA alignment for pivotal trial",
+   "summary": "Recursion Pharmaceuticals targets its first pivotal trial next year after FDA alignment. The FDA's final go-ahead and trial design details are pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bid accepted at premium",
-     "probability": 0.4,
+     "label": "FDA approves trial design",
+     "probability": 0.6,
      "move_pct": 15.0
     },
     {
-     "label": "Bid rejected, stock falls back",
-     "probability": 0.4,
-     "move_pct": -15.0
+     "label": "FDA requests changes",
+     "probability": 0.3,
+     "move_pct": -10.0
     },
     {
-     "label": "Higher bid emerges",
-     "probability": 0.2,
-     "move_pct": 25.0
+     "label": "FDA puts trial on hold",
+     "probability": 0.1,
+     "move_pct": -25.0
     }
    ],
    "p_big": 1.0,
    "p_up": 0.6,
-   "expected_move": 5.0,
+   "expected_move": 3.5,
    "lean": "up",
-   "id": "MRO.L:takeover",
+   "id": "RXRX:regulatory",
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-10",
-   "price_at_flag": 8.57
+   "price_at_flag": 3.16
   },
   {
    "ticker": "SMCI",
@@ -234,39 +234,6 @@
    "price_at_flag": 178.39
   },
   {
-   "ticker": "RXRX",
-   "type": "regulatory",
-   "source": "Recursion Pharmaceuticals Targets First Pivotal Trial Next Year After FDA Alignment",
-   "title": "FDA alignment for pivotal trial of REC-4881",
-   "summary": "Recursion aligned with FDA on Phase 3 design for REC-4881 in FAP. Trial launch and enrollment are pending, with no results date set. Success could lead to first approved drug.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trial launches and enrolls well",
-     "probability": 0.6,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Trial delayed or enrollment struggles",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Negative safety or efficacy signal emerges",
-     "probability": 0.1,
-     "move_pct": -40.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": -1.0,
-   "lean": "up",
-   "id": "RXRX:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 3.16
-  },
-  {
    "ticker": "LDOS",
    "type": "regulatory",
    "source": "Leidos CEO Sees Orders Picking Up as Veterans Health Contract Faces 2027 Reset",
@@ -331,72 +298,6 @@
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-09",
    "price_at_flag": 3.26
-  },
-  {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Congress moves to tighten China chip export controls amid mounting scrutiny of Nvidia",
-   "title": "Potential new China export controls on Nvidia",
-   "summary": "Congress is moving to tighten China chip export controls amid scrutiny of Nvidia. The outcome could impose new restrictions on Nvidia's sales, significantly impacting its revenue and stock price.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "New controls imposed",
-     "probability": 0.4,
-     "move_pct": -30.0
-    },
-    {
-     "label": "Controls less severe",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "No new controls",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.2,
-   "expected_move": -12.0,
-   "lean": "down",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 131.11
-  },
-  {
-   "ticker": "MU",
-   "type": "results",
-   "source": "Micron investors could be in for a massive $130 billion surprise",
-   "title": "Micron fiscal Q1 earnings on Dec 17",
-   "summary": "Micron reports Q1 results on Dec 17. Memory pricing concerns and AI demand are key. Stock already down on downgrade; earnings could confirm or alleviate fears.",
-   "key_date": "2026-12-17",
-   "outcomes": [
-    {
-     "label": "In-line results, cautious outlook",
-     "probability": 0.4,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Strong results, AI demand offsets pricing fears",
-     "probability": 0.35,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Miss on margins or weak guidance",
-     "probability": 0.25,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.75,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "MU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 676.23
   },
   {
    "ticker": "PL",
@@ -503,6 +404,39 @@
    "price_at_flag": 107.39
   },
   {
+   "ticker": "MU",
+   "type": "results",
+   "source": "5-star analyst resets Micron stock price target before earnings",
+   "title": "Micron fiscal Q1 2027 earnings report",
+   "summary": "Micron reports fiscal Q1 2027 earnings within weeks; market expects strong results given AI demand but stock is up 161% YTD, creating high bar.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "In-line results with maintained guidance",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Strong beat with raised guidance",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss with lowered guidance",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": -0.7,
+   "lean": "up",
+   "id": "MU:results",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 676.23
+  },
+  {
    "ticker": "ORCL",
    "type": "results",
    "source": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
@@ -534,39 +468,6 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-08",
    "price_at_flag": 97.52
-  },
-  {
-   "ticker": "ASML.AS",
-   "type": "regulatory",
-   "source": "Major Chip Stock Sounds Alarm on Looming U.S. Export Controls",
-   "title": "ASML warns of looming U.S. export controls under MATCH Act",
-   "summary": "ASML has flagged the MATCH Act as a major risk, warning that looming U.S. export controls could significantly restrict its business. The specific rules and their impact are unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate controls, manageable impact",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Strict controls enacted, severe impact",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Controls blocked or weakened",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.2,
-   "expected_move": -5.5,
-   "lean": "down",
-   "id": "ASML.AS:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 1305.72
   },
   {
    "ticker": "NVDA",
@@ -666,6 +567,39 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 26.25
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Advent takeover proposal for Melrose",
+   "summary": "Melrose is considering an £8.8bn takeover proposal from Advent. The board's decision and any competing bids are pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Agreed deal at similar price",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Talks fail, no deal",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Higher bid or competing offer",
+     "probability": 0.2,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 2.5,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 8.57
   },
   {
    "ticker": "AVGO",
@@ -800,6 +734,39 @@
    "price_at_flag": 1330.29
   },
   {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Huang's third appearance before lawmakers Thursday will be different from the first two. Why? It's classified.",
+   "title": "Jensen Huang's congressional hearing on AI",
+   "summary": "NVIDIA CEO Jensen Huang testifies before lawmakers on Thursday; potential impact on AI export controls and company's future.",
+   "key_date": "2026-12-11",
+   "outcomes": [
+    {
+     "label": "No new restrictions, positive tone",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "New export controls announced",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Uncertainty continues, no decision",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.4,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 131.11
+  },
+  {
    "ticker": "ADBE",
    "type": "results",
    "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
@@ -833,37 +800,70 @@
    "price_at_flag": 214.91
   },
   {
-   "ticker": "D",
+   "ticker": "ASML.AS",
    "type": "regulatory",
-   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-   "title": "Dominion Energy merger approval pending",
-   "summary": "The $66.8B merger with NextEra Energy requires approval from South Carolina PSC, with final order expected by Jan 29, 2027. The merger would create the largest US utility, but faces opposition from PJM market monitor.",
-   "key_date": "2027-01-29",
+   "source": "Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
+   "title": "MATCH Act export control impact",
+   "summary": "ASML warned the MATCH Act could have a broader impact on the semiconductor ecosystem. The final scope and timing of new US export controls on chip equipment are unresolved.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Approved by all regulators",
-     "probability": 0.7,
-     "move_pct": 8.0
+     "label": "Limited restrictions enacted",
+     "probability": 0.4,
+     "move_pct": 5.0
     },
     {
-     "label": "Approved with significant concessions",
-     "probability": 0.2,
+     "label": "Moderate restrictions",
+     "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Denied by regulators",
-     "probability": 0.1,
-     "move_pct": -25.0
+     "label": "Severe restrictions",
+     "probability": 0.2,
+     "move_pct": -15.0
     }
    ],
-   "p_big": 0.1,
-   "p_up": 0.7,
-   "expected_move": 2.1,
+   "p_big": 0.2,
+   "p_up": 0.4,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 1305.72
+  },
+  {
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
+   "title": "Pending acquisition by Marvell Technology",
+   "summary": "Marvell announced a $115 billion acquisition of Lumentum; deal pending shareholder and regulatory approvals. Outcome could significantly impact LITE stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes as agreed",
+     "probability": 0.85,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Deal fails or blocked",
+     "probability": 0.1,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Deal delayed or renegotiated",
+     "probability": 0.05,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.85,
+   "expected_move": -1.3,
    "lean": "up",
-   "id": "D:regulatory",
+   "id": "LITE:takeover",
    "first_flagged": "2026-12-10",
    "last_seen": "2026-12-10",
-   "price_at_flag": 67.25
+   "price_at_flag": 575.84
   },
   {
    "ticker": "AZO",
@@ -930,6 +930,39 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 39.59
+  },
+  {
+   "ticker": "D",
+   "type": "regulatory",
+   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+   "title": "NextEra-Dominion merger PSC decision",
+   "summary": "South Carolina PSC must approve the $66.8B merger by Jan 29, 2027. A settlement with stakeholders was reached, but the PJM market monitor opposes it and FERC approval is still needed.",
+   "key_date": "2027-01-29",
+   "outcomes": [
+    {
+     "label": "Approved with settlement terms",
+     "probability": 0.7,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Approved with additional conditions",
+     "probability": 0.2,
+     "move_pct": 1.0
+    },
+    {
+     "label": "Rejected or delayed significantly",
+     "probability": 0.1,
+     "move_pct": -8.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.9,
+   "expected_move": 1.5,
+   "lean": "up",
+   "id": "D:regulatory",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 67.25
   },
   {
    "ticker": "TM",
