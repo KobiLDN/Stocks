@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 15:40",
+ "updated": "2026-12-10 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 32,
+ "count": 33,
  "situations": [
   {
    "ticker": "DOT",
@@ -77,6 +77,39 @@
    "first_flagged": "2026-12-10",
    "last_seen": "2026-12-10",
    "price_at_flag": 3.12
+  },
+  {
+   "ticker": "AVAV",
+   "type": "results",
+   "source": "AeroVironment (AVAV) Climbs 33.8% After This Milestone",
+   "title": "AeroVironment's milestone-driven surge sustainability",
+   "summary": "AVAV surged 34% after a milestone (likely a major contract or product approval). The unresolved question is whether this milestone translates into sustained revenue growth or is a one-time event. Next earnings will reveal follow-on orders.",
+   "key_date": "2027-03-01",
+   "outcomes": [
+    {
+     "label": "Milestone is isolated, no repeat orders",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Milestone leads to large follow-on orders",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Milestone details disappoint vs expectations",
+     "probability": 0.2,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -5.5,
+   "lean": "down",
+   "id": "AVAV:results",
+   "first_flagged": "2026-12-08",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 99.59
   },
   {
    "ticker": "RXRX",
@@ -300,6 +333,39 @@
    "price_at_flag": 3.26
   },
   {
+   "ticker": "UEC",
+   "type": "results",
+   "source": "Uranium Energy Just Tumbled 16% Despite CEO Amir Adnani Calling Uranium Demand ‘the Strongest We Have Seen in Decades.’ Oklo and NuScale Power Are Sliding Too",
+   "title": "Uranium Energy Q2 production ramp after Q1 miss",
+   "summary": "UEC missed Q1 estimates and fell 16%. CEO guides Q2 production to 110k-125k lbs, a 50% jump. The key unresolved event is whether Q2 output hits that range, which would validate the growth story or confirm execution risk.",
+   "key_date": "2027-03-15",
+   "outcomes": [
+    {
+     "label": "Q2 production meets or exceeds guidance",
+     "probability": 0.45,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Q2 production slightly below guidance",
+     "probability": 0.35,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Q2 production significantly below guidance",
+     "probability": 0.2,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.65,
+   "p_up": 0.45,
+   "expected_move": 2.2,
+   "lean": "either way",
+   "id": "UEC:results",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 5.05
+  },
+  {
    "ticker": "PL",
    "type": "results",
    "source": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?",
@@ -503,6 +569,39 @@
    "price_at_flag": 132.82
   },
   {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Huang's third appearance before lawmakers Thursday will be different from the first two. Why? It's classified.",
+   "title": "Jensen Huang's classified congressional hearing",
+   "summary": "CEO Jensen Huang testifies before lawmakers on Dec 12 in a classified hearing. The nature of the hearing (likely AI chip export controls or national security) is unknown but could lead to new restrictions or clarity, impacting NVDA's China revenue.",
+   "key_date": "2026-12-12",
+   "outcomes": [
+    {
+     "label": "No new restrictions announced",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Moderate new export curbs",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Severe new restrictions",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.5,
+   "expected_move": -4.5,
+   "lean": "either way",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 131.11
+  },
+  {
    "ticker": "APP",
    "type": "activist",
    "source": "AppLovin shares volatile after Culper Research short report",
@@ -569,39 +668,6 @@
    "price_at_flag": 26.25
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-   "title": "Advent takeover proposal for Melrose",
-   "summary": "Melrose is considering an £8.8bn takeover proposal from Advent. The board's decision and any competing bids are pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Agreed deal at similar price",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Talks fail, no deal",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid or competing offer",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": 2.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 8.57
-  },
-  {
    "ticker": "AVGO",
    "type": "results",
    "source": "Wall Street Now Discounts Broadcom’s AI Pipeline. Its December 9 Report Has to Show the Cash",
@@ -633,39 +699,6 @@
    "first_flagged": "2026-11-25",
    "last_seen": "2026-12-09",
    "price_at_flag": 301.08
-  },
-  {
-   "ticker": "AVAV",
-   "type": "results",
-   "source": "AVAV Stock Edges Higher Overnight: AeroVironment Bulls Call New $13M Air Force Deal A ‘Bonus’ Ahead Of Earnings",
-   "title": "AeroVironment Q2 Earnings",
-   "summary": "AeroVironment reports fiscal Q2 earnings; stock down 58% YTD, recent contract wins may boost results.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "In line",
-     "probability": 0.5,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Miss and weak guidance",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Beat and strong guidance",
-     "probability": 0.2,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "AVAV:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 99.59
   },
   {
    "ticker": "SMCI",
@@ -701,6 +734,39 @@
    "price_at_flag": 22.34
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Melrose receives $11.44B takeover proposal from Advent",
+   "summary": "Melrose Industries, an aerospace parts maker, is considering a £8.8 billion takeover proposal from Advent International. The outcome is unresolved as the board evaluates the offer.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted and deal proceeds",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Bid rejected, no higher offer",
+     "probability": 0.25,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Higher bid emerges or talks extend",
+     "probability": 0.15,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.75,
+   "expected_move": 2.0,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 8.57
+  },
+  {
    "ticker": "ASML",
    "type": "regulatory",
    "source": null,
@@ -732,39 +798,6 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-08",
    "price_at_flag": 1330.29
-  },
-  {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Huang's third appearance before lawmakers Thursday will be different from the first two. Why? It's classified.",
-   "title": "Jensen Huang's congressional hearing on AI",
-   "summary": "NVIDIA CEO Jensen Huang testifies before lawmakers on Thursday; potential impact on AI export controls and company's future.",
-   "key_date": "2026-12-11",
-   "outcomes": [
-    {
-     "label": "No new restrictions, positive tone",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "New export controls announced",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Uncertainty continues, no decision",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.4,
-   "expected_move": -4.0,
-   "lean": "down",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 131.11
   },
   {
    "ticker": "ADBE",
@@ -866,6 +899,39 @@
    "price_at_flag": 575.84
   },
   {
+   "ticker": "D",
+   "type": "regulatory",
+   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+   "title": "NextEra-Dominion merger PSC decision due Jan 29",
+   "summary": "The $66.8B merger of NextEra and Dominion is pending final approval from the South Carolina Public Service Commission, with a decision expected by Jan 29, 2027. A settlement was reached with key stakeholders, but the PJM market monitor opposes it.",
+   "key_date": "2027-01-29",
+   "outcomes": [
+    {
+     "label": "Approved with current terms",
+     "probability": 0.7,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Approved with tougher conditions",
+     "probability": 0.2,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Rejected or delayed significantly",
+     "probability": 0.1,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.7,
+   "expected_move": 0.7,
+   "lean": "up",
+   "id": "D:regulatory",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-10",
+   "price_at_flag": 67.25
+  },
+  {
    "ticker": "AZO",
    "type": "results",
    "source": null,
@@ -930,39 +996,6 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-08",
    "price_at_flag": 39.59
-  },
-  {
-   "ticker": "D",
-   "type": "regulatory",
-   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-   "title": "NextEra-Dominion merger PSC decision",
-   "summary": "South Carolina PSC must approve the $66.8B merger by Jan 29, 2027. A settlement with stakeholders was reached, but the PJM market monitor opposes it and FERC approval is still needed.",
-   "key_date": "2027-01-29",
-   "outcomes": [
-    {
-     "label": "Approved with settlement terms",
-     "probability": 0.7,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Approved with additional conditions",
-     "probability": 0.2,
-     "move_pct": 1.0
-    },
-    {
-     "label": "Rejected or delayed significantly",
-     "probability": 0.1,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.9,
-   "expected_move": 1.5,
-   "lean": "up",
-   "id": "D:regulatory",
-   "first_flagged": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 67.25
   },
   {
    "ticker": "TM",
