@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-09T22:42:01Z",
+  "generated": "2026-12-10T04:22:59Z",
   "events": [
     {
       "date": "2026-12-07",
@@ -22,8 +22,8 @@ window.CALENDAR_DATA = {
       "forecast": "4.25%",
       "previous": "4.00%",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-09",
@@ -34,8 +34,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-09",
@@ -46,8 +46,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-09",
@@ -58,8 +58,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-10",
@@ -70,7 +70,7 @@ window.CALENDAR_DATA = {
       "forecast": "0.2%",
       "previous": "0.3%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -82,7 +82,7 @@ window.CALENDAR_DATA = {
       "forecast": "2.9%",
       "previous": "2.6%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -94,7 +94,7 @@ window.CALENDAR_DATA = {
       "forecast": "-0.1%",
       "previous": "0.4%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -106,7 +106,7 @@ window.CALENDAR_DATA = {
       "forecast": "3.7%",
       "previous": "3.7%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {

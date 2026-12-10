@@ -1,26 +1,32 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-09T22:40:54Z",
+  "generated": "2026-12-10T04:21:52Z",
   "date": "2026-12-10",
-  "price": 161.007,
-  "atr": 0.81,
-  "atr_pips": 81,
+  "price": 161.115,
+  "atr": 0.827,
+  "atr_pips": 83,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.2109e-05,
+  "pip_value": 6.20675e-05,
   "decimals": 3,
-  "ema50": 159.213,
-  "ema200": 158.456,
-  "rsi": 63.92,
-  "macd_line": 0.63199,
-  "macd_signal": 0.545818,
-  "macd_hist": 0.086172,
+  "ema50": 159.217,
+  "ema200": 158.457,
+  "rsi": 65.35,
+  "macd_line": 0.640577,
+  "macd_signal": 0.547535,
+  "macd_hist": 0.093041,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
     {
       "date": "2026-12-04",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
+    },
+    {
+      "date": "2026-12-10",
       "name": "Doji",
       "signal": "INDECISION",
       "strength": 2
@@ -726,8 +732,8 @@
       "date": "2026-12-10",
       "open": 161.134,
       "high": 161.284,
-      "low": 160.984,
-      "close": 161.007
+      "low": 160.751,
+      "close": 161.115
     }
   ],
   "history": [
@@ -2043,8 +2049,8 @@
     ],
     [
       "2026-12-10",
-      161.007,
-      0.81
+      161.115,
+      0.827
     ]
   ]
 }

@@ -1,21 +1,21 @@
 {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-09T22:40:53Z",
+  "generated": "2026-12-10T04:21:51Z",
   "date": "2026-12-10",
-  "price": 1.30493,
+  "price": 1.30338,
   "atr": 0.00689,
   "atr_pips": 69,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.31984,
-  "ema200": 1.33358,
-  "rsi": 40.22,
-  "macd_line": -0.00689,
-  "macd_signal": -0.007345,
-  "macd_hist": 0.000456,
+  "ema50": 1.31978,
+  "ema200": 1.33357,
+  "rsi": 38.63,
+  "macd_line": -0.007013,
+  "macd_signal": -0.00737,
+  "macd_hist": 0.000357,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -24,12 +24,6 @@
       "name": "Morning Star",
       "signal": "STRONG BULLISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-10",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
   "score": 7,
@@ -733,7 +727,7 @@
       "open": 1.30477,
       "high": 1.30591,
       "low": 1.30186,
-      "close": 1.30493
+      "close": 1.30338
     }
   ],
   "history": [
@@ -2049,7 +2043,7 @@
     ],
     [
       "2026-12-10",
-      1.30493,
+      1.30338,
       0.00689
     ]
   ]
