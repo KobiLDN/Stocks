@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-10 07:36",
+ "updated": "2026-12-10 15:35",
  "fx": {
-  "USD": 1.3027958869934082,
-  "EUR": 1.1979000568389893,
-  "JPY": 209.75799560546875,
-  "CHF": 1.1104999780654907,
-  "CAD": 1.8632700443267822,
-  "AUD": 1.9802700281143188,
-  "HKD": 10.199999809265137
+  "USD": 1.2955548763275146,
+  "EUR": 1.1993999481201172,
+  "JPY": 209.30999755859375,
+  "CHF": 1.1174499988555908,
+  "CAD": 1.8632099628448486,
+  "AUD": 1.9815900325775146,
+  "HKD": 10.142999649047852
  },
  "groups": {
   "sp500": {
@@ -948,28 +948,22 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-10T07:48:06Z",
+  "checked_at": "2026-12-10T15:39:38Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
    {
-    "file": "Defence/prices-data.js",
-    "ticker": "AVAV",
-    "check": "wild_move",
-    "detail": "1-day move +33.84%"
-   },
-   {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
     "check": "behind",
-    "detail": "price from 2026-12-01, NYSE has 2026-12-09"
+    "detail": "price from 2026-12-01, NYSE has 2026-12-10"
    },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "TECH",
     "check": "behind",
-    "detail": "price from 2026-12-02, NASDAQ has 2026-12-09"
+    "detail": "price from 2026-12-02, NASDAQ has 2026-12-10"
    },
    {
     "file": "groups/status.json",
