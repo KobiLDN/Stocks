@@ -1,30 +1,30 @@
 window.MARKET_DATA = {
-  "updated": "2026-12-10 15:35",
+  "updated": "2026-12-10 20:35",
   "spy": {
-    "price": 713.3,
-    "change_1d": -1.58,
-    "change_1w": -3.5,
-    "change_1m": -4.88,
-    "change_ytd": 4.6,
-    "change_1y": 3.74
+    "price": 705.46,
+    "change_1d": -2.66,
+    "change_1w": -4.56,
+    "change_1m": -5.93,
+    "change_ytd": 3.45,
+    "change_1y": 2.6
   },
   "qqq": {
-    "price": 643.27,
-    "change_1d": -1.59,
-    "change_1w": -4.3,
-    "change_1m": -4.67,
-    "change_ytd": 4.71,
-    "change_1y": 2.5
+    "price": 635.31,
+    "change_1d": -2.81,
+    "change_1w": -5.48,
+    "change_1m": -5.85,
+    "change_ytd": 3.42,
+    "change_1y": 1.23
   },
   "vix": {
-    "level": 22.31,
-    "change_1d": 7.62,
+    "level": 25.93,
+    "change_1d": 25.08,
     "regime": "correction",
-    "signal": "normal"
+    "signal": "high_fear"
   },
   "market_regime": "correction",
   "raw_regime": "correction",
-  "spread_1w": -0.8,
+  "spread_1w": -0.92,
   "pending_regime": null,
   "consecutive_count": 0
 };
