@@ -2000,5 +2000,82 @@
 "p_up": 0.75,
 "expected_move": 0.8,
 "lean": "up"
+},
+{
+"id": "NVDA:financing",
+"date": "2026-12-11",
+"ticker": "NVDA",
+"type": "financing",
+"price_usd": 128.02,
+"p_big": 0.4,
+"p_up": 0.6,
+"expected_move": -3.0,
+"lean": "up"
+},
+{
+"id": "FLEX:other",
+"date": "2026-12-11",
+"ticker": "FLEX",
+"type": "other",
+"price_usd": 70.36,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": 5.0,
+"lean": "up"
+},
+{
+"id": "PL:results",
+"date": "2026-12-11",
+"ticker": "PL",
+"type": "results",
+"price_usd": 11.61,
+"p_big": 0.6,
+"p_up": 0.65,
+"expected_move": 1.8,
+"lean": "up"
+},
+{
+"id": "PFG:other",
+"date": "2026-12-11",
+"ticker": "PFG",
+"type": "other",
+"price_usd": 89.93,
+"p_big": 0.7,
+"p_up": 0.3,
+"expected_move": -7.5,
+"lean": "down"
+},
+{
+"id": "WULF:regulatory",
+"date": "2026-12-11",
+"ticker": "WULF",
+"type": "regulatory",
+"price_usd": 9.11,
+"p_big": 1.0,
+"p_up": 0.25,
+"expected_move": -6.2,
+"lean": "down"
+},
+{
+"id": "HBAN:other",
+"date": "2026-12-11",
+"ticker": "HBAN",
+"type": "other",
+"price_usd": 12.66,
+"p_big": 0.6,
+"p_up": 0.4,
+"expected_move": -6.8,
+"lean": "down"
+},
+{
+"id": "INGA.AS:regulatory",
+"date": "2026-12-11",
+"ticker": "INGA.AS",
+"type": "regulatory",
+"price_usd": 28.89,
+"p_big": 0.1,
+"p_up": 0.6,
+"expected_move": -1.2,
+"lean": "up"
 }
 ]
