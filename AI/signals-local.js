@@ -1,13 +1,242 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "a6e04ed12f02",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "META shows strong short-term momentum (+3.48% 1W, +1.24% 1M) with a P/E of 21.42, a strong_buy analyst consensus, and positive news sentiment of 0.086. Wolfe Research raised its price target to $850, citing accelerating revenue growth and an improving AI narrative for 2026 [tipranks.com](https://www.tipranks.com/news/the-fly/meta-platforms-price-target-raised-to-850-from-800-at-wolfe-research-thefly).",
+      "drivers": [
+        "+3.48% 1W momentum",
+        "P/E 21.42",
+        "strong_buy consensus",
+        "positive news sentiment 0.086"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "HUT",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "HUT has strong momentum (+28.91% YTD, +4.32% 1M) and a strong_buy analyst consensus with an average score of 1.32. HC Wainwright initiated coverage with a Buy rating and $120 price target, and the company signed a $7.2 billion AI data center lease [marketbeat.com](https://www.marketbeat.com/instant-alerts/analyst-hut-8-nasdaq-hut-stock-picked-up-by-analysts-at-hc-wainwright-2026-12-09/).",
+      "drivers": [
+        "+28.91% YTD",
+        "strong_buy consensus",
+        "news sentiment 0.249",
+        "new analyst initiation with $120 PT"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "BEP has strong momentum (+29.90% YTD, +12.45% 1M) with a low beta of 0.881 and a high dividend yield of 4.69%. Unitholders approved corporate simplification with 99.7% of votes, a positive catalyst for the structure [tipranks.com](https://www.tipranks.com/news/company-announcements/brookfield-renewable-secures-approval-for-corporate-simplification).",
+      "drivers": [
+        "+29.90% YTD",
+        "low beta 0.881",
+        "dividend yield 4.69%",
+        "corporate simplification approved"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RR.",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "RR. shows solid momentum (+22.95% YTD, +6.24% 1M) with a strong_buy consensus, a P/E of 39.27, and positive news sentiment of 0.222. Deutsche Bank named it a top European aerospace and defence stock to buy for 2027.",
+      "drivers": [
+        "+22.95% YTD",
+        "strong_buy consensus",
+        "P/E 39.27",
+        "positive news sentiment 0.222"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "COHR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "COHR has strong momentum (+29.59% YTD, +11.43% 1M) and a P/E of 49.52. Despite a recent pullback, industry checks suggest the 1.6T optical module demand is supply-constrained, not demand-weak, and Coherent's vertical integration is a key advantage [longbridge.com](https://longbridge.com/en/quote/COHX.US/topics/45693525).",
+      "drivers": [
+        "+29.59% YTD",
+        "+11.43% 1M momentum",
+        "supply-constrained 1.6T market",
+        "vertical integration advantage"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "P",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "P has strong momentum (+62.78% YTD, +6.96% 1M) with a beta of 1.498 and high news sentiment of 0.309. The stock is positioned as a better value option compared to peers.",
+      "drivers": [
+        "+62.78% YTD",
+        "+6.96% 1M momentum",
+        "news sentiment 0.309",
+        "beta 1.498"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "POWL",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "POWL has strong momentum (+38.93% YTD, +6.68% 1M) with a P/E of 24.4 and a beta of 1.223. Despite a sharp 1W decline, the YTD performance and reasonable valuation support a buy.",
+      "drivers": [
+        "+38.93% YTD",
+        "P/E 24.4",
+        "beta 1.223",
+        "positive 1M momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "WDC",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "WDC has strong momentum (+72.53% YTD, +2.66% 1M) with a strong_buy consensus, a low P/E of 10.5, and a dividend yield of 0.24%. The stock benefits from memory market tightness.",
+      "drivers": [
+        "+72.53% YTD",
+        "P/E 10.5",
+        "strong_buy consensus",
+        "dividend yield 0.24%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "STX",
+      "signal": "strong_buy",
+      "confidence": 0.55,
+      "rationale": "STX has solid momentum (+83.82% YTD, +0.59% 1M) with a strong_buy consensus and a P/E of 26.46. The dividend yield of 0.6% adds to its appeal despite negative news sentiment.",
+      "drivers": [
+        "+83.82% YTD",
+        "strong_buy consensus",
+        "P/E 26.46",
+        "dividend yield 0.6%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "BEPC has strong 1M momentum (+10.01%) with a high dividend yield of 4.68% and positive news sentiment of 0.348. The corporate simplification approval is a catalyst, though the hold analyst rating tempers conviction [tipranks.com](https://www.tipranks.com/news/company-announcements/brookfield-renewable-secures-approval-for-corporate-simplification).",
+      "drivers": [
+        "+10.01% 1M momentum",
+        "dividend yield 4.68%",
+        "news sentiment 0.348",
+        "corporate simplification catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.75,
+      "ytd": 187.91,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 187.91 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 187.91 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.658,
+      "ytd": 164.91,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 164.91 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 164.91 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.607,
+      "ytd": 151.98,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 151.98 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 151.98 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.594,
+      "ytd": 148.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 148.87 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 148.87 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.572,
+      "ytd": 143.37,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 143.37 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 143.37 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "VIAV",
@@ -177,224 +406,6 @@ window.SIGNALS_DATA = {
       "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.806,
-      "ytd": 201.96,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 201.96 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 201.96 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.697,
-      "ytd": 174.54,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 174.54 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 174.54 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.558,
-      "ytd": 139.64,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 139.64 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 139.64 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.532,
-      "ytd": 133.22,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 133.22 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 133.22 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "HUT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "HUT has strong momentum (+20.82% 1M, +12.71% 1W) and a strong_buy consensus (an_score 1.33). Web search reveals multiple analyst upgrades: StoneX raised its price target to $183 (182% upside) on a $7.2B AI data center lease, Keefe Bruyette raised to $96, and Canaccord to $140, all citing the new 200MW lease with a frontier AI lab. [theblock.co](https://www.theblock.co/news/business/2026-12-02-stonex-raises-hut-8-price-target-183-on-7-2-billion-ai-data-center-lease-449025) [investing.com](https://www.investing.com/news/analyst-ratings/keefe-bruyette-raises-hut-8-stock-price-target-to-96-on-new-lease-93CH-5064049) [tipranks.com](https://www.tipranks.com/news/the-fly/hut-8-price-target-raised-to-140-from-130-at-canaccord-thefly-news)",
-      "drivers": [
-        "+20.82% 1M momentum",
-        "strong_buy consensus",
-        "multiple analyst PT upgrades",
-        "$7.2B AI data center lease catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BWXT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "BWXT shows strong near-term momentum (+12.40% 1W, +8.09% 1M) and positive news sentiment (0.267). Web search confirms a HALEU fuel processing contract with Natura Resources for the MSR-1 reactor, driving a 4.2% gain on Dec 4. [seekingalpha.com](https://seekingalpha.com/news/4678126-bwx-technologies-signs-deal-to-process-nuclear-fuel-for-naturas-msr-1-reactor) [nuclearbottlenecks.com](https://www.nuclearbottlenecks.com/brief/2026-12-04) P/E of 32.19 is reasonable for a nuclear fuel cycle leader.",
-      "drivers": [
-        "+12.40% 1W momentum",
-        "HALEU fuel contract catalyst",
-        "positive news sentiment 0.267",
-        "reasonable P/E 32.19"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "TLN has strong momentum (+16.52% 1M, +5.88% 1W) and a strong_buy consensus (an_score 1.50). News sentiment is positive (0.226) and the stock is a hedge fund favorite. The nuclear-ops category benefits from AI data center power demand, and the stock has low market cap ($16.6B) offering upside potential.",
-      "drivers": [
-        "+16.52% 1M momentum",
-        "strong_buy consensus",
-        "positive news sentiment 0.226",
-        "AI data center power demand tailwind"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "POWL",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "POWL has excellent momentum (+18.06% 1M, +6.48% 1W) and a strong YTD return of +59.20%. P/E of 27.96 is reasonable for a power infrastructure stock benefiting from AI data center buildout. Analyst consensus is buy (an_score 2.50), and the stock has a low market cap ($6.2B) for growth potential.",
-      "drivers": [
-        "+18.06% 1M momentum",
-        "+59.20% YTD return",
-        "reasonable P/E 27.96",
-        "AI data center power infrastructure play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "BEP shows strong momentum (+11.58% 1M, +10.02% 1W) and the highest news sentiment in the universe (0.375). It offers a 4.55% dividend yield with low short interest (0.69%) and low beta (0.881), providing a defensive profile with growth exposure to renewable/nuclear energy.",
-      "drivers": [
-        "+11.58% 1M momentum",
-        "highest news sentiment 0.375",
-        "4.55% dividend yield",
-        "low beta 0.881"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BEPC",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "BEPC has strong momentum (+9.98% 1M, +9.56% 1W) and a 4.52% dividend yield. The stock crossed above its 20-day moving average, a bullish technical signal. Low beta (1.066) and small market cap ($6.4B) offer growth potential with less volatility.",
-      "drivers": [
-        "+9.98% 1M momentum",
-        "4.52% dividend yield",
-        "bullish technical crossover",
-        "low beta 1.066"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "VST",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "VST has a strong_buy consensus (an_score 1.36) with positive momentum (+7.28% 1M, +5.22% 1W). P/E of 17.44 is attractive for a nuclear-ops stock, and BMO sees 47% upside with a $190 target. The stock benefits from AI-driven power demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "attractive P/E 17.44",
-        "+7.28% 1M momentum",
-        "BMO sees 47% upside"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "COHR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "COHR has the highest 1M momentum in the universe (+25.22%) and strong 1W momentum (+9.16%). YTD return is +32.36%. Despite a high P/E of 50.58, the stock is a key fiber-optical play for AI data center connectivity and is widely discussed on Reddit as a stock to watch in 2027.",
-      "drivers": [
-        "+25.22% 1M momentum (highest in universe)",
-        "+32.36% YTD return",
-        "AI data center fiber-optical play",
-        "strong retail interest"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "RR.",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "RR. has solid momentum (+11.36% 1M, +7.34% 1W) and positive news sentiment (0.241). As a British nuclear stock, it benefits from UK nuclear energy policy tailwinds. P/E of 39.06 is elevated but justified by its nuclear operations exposure.",
-      "drivers": [
-        "+11.36% 1M momentum",
-        "positive news sentiment 0.241",
-        "UK nuclear policy tailwind",
-        "nuclear operations exposure"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "285A has exceptional YTD return (+192.01%) and strong momentum (+19.14% 1M, +6.78% 1W). P/E of 13.59 is low for a memory stock, and the dividend yield of 0.62% adds income. The stock is a Japanese memory play benefiting from chip demand.",
-      "drivers": [
-        "+192.01% YTD return",
-        "+19.14% 1M momentum",
-        "low P/E 13.59",
-        "Japanese memory chip play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.767
     }
   ]
 };

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,238 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2f5e42253ac1",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "CACI shows strong momentum with +35.79% YTD and +11.72% 1M, backed by a strong_buy analyst consensus (score 1.47) and solid fundamentals (P/E 29.03, beta 0.559).",
+      "drivers": [
+        "+35.79% YTD",
+        "+11.72% 1M",
+        "strong_buy analyst",
+        "low beta 0.559"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Cisco delivers +53.48% YTD and +18.27% 1M, with a buy rating (1.82), reasonable P/E of 29.17, and low beta of 1.014, benefiting from networking demand.",
+      "drivers": [
+        "+53.48% YTD",
+        "+18.27% 1M",
+        "P/E 29.17",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Palo Alto Networks surged +138.39% YTD and +34.55% 1M, with analyst buy (1.64) and catalysts from AI threat surge and post-quantum refresh cycle [ph.investing.com], though P/E is high at 770.",
+      "drivers": [
+        "+138.39% YTD",
+        "+34.55% 1M",
+        "AI threat catalyst",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.553
+    },
+    {
+      "rank": 4,
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Okta shows +126.99% YTD and +10.05% 1M, with a buy rating (1.67) and low beta of 0.702, though P/E is elevated at 106.67.",
+      "drivers": [
+        "+126.99% YTD",
+        "+10.05% 1M",
+        "low beta 0.702",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.507
+    },
+    {
+      "rank": 5,
+      "ticker": "AKAM",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Akamai has +23.71% YTD and +28.95% 1M, with a buy rating (2.0) and low beta of 0.65, though short interest is high at 21.23%.",
+      "drivers": [
+        "+28.95% 1M",
+        "+23.71% YTD",
+        "low beta 0.65",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "REL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "RELX posts +8.47% YTD and +10.20% 1M, with a buy rating (1.59), very low beta of 0.259, and reasonable P/E of 26.2.",
+      "drivers": [
+        "+10.20% 1M",
+        "low beta 0.259",
+        "P/E 26.2",
+        "buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Fortinet gained +115.83% YTD and +38.70% 1M, with catalysts from Truist price target [seekingalpha.com] despite analyst hold (2.86) and vulnerability news [helpnetsecurity.com]; P/E 56.01.",
+      "drivers": [
+        "+115.83% YTD",
+        "+38.70% 1M",
+        "Truist catalyst",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "NET",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Cloudflare has +67.83% YTD and +8.20% 1M, with a buy rating (1.91) and beta 1.295, benefiting from AI and cloud demand.",
+      "drivers": [
+        "+67.83% YTD",
+        "+8.20% 1M",
+        "buy analyst",
+        "AI/cloud demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "WDC",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Western Digital shows +72.53% YTD and +2.66% 1M, with a strong_buy rating (1.5) and low P/E of 10.5, though beta is high at 2.37.",
+      "drivers": [
+        "+72.53% YTD",
+        "P/E 10.5",
+        "strong_buy analyst",
+        "+2.66% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "STX",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Seagate has +83.82% YTD and +0.59% 1M, with a strong_buy rating (1.5) and P/E of 26.46, benefiting from storage demand.",
+      "drivers": [
+        "+83.82% YTD",
+        "P/E 26.46",
+        "strong_buy analyst",
+        "storage demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.75,
+      "ytd": 187.91,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 187.91 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 187.91 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.658,
+      "ytd": 164.91,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 164.91 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 164.91 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.607,
+      "ytd": 151.98,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 151.98 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 151.98 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "buy",
+      "confidence": 0.594,
+      "ytd": 148.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 148.87 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 148.87 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.572,
+      "ytd": 143.37,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 143.37 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 143.37 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "PANW",
@@ -175,235 +404,6 @@ window.SIGNALS_DATA = {
         "1M +19.55%",
         "AI/photonics demand",
         "beta 2.164"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.806,
-      "ytd": 201.96,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 201.96 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 201.96 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.697,
-      "ytd": 174.54,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 174.54 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 174.54 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.679,
-      "ytd": 170.04,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 170.04 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 170.04 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.558,
-      "ytd": 139.64,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 139.64 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 139.64 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.532,
-      "ytd": 133.22,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 133.22 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 133.22 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NET",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Cloudflare is at the center of the post-quantum cryptography push, with +94.78% YTD, +44.05% 1M momentum, and a strong buy consensus; the CEO's warning 'Do not ignore this' underscores its pivotal role in the encryption upgrade cycle.",
-      "drivers": [
-        "+94.78% YTD",
-        "+44.05% 1M",
-        "post-quantum catalyst",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "FTNT",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Fortinet surged +124.47% YTD and +37.76% 1M, driven by a Scotiabank upgrade citing post-quantum cryptography opportunity and a BTIG price target raise to $199; Q3 EPS beat of $0.91 vs $0.86 and 20.5% revenue growth reinforce the momentum.",
-      "drivers": [
-        "+124.47% YTD",
-        "+37.76% 1M",
-        "Scotiabank upgrade",
-        "Q3 beat"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Palo Alto Networks has +153.32% YTD and +34.07% 1M, riding the cybersecurity wave with a buy consensus; its platformization strategy and post-quantum tailwinds support continued strength despite a high P/E.",
-      "drivers": [
-        "+153.32% YTD",
-        "+34.07% 1M",
-        "cybersecurity demand",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.612
-    },
-    {
-      "rank": 4,
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Okta hit a 52-week high on the NSA post-quantum advisory, with +164.15% YTD and +19.56% 1M; Q3 revenue grew 12% to $834M and RPO rose 17% to $5.02B, though Q4 guidance is cautious\u2014the identity upgrade cycle is a multi-year catalyst.",
-      "drivers": [
-        "+164.15% YTD",
-        "+19.56% 1M",
-        "post-quantum identity play",
-        "$5.02B RPO"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.655
-    },
-    {
-      "rank": 5,
-      "ticker": "AKAM",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Akamai jumped +26.64% in the last month and +24.72% YTD, with a buy consensus and low beta of 0.65; its edge security and content delivery network positions it well for the post-quantum encryption upgrade cycle.",
-      "drivers": [
-        "+26.64% 1M",
-        "+24.72% YTD",
-        "edge security catalyst",
-        "low beta 0.65"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "COHR",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Coherent Corp gained +32.36% YTD and +25.22% 1M, driven by strong demand for optical components in AI data centers; the buy consensus and 50.58 P/E reflect growth expectations from photonics and networking upgrades.",
-      "drivers": [
-        "+25.22% 1M",
-        "+32.36% YTD",
-        "AI optical demand",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "FFIV",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "F5 Networks rallied +55.10% YTD and +20.07% 1M, with a hold consensus but strong momentum from application delivery and security upgrades; the post-quantum push could drive further demand for its traffic management solutions.",
-      "drivers": [
-        "+55.10% YTD",
-        "+20.07% 1M",
-        "application security demand",
-        "momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "HUT",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Hut 8 Mining has a strong_buy consensus and +28.71% YTD, with +20.82% 1M momentum; its pivot to AI data center hosting and Bitcoin mining provides dual catalysts, though high beta and short interest add risk.",
-      "drivers": [
-        "+20.82% 1M",
-        "strong_buy consensus",
-        "AI data center pivot",
-        "dual catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.63,
-      "rationale": "Kioxia Holdings surged +192.01% YTD and +19.14% 1M, with a low P/E of 13.59 and buy consensus; its NAND flash memory exposure benefits from AI storage demand and the post-quantum hardware upgrade cycle.",
-      "drivers": [
-        "+192.01% YTD",
-        "P/E 13.59",
-        "NAND flash demand",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.767
-    },
-    {
-      "rank": 10,
-      "ticker": "MSI",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Motorola Solutions gained +49.13% YTD and +14.08% 1M, with a buy consensus and low beta of 0.825; its critical communications and public safety focus provides defensive growth, though the P/E of 45.61 is elevated.",
-      "drivers": [
-        "+49.13% YTD",
-        "+14.08% 1M",
-        "defensive growth",
-        "buy consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

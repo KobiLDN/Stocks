@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "5252af68367b",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ENX.PA",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +42.81%, 1M +10.09%, P/E 23.91, analyst buy, with Deutsche Bank raising target to \u20ac193.",
+      "drivers": [
+        "+42.81% YTD",
+        "+10.09% 1M",
+        "P/E 23.91",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +41.14%, 1M +4.26%, P/E 14.14, low beta 0.354, analyst buy.",
+      "drivers": [
+        "+41.14% YTD",
+        "+4.26% 1M",
+        "P/E 14.14",
+        "low beta 0.354"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DB1.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +46.54%, 1M +2.29%, P/E 25.79, JP Morgan overweight rating.",
+      "drivers": [
+        "+46.54% YTD",
+        "JP Morgan overweight",
+        "P/E 25.79",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "V",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "YTD +23.72%, 1M +1.78%, P/E 34.94, strong_buy consensus.",
+      "drivers": [
+        "+23.72% YTD",
+        "strong_buy consensus",
+        "P/E 34.94",
+        "market leader"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CS.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +23.02%, 1M +4.81%, P/E 12.64, div yield 4.88%, analyst buy.",
+      "drivers": [
+        "+23.02% YTD",
+        "+4.81% 1M",
+        "P/E 12.64",
+        "4.88% div yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ADM.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +27.77%, 1M +4.43%, P/E 18.44, low beta 0.199.",
+      "drivers": [
+        "+27.77% YTD",
+        "+4.43% 1M",
+        "P/E 18.44",
+        "low beta 0.199"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CME",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +21.33%, 1M +3.67%, P/E 26.26, low beta 0.168.",
+      "drivers": [
+        "+21.33% YTD",
+        "+3.67% 1M",
+        "P/E 26.26",
+        "low beta 0.168"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD +37.03%, P/E 7.94, strong_buy consensus, low valuation.",
+      "drivers": [
+        "+37.03% YTD",
+        "P/E 7.94",
+        "strong_buy consensus",
+        "low beta 0.766"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +16.75%, 1M +11.24%, P/E 37.86, Deutsche Bank top pick.",
+      "drivers": [
+        "+11.24% 1M",
+        "Deutsche Bank top pick",
+        "P/E 37.86",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ABDN.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +17.10%, 1M +4.97%, P/E 11.09, Q3 net inflows up 32% YoY.",
+      "drivers": [
+        "+17.10% YTD",
+        "+4.97% 1M",
+        "P/E 11.09",
+        "Q3 inflows +32% YoY"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CBOE",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "1M +6.4%",
         "div yield 4.5%",
         "low beta 0.25"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CBOE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "CBOE has surged +49.36% YTD with a +7.81% 1-month gain, driven by record index-options volume and raised 2026 organic revenue guidance to 'high teens' [ir.cboe.com](https://ir.cboe.com/news/news-details/2026/Cboe-Global-Markets-Reports-Results-for-Third-Quarter-2026/default.aspx).",
-      "drivers": [
-        "+49% YTD momentum",
-        "record index-options volume",
-        "raised revenue guidance",
-        "low beta 0.34"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CPAY",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Corpay has rallied +54.73% YTD and +11.24% in the past month, with a P/E of 25.6 reflecting strong payment processing growth.",
-      "drivers": [
-        "+55% YTD",
-        "strong 1-month momentum",
-        "payment processing growth",
-        "no dividend yield"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "LSEG is up +7.87% in the past month and +17.98% YTD, with analyst consensus 'strong_buy' and a fair value estimate 11% above current price [simplywall.st](https://simplywall.st/stocks/gb/diversified-financials/lse-lseg/london-stock-exchange-group-shares/news/11-below-fair-value-following-board-changes-and-debt-tender).",
-      "drivers": [
-        "+7.9% 1-month",
-        "strong_buy consensus",
-        "11% undervalued per analysts",
-        "board and debt tender catalysts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CME",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "CME Group has gained +20.96% YTD and +3.62% in the past month, with a low beta of 0.168 and a P/E of 26.18 reflecting stable exchange revenue.",
-      "drivers": [
-        "+21% YTD",
-        "low beta 0.168",
-        "stable exchange revenue",
-        "positive 1-month momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ENX.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Euronext has risen +40.57% YTD and +3.28% in the past month, with a P/E of 23.93 and a 'buy' analyst consensus.",
-      "drivers": [
-        "+41% YTD",
-        "strong 1-month momentum",
-        "buy consensus",
-        "exchange revenue growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "UCG.MI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "UniCredit is up +16.89% YTD and +3.31% in the past month, with a P/E of 10.35 and a high dividend yield of 7.72%.",
-      "drivers": [
-        "+17% YTD",
-        "low P/E 10.35",
-        "high dividend yield 7.72%",
-        "positive 1-month momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "WTW",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Willis Towers Watson has gained +5.41% in the past month and +9.34% YTD, with a 'buy' consensus and management targeting ~30% adjusted operating margins by 2028 [finance.yahoo.com](https://finance.yahoo.com/quote/WTW/latest-news/).",
-      "drivers": [
-        "+5.4% 1-month",
-        "buy consensus",
-        "margin expansion target",
-        "automation-led growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ZURN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Zurich Insurance is up +15.94% YTD and +3.67% in the past month, with a P/E of 16.87 and a dividend yield of 4.54%.",
-      "drivers": [
-        "+16% YTD",
-        "strong 1-month momentum",
-        "high dividend yield 4.54%",
-        "low beta 0.253"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "GLE.PA",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale has risen +6.20% in the past month and +1.28% YTD, with a low P/E of 8.33 and a 'buy' analyst consensus.",
-      "drivers": [
-        "+6.2% 1-month",
-        "low P/E 8.33",
-        "buy consensus",
-        "positive short-term momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ABDN.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Aberdeen Group is up +15.83% YTD and +6.44% in the past week, with a P/E of 11.33 and a high dividend yield of 6.13%.",
-      "drivers": [
-        "+16% YTD",
-        "strong 1-week momentum",
-        "high dividend yield 6.13%",
-        "low P/E 11.33"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

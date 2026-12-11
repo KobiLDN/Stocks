@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,174 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.95,
+      "rationale": "+39% 1-month, +26% 1-week, takeover bid at 705p provides floor, P/E 51",
+      "drivers": [
+        "+39% 1-month",
+        "+26% 1-week",
+        "takeover bid catalyst",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAB.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "+13.9% 1-month, \u00a38.7bn MoD Gateway Agreement, analyst buy, P/E 31",
+      "drivers": [
+        "+13.9% 1-month",
+        "\u00a38.7bn MoD deal",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "+25.6% YTD, +11.8% 1-month, P/E 31, beta -0.02",
+      "drivers": [
+        "+25.6% YTD",
+        "+11.8% 1-month",
+        "defence sector momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CPG.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "+56% YTD, +59% 1-year, P/E 27, analyst buy",
+      "drivers": [
+        "+56% YTD",
+        "+59% 1-year",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "+34% YTD, +36% 1-year, strong_buy analyst, P/E 18",
+      "drivers": [
+        "+34% YTD",
+        "+36% 1-year",
+        "strong_buy analyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "+16.6% YTD, +14% 1-month, strong_buy analyst, P/E 57",
+      "drivers": [
+        "+16.6% YTD",
+        "+14% 1-month",
+        "strong_buy analyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+47% YTD, +49% 1-year, analyst buy, P/E 68",
+      "drivers": [
+        "+47% YTD",
+        "+49% 1-year",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+16.8% YTD, +11.2% 1-month, analyst score 1.56, P/E 38",
+      "drivers": [
+        "+16.8% YTD",
+        "+11.2% 1-month",
+        "analyst score 1.56"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "REL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+8.5% YTD, +10.2% 1-month, +5.7% 1-week, analyst score 1.59",
+      "drivers": [
+        "+8.5% YTD",
+        "+10.2% 1-month",
+        "+5.7% 1-week",
+        "analyst score 1.59"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+41% YTD, +52% 1-year, P/E 14, analyst buy",
+      "drivers": [
+        "+41% YTD",
+        "+52% 1-year",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -175,169 +340,6 @@ window.SIGNALS_DATA = {
         "+5.4% 1M",
         "buy analyst",
         "dividend 3.3%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Takeover interest from Altria drives +20.77% 1M move; P/E 14.92, div yield 4.64%.",
-      "drivers": [
-        "Takeover catalyst",
-        "Low P/E",
-        "High dividend yield",
-        "Strong 1M momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAB.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record \u00a38.7bn submarine contract; 1M +13.42%, analyst buy.",
-      "drivers": [
-        "Record contract win",
-        "Strong 1M momentum",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "RR.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Moderate buy consensus, 1M +11.36%, YTD +22.29%, analyst buy.",
-      "drivers": [
-        "Analyst consensus",
-        "Strong YTD return",
-        "Positive momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MRO.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "RBC sees 72% upside; 1M +11.97%, undervalued cash flow story.",
-      "drivers": [
-        "Undervalued per RBC",
-        "Aerospace rally",
-        "Recent momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy consensus, 1M +10.33%, YTD +33.71%, P/E 18.28.",
-      "drivers": [
-        "Strong_buy analyst",
-        "Excellent YTD",
-        "Reasonable P/E"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy, 1M +12.28%, YTD +17.30%.",
-      "drivers": [
-        "Strong_buy consensus",
-        "Strong 1M momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy, 1M +11.47%, YTD +26.13%, P/E 34.86.",
-      "drivers": [
-        "Strong YTD",
-        "Positive momentum",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BNZL.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +45.23%, P/E 19.83, 1M +5.10%.",
-      "drivers": [
-        "Exceptional YTD",
-        "Low P/E",
-        "Steady momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "HSX.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy, YTD +40.72%, P/E 14.2, low beta.",
-      "drivers": [
-        "Strong YTD",
-        "Low P/E",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CCEP.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD +35.88%, 1M +8.28%, P/E 23.92.",
-      "drivers": [
-        "Strong YTD",
-        "Good 1M momentum",
-        "Stable consumer staple"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

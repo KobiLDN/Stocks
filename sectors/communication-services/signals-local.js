@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy signal (an_score 1.41) and positive catalysts from Florida partnership [investor.tkogrp.com] and F1 takeover talks [semafor.com]; YTD +0.9% with 1m +4.6% momentum.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "Florida partnership & F1 talks",
+        "1m +4.6% momentum",
+        "low beta 0.62"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Strong YTD +17.3% and 1y +23% returns with 1m +11.1% momentum; analyst buy (1.56) and low short interest 1.42%.",
+      "drivers": [
+        "YTD +17.3%",
+        "1y +23%",
+        "1m +11.1% momentum",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "LYV",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Exceptional YTD +35.7% and 1y +39% returns with 1m +8.5% momentum; analyst buy (1.64) despite high short interest 17.2%.",
+      "drivers": [
+        "YTD +35.7%",
+        "1y +39%",
+        "1m +8.5% momentum",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PUB.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Strong YTD +28.5% and 1y +31% returns with 1m +5.5% momentum; analyst buy (1.62) and reasonable P/E 16.4.",
+      "drivers": [
+        "YTD +28.5%",
+        "1y +31%",
+        "1m +5.5% momentum",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SPOT",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Positive YTD +9.5% and 1m +4.9% momentum; analyst buy (1.67) and catalyst from restructuring with ad revenue up 9% in Q3 [newsroom.spotify.com].",
+      "drivers": [
+        "YTD +9.5%",
+        "1m +4.9% momentum",
+        "analyst buy",
+        "restructuring & ad growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "VZ",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Strong YTD +25.7% and 1y +28% returns with low beta 0.24 and high dividend 5.9%; analyst buy (2.29).",
+      "drivers": [
+        "YTD +25.7%",
+        "1y +28%",
+        "low beta 0.24",
+        "high dividend 5.9%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Solid YTD +14.2% and 1y +18% returns with very low P/E 3.8 and beta 0.25; analyst buy (1.69) and high dividend 4.8%.",
+      "drivers": [
+        "YTD +14.2%",
+        "1y +18%",
+        "low P/E 3.8",
+        "high dividend 4.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong buy signal (an_score 1.40) with stable 1y return and recent 1w +3.5% momentum; large cap with reasonable P/E 21.4.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "stable performance",
+        "1w +3.5% momentum",
+        "large cap stability"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Attractive value with low P/E 8.3 and high dividend 5.0%; recent 1m +6.2% and 1w +5.5% momentum despite flat YTD.",
+      "drivers": [
+        "low P/E 8.3",
+        "high dividend 5.0%",
+        "1m +6.2% momentum",
+        "1w +5.5% momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Huge recent momentum with 1m +30.2% and 1w +15.6% driven by transformation overhaul and $2B cost cuts [uk.investing.com]; analyst hold but catalysts suggest turnaround.",
+      "drivers": [
+        "1m +30.2% momentum",
+        "1w +15.6% momentum",
+        "transformation overhaul",
+        "$2B cost cuts"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TKO",
@@ -179,179 +352,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "TKO has strong momentum (+7.7% 1M, +7.6% 1W) and analyst consensus strong_buy (score 1.41). Recent catalysts include a FIFA Women's World Cup hospitality deal and a $0.80 quarterly dividend, reinforcing its premium sports-entertainment growth story.",
-      "drivers": [
-        "+7.7% 1M momentum",
-        "strong_buy analyst consensus",
-        "FIFA hospitality deal",
-        "new dividend"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Disney is up +15% YTD and +9.3% in the past month, with a reasonable P/E of 23.1 and a buy rating. Streaming subscriber growth and content cost discipline are key catalysts.",
-      "drivers": [
-        "+15% YTD return",
-        "P/E 23.1",
-        "buy analyst consensus",
-        "streaming momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Verizon leads the telecom sector with +26.9% YTD, a low P/E of 12.4, and a 5.8% dividend yield. Wells Fargo ranks it #1 in telecom, citing self-help and go-to-market strength.",
-      "drivers": [
-        "+26.9% YTD",
-        "P/E 12.4",
-        "5.8% dividend yield",
-        "Wells Fargo top pick"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "AT&T is up +4.9% in the past month, with a P/E of 12.3 and a 4.9% dividend. Wells Fargo upgraded it to Equal Weight, citing fiber and convergence prospects as less risky than peers.",
-      "drivers": [
-        "+4.9% 1M",
-        "P/E 12.3",
-        "4.9% dividend yield",
-        "Wells Fargo upgrade"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "LYV",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Live Nation has surged +34.5% YTD and +4.6% in the past month, driven by strong live-event demand. Analyst consensus is buy, though P/E is negative due to pandemic-era costs.",
-      "drivers": [
-        "+34.5% YTD",
-        "+4.6% 1M",
-        "buy analyst consensus",
-        "live events demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "TTWO",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Take-Two has the best analyst score (1.21 strong_buy) and gained +11.2% in the past month. Anticipation of major game releases (e.g., GTA6) supports the bullish outlook.",
-      "drivers": [
-        "strong_buy analyst score 1.21",
-        "+11.2% 1M",
-        "upcoming game releases",
-        "low beta 0.82"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "APP",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "AppLovin led the communication services sector rebound with a +42.6% 1M surge, but YTD is -42.5% and beta is high at 2.2. Analyst consensus is buy, but risk is elevated.",
-      "drivers": [
-        "+42.6% 1M momentum",
-        "buy analyst consensus",
-        "sector rebound leader",
-        "high beta 2.2"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "OMC",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Omnicom is up +19.4% YTD and +6.8% in the past month, with a 3.4% dividend yield. However, the P/E of 94.4 is very high, reflecting advertising sector optimism.",
-      "drivers": [
-        "+19.4% YTD",
-        "+6.8% 1M",
-        "3.4% dividend yield",
-        "advertising sector strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "GOOGL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Alphabet (GOOGL) trades at a cheap P/E of 14.9 with a strong_buy consensus (score 1.39). YTD is -8.6%, but the valuation and advertising recovery offer upside.",
-      "drivers": [
-        "P/E 14.9",
-        "strong_buy analyst consensus",
-        "advertising recovery",
-        "low valuation"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Meta Platforms has a strong_buy consensus (score 1.40), P/E of 20.6, and a stable YTD of -5%. Its advertising platform and cost discipline support a favorable risk/reward.",
-      "drivers": [
-        "strong_buy analyst consensus",
-        "P/E 20.6",
-        "stable YTD",
-        "advertising platform strength"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

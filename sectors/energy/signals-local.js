@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +69.86%, strong_buy consensus (score 1.26), 1M +9.34% momentum, and recent price target raises to $363 with 20% dividend increase for 2027 [targaresources.gcs-web.com](https://targaresources.gcs-web.com/static-files/b58093e0-22cd-4344-aed9-1eedb4425dca).",
+      "drivers": [
+        "YTD +69.86%",
+        "strong_buy consensus",
+        "1M +9.34% momentum",
+        "20% dividend increase"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BP.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +31.79%, PE 21.93, div 4.49%, with catalysts from $12.8B debt reduction and record Oman gas production of 1.7B cf/d [benzinga.com](https://www.benzinga.com/markets/large-cap/26/12/63921410/whats-going-on-with-bp-stock-monday).",
+      "drivers": [
+        "YTD +31.79%",
+        "debt reduction $12.8B",
+        "record Oman production",
+        "div 4.49%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "TTE.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +50.63%, low PE of 9.25, high div 4.45%, and low beta 0.069.",
+      "drivers": [
+        "YTD +50.63%",
+        "PE 9.25",
+        "div 4.45%",
+        "low beta 0.069"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SHEL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +37.93%, low PE of 8.79, div 3.17%, and 1M +2.94% momentum.",
+      "drivers": [
+        "YTD +37.93%",
+        "PE 8.79",
+        "div 3.17%",
+        "1M +2.94%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +31.60%, PE 14.33, high div 4.64%, and 1M +5.47% strong momentum.",
+      "drivers": [
+        "YTD +31.60%",
+        "PE 14.33",
+        "div 4.64%",
+        "1M +5.47%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD +21.02%, strong_buy consensus (score 1.4), 1M +5.51% momentum, and div 2.95%.",
+      "drivers": [
+        "strong_buy consensus",
+        "1M +5.51%",
+        "YTD +21.02%",
+        "div 2.95%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "FANG",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "YTD +22.92%, strong_buy consensus (score 1.5), 1M +2.02% momentum, and div 2.61%.",
+      "drivers": [
+        "strong_buy consensus",
+        "YTD +22.92%",
+        "1M +2.02%",
+        "div 2.61%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ENI.MI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +62.84%, PE 16.7, div 4.38%, and low beta 0.246.",
+      "drivers": [
+        "YTD +62.84%",
+        "PE 16.7",
+        "div 4.38%",
+        "low beta 0.246"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +20.91%, div 3.72%, 1M +2.69% momentum, and announced 2027 dividend increase [seekingalpha.com](https://seekingalpha.com/market-news/energy).",
+      "drivers": [
+        "YTD +20.91%",
+        "div 3.72%",
+        "1M +2.69%",
+        "dividend increase"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "2222.SR",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "YTD +18.05%, high div 5.05%, low PE 14.53, and low beta -0.028.",
+      "drivers": [
+        "YTD +18.05%",
+        "div 5.05%",
+        "PE 14.53",
+        "low beta"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -166,191 +339,6 @@ window.SIGNALS_DATA = {
         "high dividend 5.07%",
         "low beta -0.028",
         "stable income"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MPC",
-      "signal": "buy",
-      "confidence": 0.503,
-      "ytd": 125.85,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 125.85 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 125.85 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +72.34%, 1W +11.24%, analyst Strong Buy per Raymond James [investing.com](https://uk.investing.com/news/stock-market-news/targa-resources-stock-price-target-raised-to-372-by-raymond-james-on-kinetik-deal-93CH-5019043), P/E 27.62.",
-      "drivers": [
-        "+72% YTD",
-        "+11% 1W",
-        "Strong Buy consensus",
-        "Kinetik deal catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Analyst strong_buy (score 1.4), 1W +8.89%, YTD +24.29%, dividend 2.87%.",
-      "drivers": [
-        "strong_buy analyst",
-        "+8.9% 1W",
-        "YTD +24%",
-        "dividend 2.9%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DVN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Analyst strong_buy (score 1.32, best in sector), P/E 10.23, YTD +21.25%.",
-      "drivers": [
-        "strong_buy analyst",
-        "P/E 10.2",
-        "YTD +21%",
-        "dividend 2.9%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "COP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Roth Capital upgraded to Buy [tipranks.com](https://www.tipranks.com/news/cop-pr-and-fang-stocks-rise-as-roth-capital-upgrades-to-buy-after-recent-pullback), YTD +50.92%, P/E 14.47.",
-      "drivers": [
-        "Roth upgrade to Buy",
-        "YTD +51%",
-        "P/E 14.5",
-        "low beta 0.2"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "APA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Roth upgrade to Buy [tipranks.com](https://www.tipranks.com/news/cop-pr-and-fang-stocks-rise-as-roth-capital-upgrades-to-buy-after-recent-pullback), YTD +90.75%, P/E 7.38 (lowest in E&P).",
-      "drivers": [
-        "YTD +91%",
-        "P/E 7.4",
-        "Roth upgrade",
-        "market cap $15B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "FANG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Roth upgrade to Buy [tipranks.com](https://www.tipranks.com/news/cop-pr-and-fang-stocks-rise-as-roth-capital-upgrades-to-buy-after-recent-pullback), analyst score 1.53, YTD +24.19%.",
-      "drivers": [
-        "Roth upgrade",
-        "analyst score 1.53",
-        "YTD +24%",
-        "dividend 2.6%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1W +5.04%, YTD +31.61%, dividend 4.64%, P/E 14.31.",
-      "drivers": [
-        "+5% 1W",
-        "YTD +32%",
-        "dividend 4.6%",
-        "P/E 14.3"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +25.44%, 1M +5.43%, dividend 3.58%, analyst buy.",
-      "drivers": [
-        "YTD +25%",
-        "1M +5.4%",
-        "dividend 3.6%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "EOG",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +47.30%, P/E 9.68, dividend 2.94%, analyst buy.",
-      "drivers": [
-        "YTD +47%",
-        "P/E 9.7",
-        "dividend 2.9%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CVX",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD +44.38%, analyst buy (score 1.62), dividend 3.35%, beta 0.486.",
-      "drivers": [
-        "YTD +44%",
-        "analyst score 1.62",
-        "dividend 3.4%",
-        "beta 0.49"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

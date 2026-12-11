@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09 08:01",
+  "updated": "2026-12-11 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "5b37088e2def",
+  "code_commit": "a3eb8a9bd152",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "SGRO.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +28.9%, 1M +0.61%, and a newly announced \u00a31bn UK logistics JV with PSP Investments provide a strong catalyst for future growth.",
+      "drivers": [
+        "YTD +28.9%",
+        "\u00a31bn JV catalyst",
+        "strong logistics demand",
+        "pre-lets advancing"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WELL",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +37.03%, 1M +1.25%, analyst consensus buy (score 1.55), and healthcare REIT demand remains robust.",
+      "drivers": [
+        "YTD +37%",
+        "analyst buy 1.55",
+        "healthcare tailwind",
+        "positive 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +25.24%, P/E 32.3, dividend 4.11%, analyst buy (2.19), self-storage sector resilient with steady demand.",
+      "drivers": [
+        "YTD +25.2%",
+        "P/E 32.3",
+        "dividend 4.11%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "LAND.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +11.89%, 1M +2.53%, P/E 10.54, dividend 8.72%, analyst buy (1.94) \u2013 attractive value and high yield.",
+      "drivers": [
+        "P/E 10.5",
+        "dividend 8.7%",
+        "YTD +11.9%",
+        "analyst buy 1.94"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "URW.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "P/E 8.65, dividend 4.77%, analyst buy (1.67), 1W +0.73% \u2013 deeply undervalued retail REIT with improving fundamentals.",
+      "drivers": [
+        "P/E 8.65",
+        "dividend 4.77%",
+        "analyst buy 1.67",
+        "positive 1W"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "VNA.DE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 9.89, dividend 6.88%, 1M +6.65%, 1W +3.58%, analyst buy (2.31) \u2013 cheap valuation and recent momentum from Bavaria housing deal.",
+      "drivers": [
+        "P/E 9.89",
+        "dividend 6.88%",
+        "1M +6.7%",
+        "Bavaria housing catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SPG",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +27.55%, P/E 16.27, dividend 4.07%, analyst buy (2.48) \u2013 leading retail REIT with strong cash flow and low leverage.",
+      "drivers": [
+        "YTD +27.6%",
+        "P/E 16.3",
+        "dividend 4.07%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "KIM",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +28.99%, P/E 23.36, dividend 4.48%, analyst buy (2.42) \u2013 strong YTD performance and resilient retail portfolio.",
+      "drivers": [
+        "YTD +29%",
+        "P/E 23.4",
+        "dividend 4.48%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "FRT",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +14.08%, P/E 22.05, dividend 4.21%, analyst buy (1.89), short interest 0.03% \u2013 high-quality retail REIT with minimal bearish sentiment.",
+      "drivers": [
+        "YTD +14.1%",
+        "P/E 22.1",
+        "short 0.03%",
+        "analyst buy 1.89"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.11%, P/E 35.85, dividend 6.19%, analyst buy (2.32) \u2013 healthcare REIT with strong YTD gains and attractive yield.",
+      "drivers": [
+        "YTD +30.1%",
+        "dividend 6.19%",
+        "analyst buy",
+        "healthcare demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "HST",
@@ -178,179 +351,6 @@
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "WELL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +38.86% and 1Y +26% with very bullish analyst consensus (an_score 1.55) and low beta 0.769, supported by healthcare REIT demand tailwinds.",
-      "drivers": [
-        "YTD +38.86%",
-        "1Y +26%",
-        "analyst an_score 1.55",
-        "low beta 0.769"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +35.11% and 1Y +43% with strong_buy analyst (an_score 1.47) and data center demand catalyst.",
-      "drivers": [
-        "YTD +35.11%",
-        "1Y +43%",
-        "strong_buy analyst",
-        "data center demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VMRK",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "1M +4.19% and YTD +10.19% with strong earnings call catalyst raising synergy targets to $185M and occupancy near 96% [tipranks.com](https://www.tipranks.com/news/company-announcements/vivmark-residential-earnings-call-signals-stronger-growth).",
-      "drivers": [
-        "1M +4.19%",
-        "occupancy ~96%",
-        "merger synergies $185M",
-        "low beta 0.465"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DOC",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "YTD +36.58% and 1Y +29% with Barclays raising price target to $23 (11.7% upside) [tickerreport.com](https://www.tickerreport.com/banking-finance/13684074/healthpeak-properties-nysedoc-price-target-raised-to-23-00.html) and dividend yield 5.89%.",
-      "drivers": [
-        "YTD +36.58%",
-        "Barclays PT $23",
-        "div yield 5.89%",
-        "healthcare REIT"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SPG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +29.87% and 1Y +33% with attractive P/E 16.79 and dividend yield 3.96%, retail REIT with strong momentum.",
-      "drivers": [
-        "YTD +29.87%",
-        "1Y +33%",
-        "P/E 16.79",
-        "div yield 3.96%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "HST",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +54.08% and 1Y +62% with analyst buy (an_score 1.9) and low P/E 19.11, benefiting from hotel recovery.",
-      "drivers": [
-        "YTD +54.08%",
-        "1Y +62%",
-        "P/E 19.11",
-        "analyst an_score 1.9"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +28.42% and 1Y +29% with dividend yield 4.01% and self-storage demand, analyst buy.",
-      "drivers": [
-        "YTD +28.42%",
-        "1Y +29%",
-        "div yield 4.01%",
-        "self-storage"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "VTR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD +19.42% and 1Y +16% with very bullish analyst (an_score 1.57) and low beta 0.75, healthcare REIT.",
-      "drivers": [
-        "YTD +19.42%",
-        "analyst an_score 1.57",
-        "low beta 0.75",
-        "healthcare REIT"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VNA.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +7.05% with Bavaria deal catalyst and potential 34% undervaluation [simplywall.st](https://simplywall.st/stocks/de/real-estate-management-and-development/etr-vna/vonovia-shares/news/vonovia-xtravna-could-be-34-undervalued-as-bavaria-deal-fuel), P/E 9.83 and div yield 6.91%.",
-      "drivers": [
-        "1M +7.05%",
-        "Bavaria deal catalyst",
-        "P/E 9.83",
-        "div yield 6.91%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "FRT",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "YTD +17.09% and 1Y +22% with strong analyst (an_score 1.89) and low short interest 0.05%, retail REIT.",
-      "drivers": [
-        "YTD +17.09%",
-        "1Y +22%",
-        "analyst an_score 1.89",
-        "low short interest 0.05%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }
