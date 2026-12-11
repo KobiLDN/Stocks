@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
-**Date:** 2026-12-10
-**Generated:** 2026-12-10T09:55:04Z
+**Date:** 2026-12-11
+**Generated:** 2026-12-11T06:44:48Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | BUY |
-| **Confidence** | MEDIUM |
-| **Entry** | 1.08663 |
-| **Stop Loss** | 1.07993 |
-| **Target 1** | 1.09700 |
-| **Target 2** | 1.10747 |
-| **Risk/Reward** | 1:1.65 |
-| **Score** | 6/10 |
-| **Support** | 1.08, 1.072, 1.065 |
-| **Resistance** | 1.09, 1.097, 1.10747 |
+| **Decision** | WAIT |
+| **Confidence** | LOW |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 4/10 |
+| **Support** | 1.071, 1.065, 1.058 |
+| **Resistance** | 1.083, 1.09, 1.1059 |
 
 ---
 
 ## Analysis
 
-The trend is undeniably bearish based on the EMA structure, with price trading well below both the 50 EMA (1.10747) and 200 EMA (1.13731). However, the price action over the last five candles shows a clear divergence from this downtrend. The formation of a Morning Star followed by a Bullish Engulfing pattern, despite a Hanging Man in between, indicates strong buying pressure near the 1.08600 area. This suggests a potential short-term reversal or at least a significant bounce, as sellers have failed to push price lower despite the overarching bearish EMA alignment.
+The trend is unequivocally bearish, with price trading well below both the EMA 50 (1.10591) and EMA 200 (1.13664). The EMA 50 is below the EMA 200, confirming a death cross and a strong downtrend. Price action confirms this: the current price of 1.07763 is far from the EMAs, and the ATR of 66 pips indicates elevated volatility consistent with trending moves. However, the RSI at 29.5 is deeply oversold, which warns that the downtrend may be exhausted in the short term. The MACD remains bearish (line below signal, negative histogram), but the histogram value is very small (-0.000215), suggesting waning bearish momentum.
 
-The RSI at 35.08 is in neutral territory but approaching oversold, and the MACD has crossed bullishly with a rising histogram. This is a classic bullish divergence between momentum and price trend — the MACD is turning up while price is still making lower lows relative to the EMAs. The candlestick patterns provide additional confirmation of a local bottom. The signal score of 4/10 likely reflects the weak trend context, but the confluence of bullish candlestick patterns and MACD crossover upgrades the actionable score to 6/10 for a counter-trend long.
+The candlestick patterns over the last five days show a conflicting mix: a Morning Star (bullish reversal), a Hanging Man (bearish reversal), a Bullish Engulfing, and a Bearish Engulfing. This pattern chaos indicates indecision and a potential consolidation or reversal zone, not a clear continuation signal. No clear chart patterns like triangles, flags, or double tops/bottoms are evident on the daily timeframe near current price. The nearest support is the psychological 1.0700 area and the prior swing low near 1.0650; resistance is at the recent breakdown level of 1.0830 and the 1.0900 round number.
 
-The single best trade setup here is a counter-trend buy, targeting a retracement to the 50 EMA at 1.10747. Key resistance lies at 1.09000 (psychological round number) and then 1.09700 (recent swing high). Support is firm at 1.08000 (round number and prior demand zone). The ATR of 63 pips suggests a stop loss of approximately 1 ATR below entry, placed at 1.07993 to allow for normal volatility. The risk-reward ratio of 1:1.65 is acceptable for a counter-trend trade, with T1 at 1.09700 and T2 at the 50 EMA.
-
-Risk assessment: This is a counter-trend trade in a strong downtrend, so the primary risk is that the bounce fails and price resumes its decline. The Hanging Man pattern within the recent bullish cluster warns of potential selling pressure. The trade relies on the MACD and candlestick confluence overcoming the dominant EMA trend. If price breaks below 1.08000, the bullish setup is invalidated and the downtrend resumes.
+The RSI oversold condition conflicts with the bearish MACD and EMA trend. There is no RSI divergence to confirm a reversal, so the oversold reading alone is a weak buy signal. The MACD’s near-zero histogram suggests momentum is fading, but it has not yet crossed bullish. The signal score of 6/10 is too high given the conflicting signals; I revise it down to 4/10 because the trend is strongly bearish, but the oversold RSI and mixed candlestick patterns create a high-risk, low-probability environment for either direction. A buy would be premature without a confirmed bullish MACD crossover or price breaking above 1.0830 resistance. A sell is risky near oversold conditions and support. The prudent action is to wait for a clearer setup.
 
 ---
 
 ## Invalidation
 
-A daily close below 1.08000 would invalidate this bullish setup, confirming the downtrend has resumed and the reversal patterns have failed.
+A decisive break above 1.0830 resistance would invalidate the bearish bias and suggest a potential trend reversal; a break below 1.0650 would confirm continued downtrend and open a sell setup.
 
 ---
 

@@ -1,7 +1,7 @@
 # Last AI Analysis — XAU/USD
 
-**Date:** 2026-12-10
-**Generated:** 2026-12-10T09:55:10Z
+**Date:** 2026-12-11
+**Generated:** 2026-12-11T06:44:56Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -17,25 +17,27 @@
 | **Target 1** | N/A |
 | **Target 2** | N/A |
 | **Risk/Reward** | N/A |
-| **Score** | 5/10 confirmed |
-| **Support** | 3663.7, 3560.0, 3450.0 |
-| **Resistance** | 3895.8, 4161.8, 4300.0 |
+| **Score** | 5/10 |
+| **Support** | 3554.56, 3450.0, 3400.0 |
+| **Resistance** | 3700.0, 3750.0, 3883.83 |
 
 ---
 
 ## Analysis
 
-The dominant trend remains a strong downtrend, confirmed by price trading well below both the EMA 50 (3895.77) and EMA 200 (4161.76). Price action aligns with this bearish EMA structure, as the current level of 3766.6 is significantly lower than both moving averages, with no signs of a sustained reversal yet. However, the recent candlestick patterns—specifically the Evening Star followed by a Morning Star—indicate short-term indecision and potential for a bounce, which conflicts with the overarching downtrend. No clear chart patterns like flags or double tops/bottoms are evident near current price, suggesting a lack of a well-defined consolidation structure.
+The dominant trend is a strong downtrend, confirmed by price trading well below both the EMA 50 (3883.83) and EMA 200 (4155.1). Price action aligns with this bearish EMA structure, as the current price of 3657.27 is significantly lower than both moving averages, and the ATR of 103 points indicates high volatility consistent with trending moves. However, the recent candlestick pattern sequence—an Evening Star followed by a Morning Star—suggests a potential short-term bottoming process or consolidation, rather than a clear continuation of the downtrend. No clear chart patterns like triangles, flags, or double tops/bottoms are evident on the daily timeframe near current price, though the Morning Star could imply a temporary exhaustion of selling pressure.
 
-The RSI at 48.1 is neutral, offering no strong directional bias, while the MACD shows a bullish crossover (line above signal) with a positive histogram of +31.8. This MACD divergence from the price downtrend suggests weakening downside momentum and a possible short-term bullish correction. However, this bullish MACD signal is not yet confirmed by price action breaking above key resistance levels, and the neutral RSI indicates the market is not oversold enough to warrant a high-confidence counter-trend trade. The mixed signals—strong downtrend versus nascent bullish momentum—create a low-conviction environment.
+The RSI at 40.97 is neutral, not oversold, and shows no divergence, offering no strong directional edge. The MACD is bullish (line above signal) with a positive histogram, which conflicts with the bearish EMA trend. This divergence between the short-term momentum indicator (MACD) and the longer-term trend (EMAs) creates a mixed signal, reducing conviction for either a buy or sell. The signal score of 5/10 reflects this ambiguity—neither strongly bearish nor bullish.
 
-Given the conflicting indicators, the best trade setup is to wait for further confirmation. A short entry would be premature as the MACD is bullish and price could bounce toward the EMA 50 (3895.8). A long entry is risky because the trend is strongly bearish and the RSI is not oversold. The pre-calculated signal score of 5/10 accurately reflects this ambiguity. Key support below is at 3663.7 (recent swing low) and 3560.0 (prior major low), while resistance is at 3895.8 (EMA 50) and 4161.8 (EMA 200).
+Key support near current price is the recent swing low around 3554.56, with further support at 3450.00 and 3400.00 psychological levels. Resistance lies at 3700.00 (round number), then 3750.00, and the EMA 50 at 3883.83. Given the conflicting signals—strong downtrend vs. bullish MACD and a Morning Star—the best trade setup is to wait for price to either break decisively below 3554.56 (confirming downtrend continuation) or reclaim the EMA 50 (shifting bias to bullish). Entering now risks being caught in a whipsaw or false breakout.
+
+Risk assessment: The high ATR (103 pts) means any trade carries significant stop-loss distance. The MACD bullishness could trigger a short-term rally, but the overarching downtrend suggests selling into strength is risky without a clear resistance test. Conversely, buying against the trend is even riskier. The lack of RSI divergence and neutral reading further supports a wait-and-see approach.
 
 ---
 
 ## Invalidation
 
-A decisive daily close above the EMA 50 (3895.8) would invalidate the bearish trend bias and shift the outlook to neutral/bullish, while a break below 3663.7 would confirm continued downside.
+A daily close above the EMA 50 (3883.83) would invalidate the bearish trend bias, while a daily close below 3554.56 would confirm continued downside and potentially trigger a sell setup.
 
 ---
 

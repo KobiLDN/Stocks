@@ -1,7 +1,7 @@
 # Last AI Analysis — USO
 
-**Date:** 2026-12-09
-**Generated:** 2026-12-10T09:55:24Z
+**Date:** 2026-12-10
+**Generated:** 2026-12-11T06:45:04Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,32 +10,34 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | SELL |
-| **Confidence** | MEDIUM |
-| **Entry** | 137.22 |
-| **Stop Loss** | 141.70 |
-| **Target 1** | 133.00 |
-| **Target 2** | 129.50 |
-| **Risk/Reward** | 1:1.5 |
-| **Score** | 5/10 confirmed |
-| **Support** | 133.0, 129.5, 125.0 |
-| **Resistance** | 144.11, 148.5, 150.0 |
+| **Decision** | WAIT |
+| **Confidence** | LOW |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 5/10 |
+| **Support** | 129.58, 125.0, 120.0 |
+| **Resistance** | 143.81, 150.0, 155.0 |
 
 ---
 
 ## Analysis
 
-The trend is labeled NEUTRAL, but price at 137.22 is well below the EMA 50 (144.11) and only marginally above the EMA 200 (129.5). This creates a bearish tilt: price is failing to reclaim the shorter-term moving average, and the EMA 50 is likely sloping downward or flattening below the EMA 200, suggesting a potential death cross or ongoing distribution. The Evening Star and Bearish Engulfing candlestick patterns over the last five sessions confirm selling pressure at the top of a recent bounce, indicating that buyers failed to sustain momentum.
+The EMA structure shows price (136.33) trading below the 50-period EMA (143.81) but above the 200-period EMA (129.58), creating a neutral trend classification. This is confirmed by the lack of a clear directional bias in price action — the recent bearish candlestick patterns (Bearish Engulfing, Evening Star) suggest short-term selling pressure, yet the MACD is bullish with the line above the signal line and a positive histogram. This divergence between short-term bearish price action and momentum indicators creates a conflicting signal, reducing confidence in any immediate directional trade.
 
-The MACD is bullish (line above signal) with a positive histogram, which appears contradictory to the bearish candlestick patterns. However, this divergence between price action and momentum is a classic warning sign. The MACD bullish cross occurred from deeply oversold levels and is now flattening, suggesting the bullish momentum is fading. RSI at 43.0 is neutral but leaning bearish, and there is no bullish divergence to support a reversal. The confluence here is weak: MACD says buy, but price action and RSI say sell. Given the candlestick rejection at resistance, the bearish case is more immediate.
+No clear chart patterns such as triangles, flags, or double tops/bottoms are evident on the daily timeframe. The price is currently in a no-man’s land between the two key EMAs, which often acts as a consolidation zone. The RSI at 41.97 is neutral but leaning slightly bearish, while the MACD’s bullish cross suggests potential for a bounce. However, the bearish candlestick patterns imply that any upside attempt may be met with selling. This lack of confluence between price action and momentum keeps the signal score at 5/10.
 
-Key support is at 133.00 (prior swing low and round number), with stronger support at the EMA 200 (129.50). Resistance is clear at the EMA 50 (144.11), which has acted as dynamic resistance. A short entry near current price with a stop above the recent swing high (around 141.70) offers a favorable risk/reward if price breaks below 133.00. The signal score remains 5/10 due to the conflicting MACD signal, but the candlestick patterns and price position relative to EMAs tilt the bias toward a sell.
+Key support is the 200 EMA at 129.58, a major long-term level. Below that, psychological support near 125.00 and 120.00 could come into play. Resistance is the 50 EMA at 143.81, followed by 150.00 (round number) and 155.00 (prior swing high). The current price is roughly equidistant from both key EMAs, reinforcing the neutral zone.
+
+Given the conflicting signals — bearish candlestick patterns vs. bullish MACD — and the neutral EMA alignment, the prudent action is to wait. A clear break above the 50 EMA with bullish confirmation (e.g., a strong bullish candle and rising RSI) would favor a buy. Conversely, a breakdown below the 200 EMA with increasing bearish momentum would favor a sell. Until one of these scenarios unfolds, the risk of a false signal is elevated.
 
 ---
 
 ## Invalidation
 
-A daily close above 144.11 (EMA 50) would invalidate this bearish setup, as it would signal a trend reversal and renewed buying momentum.
+This wait setup is invalidated if price breaks and closes above 143.81 (50 EMA) with RSI above 50, or breaks and closes below 129.58 (200 EMA) with RSI below 35, providing a clear directional trigger.
 
 ---
 

@@ -1,7 +1,7 @@
 # Last AI Analysis — SPY
 
-**Date:** 2026-12-09
-**Generated:** 2026-12-10T09:55:14Z
+**Date:** 2026-12-10
+**Generated:** 2026-12-11T06:44:59Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,32 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | WAIT |
-| **Confidence** | LOW |
-| **Entry** | N/A |
-| **Stop Loss** | N/A |
-| **Target 1** | N/A |
-| **Target 2** | N/A |
-| **Risk/Reward** | N/A |
+| **Decision** | SELL |
+| **Confidence** | MEDIUM |
+| **Entry** | 703.5 |
+| **Stop Loss** | 716.0 |
+| **Target 1** | 690.0 |
+| **Target 2** | 677.0 |
+| **Risk/Reward** | 1:1.3 |
 | **Score** | 5/10 confirmed |
-| **Support** | 712.28, 700.0, 688.5 |
-| **Resistance** | 733.26, 744.03, 756.5 |
+| **Support** | 690.0, 677.0, 663.0 |
+| **Resistance** | 716.0, 730.0, 742.0 |
 
 ---
 
 ## Analysis
 
-The EMA trend is clearly bearish (EMA 50 at 744.03 below EMA 200 at 733.26? Wait — EMA 50 is above EMA 200, but the trend is labeled BEARISH BIAS. This is a contradiction: price at 724.75 is below both EMAs, confirming a bearish structure. The price action confirms the bearish bias as price is well below both key EMAs, indicating sustained downside momentum. The Morning Star candlestick pattern (last 5 candles) suggests a potential bullish reversal attempt, but it is isolated and not yet confirmed by follow-through price action.
+The trend is confirmed bearish. Price at 703.5 is well below both the EMA 50 (742.44) and EMA 200 (732.95), and the EMA stack (50 below 200) is inverted, which is a classic bearish structure. The MACD histogram is negative (-0.420924) and the line is below the signal, confirming downside momentum. The RSI at 35.71 is neutral but leaning toward oversold, which suggests the move has been extended but not yet exhausted. The Morning Star and Evening Star patterns in the last 5 candles indicate a volatile, indecisive market with potential for a reversal or continuation—but given the bearish EMA bias and MACD, the Evening Star (bearish reversal) is the more likely signal here.
 
-RSI at 43.93 is neutral, showing no oversold condition, and there is no RSI divergence. MACD is bullish (line above signal) with a positive histogram (+0.99), which conflicts with the bearish EMA trend. This divergence between MACD (bullish) and EMAs (bearish) creates a mixed signal — the MACD may be catching a short-term bounce, but the larger trend remains bearish. The signal score of 5/10 reflects this indecision. Key support lies near 712.28 (prior swing low) and 700.00 (psychological round number), while resistance sits at the EMAs (733.26, 744.03) and a potential overhead level near 756.50.
+No clear triangle or flag patterns are immediately inferable from the data, but the price is in a downtrend channel below the EMAs. Support levels are estimated around 690.0 (prior swing low), 677.0 (next major support), and 663.0 (deeper support). Resistance levels sit at 716.0 (recent local high), 730.0 (mid-range), and 742.0 (EMA 50). The RSI and MACD are in agreement: both indicate bearish pressure, though RSI is not oversold enough to trigger a divergence. The signal score of 5/10 reflects the lack of a strong catalyst—this is a continuation trade, not a high-conviction reversal.
 
-Given the conflicting indicators — bearish EMA structure, neutral RSI, bullish MACD, and a single Morning Star pattern — the prudent move is to wait for confirmation. A trade setup is not yet clear because the bearish trend suggests selling, but the MACD and candlestick pattern hint at a possible reversal. Entering now would be guessing rather than trading with confluence. The risk of a false breakout or continued downtrend is high.
+The best trade setup is a short sell from 703.5 with a stop-loss at 716.0 (above the recent local high) and targets at 690.0 (first support) and 677.0 (second support). The risk/reward is roughly 1:1.3, which is acceptable but not exceptional. The trade relies on the continuation of the bearish trend without a sudden reversal. If price breaks above 716.0, the setup is invalidated.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price fails to break and close above 733.26 (EMA 200) within the next 2–3 candles, or if RSI drops below 40 without a corresponding MACD histogram decline.
+A daily close above 716.0 would invalidate this sell setup, as it would break the recent resistance and suggest a potential trend shift or consolidation.
 
 ---
 

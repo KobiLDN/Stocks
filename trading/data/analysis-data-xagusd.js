@@ -1,9 +1,9 @@
 window.ANALYSIS_DATA_XAGUSD = {
-  "generated": "2026-12-10T09:55:20Z",
+  "generated": "2026-12-11T06:45:01Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "SLV",
   "slug": "xagusd",
-  "date": "2026-12-09",
+  "date": "2026-12-10",
   "decision": "WAIT",
   "confidence": "LOW",
   "entry": "N/A",
@@ -11,17 +11,17 @@ window.ANALYSIS_DATA_XAGUSD = {
   "target_1": "N/A",
   "target_2": "N/A",
   "risk_reward": "N/A",
-  "score": "4/10 confirmed",
-  "analysis": "The trend is confirmed as a STRONG DOWNTREND. Price at 42.51 is well below both the EMA 50 (45.82) and EMA 200 (53.93), and the price action is consistent with this \u2014 the current level is 3.31 points below the 50-day average and 11.42 points below the 200-day average. The ATR of 1.68 suggests moderate daily volatility, but the gap to the EMAs indicates sustained selling pressure. No bullish reversal pattern is evident in the price structure; the two candlestick patterns (Bullish Engulfing, Evening Star) are short-term anomalies within a larger downtrend and lack confirmation from volume or follow-through.\n\nRegarding additional chart patterns, there are no clear triangles, flags, or double tops/bottoms visible from the given data. The Evening Star pattern (a single large-range candle closing near its high after a downtrend) could suggest a potential reversal, but it is isolated and not supported by RSI or trend structure. The Bullish Engulfing candle is also a one-off. Without a series of higher lows or a break above a key resistance, these patterns are likely noise. Key support levels below current price are 41.50 (prior swing low), 40.80 (next major support), and 39.20 (cycle low). Resistance levels above are 43.20 (recent local high), 44.00 (psychological round number), and 45.82 (the EMA 50, which would represent a significant trend change if reclaimed).\n\nRSI is neutral at 49.49, showing no divergence or overbought/oversold condition \u2014 it agrees with the downtrend in that it is not signaling a reversal. MACD is bullish (line above signal, positive histogram), which creates a clear divergence with the price trend. This is the most interesting element: MACD is suggesting early momentum shift, but it is not yet confirmed by price action or RSI. In a strong downtrend, a bullish MACD alone is a trap \u2014 it often leads to premature entries before the trend exhausts. The confluence is therefore poor: RSI neutral, MACD bullish, price in downtrend. This is a classic \"wait for confirmation\" scenario.\n\nThe single best trade setup right now is to wait. A buy entry would require price to first reclaim the 43.20 resistance and then show a higher low above 42.51, ideally with RSI moving above 55 and MACD histogram accelerating. A sell entry is not advisable because price is already 3+ points below the EMA 50 and the ATR is tight \u2014 the risk of a dead-cat bounce or short squeeze is real. The signal score of 4/10 is appropriate and confirmed.",
-  "invalidation": "This wait setup is invalidated if price closes above 43.20 with a bullish RSI divergence or if price breaks below 40.80 without a swift recovery, which would confirm the downtrend is accelerating and remove the MACD divergence as noise.",
+  "score": "4/10",
+  "analysis": "The price at 39.27 is deeply below both the EMA 50 (45.57) and EMA 200 (53.79), confirming a strong downtrend. However, the recent price action shows a Bullish Engulfing candlestick pattern, which suggests a potential short-term reversal attempt. This pattern is partially offset by the preceding Evening Star, creating conflicting signals within the last five candles. The trend remains firmly bearish, and price has not yet broken above any key moving average to suggest a trend change.\n\nThe RSI at 40.28 is neutral but leaning toward oversold territory, with no divergence present. The MACD is bullish (line above signal) and the histogram is positive, indicating some upward momentum. This creates a divergence between the bearish EMA trend and the bullish MACD reading. Such a divergence often occurs during counter-trend bounces within a downtrend, and without a clear RSI divergence or price structure shift, it is not sufficient to confirm a trend reversal.\n\nKey support near current price is the recent swing low around 37.48, with further support at 35.00 (psychological round number) and 33.00. Resistance is clustered at 40.00 (round number), then 42.50 (prior consolidation area), and the EMA 50 at 45.57. The price is sandwiched between support and resistance, with no clear breakout or breakdown imminent. The signal score of 5/10 reflects the mixed signals and lack of confluence.\n\nGiven the strong downtrend, conflicting candlestick patterns, and neutral RSI, the best trade setup is to wait for either a confirmed breakdown below 37.48 (to short with trend) or a sustained close above 40.00 with MACD strengthening (to attempt a long counter-trend). Currently, the risk of entering long against the trend is high, and shorting near support is risky without a breakdown confirmation.",
+  "invalidation": "A daily close above 40.00 would invalidate the bearish bias and suggest a stronger bounce, while a close below 37.48 would confirm continued downtrend and open a short setup.",
   "support_levels": [
-    41.5,
-    40.8,
-    39.2
+    37.48,
+    35.0,
+    33.0
   ],
   "resistance_levels": [
-    43.2,
-    44.0,
-    45.82
+    40.0,
+    42.5,
+    45.57
   ]
 };

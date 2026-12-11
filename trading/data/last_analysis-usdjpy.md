@@ -1,7 +1,7 @@
 # Last AI Analysis — USD/JPY
 
-**Date:** 2026-12-10
-**Generated:** 2026-12-10T09:55:07Z
+**Date:** 2026-12-11
+**Generated:** 2026-12-11T06:44:53Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | WAIT |
-| **Confidence** | LOW |
-| **Entry** | N/A |
-| **Stop Loss** | N/A |
-| **Target 1** | N/A |
-| **Target 2** | N/A |
-| **Risk/Reward** | N/A |
-| **Score** | 3/10 |
-| **Support** | 160.3, 159.218, 158.457 |
-| **Resistance** | 161.5, 162.0, 162.8 |
+| **Decision** | BUY |
+| **Confidence** | MEDIUM |
+| **Entry** | 161.476 |
+| **Stop Loss** | 160.648 |
+| **Target 1** | 162.304 |
+| **Target 2** | 163.000 |
+| **Risk/Reward** | 1.85 |
+| **Score** | 6/10 |
+| **Support** | 160.648, 159.327, 158.448 |
+| **Resistance** | 162.0, 162.5, 163.0 |
 
 ---
 
 ## Analysis
 
-The trend is confirmed as a strong uptrend, with price at 161.123 well above both the EMA 50 (159.218) and EMA 200 (158.457). The EMA alignment is bullish, and the MACD is also bullish with the line above the signal line and a positive histogram, supporting the upward bias. However, the RSI at 65.46 is neutral and not yet in overbought territory, which leaves room for further upside but lacks the extreme momentum that often precedes a strong breakout. The presence of two Doji candlesticks in the last five candles signals indecision and potential consolidation near current levels, which reduces the urgency for an immediate entry.
+The trend structure is unequivocally bullish. Price at 161.476 sits well above both the EMA 50 (159.327) and EMA 200 (158.448), with a strong upward slope in the EMAs. The ATR of 83 pips confirms healthy daily volatility for swing trading. The MACD is bullish with the line above the signal line and a positive histogram, aligning with the trend. However, the RSI at 66.49 is neutral and not overbought, leaving room for further upside without immediate exhaustion risk. The signal score of 1/10 appears too conservative given the clear trend alignment; I revise it to 6/10 because while the trend is strong, the lack of a recent pullback to a support level or a fresh breakout pattern reduces the ideal entry quality.
 
-No clear chart patterns such as triangles, flags, or double tops/bottoms are evident from the given data. The Doji patterns suggest a pause in the trend rather than a reversal, but they do not provide a reliable continuation signal without a subsequent bullish or bearish confirmation candle. The lack of RSI divergence further supports the absence of a pending reversal, but the low signal score of 3/10 reflects the mixed signals between a strong trend and near-term indecision.
+No specific candlestick patterns or chart formations (flags, triangles, double tops/bottoms) are detected in the last five candles. However, the price action shows a steady grind higher without sharp parabolic moves, which is characteristic of a sustained uptrend. The nearest support is the prior swing low around 160.648, which also aligns with a reasonable ATR-based stop distance (1x ATR below entry). Resistance is less defined but psychological levels at 162.000 and 162.500 are likely hurdles, with 163.000 as a round-number target.
 
-Key support levels are identified at 160.300 (recent minor swing low), 159.218 (EMA 50), and 158.457 (EMA 200). Resistance levels are at 161.500 (psychological round number and prior resistance), 162.000 (major round number), and 162.800 (recent high). The current price is hovering near the 161.500 resistance, which increases the risk of a pullback if buyers fail to break through. The ATR of 83 pips indicates moderate daily volatility, but the Doji patterns suggest a lack of directional conviction.
-
-Given the strong trend but the presence of indecision candles and proximity to resistance, the best trade setup is to wait for a clearer entry signal. A buy could be considered if price breaks and holds above 161.500 with a strong bullish candle, or if a pullback to the EMA 50 support (159.218) occurs with a reversal pattern. The current risk/reward is unfavorable due to the tight resistance overhead and the lack of a confirmed breakout. Therefore, a WAIT decision is appropriate with low confidence.
+The best trade setup is a trend-following buy at current price, given the strong EMA alignment and MACD confirmation. The RSI is not diverging and is in neutral territory, so it does not contradict the trend. The risk is that the market is extended from the EMA 50 (about 215 pips above), making a pullback possible. However, in a strong uptrend, buying breakouts or continuations is valid. The stop loss at 160.648 (below the prior swing low) provides a logical invalidation point, while targets are set at 1x ATR (162.304) and 2x ATR (163.000) for a favorable risk-reward ratio.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price closes below the EMA 50 at 159.218, which would break the strong uptrend structure and shift the bias to neutral or bearish.
+N/A
 
 ---
 
