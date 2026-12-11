@@ -1,30 +1,24 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-10T09:53:12Z",
-  "date": "2026-12-10",
-  "price": 3766.6,
-  "atr": 102.92,
-  "atr_pips": 103,
+  "generated": "2026-12-11T00:30:41Z",
+  "date": "2026-12-11",
+  "price": 3657.76,
+  "atr": 101.76,
+  "atr_pips": 102,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3895.77,
-  "ema200": 4161.76,
-  "rsi": 48.1,
-  "macd_line": -48.447895,
-  "macd_signal": -80.246208,
-  "macd_hist": 31.798313,
+  "ema50": 3883.85,
+  "ema200": 4155.11,
+  "rsi": 40.99,
+  "macd_line": -55.315051,
+  "macd_signal": -76.134285,
+  "macd_hist": 20.819234,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-04",
-      "name": "Hanging Man",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
-    },
     {
       "date": "2026-12-08",
       "name": "Evening Star",
@@ -41,13 +35,6 @@ window.PRICES_DATA_XAUUSD = {
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-24",
-      "open": 4047.65,
-      "high": 4082.45,
-      "low": 4021.56,
-      "close": 4053.17
-    },
     {
       "date": "2026-07-27",
       "open": 4092.62,
@@ -738,16 +725,18 @@ window.PRICES_DATA_XAUUSD = {
       "date": "2026-12-10",
       "open": 3788.58,
       "high": 3852.46,
-      "low": 3737.84,
-      "close": 3766.6
+      "low": 3695.49,
+      "close": 3698.1
+    },
+    {
+      "date": "2026-12-11",
+      "open": 3698.53,
+      "high": 3703.16,
+      "low": 3655.77,
+      "close": 3657.76
     }
   ],
   "history": [
-    [
-      "2025-12-09",
-      4209.54,
-      71.5
-    ],
     [
       "2025-12-10",
       4228.55,
@@ -766,7 +755,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2025-12-15",
       4302.7,
-      72.54
+      72.55
     ],
     [
       "2025-12-16",
@@ -2055,8 +2044,13 @@ window.PRICES_DATA_XAUUSD = {
     ],
     [
       "2026-12-10",
-      3766.6,
-      102.92
+      3698.1,
+      105.95
+    ],
+    [
+      "2026-12-11",
+      3657.76,
+      101.76
     ]
   ]
 };
