@@ -39,7 +39,7 @@ Worktrees are disabled (`"worktree": false` in `.claude/settings.json`).
 
 ## Workflow
 
-Changes are developed via feature branches + PRs from `stocks-cloud` (Antigravity cloud) or `ag-local` (Antigravity on the owner's PC; Claude optional). Local clones live in `C:\ai\Programs\Stocks\` (owner rule: all AI work under `C:\ai\`): `antigravity` (Antigravity), `claude` (Claude, session `1stocks/local`), `jobs` (runs the weekly SEC earnings task; nobody edits it, so either PC session can look after it) and `stock-desk` (the private records repo).
+Changes are developed via feature branches + PRs from the managers `stocks-ag-cloud` (Antigravity cloud), `stocks-ag-local` (Antigravity on the owner's PC) or `stocks-claude-local` (Claude on the owner's PC); a session never checks its own PR. Local clones live in `C:\ai\Programs\Stocks\` (owner rule: all AI work under `C:\ai\`): `antigravity` (Antigravity), `claude` (Claude, session `stocks-claude-local`), `jobs` (runs the weekly SEC earnings task; nobody edits it, so either PC session can look after it) and `stock-desk` (the private records repo).
 
 ### The 3-step workflow for code changes
 
