@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 07:35",
+  "updated": "2026-12-11 15:35",
   "fx_gbp_usd": 1.2934,
   "stocks": [
     {
@@ -7,19 +7,19 @@
       "company_name": "SanDisk Corporation",
       "category": "memory",
       "exchange": "NASDAQ",
-      "price_gbp": 66.05,
-      "price_usd": 85.43,
-      "change_1d": -8.55,
-      "change_1w": -15.52,
-      "change_1m": -20.53,
-      "change_ytd": 187.91,
-      "return_1yr": 194,
+      "price_gbp": 66.34,
+      "price_usd": 85.81,
+      "change_1d": 0.44,
+      "change_1w": -16.26,
+      "change_1m": -29.79,
+      "change_ytd": 189.17,
+      "return_1yr": 184,
       "low_gbp": 19.28,
       "low_usd": 24.94,
-      "high_gbp": 227.55,
+      "high_gbp": 227.54,
       "high_usd": 294.3,
-      "bar_pct": 22,
-      "market_cap_gbp_b": 75.189,
+      "bar_pct": 23,
+      "market_cap_gbp_b": 75.187,
       "market_cap_usd_b": 97.246,
       "beta": null,
       "pe_ratio": 5.54,
@@ -28,47 +28,47 @@
       "short_pct": 5.12,
       "analyst": "strong_buy",
       "analyst_score": 1.48,
-      "vol_1d": 96902000,
-      "vol_1w": 580449800,
-      "vol_1m": 2484607600,
+      "vol_1d": 35551904,
+      "vol_1w": 460430904,
+      "vol_1m": 2388931504,
       "news": [
         {
-          "title": "Memory Tightness: Qualcomm Exec Sees \u2018Some Demand Reduction\u2019 Next Year",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/memory-tightness-qualcomm-exec-sees-some-demand-reduction-next-year/cN58GiWR9Uw",
-          "published": 1796971578,
-          "sentiment": -0.128
+          "title": "BC-Most Active Stocks",
+          "publisher": "Associated Press",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153122989.html",
+          "published": 1797003082,
+          "sentiment": 0.402
         },
         {
-          "title": "SNDK Stock Extends Slide Overnight: SanDisk\u2019s Consumer Demand Outlook Turns Cautious, CEO Says Growth Has \u2018Turned Around\u2019",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/sndk-stock-extends-slide-overnight-san-disk-s-consumer-demand-outlook-turns-cautious-ceo-says-growth-has-turned-around/cN5FtkZR9U0",
-          "published": 1796953830,
-          "sentiment": 0.296
+          "title": "Why SpaceX Stock Is Behaving Like a Haven",
+          "publisher": "Barrons.com",
+          "url": "https://www.barrons.com/articles/spacex-stock-haven-ai-selloff-d1e1c179?siteid=yhoof2&yptr=yahoo",
+          "published": 1797001500,
+          "sentiment": 0.361
         },
         {
-          "title": "Opinion: Seagate Is 54% Below Its High. 17x Fiscal 2028 Earnings Would Take It Back to $1,094",
+          "title": "Nvidia stock slips as chip sector attempts to stabilize",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "published": 1796998557,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Sandisk\u2019s CEO on Its Biggest Buyers: \u201cThey Don\u2019t Ask Us About Our Margins.\u201d Pricing Power, Spelled Out",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/opinion-seagate-is-50-below-its-high-17x-fiscal-2028-earnings-would-take-it-back-to-1094?ref=yahoofinance&tlnk=yf-261210-p2jggjx7",
-          "published": 1796947560,
+          "url": "https://www.tikr.com/blog/sandisks-ceo-on-its-biggest-buyers-they-dont-ask-us-about-our-margins-pricing-power-spelled-out?ref=yahoofinance&tlnk=yf-261211-c6hrj9fv",
+          "published": 1796999765,
           "sentiment": 0.0
         },
         {
-          "title": "Stocks to Watch Recap: Broadcom, Adobe, Nvidia",
-          "publisher": "The Wall Street Journal",
-          "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/stocks-to-watch-broadcom-adobe-nvidia-qLPXzXI4lavU0HHzo32E?siteid=yhoof2&yptr=yahoo",
-          "published": 1796940780,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Stock Market Today, Dec. 10: Why Micron Stock Fell 4% Today Despite a Massive $35 Billion Buyback",
+          "title": "This AI Infrastructure Bottleneck Will Get Bigger in 2027. 1 Stock to Buy Hand Over Fist Before It Skyrockets (Hint: It\u2019s Not Micron or Sandisk)",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-why-micron-stock-fell-4-today-despite-a-massive-usd35-billion-buyback/",
-          "published": 1796940683,
-          "sentiment": 0.0
+          "url": "https://www.fool.com/investing/2026/12/11/this-ai-infrastructure-bottleneck-will-get-bigger-in-2027-1-stock-to-buy-hand-over-fist-before-it-skyrockets-hint-it-s-not-micron-or-sandisk/",
+          "published": 1796999702,
+          "sentiment": 0.494
         }
       ],
-      "news_sentiment": 0.034,
+      "news_sentiment": 0.251,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -81,27 +81,27 @@
       "t212": "yes",
       "isin": "US80004C2008",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "WDC",
       "company_name": "Western Digital",
       "category": "memory",
       "exchange": "NASDAQ",
-      "price_gbp": 229.43,
-      "price_usd": 296.74,
-      "change_1d": -5.83,
-      "change_1w": -9.97,
-      "change_1m": 2.66,
-      "change_ytd": 72.53,
-      "return_1yr": 63,
-      "low_gbp": 127.94,
+      "price_gbp": 233.63,
+      "price_usd": 302.18,
+      "change_1d": 1.83,
+      "change_1w": -4.26,
+      "change_1m": -3.5,
+      "change_ytd": 75.69,
+      "return_1yr": 62,
+      "low_gbp": 127.93,
       "low_usd": 165.47,
-      "high_gbp": 618.44,
+      "high_gbp": 618.43,
       "high_usd": 799.87,
-      "bar_pct": 21,
-      "market_cap_gbp_b": 85.882,
-      "market_cap_usd_b": 111.076,
+      "bar_pct": 22,
+      "market_cap_gbp_b": 85.88,
+      "market_cap_usd_b": 111.077,
       "beta": 2.37,
       "pe_ratio": 10.5,
       "avg_volume_m": 8.24,
@@ -109,47 +109,47 @@
       "short_pct": 3.24,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 3844000,
-      "vol_1w": 22091900,
-      "vol_1m": 135760500,
+      "vol_1d": 807038,
+      "vol_1w": 17615338,
+      "vol_1m": 128471838,
       "news": [
         {
-          "title": "Opinion: Seagate Is 54% Below Its High. 17x Fiscal 2028 Earnings Would Take It Back to $1,094",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/opinion-seagate-is-50-below-its-high-17x-fiscal-2028-earnings-would-take-it-back-to-1094?ref=yahoofinance&tlnk=yf-261210-p2jggjx7",
-          "published": 1796947560,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Nvidia, Broadcom, Anthropic, Nebius, Ciena, and More Stocks That Explain Today\u2019s Market",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/stock-movers-61955ff2?siteid=yhoof2&yptr=yahoo",
-          "published": 1796937900,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
+          "title": "Nvidia stock slips as chip sector attempts to stabilize",
           "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html",
-          "published": 1796909498,
-          "sentiment": -0.421
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "published": 1796998557,
+          "sentiment": 0.0
         },
         {
-          "title": "Western Digital (WDC) Stock Gets Fair Value Trim As Analysts Cut Targets",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/western-digital-wdc-stock-gets-211122177.html",
-          "published": 1796937082,
+          "title": "Seagate\u2019s CFO Promises \u201cMuch More\u201d Buyback Starting in the March Quarter. Finally, Cash Coming Back",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/seagates-cfo-promises-much-more-buyback-starting-in-the-march-quarter-finally-cash-coming-back?ref=yahoofinance&tlnk=yf-261211-4cpxpw2p",
+          "published": 1796993629,
           "sentiment": 0.382
         },
         {
-          "title": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
+          "title": "How Did Seagate Stock Leave Its Industry Behind?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/stx/articles/634183/how-did-seagate-stock-leave-its-industry-behind/2026-12-11",
+          "published": 1796992739,
+          "sentiment": -0.052
+        },
+        {
+          "title": "What Has Changed About Owning Western Digital Stock?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/wdc/articles/634118/what-has-changed-about-owning-western-digital-stock/2026-12-11",
+          "published": 1796990217,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Western Digital\u2019s CFO Sees \u201ca Very Modest Cost per Terabyte Going Up.\u201d Margins Hit a Speed Bump",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/western-digital-falls-5-sandisk-down-7-as-ai-financing-fears-and-hawkish-fed-hit-storage?ref=yahoofinance&tlnk=yf-261210-mmh463v3",
-          "published": 1796934864,
-          "sentiment": -0.421
+          "url": "https://www.tikr.com/blog/western-digitals-cfo-sees-a-very-modest-cost-per-terabyte-going-up-margins-hit-a-speed-bump?ref=yahoofinance&tlnk=yf-261211-7qmvh2j8",
+          "published": 1796972097,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.092,
+      "news_sentiment": 0.066,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -162,27 +162,27 @@
       "t212": "yes",
       "isin": "US9581021055",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "285A",
       "company_name": "Kioxia Holdings",
       "category": "memory",
       "exchange": "TSE",
-      "price_gbp": 41.94,
-      "price_usd": 54.24,
-      "change_1d": -8.15,
-      "change_1w": -10.19,
-      "change_1m": -8.58,
-      "change_ytd": 151.98,
-      "return_1yr": 174,
-      "low_gbp": 13.74,
-      "low_usd": 17.76,
-      "high_gbp": 180.04,
-      "high_usd": 232.86,
-      "bar_pct": 17,
-      "market_cap_gbp_b": 67.02,
-      "market_cap_usd_b": 86.681,
+      "price_gbp": 45.7,
+      "price_usd": 59.1,
+      "change_1d": 1.59,
+      "change_1w": -8.14,
+      "change_1m": 5.05,
+      "change_ytd": 174.33,
+      "return_1yr": 202,
+      "low_gbp": 13.75,
+      "low_usd": 17.78,
+      "high_gbp": 180.21,
+      "high_usd": 233.08,
+      "bar_pct": 19,
+      "market_cap_gbp_b": 67.081,
+      "market_cap_usd_b": 86.762,
       "beta": null,
       "pe_ratio": 11.73,
       "avg_volume_m": 104.56,
@@ -190,9 +190,9 @@
       "short_pct": null,
       "analyst": "buy",
       "analyst_score": 1.62,
-      "vol_1d": 112489100,
-      "vol_1w": 705523800,
-      "vol_1m": 3201753000,
+      "vol_1d": 153714900,
+      "vol_1w": 802550400,
+      "vol_1m": 3229587000,
       "news": [
         {
           "title": "Kioxia Stocks Fall 5.68% as Memory Shares Slide Ahead of a 2.2 Trillion Yen Buyback",
@@ -240,26 +240,26 @@
       "t212": "yes",
       "isin": "JP3236330001",
       "currency": "JPY",
-      "price_as_of": "2026-12-11"
+      "price_as_of": "2026-12-10"
     },
     {
       "ticker": "MU",
       "company_name": "Micron Technology",
       "category": "memory",
       "exchange": "NASDAQ",
-      "price_gbp": 548.78,
-      "price_usd": 709.77,
-      "change_1d": -3.97,
-      "change_1w": -6.74,
-      "change_1m": -2.12,
-      "change_ytd": 148.87,
-      "return_1yr": 169,
-      "low_gbp": 171.41,
+      "price_gbp": 578.13,
+      "price_usd": 747.76,
+      "change_1d": 5.35,
+      "change_1w": 2.84,
+      "change_1m": -7.83,
+      "change_ytd": 162.18,
+      "return_1yr": 190,
+      "low_gbp": 171.4,
       "low_usd": 221.69,
-      "high_gbp": 970.34,
+      "high_gbp": 970.32,
       "high_usd": 1255.0,
-      "bar_pct": 47,
-      "market_cap_gbp_b": 622.829,
+      "bar_pct": 51,
+      "market_cap_gbp_b": 622.813,
       "market_cap_usd_b": 805.542,
       "beta": 2.46,
       "pe_ratio": 8.95,
@@ -268,47 +268,47 @@
       "short_pct": 2.16,
       "analyst": "strong_buy",
       "analyst_score": 1.37,
-      "vol_1d": 46365600,
-      "vol_1w": 189418100,
-      "vol_1m": 780327900,
+      "vol_1d": 16275121,
+      "vol_1w": 169257221,
+      "vol_1m": 759891421,
       "news": [
         {
-          "title": "Is Micron Stock a Buy After Its 11% Jump?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/11/is-micron-stock-a-buy-after-its-11-jump/",
-          "published": 1796972942,
-          "sentiment": 0.0
-        },
-        {
-          "title": "99% Upside for NVIDIA? Cantor Fitzgerald Thinks So, and Here\u2019s How",
+          "title": "Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where\u2019s Micron?",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/99-upside-for-nvidia-cantor-fitzgerald-thinks-so-and-heres-how?ref=yahoofinance&tlnk=yf-261210-pmqmmcfw",
-          "published": 1796953495,
+          "url": "https://www.tikr.com/blog/amazon-trainium4-hbm-sk-hynix-samsung-micron?ref=yahoofinance&tlnk=yf-261211-7qwwrgwf",
+          "published": 1797000723,
+          "sentiment": 0.178
+        },
+        {
+          "title": "Nvidia stock slips as chip sector attempts to stabilize",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "published": 1796998557,
           "sentiment": 0.0
         },
         {
-          "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them",
-          "published": 1796952269,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Stocks to Watch Recap: Broadcom, Adobe, Nvidia",
+          "title": "The Nasdaq-100 Is Broadly Stable. Here\u2019s What\u2019s Moving Under the Surface.",
           "publisher": "The Wall Street Journal",
-          "url": "https://www.wsj.com/livecoverage/stock-market-cpi-report-inflation-12-10-2026/card/stocks-to-watch-broadcom-adobe-nvidia-qLPXzXI4lavU0HHzo32E?siteid=yhoof2&yptr=yahoo",
-          "published": 1796940780,
+          "url": "https://www.wsj.com/livecoverage/stock-market-today-dow-sp-500-nasdaq-12-11-2026/card/the-nasdaq-100-is-broadly-stable-here-s-what-s-moving-under-the-surface--qFEQgq4BZFAz4PBGpFkZ?siteid=yhoof2&yptr=yahoo",
+          "published": 1797000418,
+          "sentiment": 0.296
+        },
+        {
+          "title": "Micron Stock Rises on Memory Chip Breakthrough",
+          "publisher": "Barrons.com",
+          "url": "https://www.barrons.com/articles/micron-stock-price-memory-data-center-529fd423?siteid=yhoof2&yptr=yahoo",
+          "published": 1797000300,
           "sentiment": 0.0
         },
         {
-          "title": "A Humanoid Robot Needs \u201cLike 10x\u201d an Autonomous Vehicle\u2019s Memory, Heard on CNBC. Musk\u2019s Optimus Plans Make That Micron\u2019s Business",
+          "title": "Sandisk\u2019s CEO on Its Biggest Buyers: \u201cThey Don\u2019t Ask Us About Our Margins.\u201d Pricing Power, Spelled Out",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/a-humanoid-robot-needs-like-10x-an-autonomous-vehicles-memory-heard-on-cnbc-musks-optimus-plans-make-that-microns-business?ref=yahoofinance&tlnk=yf-261210-5wp8xgc7",
-          "published": 1796940716,
+          "url": "https://www.tikr.com/blog/sandisks-ceo-on-its-biggest-buyers-they-dont-ask-us-about-our-margins-pricing-power-spelled-out?ref=yahoofinance&tlnk=yf-261211-c6hrj9fv",
+          "published": 1796999765,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.095,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -322,27 +322,27 @@
       "t212": "yes",
       "isin": "US5951121038",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "STX",
       "company_name": "Seagate Technology",
       "category": "memory",
       "exchange": "NASDAQ",
-      "price_gbp": 390.12,
-      "price_usd": 504.57,
-      "change_1d": -6.2,
-      "change_1w": -13.26,
-      "change_1m": 0.59,
-      "change_ytd": 83.82,
-      "return_1yr": 70,
-      "low_gbp": 212.06,
+      "price_gbp": 392.05,
+      "price_usd": 507.08,
+      "change_1d": 0.5,
+      "change_1w": -6.64,
+      "change_1m": -8.09,
+      "change_ytd": 84.73,
+      "return_1yr": 66,
+      "low_gbp": 212.05,
       "low_usd": 274.27,
-      "high_gbp": 885.29,
+      "high_gbp": 885.27,
       "high_usd": 1145.0,
-      "bar_pct": 26,
-      "market_cap_gbp_b": 89.557,
-      "market_cap_usd_b": 115.829,
+      "bar_pct": 27,
+      "market_cap_gbp_b": 89.555,
+      "market_cap_usd_b": 115.83,
       "beta": 2.229,
       "pe_ratio": 26.46,
       "avg_volume_m": 4.99,
@@ -350,47 +350,47 @@
       "short_pct": 3.42,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 4039200,
-      "vol_1w": 15598000,
-      "vol_1m": 87918400,
+      "vol_1d": 559113,
+      "vol_1w": 12252813,
+      "vol_1m": 80841213,
       "news": [
+        {
+          "title": "Nvidia stock slips as chip sector attempts to stabilize",
+          "publisher": "Yahoo Finance",
+          "url": "https://finance.yahoo.com/markets/article/nvidia-stock-slips-as-chip-sector-attempts-to-stabalize-144106651.html",
+          "published": 1796998557,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Seagate\u2019s CFO Promises \u201cMuch More\u201d Buyback Starting in the March Quarter. Finally, Cash Coming Back",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/seagates-cfo-promises-much-more-buyback-starting-in-the-march-quarter-finally-cash-coming-back?ref=yahoofinance&tlnk=yf-261211-4cpxpw2p",
+          "published": 1796993629,
+          "sentiment": 0.382
+        },
+        {
+          "title": "How Did Seagate Stock Leave Its Industry Behind?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/stx/articles/634183/how-did-seagate-stock-leave-its-industry-behind/2026-12-11",
+          "published": 1796992739,
+          "sentiment": -0.052
+        },
+        {
+          "title": "Western Digital\u2019s CFO Sees \u201ca Very Modest Cost per Terabyte Going Up.\u201d Margins Hit a Speed Bump",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/western-digitals-cfo-sees-a-very-modest-cost-per-terabyte-going-up-margins-hit-a-speed-bump?ref=yahoofinance&tlnk=yf-261211-7qmvh2j8",
+          "published": 1796972097,
+          "sentiment": 0.0
+        },
         {
           "title": "Opinion: Seagate Is 54% Below Its High. 17x Fiscal 2028 Earnings Would Take It Back to $1,094",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/opinion-seagate-is-50-below-its-high-17x-fiscal-2028-earnings-would-take-it-back-to-1094?ref=yahoofinance&tlnk=yf-261210-p2jggjx7",
           "published": 1796947560,
           "sentiment": 0.0
-        },
-        {
-          "title": "Nvidia stock sinks 5% as chips, neoclouds take a hit amid hawkish Fed, financing worries",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/nvidia-leads-chip-stocks-lower-as-market-digests-ai-financing-concerns-hawkish-fed-signals-211135027.html",
-          "published": 1796909498,
-          "sentiment": -0.421
-        },
-        {
-          "title": "Western Digital Falls 5%, Sandisk Down 7% as AI Financing Fears and Hawkish Fed Hit Storage",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/western-digital-falls-5-sandisk-down-7-as-ai-financing-fears-and-hawkish-fed-hit-storage?ref=yahoofinance&tlnk=yf-261210-mmh463v3",
-          "published": 1796934864,
-          "sentiment": -0.421
-        },
-        {
-          "title": "What's Happening With Seagate's Boom Cash?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/stx/articles/633796/what-s-happening-with-seagate-s-boom-cash/2026-12-10",
-          "published": 1796925551,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Rule of 72 Explained: 5 Stocks to Double Your Money in 4 Years",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rule-72-explained-5-stocks-173112389.html",
-          "published": 1796923872,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.168,
+      "news_sentiment": 0.066,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -403,26 +403,26 @@
       "t212": "yes",
       "isin": "IE00BKVD2N49",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "MRVL",
       "company_name": "Marvell Technology",
       "category": "memory",
       "exchange": "NASDAQ",
-      "price_gbp": 112.24,
-      "price_usd": 145.17,
-      "change_1d": -5.66,
-      "change_1w": -10.08,
-      "change_1m": -5.97,
-      "change_ytd": 71.12,
-      "return_1yr": 57,
-      "low_gbp": 54.66,
+      "price_gbp": 113.48,
+      "price_usd": 146.77,
+      "change_1d": 1.11,
+      "change_1w": -3.38,
+      "change_1m": -13.05,
+      "change_ytd": 73.01,
+      "return_1yr": 64,
+      "low_gbp": 54.65,
       "low_usd": 70.69,
-      "high_gbp": 255.06,
+      "high_gbp": 255.05,
       "high_usd": 329.88,
       "bar_pct": 29,
-      "market_cap_gbp_b": 101.016,
+      "market_cap_gbp_b": 101.013,
       "market_cap_usd_b": 130.65,
       "beta": 2.396,
       "pe_ratio": 90.73,
@@ -431,47 +431,47 @@
       "short_pct": 4.79,
       "analyst": "strong_buy",
       "analyst_score": 1.45,
-      "vol_1d": 21545500,
-      "vol_1w": 110248300,
-      "vol_1m": 615503200,
+      "vol_1d": 4676719,
+      "vol_1w": 85836119,
+      "vol_1m": 586240119,
       "news": [
         {
-          "title": "Stock Market Today, Dec. 10: Broadcom Jumps on Strong Fiscal Q4 Results and AI Revenue Guidance",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/stock-market-today/2026/12/10/stock-market-today-dec-10-broadcom-jumps-on-strong-fiscal-q4-results-and-ai-revenue-guidance/",
-          "published": 1796943758,
-          "sentiment": 0.511
-        },
-        {
-          "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-sinks-6-on-nvidias-neocloud-warning-ceo-says-demand-isnt-slowing?ref=yahoofinance&tlnk=yf-261210-j4hm4gf9",
-          "published": 1796937678,
-          "sentiment": -0.44
-        },
-        {
-          "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/credo-sinks-8-as-cienas-earnings-miss-deepens-ai-networking-selloff-barclays-sees-endless-pessimism?ref=yahoofinance&tlnk=yf-261210-fjcvcvqx",
-          "published": 1796936380,
-          "sentiment": -0.153
-        },
-        {
-          "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/nvidia-hearing-puts-marvell-stock-171519268.html",
-          "published": 1796922919,
-          "sentiment": 0.128
-        },
-        {
-          "title": "What Ciena (CIEN) Said on Its Q4 Earnings Call",
-          "publisher": "MarketBeat",
-          "url": "https://www.marketbeat.com/instant-alerts/transcript-what-ciena-cien-said-on-its-q4-earnings-call-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "published": 1796922906,
+          "title": "How Far Can Marvell Stock Fall In A Year?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/mrvl/articles/634065/how-far-can-marvell-stock-fall-in-a-year/2026-12-11",
+          "published": 1797002171,
           "sentiment": 0.0
+        },
+        {
+          "title": "Should You Buy, Sell or Hold Broadcom Stock Post Q4 Earnings Beat?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/buy-sell-hold-broadcom-stock-134200182.html",
+          "published": 1796996520,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Jim Cramer: Hyperscalers Use Broadcom and Marvell So They \u201cDon\u2019t Have to Buy Expensive Chips\u201d From Nvidia",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/jim-cramer-hyperscalers-use-broadcom-and-marvell-so-they-dont-have-to-buy-expensive-chips-from-nvidia?ref=yahoofinance&tlnk=yf-261211-6j2rh9fg",
+          "published": 1796995238,
+          "sentiment": 0.0
+        },
+        {
+          "title": "The Marvell Deal Is \u201c50% Accretive\u201d for Lumentum\u2019s Holders, Says Its CEO. Here\u2019s the Catch",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/lumentum-marvell-deal-50-percent-accretive?ref=yahoofinance&tlnk=yf-261211-6f9grxch",
+          "published": 1796992245,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell\u2019s Deal?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/lumentum-is-up-51-in-a-year-but-half-off-its-high-should-holders-vote-yes-on-marvells-deal?ref=yahoofinance&tlnk=yf-261211-78f5g964",
+          "published": 1796965087,
+          "sentiment": 0.55
         }
       ],
-      "news_sentiment": 0.009,
+      "news_sentiment": 0.11,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -484,27 +484,27 @@
       "t212": "yes",
       "isin": "US5738741041",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "P",
       "company_name": "Everpure",
       "category": "memory",
       "exchange": "NYSE",
-      "price_gbp": 84.34,
-      "price_usd": 109.08,
-      "change_1d": -3.71,
-      "change_1w": -8.58,
-      "change_1m": 6.96,
-      "change_ytd": 62.78,
-      "return_1yr": 48,
+      "price_gbp": 82.09,
+      "price_usd": 106.17,
+      "change_1d": -2.67,
+      "change_1w": -5.55,
+      "change_1m": -0.31,
+      "change_ytd": 58.44,
+      "return_1yr": 40,
       "low_gbp": 43.9,
       "low_usd": 56.78,
       "high_gbp": 121.83,
       "high_usd": 157.57,
-      "bar_pct": 52,
-      "market_cap_gbp_b": 28.104,
-      "market_cap_usd_b": 36.349,
+      "bar_pct": 49,
+      "market_cap_gbp_b": 28.103,
+      "market_cap_usd_b": 36.348,
       "beta": 1.498,
       "pe_ratio": 125.38,
       "avg_volume_m": 4.93,
@@ -512,10 +512,24 @@
       "short_pct": 3.76,
       "analyst": "buy",
       "analyst_score": 1.58,
-      "vol_1d": 2536900,
-      "vol_1w": 10631800,
-      "vol_1m": 71780000,
+      "vol_1d": 277847,
+      "vol_1w": 8752647,
+      "vol_1m": 68459247,
       "news": [
+        {
+          "title": "Everpure CFO Says Two Hyperscale Deals Underpin Fiscal 2028 Outlook, With More Wins a Bonus",
+          "publisher": "MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/event-everpure-cfo-says-two-hyperscale-deals-underpin-fiscal-2028-outlook-with-more-wins-a-bonus-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "published": 1796994728,
+          "sentiment": 0.83
+        },
+        {
+          "title": "Everpure Sees Higher Margins Ahead as Hyperscale and Software Sales Grow",
+          "publisher": "MarketBeat",
+          "url": "https://www.marketbeat.com/instant-alerts/event-everpure-sees-higher-margins-ahead-as-hyperscale-and-software-sales-grow-2026-12-11/?utm_source=yahoofinance&utm_medium=yahoofinance",
+          "published": 1796983927,
+          "sentiment": 0.0
+        },
         {
           "title": "TTEC vs. P: Which Stock Is the Better Value Option?",
           "publisher": "Zacks",
@@ -536,23 +550,9 @@
           "url": "https://www.investors.com/news/technology/ai-stocks-amazon-stock-ai-outlook-2027-morgan-stanley/?src=A00220&yptr=yahoo",
           "published": 1796319669,
           "sentiment": 0.477
-        },
-        {
-          "title": "Monolithic Power Systems And 2 AI Hardware Stocks To Watch",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/monolithic-power-systems-2-ai-171210710.html",
-          "published": 1796317930,
-          "sentiment": 0.0
-        },
-        {
-          "title": "3 Semiconductor Stocks To Own In December 2026",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/articles/3-semiconductor-stocks-own-december-162423836.html",
-          "published": 1796315063,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.309,
+      "news_sentiment": 0.475,
       "markets": [
         "sp500"
       ],
@@ -564,27 +564,27 @@
       "t212": "yes",
       "isin": "US74624M1027",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "RR.",
       "company_name": "Rolls-Royce Holdings",
       "category": "nuclear-ops",
       "exchange": "LSE",
-      "price_gbp": 14.14,
-      "price_usd": 18.29,
-      "change_1d": -0.08,
-      "change_1w": -0.76,
-      "change_1m": 6.24,
-      "change_ytd": 22.95,
+      "price_gbp": 14.06,
+      "price_usd": 18.19,
+      "change_1d": -0.54,
+      "change_1w": 0.0,
+      "change_1m": 4.74,
+      "change_ytd": 22.29,
       "return_1yr": 28,
       "low_gbp": 9.9,
       "low_usd": 12.8,
       "high_gbp": 15.86,
       "high_usd": 20.51,
-      "bar_pct": 71,
+      "bar_pct": 70,
       "market_cap_gbp_b": 115.261,
-      "market_cap_usd_b": 149.074,
+      "market_cap_usd_b": 149.078,
       "beta": 1.267,
       "pe_ratio": 39.27,
       "avg_volume_m": 19.94,
@@ -592,10 +592,24 @@
       "short_pct": null,
       "analyst": "strong_buy",
       "analyst_score": 1.45,
-      "vol_1d": 11265306,
-      "vol_1w": 77348060,
-      "vol_1m": 378183083,
+      "vol_1d": 5100360,
+      "vol_1w": 70813323,
+      "vol_1m": 355279555,
       "news": [
+        {
+          "title": "How a little-known tech company became one of Britain\u2019s favourite stocks",
+          "publisher": "The Telegraph",
+          "url": "https://uk.finance.yahoo.com/news/little-known-tech-company-became-120000180.html",
+          "published": 1796990400,
+          "sentiment": 0.0
+        },
+        {
+          "title": "European Indexes Fall Across Board After U.S. Stock Selloff",
+          "publisher": "The Wall Street Journal",
+          "url": "https://www.wsj.com/finance/stocks/nikkei-falls-3-3-dragged-by-chip-related-stocks-c1877d56?siteid=yhoof2&yptr=yahoo",
+          "published": 1796977320,
+          "sentiment": 0.0
+        },
         {
           "title": "Deutsche Bank names five European aerospace, defence stocks to buy for 2027",
           "publisher": "Investing.com",
@@ -616,23 +630,9 @@
           "url": "https://finance.yahoo.com/markets/world-indices/articles/ftse-100-today-stocks-edge-085609001.html",
           "published": 1796633769,
           "sentiment": -0.44
-        },
-        {
-          "title": "Top 3 British Nuclear Stocks To Watch In December 2026",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/top-3-british-nuclear-stocks-121111499.html",
-          "published": 1796559071,
-          "sentiment": 0.202
-        },
-        {
-          "title": "I copied Buffett's life for 27 years (here's what made me rich & happy)",
-          "publisher": "My First Million",
-          "url": "https://myfirstmillion.videonest.co/videos/2543770/i-copied-buffett-s-life-for-27-years-here-s-what-m-an-791p3Yq",
-          "published": 1796398446,
-          "sentiment": 0.807
         }
       ],
-      "news_sentiment": 0.222,
+      "news_sentiment": 0.021,
       "markets": [
         "ftse100"
       ],
@@ -645,27 +645,27 @@
       "t212": "yes",
       "isin": "GB00B63H8491",
       "currency": "GBp",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "CEG",
       "company_name": "Constellation Energy",
       "category": "nuclear-ops",
       "exchange": "NASDAQ",
-      "price_gbp": 180.27,
-      "price_usd": 233.16,
-      "change_1d": -3.78,
-      "change_1w": -11.51,
-      "change_1m": -12.79,
-      "change_ytd": -33.61,
-      "return_1yr": -35,
-      "low_gbp": 176.77,
-      "low_usd": 228.63,
-      "high_gbp": 294.41,
+      "price_gbp": 177.59,
+      "price_usd": 229.69,
+      "change_1d": -1.49,
+      "change_1w": -7.4,
+      "change_1m": -16.27,
+      "change_ytd": -34.59,
+      "return_1yr": -39,
+      "low_gbp": 175.51,
+      "low_usd": 227.0,
+      "high_gbp": 294.4,
       "high_usd": 380.78,
-      "bar_pct": 3,
-      "market_cap_gbp_b": 63.386,
-      "market_cap_usd_b": 81.981,
+      "bar_pct": 2,
+      "market_cap_gbp_b": 63.384,
+      "market_cap_usd_b": 81.98,
       "beta": 1.154,
       "pe_ratio": 18.74,
       "avg_volume_m": 3.77,
@@ -673,10 +673,24 @@
       "short_pct": 3.66,
       "analyst": "buy",
       "analyst_score": 1.72,
-      "vol_1d": 4377600,
-      "vol_1w": 15981800,
-      "vol_1m": 72473100,
+      "vol_1d": 871913,
+      "vol_1w": 13882313,
+      "vol_1m": 70321013,
       "news": [
+        {
+          "title": "How Much Further Could Constellation Energy Stock Fall?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/ceg/articles/633975/how-much-further-could-constellation-energy-stock-fall/2026-12-11",
+          "published": 1796987092,
+          "sentiment": 0.273
+        },
+        {
+          "title": "Cameco Is Down 33% in a Year. AI Isn\u2019t \u201ca Load-Bearing Assumption,\u201d Says Its CEO. Time to Load Up?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc",
+          "published": 1796986683,
+          "sentiment": 0.0
+        },
         {
           "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
           "publisher": "Motley Fool",
@@ -697,23 +711,9 @@
           "url": "https://finance.yahoo.com/energy/articles/long-term-nuclear-contracts-change-171330233.html",
           "published": 1796922810,
           "sentiment": 0.273
-        },
-        {
-          "title": "Constellation Energy Keeps Sliding: Why KeyBanc Still Sees 31% Upside",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/constellation-energy-keeps-sliding-why-keybanc-still-sees-27-upside?ref=yahoofinance&tlnk=yf-261210-9j8fh55c",
-          "published": 1796917891,
-          "sentiment": 0.273
-        },
-        {
-          "title": "Can Strategic Nuclear Investments Boost CEG's Long-Term Growth?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/energy/articles/strategic-nuclear-investments-boost-cegs-150700878.html",
-          "published": 1796915220,
-          "sentiment": 0.649
         }
       ],
-      "news_sentiment": 0.383,
+      "news_sentiment": 0.253,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -726,26 +726,26 @@
       "t212": "yes",
       "isin": "US21037T1097",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "VST",
       "company_name": "Vistra Corp",
       "category": "nuclear-ops",
       "exchange": "NYSE",
-      "price_gbp": 101.77,
-      "price_usd": 131.62,
-      "change_1d": -3.96,
-      "change_1w": -1.57,
-      "change_1m": 0.34,
-      "change_ytd": -18.06,
-      "return_1yr": -20,
+      "price_gbp": 101.11,
+      "price_usd": 130.77,
+      "change_1d": -0.65,
+      "change_1w": 1.33,
+      "change_1m": -2.01,
+      "change_ytd": -18.59,
+      "return_1yr": -25,
       "low_gbp": 85.74,
       "low_usd": 110.89,
       "high_gbp": 141.15,
       "high_usd": 182.56,
-      "bar_pct": 29,
-      "market_cap_gbp_b": 34.539,
+      "bar_pct": 28,
+      "market_cap_gbp_b": 34.538,
       "market_cap_usd_b": 44.671,
       "beta": 1.399,
       "pe_ratio": 17.71,
@@ -754,10 +754,17 @@
       "short_pct": 3.13,
       "analyst": "strong_buy",
       "analyst_score": 1.36,
-      "vol_1d": 5499300,
-      "vol_1w": 22778400,
-      "vol_1m": 93587400,
+      "vol_1d": 1326193,
+      "vol_1w": 20809693,
+      "vol_1m": 90643493,
       "news": [
+        {
+          "title": "Why Love The Yo-Yo Economy?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/spy/articles/633812/why-love-the-yo-yo-economy/2026-12-11",
+          "published": 1796986840,
+          "sentiment": 0.637
+        },
         {
           "title": "ERock (EROC) Faces Double Whammy From Investors, Short Seller",
           "publisher": "Insider Monkey",
@@ -785,16 +792,9 @@
           "url": "https://finance.yahoo.com/energy/articles/strategic-nuclear-investments-boost-cegs-150700878.html",
           "published": 1796915220,
           "sentiment": 0.649
-        },
-        {
-          "title": "Constellation Energy Sinks 12% in a Month as the AI Sell-Off Drags Power Stocks. Time to Load Up?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/constellation-energy-sinks-12-in-a-month-as-the-ai-sell-off-drags-power-stocks-time-to-load-up?ref=yahoofinance&tlnk=yf-261210-8ww53v5q",
-          "published": 1796907711,
-          "sentiment": 0.103
         }
       ],
-      "news_sentiment": 0.289,
+      "news_sentiment": 0.396,
       "markets": [
         "sp500"
       ],
@@ -806,27 +806,27 @@
       "t212": "yes",
       "isin": "US92840M1027",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "TLN",
       "company_name": "Talen Energy",
       "category": "nuclear-ops",
       "exchange": "NASDAQ",
-      "price_gbp": 276.78,
-      "price_usd": 357.98,
-      "change_1d": -5.44,
-      "change_1w": -10.12,
-      "change_1m": -0.89,
-      "change_ytd": -4.5,
-      "return_1yr": 0,
+      "price_gbp": 280.77,
+      "price_usd": 363.15,
+      "change_1d": 1.44,
+      "change_1w": -4.63,
+      "change_1m": -4.11,
+      "change_ytd": -3.12,
+      "return_1yr": -2,
       "low_gbp": 216.31,
       "low_usd": 279.77,
-      "high_gbp": 347.81,
+      "high_gbp": 347.8,
       "high_usd": 449.84,
-      "bar_pct": 46,
-      "market_cap_gbp_b": 12.042,
-      "market_cap_usd_b": 15.575,
+      "bar_pct": 49,
+      "market_cap_gbp_b": 12.041,
+      "market_cap_usd_b": 15.574,
       "beta": 1.493,
       "pe_ratio": null,
       "avg_volume_m": 1.06,
@@ -834,9 +834,9 @@
       "short_pct": 9.04,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 893500,
-      "vol_1w": 4383900,
-      "vol_1m": 19837100,
+      "vol_1d": 169449,
+      "vol_1w": 3694949,
+      "vol_1m": 19034649,
       "news": [
         {
           "title": "Constellation Energy Keeps Sliding: Why KeyBanc Still Sees 31% Upside",
@@ -884,27 +884,27 @@
       "t212": "yes",
       "isin": "US87422Q1094",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "BEP",
       "company_name": "Brookfield Renewable",
       "category": "nuclear-ops",
       "exchange": "NYSE",
-      "price_gbp": 25.86,
-      "price_usd": 33.44,
-      "change_1d": -1.99,
-      "change_1w": -2.94,
-      "change_1m": 12.45,
-      "change_ytd": 29.9,
-      "return_1yr": 23,
+      "price_gbp": 26.19,
+      "price_usd": 33.88,
+      "change_1d": 1.3,
+      "change_1w": -0.65,
+      "change_1m": 12.38,
+      "change_ytd": 31.59,
+      "return_1yr": 27,
       "low_gbp": 20.33,
       "low_usd": 26.3,
       "high_gbp": 29.47,
       "high_usd": 38.12,
-      "bar_pct": 60,
+      "bar_pct": 64,
       "market_cap_gbp_b": 17.675,
-      "market_cap_usd_b": 22.86,
+      "market_cap_usd_b": 22.861,
       "beta": 0.881,
       "pe_ratio": null,
       "avg_volume_m": 1.22,
@@ -912,9 +912,9 @@
       "short_pct": 0.99,
       "analyst": "buy",
       "analyst_score": 2.18,
-      "vol_1d": 919400,
-      "vol_1w": 4138100,
-      "vol_1m": 24800700,
+      "vol_1d": 184211,
+      "vol_1w": 3820211,
+      "vol_1m": 24383311,
       "news": [
         {
           "title": "Brookfield Renewable units rise after unitholders approve corporate simplification",
@@ -962,27 +962,27 @@
       "t212": "unknown",
       "isin": null,
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "BEPC",
       "company_name": "Brookfield Renewable Corp",
       "category": "nuclear-ops",
       "exchange": "NYSE",
-      "price_gbp": 25.9,
-      "price_usd": 33.5,
-      "change_1d": -2.02,
-      "change_1w": -3.05,
-      "change_1m": 10.01,
-      "change_ytd": -8.84,
-      "return_1yr": -11,
+      "price_gbp": 26.26,
+      "price_usd": 33.96,
+      "change_1d": 1.37,
+      "change_1w": -1.04,
+      "change_1m": 9.81,
+      "change_ytd": -7.59,
+      "return_1yr": -9,
       "low_gbp": 21.32,
       "low_usd": 27.57,
       "high_gbp": 34.93,
       "high_usd": 45.18,
-      "bar_pct": 34,
+      "bar_pct": 36,
       "market_cap_gbp_b": 4.808,
-      "market_cap_usd_b": 6.218,
+      "market_cap_usd_b": 6.219,
       "beta": 1.066,
       "pe_ratio": null,
       "avg_volume_m": 2.14,
@@ -990,9 +990,9 @@
       "short_pct": null,
       "analyst": "hold",
       "analyst_score": 2.86,
-      "vol_1d": 2113500,
-      "vol_1w": 9550200,
-      "vol_1m": 44256300,
+      "vol_1d": 293715,
+      "vol_1w": 8176915,
+      "vol_1m": 42976615,
       "news": [
         {
           "title": "ENLT Gains 19.2% in 1 Week: Can Project Growth Support More Upside?",
@@ -1041,26 +1041,26 @@
       "t212": "yes",
       "isin": "CA11285B1085",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "GEV",
       "company_name": "GE Vernova",
       "category": "smr",
       "exchange": "NYSE",
-      "price_gbp": 534.86,
-      "price_usd": 691.76,
-      "change_1d": -6.71,
-      "change_1w": -17.78,
-      "change_1m": -13.21,
-      "change_ytd": 6.1,
-      "return_1yr": -4,
-      "low_gbp": 474.03,
+      "price_gbp": 533.54,
+      "price_usd": 690.08,
+      "change_1d": -0.24,
+      "change_1w": -12.11,
+      "change_1m": -14.62,
+      "change_ytd": 5.84,
+      "return_1yr": -2,
+      "low_gbp": 474.02,
       "low_usd": 613.09,
-      "high_gbp": 924.68,
+      "high_gbp": 924.65,
       "high_usd": 1195.94,
       "bar_pct": 13,
-      "market_cap_gbp_b": 141.564,
+      "market_cap_gbp_b": 141.56,
       "market_cap_usd_b": 183.093,
       "beta": 1.189,
       "pe_ratio": 17.96,
@@ -1069,47 +1069,47 @@
       "short_pct": 4.02,
       "analyst": "buy",
       "analyst_score": 1.54,
-      "vol_1d": 3967500,
-      "vol_1w": 17663000,
-      "vol_1m": 77236000,
+      "vol_1d": 1010359,
+      "vol_1w": 15295659,
+      "vol_1m": 74547959,
       "news": [
         {
-          "title": "Could Data Center Delays Change The Case For GE Vernova Stock?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/could-data-center-delays-change-012350863.html",
-          "published": 1796952230,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+          "title": "If GE Vernova Hits Its $250 Billion Backlog Target, Here's What a $10,000 Investment Could Be Worth by 2030.",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
-          "published": 1796950472,
-          "sentiment": 0.494
-        },
-        {
-          "title": "Prediction: 2 AI Power Stocks That Will Be Worth More at the End of 2027 Than They Are Today",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/10/prediction-2-ai-power-stocks-that-will-be-worth-more-at-the-end-of-2027-than-they-are-today/",
-          "published": 1796946602,
+          "url": "https://www.fool.com/investing/2026/12/11/if-ge-vernova-hits-its-usd250-billion-backlog-target-here-s-what-a-usd10-000-investment-could-be-worth-by-2030/",
+          "published": 1796996281,
           "sentiment": 0.226
         },
         {
-          "title": "Nscale\u2019s Data-Center Pause Spreads the AI Pain",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/ai-nscale-neocloud-industrials-manufacturing-stocks-e4649cc3?siteid=yhoof2&yptr=yahoo",
-          "published": 1796941740,
-          "sentiment": -0.511
+          "title": "Does GE Vernova Stock Have A Future?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/gev/articles/634030/does-ge-vernova-stock-have-a-future/2026-12-11",
+          "published": 1796996242,
+          "sentiment": 0.0
         },
         {
-          "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220003130.html",
-          "published": 1796940003,
+          "title": "Bloom Energy Stock Is Up Over 83%. Here\u2019s the Next Price Target",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/11/bloom-energy-stock-is-up-over-83-heres-the-next-price-target/",
+          "published": 1796993253,
+          "sentiment": 0.273
+        },
+        {
+          "title": "GE Vernova Dropped 18% in a Week as JPMorgan Flags \u201cPeaking Power Orders.\u201d Time to Sell, or Load Up?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/ge-vernova-dropped-18-in-a-week-as-jpmorgan-flags-peaking-power-orders-time-to-sell-or-load-up?ref=yahoofinance&tlnk=yf-261211-295cpqh3",
+          "published": 1796987775,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
+          "published": 1796986840,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.042,
+      "news_sentiment": 0.1,
       "markets": [
         "sp500"
       ],
@@ -1121,25 +1121,25 @@
       "t212": "yes",
       "isin": "US36828A1016",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "BWXT",
       "company_name": "BWX Technologies",
       "category": "smr",
       "exchange": "NYSE",
-      "price_gbp": 97.61,
-      "price_usd": 126.24,
-      "change_1d": -6.58,
-      "change_1w": -4.34,
-      "change_1m": -0.09,
-      "change_ytd": -26.48,
-      "return_1yr": -29,
+      "price_gbp": 98.76,
+      "price_usd": 127.73,
+      "change_1d": 1.18,
+      "change_1w": -2.52,
+      "change_1m": 1.86,
+      "change_ytd": -25.61,
+      "return_1yr": -30,
       "low_gbp": 83.63,
       "low_usd": 108.17,
       "high_gbp": 186.97,
       "high_usd": 241.82,
-      "bar_pct": 14,
+      "bar_pct": 15,
       "market_cap_gbp_b": 8.943,
       "market_cap_usd_b": 11.567,
       "beta": 0.751,
@@ -1149,10 +1149,17 @@
       "short_pct": 5.18,
       "analyst": "buy",
       "analyst_score": 1.53,
-      "vol_1d": 1182300,
-      "vol_1w": 6783200,
-      "vol_1m": 26750200,
+      "vol_1d": 126202,
+      "vol_1w": 5557902,
+      "vol_1m": 25885902,
       "news": [
+        {
+          "title": "Can Nuclear Power Unlock a New Growth Avenue for Intuitive Machines?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/energy/articles/nuclear-power-unlock-growth-avenue-132500615.html",
+          "published": 1796995500,
+          "sentiment": 0.382
+        },
         {
           "title": "Why Is Astronics (ATRO) Up 9.3% Since Last Earnings Report?",
           "publisher": "Zacks",
@@ -1180,16 +1187,9 @@
           "url": "https://finance.yahoo.com/energy/articles/bwx-technologies-bwxt-secured-haleu-031714621.html",
           "published": 1796354234,
           "sentiment": 0.402
-        },
-        {
-          "title": "BWX Technologies (BWXT) Stock Fair Value Edges Lower As Analysts Reset Expectations",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bwx-technologies-bwxt-stock-fair-021424066.html",
-          "published": 1796350464,
-          "sentiment": 0.361
         }
       ],
-      "news_sentiment": 0.233,
+      "news_sentiment": 0.237,
       "markets": [],
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
@@ -1199,22 +1199,22 @@
       "t212": "yes",
       "isin": "US05605H1005",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "SMR",
       "company_name": "NuScale Power",
       "category": "smr",
       "exchange": "NYSE",
-      "price_gbp": 2.15,
-      "price_usd": 2.78,
-      "change_1d": -9.45,
-      "change_1w": -28.9,
-      "change_1m": -46.74,
-      "change_ytd": -80.38,
-      "return_1yr": -86,
-      "low_gbp": 2.14,
-      "low_usd": 2.77,
+      "price_gbp": 2.19,
+      "price_usd": 2.84,
+      "change_1d": 1.98,
+      "change_1w": -20.37,
+      "change_1m": -45.79,
+      "change_ytd": -79.99,
+      "return_1yr": -87,
+      "low_gbp": 2.12,
+      "low_usd": 2.74,
       "high_gbp": 17.23,
       "high_usd": 22.29,
       "bar_pct": 1,
@@ -1227,10 +1227,17 @@
       "short_pct": 26.62,
       "analyst": "hold",
       "analyst_score": 2.89,
-      "vol_1d": 29738500,
-      "vol_1w": 167648000,
-      "vol_1m": 654736300,
+      "vol_1d": 5964564,
+      "vol_1w": 133518464,
+      "vol_1m": 624237564,
       "news": [
+        {
+          "title": "Wedbush Sees 10% Downside in NuScale Power. The Stock Already Trades Below Its Cash",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/wedbush-sees-10-downside-in-nuscale-power-the-stock-already-trades-below-its-cash?ref=yahoofinance&tlnk=yf-261211-j9r3q84f",
+          "published": 1797001533,
+          "sentiment": -0.25
+        },
         {
           "title": "Does NuScale Power (SMR) Romania Milestone Offset Delays At Its Flagship SMR Project?",
           "publisher": "Simply Wall St.",
@@ -1258,16 +1265,9 @@
           "url": "https://www.tikr.com/blog/oklo-sinks-7-as-hot-inflation-and-a-fed-hike-hit-rate-sensitive-nuclear-stocks?ref=yahoofinance&tlnk=yf-261210-qqp94ch2",
           "published": 1796938859,
           "sentiment": 0.0
-        },
-        {
-          "title": "NuScale Sinks 8% on BofA Downgrade After Romania Loss: Northland Calls It \u201cDisappointing, but Not Unexpected\u201d",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/nuscale-sinks-8-on-bofa-downgrade-after-romania-loss-northland-calls-it-disappointing-but-not-unexpected?ref=yahoofinance&tlnk=yf-261210-xp4p2gqh",
-          "published": 1796933411,
-          "sentiment": -0.166
         }
       ],
-      "news_sentiment": -0.022,
+      "news_sentiment": -0.039,
       "markets": [],
       "sector": "Industrials",
       "industry": "Specialty Industrial Machinery",
@@ -1277,7 +1277,7 @@
       "t212": "yes",
       "isin": "US67079K1007",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -1285,12 +1285,12 @@
       "company_name": "Oklo Inc",
       "category": "smr",
       "exchange": "NYSE",
-      "price_gbp": 14.23,
-      "price_usd": 18.4,
-      "change_1d": -6.6,
-      "change_1w": -19.01,
-      "change_1m": -26.66,
-      "change_ytd": -74.36,
+      "price_gbp": 14.31,
+      "price_usd": 18.51,
+      "change_1d": 0.6,
+      "change_1w": -6.33,
+      "change_1m": -28.42,
+      "change_ytd": -74.21,
       "return_1yr": -82,
       "low_gbp": 13.36,
       "low_usd": 17.28,
@@ -1306,10 +1306,17 @@
       "short_pct": 20.79,
       "analyst": "buy",
       "analyst_score": 2.04,
-      "vol_1d": 7283700,
-      "vol_1w": 43537000,
-      "vol_1m": 172083200,
+      "vol_1d": 1689525,
+      "vol_1w": 36005725,
+      "vol_1m": 163771725,
       "news": [
+        {
+          "title": "Wedbush Sees 10% Downside in NuScale Power. The Stock Already Trades Below Its Cash",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/wedbush-sees-10-downside-in-nuscale-power-the-stock-already-trades-below-its-cash?ref=yahoofinance&tlnk=yf-261211-j9r3q84f",
+          "published": 1797001533,
+          "sentiment": -0.25
+        },
         {
           "title": "As Oklo Signs a New Nuclear Battery Power Deal, Here\u2019s How You Should Play OKLO Stock",
           "publisher": "Barchart",
@@ -1337,16 +1344,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/isotope-supply-deal-might-change-161114570.html",
           "published": 1796919074,
           "sentiment": 0.0
-        },
-        {
-          "title": "Could Fervo Energy Actually Climb 47%? Or Is UBS Totally Wrong?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/could-fervo-energy-actually-climb-40-or-is-ubs-totally-wrong?ref=yahoofinance&tlnk=yf-261210-pmp4rw93",
-          "published": 1796915326,
-          "sentiment": -0.393
         }
       ],
-      "news_sentiment": -0.044,
+      "news_sentiment": -0.015,
       "markets": [],
       "sector": "Utilities",
       "industry": "Utilities - Independent Power Producers",
@@ -1356,7 +1356,7 @@
       "t212": "yes",
       "isin": "US02156V1098",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -1364,17 +1364,17 @@
       "company_name": "NANO Nuclear Energy",
       "category": "smr",
       "exchange": "NASDAQ",
-      "price_gbp": 5.42,
-      "price_usd": 7.01,
-      "change_1d": -8.72,
-      "change_1w": -29.62,
-      "change_1m": -39.46,
-      "change_ytd": -70.8,
-      "return_1yr": -81,
-      "low_gbp": 5.4,
-      "low_usd": 6.98,
-      "high_gbp": 30.83,
-      "high_usd": 39.87,
+      "price_gbp": 5.5,
+      "price_usd": 7.11,
+      "change_1d": 1.43,
+      "change_1w": -17.04,
+      "change_1m": -38.65,
+      "change_ytd": -70.39,
+      "return_1yr": -82,
+      "low_gbp": 5.3,
+      "low_usd": 6.85,
+      "high_gbp": 30.04,
+      "high_usd": 38.86,
       "bar_pct": 1,
       "market_cap_gbp_b": 0.293,
       "market_cap_usd_b": 0.379,
@@ -1385,9 +1385,9 @@
       "short_pct": 35.93,
       "analyst": "buy",
       "analyst_score": 1.56,
-      "vol_1d": 2253400,
-      "vol_1w": 13632400,
-      "vol_1m": 47619800,
+      "vol_1d": 446304,
+      "vol_1w": 11412504,
+      "vol_1m": 46784804,
       "news": [
         {
           "title": "NNE Hits a 52-Week Low: Is Investor Patience Running Out?",
@@ -1435,7 +1435,7 @@
       "t212": "yes",
       "isin": "US63010H1086",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -1443,20 +1443,20 @@
       "company_name": "Cameco Corporation",
       "category": "uranium",
       "exchange": "NYSE",
-      "price_gbp": 48.4,
-      "price_usd": 62.6,
-      "change_1d": -5.02,
-      "change_1w": -8.04,
-      "change_1m": -13.87,
-      "change_ytd": -31.4,
+      "price_gbp": 49.15,
+      "price_usd": 63.58,
+      "change_1d": 1.56,
+      "change_1w": -3.75,
+      "change_1m": -14.23,
+      "change_ytd": -30.33,
       "return_1yr": -33,
       "low_gbp": 43.88,
       "low_usd": 56.75,
       "high_gbp": 104.56,
       "high_usd": 135.24,
-      "bar_pct": 7,
+      "bar_pct": 9,
       "market_cap_gbp_b": 21.08,
-      "market_cap_usd_b": 27.264,
+      "market_cap_usd_b": 27.265,
       "beta": 1.171,
       "pe_ratio": 94.85,
       "avg_volume_m": 3.65,
@@ -1464,10 +1464,24 @@
       "short_pct": null,
       "analyst": "buy",
       "analyst_score": 1.52,
-      "vol_1d": 3071300,
-      "vol_1w": 14118700,
-      "vol_1m": 75095300,
+      "vol_1d": 825188,
+      "vol_1w": 10485188,
+      "vol_1m": 72856588,
       "news": [
+        {
+          "title": "\u201cNationalizing 41 American Companies,\u201d Including a Cut of Nvidia\u2019s Profits, Worries Mike Pence. Nvidia Holders Should Too",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/nationalizing-41-american-companies-including-a-cut-of-nvidias-profits-worries-mike-pence-nvidia-holders-should-too?ref=yahoofinance&tlnk=yf-261211-737mq7xr",
+          "published": 1797001181,
+          "sentiment": -0.25
+        },
+        {
+          "title": "Cameco Is Down 33% in a Year. AI Isn\u2019t \u201ca Load-Bearing Assumption,\u201d Says Its CEO. Time to Load Up?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc",
+          "published": 1796986683,
+          "sentiment": 0.0
+        },
         {
           "title": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand \u201cThe Strongest We Have Seen in Decades\u201d",
           "publisher": "TIKR",
@@ -1488,23 +1502,9 @@
           "url": "https://www.wsj.com/finance/investing/ai-selloff-creates-opportunity-in-uranium-stocks-d3a83d19?siteid=yhoof2&yptr=yahoo",
           "published": 1796898600,
           "sentiment": 0.599
-        },
-        {
-          "title": "Cameco Has Lost Half Its Value Since January. Wall Street Still Sees $114",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/cameco-has-lost-half-its-value-since-january-wall-street-still-sees-114?ref=yahoofinance&tlnk=yf-261210-j62pfpjp",
-          "published": 1796880009,
-          "sentiment": 0.026
-        },
-        {
-          "title": "Cameco Trades at 49x Forward Earnings. Is It a Buy Before 2027?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/cameco-trades-at-49x-forward-earnings-is-it-a-buy-before-2027?ref=yahoofinance&tlnk=yf-261209-2p2xrg9m",
-          "published": 1796844949,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.182,
+      "news_sentiment": 0.127,
       "markets": [],
       "sector": "Energy",
       "industry": "Uranium",
@@ -1514,20 +1514,20 @@
       "t212": "yes",
       "isin": "CA13321L1085",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "UEC",
       "company_name": "Uranium Energy Corp",
       "category": "uranium",
       "exchange": "NYSE",
-      "price_gbp": 3.9,
+      "price_gbp": 3.91,
       "price_usd": 5.05,
-      "change_1d": -15.83,
-      "change_1w": -21.58,
-      "change_1m": -29.57,
-      "change_ytd": -56.76,
-      "return_1yr": -61,
+      "change_1d": 0.1,
+      "change_1w": -16.86,
+      "change_1m": -30.08,
+      "change_ytd": -56.72,
+      "return_1yr": -64,
       "low_gbp": 3.8,
       "low_usd": 4.92,
       "high_gbp": 15.73,
@@ -1542,10 +1542,24 @@
       "short_pct": 17.66,
       "analyst": "buy",
       "analyst_score": 1.73,
-      "vol_1d": 27473500,
-      "vol_1w": 82463300,
-      "vol_1m": 238651300,
+      "vol_1d": 3116417,
+      "vol_1w": 73466717,
+      "vol_1m": 235933217,
       "news": [
+        {
+          "title": "Cameco Is Down 33% in a Year. AI Isn\u2019t \u201ca Load-Bearing Assumption,\u201d Says Its CEO. Time to Load Up?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/cameco-is-down-33-in-a-year-ai-isnt-a-load-bearing-assumption-says-its-ceo-time-to-load-up?ref=yahoofinance&tlnk=yf-261211-m8m5w8hc",
+          "published": 1796986683,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Uranium Energy (UEC) Q1 2027 Earnings Call Transcript",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/earnings/call-transcripts/2026/12/11/uranium-energy-uec-q1-2027-earnings-call-transcript/",
+          "published": 1796975107,
+          "sentiment": 0.273
+        },
         {
           "title": "Uranium Energy (UEC) Plunges 16%. These Figures Spooked Investors",
           "publisher": "Insider Monkey",
@@ -1566,23 +1580,9 @@
           "url": "https://finance.yahoo.com/news/uranium-energy-corp-uec-q1-182023653.html",
           "published": 1796926823,
           "sentiment": 0.572
-        },
-        {
-          "title": "Cameco Falls 4% as Uranium Stocks Slide Despite Demand \u201cThe Strongest We Have Seen in Decades\u201d",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/cameco-falls-4-as-uranium-stocks-slide-despite-demand-the-strongest-we-have-seen-in-decades?ref=yahoofinance&tlnk=yf-261210-hgpv8cf2",
-          "published": 1796920517,
-          "sentiment": -0.258
-        },
-        {
-          "title": "Uranium Energy\u2019s Production Shortfall Sends Its Stock Tumbling",
-          "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/uranium-energys-earnings-stock-price-3d35b9bb?siteid=yhoof2&yptr=yahoo",
-          "published": 1796920260,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.172,
+      "news_sentiment": 0.278,
       "markets": [],
       "sector": "Energy",
       "industry": "Uranium",
@@ -1592,23 +1592,23 @@
       "t212": "yes",
       "isin": "US9168961038",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "LEU",
       "company_name": "Centrus Energy",
       "category": "uranium",
       "exchange": "NYSE",
-      "price_gbp": 57.41,
-      "price_usd": 74.25,
-      "change_1d": -7.23,
-      "change_1w": -18.37,
-      "change_1m": -32.42,
-      "change_ytd": -69.41,
-      "return_1yr": -72,
-      "low_gbp": 55.11,
-      "low_usd": 71.28,
-      "high_gbp": 267.21,
+      "price_gbp": 56.14,
+      "price_usd": 72.61,
+      "change_1d": -2.21,
+      "change_1w": -13.04,
+      "change_1m": -35.27,
+      "change_ytd": -70.09,
+      "return_1yr": -73,
+      "low_gbp": 54.52,
+      "low_usd": 70.52,
+      "high_gbp": 267.2,
       "high_usd": 345.6,
       "bar_pct": 1,
       "market_cap_gbp_b": 1.184,
@@ -1620,9 +1620,9 @@
       "short_pct": 30.56,
       "analyst": "buy",
       "analyst_score": 1.71,
-      "vol_1d": 667400,
-      "vol_1w": 5116800,
-      "vol_1m": 15746400,
+      "vol_1d": 218157,
+      "vol_1w": 4696257,
+      "vol_1m": 15209557,
       "news": [
         {
           "title": "Is UBS Wrong to Keep Cutting Oklo? Wall Street Still Sees $55",
@@ -1670,27 +1670,27 @@
       "t212": "yes",
       "isin": "US15643U1043",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "VRT",
       "company_name": "Vertiv Holdings",
       "category": "power-infra",
       "exchange": "NYSE",
-      "price_gbp": 131.8,
-      "price_usd": 170.46,
-      "change_1d": -7.87,
-      "change_1w": -17.07,
-      "change_1m": -12.19,
-      "change_ytd": 5.35,
-      "return_1yr": -6,
+      "price_gbp": 130.73,
+      "price_usd": 169.09,
+      "change_1d": -0.81,
+      "change_1w": -11.72,
+      "change_1m": -18.08,
+      "change_ytd": 4.5,
+      "return_1yr": -5,
       "low_gbp": 114.29,
       "low_usd": 147.82,
-      "high_gbp": 293.76,
+      "high_gbp": 293.75,
       "high_usd": 379.93,
-      "bar_pct": 10,
-      "market_cap_gbp_b": 50.75,
-      "market_cap_usd_b": 65.638,
+      "bar_pct": 9,
+      "market_cap_gbp_b": 50.748,
+      "market_cap_usd_b": 65.637,
       "beta": 2.164,
       "pe_ratio": 31.86,
       "avg_volume_m": 6.6,
@@ -1698,47 +1698,47 @@
       "short_pct": 3.75,
       "analyst": "strong_buy",
       "analyst_score": 1.44,
-      "vol_1d": 6015300,
-      "vol_1w": 29057300,
-      "vol_1m": 132525700,
+      "vol_1d": 1002080,
+      "vol_1w": 24034780,
+      "vol_1m": 126529380,
       "news": [
+        {
+          "title": "FPS Plunges 26.6% in 3 Months: Time to Buy, Sell or Hold the Stock?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fps-plunges-26-6-3-135600032.html",
+          "published": 1796997360,
+          "sentiment": 0.0
+        },
+        {
+          "title": "What Explains The Drop In Vertiv Stock?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/vrt/articles/634209/what-explains-the-drop-in-vertiv-stock/2026-12-11",
+          "published": 1796994017,
+          "sentiment": -0.273
+        },
+        {
+          "title": "CoreWeave Stock Falls 6% As A Builder Pauses. Who's Next?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/crwv/articles/633677/coreweave-stock-falls-3-as-a-builder-pauses-who-s-next/2026-12-11",
+          "published": 1796986840,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
+          "published": 1796986840,
+          "sentiment": 0.0
+        },
         {
           "title": "Vertiv Sinks 8%, Nebius Down as Nvidia Warns of Delays at AI Data Center Builders",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/vertiv-sinks-8-nebius-down-as-nvidia-warns-of-delays-at-ai-data-center-builders?ref=yahoofinance&tlnk=yf-261210-4f223mpc",
           "published": 1796938979,
           "sentiment": -0.103
-        },
-        {
-          "title": "Bloom Energy Sinks 7% as Nvidia Warns AI Builders Face Trouble \u201cSecuring Land and Power\u201d",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/bloom-energy-sinks-7-as-nvidia-warns-ai-builders-face-trouble-securing-land-and-power?ref=yahoofinance&tlnk=yf-261210-3wxrpw46",
-          "published": 1796938937,
-          "sentiment": -0.25
-        },
-        {
-          "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9",
-          "published": 1796935239,
-          "sentiment": 0.599
-        },
-        {
-          "title": "Vertiv Stocks Fall 3.07% Even as GuruFocus Gives It a Perfect Valuation Rank",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/vertiv-stocks-fall-3-07-182752404.html",
-          "published": 1796927272,
-          "sentiment": 0.572
-        },
-        {
-          "title": "Musk Says Digital Intelligence Will Be \u201cQuadrillions More Than Human.\u201d Nvidia and SpaceX Sell the Compute",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/musk-says-digital-intelligence-will-be-quadrillions-more-than-human-nvidia-and-spacex-sell-the-compute?ref=yahoofinance&tlnk=yf-261210-fhvhw3vw",
-          "published": 1796916078,
-          "sentiment": 0.477
         }
       ],
-      "news_sentiment": 0.259,
+      "news_sentiment": -0.075,
       "markets": [
         "sp500"
       ],
@@ -1750,26 +1750,26 @@
       "t212": "yes",
       "isin": "US92537N1081",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "ETN",
       "company_name": "Eaton Corporation",
       "category": "power-infra",
       "exchange": "NYSE",
-      "price_gbp": 247.36,
-      "price_usd": 319.93,
-      "change_1d": -4.94,
-      "change_1w": -10.13,
-      "change_1m": -9.68,
-      "change_ytd": 1.6,
-      "return_1yr": -8,
-      "low_gbp": 233.06,
+      "price_gbp": 248.71,
+      "price_usd": 321.67,
+      "change_1d": 0.55,
+      "change_1w": -6.16,
+      "change_1m": -10.8,
+      "change_ytd": 2.15,
+      "return_1yr": -7,
+      "low_gbp": 233.05,
       "low_usd": 301.43,
-      "high_gbp": 369.58,
+      "high_gbp": 369.57,
       "high_usd": 478.0,
-      "bar_pct": 10,
-      "market_cap_gbp_b": 96.101,
+      "bar_pct": 11,
+      "market_cap_gbp_b": 96.098,
       "market_cap_usd_b": 124.293,
       "beta": 1.165,
       "pe_ratio": 32.88,
@@ -1778,10 +1778,31 @@
       "short_pct": 2.2,
       "analyst": "buy",
       "analyst_score": 1.68,
-      "vol_1d": 2490200,
-      "vol_1w": 13089500,
-      "vol_1m": 59175800,
+      "vol_1d": 329441,
+      "vol_1w": 11100141,
+      "vol_1m": 57076141,
       "news": [
+        {
+          "title": "Which AI data center stocks are best positioned to outperform into 2027?",
+          "publisher": "Investing.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/ai-data-center-stocks-best-141852478.html",
+          "published": 1796998732,
+          "sentiment": 0.637
+        },
+        {
+          "title": "FPS Plunges 26.6% in 3 Months: Time to Buy, Sell or Hold the Stock?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/fps-plunges-26-6-3-135600032.html",
+          "published": 1796997360,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Investors Heavily Search Eaton Corporation, PLC (ETN): Here is What You Need to Know",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-eaton-corporation-130002534.html",
+          "published": 1796994002,
+          "sentiment": 0.0
+        },
         {
           "title": "Opinion: 31x Earnings Would Put GE Vernova Stock Back at $1,175. Its Average Since 2024 Is 52x",
           "publisher": "TIKR",
@@ -1795,30 +1816,9 @@
           "url": "https://www.trefis.com/stock/etn/articles/633540/what-has-the-market-missed-in-eaton-stock-s-drop/2026-12-10",
           "published": 1796920523,
           "sentiment": -0.511
-        },
-        {
-          "title": "Powell Crosses 50-Day SMA: Should You Buy the Stock Now?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/powell-crosses-50-day-sma-131600676.html",
-          "published": 1796908560,
-          "sentiment": 0.0
-        },
-        {
-          "title": "How Unusual Is Powell's Latest Operating Margin?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/powl/articles/632478/how-unusual-is-powell-s-latest-operating-margin/2026-12-10",
-          "published": 1796903087,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Did Hydrogen Funding Just Shift Airbus' (ENXTPA:AIR) Investment Narrative?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/did-hydrogen-funding-just-shift-062541441.html",
-          "published": 1796883941,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.102,
+      "news_sentiment": 0.025,
       "markets": [
         "sp500"
       ],
@@ -1830,25 +1830,25 @@
       "t212": "yes",
       "isin": "IE00B8KQN827",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "POWL",
       "company_name": "Powell Industries",
       "category": "power-infra",
       "exchange": "NASDAQ",
-      "price_gbp": 113.93,
-      "price_usd": 147.35,
-      "change_1d": -11.98,
-      "change_1w": -19.54,
-      "change_1m": 6.68,
-      "change_ytd": 38.93,
-      "return_1yr": 23,
+      "price_gbp": 115.59,
+      "price_usd": 149.5,
+      "change_1d": 1.46,
+      "change_1w": -11.46,
+      "change_1m": 2.53,
+      "change_ytd": 40.96,
+      "return_1yr": 24,
       "low_gbp": 80.15,
       "low_usd": 103.67,
       "high_gbp": 253.6,
       "high_usd": 328.0,
-      "bar_pct": 19,
+      "bar_pct": 20,
       "market_cap_gbp_b": 4.154,
       "market_cap_usd_b": 5.373,
       "beta": 1.223,
@@ -1858,10 +1858,24 @@
       "short_pct": 12.39,
       "analyst": "buy",
       "analyst_score": 2.5,
-      "vol_1d": 1184800,
-      "vol_1w": 3690300,
-      "vol_1m": 17699100,
+      "vol_1d": 119524,
+      "vol_1w": 3164224,
+      "vol_1m": 17299724,
       "news": [
+        {
+          "title": "Caterpillar Stock Falls Nearly 8% On An AI Pause. Its Power Line Is Nearly 17% Of Sales.",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/cat/articles/633765/caterpillar-stock-falls-6-on-an-ai-pause-its-power-line-is-17-of-sales/2026-12-11",
+          "published": 1796986840,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Earnings Upgrades Put Powell Industries Stock In Focus",
+          "publisher": "Simply Wall St.",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/earnings-upgrades-put-powell-industries-091231557.html",
+          "published": 1796980351,
+          "sentiment": 0.0
+        },
         {
           "title": "Powell Industries (POWL) Suffers a Larger Drop Than the General Market: Key Insights",
           "publisher": "Zacks",
@@ -1882,20 +1896,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/does-powell-industries-powl-potential-135501991.html",
           "published": 1796910901,
           "sentiment": 0.0
-        },
-        {
-          "title": "Is NN (NNBR) Outperforming Other Industrial Products Stocks This Year?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nn-nnbr-outperforming-other-industrial-134003331.html",
-          "published": 1796910003,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Powell Crosses 50-Day SMA: Should You Buy the Stock Now?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/powell-crosses-50-day-sma-131600676.html",
-          "published": 1796908560,
-          "sentiment": 0.0
         }
       ],
       "news_sentiment": -0.127,
@@ -1908,26 +1908,26 @@
       "t212": "yes",
       "isin": "US7391281067",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "EQIX",
       "company_name": "Equinix",
       "category": "dc-operators",
       "exchange": "NASDAQ",
-      "price_gbp": 756.46,
-      "price_usd": 978.38,
-      "change_1d": -3.66,
-      "change_1w": -3.78,
-      "change_1m": -6.35,
-      "change_ytd": 30.3,
-      "return_1yr": 36,
-      "low_gbp": 562.06,
+      "price_gbp": 763.67,
+      "price_usd": 987.72,
+      "change_1d": 0.95,
+      "change_1w": -2.64,
+      "change_1m": -7.06,
+      "change_ytd": 31.54,
+      "return_1yr": 34,
+      "low_gbp": 562.05,
       "low_usd": 726.95,
-      "high_gbp": 872.67,
+      "high_gbp": 872.65,
       "high_usd": 1128.68,
-      "bar_pct": 63,
-      "market_cap_gbp_b": 74.881,
+      "bar_pct": 65,
+      "market_cap_gbp_b": 74.879,
       "market_cap_usd_b": 96.848,
       "beta": 0.965,
       "pe_ratio": 59.62,
@@ -1936,10 +1936,17 @@
       "short_pct": 2.28,
       "analyst": "strong_buy",
       "analyst_score": 1.48,
-      "vol_1d": 363800,
-      "vol_1w": 2579100,
-      "vol_1m": 14795600,
+      "vol_1d": 60691,
+      "vol_1w": 2186091,
+      "vol_1m": 14061591,
       "news": [
+        {
+          "title": "Data Center ETFs to Benefit From US Crackdown on China's Access to Chips",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/data-center-etfs-benefit-us-132300005.html",
+          "published": 1796995380,
+          "sentiment": 0.459
+        },
         {
           "title": "3 AI Infrastructure Stocks Retail Investors Are Watching After New Data Center Buildout Plans",
           "publisher": "Simply Wall St.",
@@ -1967,16 +1974,9 @@
           "url": "https://stocktwits.com/news-articles/markets/equity/amat-anet-eqix-stocks-make-td-cowen-2027-best-ideas-list-on-ai-infrastructure-bets/cN50MvTR9Hk",
           "published": 1796745705,
           "sentiment": 0.637
-        },
-        {
-          "title": "Where Does Your Claude Question Go?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/d/articles/631685/where-does-your-claude-question-go/2026-12-08",
-          "published": 1796730526,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.127,
+      "news_sentiment": 0.219,
       "markets": [
         "sp500"
       ],
@@ -1988,27 +1988,27 @@
       "t212": "yes",
       "isin": "US29444U7000",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "DLR",
       "company_name": "Digital Realty",
       "category": "dc-operators",
       "exchange": "NYSE",
-      "price_gbp": 125.1,
-      "price_usd": 161.8,
-      "change_1d": -5.14,
-      "change_1w": -5.52,
-      "change_1m": -10.55,
-      "change_ytd": 6.72,
-      "return_1yr": 4,
+      "price_gbp": 125.89,
+      "price_usd": 162.82,
+      "change_1d": 0.63,
+      "change_1w": -3.89,
+      "change_1m": -10.11,
+      "change_ytd": 7.4,
+      "return_1yr": 5,
       "low_gbp": 113.06,
       "low_usd": 146.23,
       "high_gbp": 160.93,
       "high_usd": 208.14,
-      "bar_pct": 25,
-      "market_cap_gbp_b": 48.163,
-      "market_cap_usd_b": 62.292,
+      "bar_pct": 27,
+      "market_cap_gbp_b": 48.161,
+      "market_cap_usd_b": 62.291,
       "beta": 1.021,
       "pe_ratio": 66.58,
       "avg_volume_m": 2.38,
@@ -2016,10 +2016,24 @@
       "short_pct": null,
       "analyst": "strong_buy",
       "analyst_score": 1.41,
-      "vol_1d": 2737800,
-      "vol_1w": 10419000,
-      "vol_1m": 54533700,
+      "vol_1d": 174756,
+      "vol_1w": 9188556,
+      "vol_1m": 50657856,
       "news": [
+        {
+          "title": "Data Center ETFs to Benefit From US Crackdown on China's Access to Chips",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/data-center-etfs-benefit-us-132300005.html",
+          "published": 1796995380,
+          "sentiment": 0.459
+        },
+        {
+          "title": "Digital Realty Begins Development of 14MW Malaysian Data Centre With Completion Expected in 2028",
+          "publisher": "InvestorsHub",
+          "url": "https://investorshub.advfn.com/market-news/article/41689/digital-realty-begins-development-of-14mw-malaysian-data-centre-with-completion-expected-in-2028",
+          "published": 1796995123,
+          "sentiment": 0.0
+        },
         {
           "title": "3 AI Infrastructure Stocks Retail Investors Are Watching After New Data Center Buildout Plans",
           "publisher": "Simply Wall St.",
@@ -2040,23 +2054,9 @@
           "url": "https://finance.yahoo.com/technology/articles/applied-digitals-data-center-expansion-150300816.html",
           "published": 1796828580,
           "sentiment": 0.382
-        },
-        {
-          "title": "Is Digital Realty Trust Stock Underperforming the S&P 500?",
-          "publisher": "Barchart",
-          "url": "https://www.barchart.com/story/news/9207999/is-digital-realty-trust-stock-underperforming-the-s-p-500",
-          "published": 1796827957,
-          "sentiment": 0.511
-        },
-        {
-          "title": "DLR Expands Rhine-Ruhr Presence With Data Center Campus Acquisition",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/technology/articles/dlr-expands-rhine-ruhr-presence-143900426.html",
-          "published": 1796827140,
-          "sentiment": 0.103
         }
       ],
-      "news_sentiment": 0.258,
+      "news_sentiment": 0.227,
       "markets": [
         "sp500"
       ],
@@ -2068,26 +2068,26 @@
       "t212": "yes",
       "isin": "US2538681030",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "AMT",
       "company_name": "American Tower",
       "category": "dc-operators",
       "exchange": "NYSE",
-      "price_gbp": 145.37,
-      "price_usd": 188.02,
-      "change_1d": -1.38,
-      "change_1w": 3.43,
-      "change_1m": -1.23,
-      "change_ytd": 10.37,
+      "price_gbp": 146.63,
+      "price_usd": 189.65,
+      "change_1d": 0.86,
+      "change_1w": 0.99,
+      "change_1m": -0.31,
+      "change_ytd": 11.33,
       "return_1yr": 9,
-      "low_gbp": 123.76,
+      "low_gbp": 123.75,
       "low_usd": 160.06,
-      "high_gbp": 156.57,
+      "high_gbp": 156.56,
       "high_usd": 202.5,
-      "bar_pct": 66,
-      "market_cap_gbp_b": 67.419,
+      "bar_pct": 70,
+      "market_cap_gbp_b": 67.417,
       "market_cap_usd_b": 87.197,
       "beta": 0.835,
       "pe_ratio": 26.3,
@@ -2096,10 +2096,17 @@
       "short_pct": 1.65,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 1987900,
-      "vol_1w": 11029600,
-      "vol_1m": 48662500,
+      "vol_1d": 253011,
+      "vol_1w": 8844011,
+      "vol_1m": 47081911,
       "news": [
+        {
+          "title": "Data Center ETFs to Benefit From US Crackdown on China's Access to Chips",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/ai/articles/data-center-etfs-benefit-us-132300005.html",
+          "published": 1796995380,
+          "sentiment": 0.459
+        },
         {
           "title": "Crown Castle on the Rival Threat: \u201cThe Short Answer Is No.\u201d Tower Bears, Take Note",
           "publisher": "TIKR",
@@ -2127,16 +2134,9 @@
           "url": "https://247wallst.com/investing/2026/12/05/4-high-yield-telecom-stocks-retirees-should-buy-next-week-and-none-are-yield-traps/",
           "published": 1796482847,
           "sentiment": 0.0
-        },
-        {
-          "title": "A $400,000 Portfolio in American Tower, Franklin Templeton and Iron Mountain Pays $15,232 a Year in Dividends. Here\u2019s What Happens if One Cuts",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/a-400000-portfolio-in-american-tower-franklin-templeton-and-iron-mountain-pays-15276-a-year-in-dividends-heres-what-happens-if-one-cuts?ref=yahoofinancedividend&tlnk=yf-261204-5jh5qmfc",
-          "published": 1796404892,
-          "sentiment": -0.296
         }
       ],
-      "news_sentiment": 0.03,
+      "news_sentiment": 0.181,
       "markets": [
         "sp500"
       ],
@@ -2148,26 +2148,26 @@
       "t212": "yes",
       "isin": "US03027X1000",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "GOOGL",
       "company_name": "Alphabet (Google)",
       "category": "hyperscalers",
       "exchange": "NASDAQ",
-      "price_gbp": 210.29,
-      "price_usd": 271.98,
-      "change_1d": -3.74,
-      "change_1w": -6.69,
-      "change_1m": -5.29,
-      "change_ytd": -12.87,
+      "price_gbp": 205.7,
+      "price_usd": 266.05,
+      "change_1d": -2.18,
+      "change_1w": -6.71,
+      "change_1m": -9.27,
+      "change_ytd": -14.77,
       "return_1yr": -15,
-      "low_gbp": 203.14,
-      "low_usd": 262.73,
-      "high_gbp": 315.93,
+      "low_gbp": 202.62,
+      "low_usd": 262.07,
+      "high_gbp": 315.92,
       "high_usd": 408.61,
-      "bar_pct": 6,
-      "market_cap_gbp_b": 2585.299,
+      "bar_pct": 3,
+      "market_cap_gbp_b": 2585.232,
       "market_cap_usd_b": 3343.722,
       "beta": 1.197,
       "pe_ratio": 14.36,
@@ -2176,47 +2176,47 @@
       "short_pct": 1.49,
       "analyst": "strong_buy",
       "analyst_score": 1.42,
-      "vol_1d": 34806000,
-      "vol_1w": 153321600,
-      "vol_1m": 766252200,
+      "vol_1d": 13984558,
+      "vol_1w": 138489058,
+      "vol_1m": 754113958,
       "news": [
         {
-          "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
-          "published": 1796970223,
-          "sentiment": 0.0
+          "title": "Nvidia Will Rent, Not Sell, Its Chips to Regional Clouds. That Could Make It \u201cGE Capital 2,\u201d Warns Ed Zitron",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/nvidia-will-rent-not-sell-its-chips-to-regional-clouds-that-could-make-it-ge-capital-2-warns-ed-zitron?ref=yahoofinance&tlnk=yf-261211-g6x5hjh8",
+          "published": 1797002421,
+          "sentiment": -0.103
         },
         {
-          "title": "'Broke This Promise': Google Engineer Quits After 14 Years Over Abandoned Pledge on AI Weapons Ban",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broke-promise-google-engineer-quits-045855684.html",
-          "published": 1796965135,
-          "sentiment": -0.875
+          "title": "Goldman Sachs Plans To Cut Junior Hires By 10% Amid AI Push",
+          "publisher": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/goldman-sachs-ai-hiring-cuts-artificial-intelligence-dow-jones-bank-gs-stock/?src=A00220&yptr=yahoo",
+          "published": 1797001321,
+          "sentiment": -0.273
         },
         {
-          "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
+          "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+          "publisher": "Benzinga Prediction Markets",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "published": 1797001311,
+          "sentiment": 0.459
+        },
+        {
+          "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+          "publisher": "Benzinga Private Markets",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "published": 1797001311,
+          "sentiment": 0.459
+        },
+        {
+          "title": "5 Blue-Chip Stocks Smart Money Is Buying While Retail Investors Fall for This Market Trick",
           "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
-          "published": 1796957157,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Fund manager picks 5 stocks for 2027: Nvidia isn't one of them",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/investing/fund-manager-picks-5-stocks-for-2027-and-nvidia-isnt-one-of-them",
-          "published": 1796952269,
-          "sentiment": 0.0
-        },
-        {
-          "title": "How Investors May Respond To Silicon Labs (SLAB) Virtual Device Testing",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/investors-may-respond-silicon-labs-012350733.html",
-          "published": 1796952230,
-          "sentiment": 0.0
+          "url": "https://finance.yahoo.com/markets/stocks/articles/5-blue-chip-stocks-smart-143548045.html",
+          "published": 1796999748,
+          "sentiment": 0.361
         }
       ],
-      "news_sentiment": -0.175,
+      "news_sentiment": 0.181,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2231,27 +2231,27 @@
       "t212": "yes",
       "isin": "US02079K3059",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "MSFT",
       "company_name": "Microsoft",
       "category": "hyperscalers",
       "exchange": "NASDAQ",
-      "price_gbp": 341.44,
-      "price_usd": 441.6,
-      "change_1d": -3.56,
-      "change_1w": -5.46,
-      "change_1m": -17.01,
-      "change_ytd": -7.93,
-      "return_1yr": -7,
+      "price_gbp": 340.23,
+      "price_usd": 440.05,
+      "change_1d": -0.35,
+      "change_1w": -2.21,
+      "change_1m": -15.39,
+      "change_ytd": -8.25,
+      "return_1yr": -8,
       "low_gbp": 269.99,
       "low_usd": 349.2,
-      "high_gbp": 432.32,
+      "high_gbp": 432.31,
       "high_usd": 559.15,
-      "bar_pct": 44,
-      "market_cap_gbp_b": 2535.572,
-      "market_cap_usd_b": 3279.407,
+      "bar_pct": 43,
+      "market_cap_gbp_b": 2535.507,
+      "market_cap_usd_b": 3279.408,
       "beta": 1.057,
       "pe_ratio": 23.05,
       "avg_volume_m": 24.96,
@@ -2259,47 +2259,47 @@
       "short_pct": 1.08,
       "analyst": "strong_buy",
       "analyst_score": 1.34,
-      "vol_1d": 25791000,
-      "vol_1w": 130248500,
-      "vol_1m": 571626200,
+      "vol_1d": 3522600,
+      "vol_1w": 105557900,
+      "vol_1m": 546072000,
       "news": [
         {
-          "title": "Tech leads fresh rout across Asian markets as AI fears grow",
-          "publisher": "AFP",
-          "url": "https://finance.yahoo.com/markets/world-indices/articles/tech-leads-fresh-rout-across-024052927.html",
-          "published": 1796974915,
-          "sentiment": -0.128
+          "title": "Microsoft Races to Fix Second Major Security Flaw in Days",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/articles/microsoft-races-fix-second-major-150921356.html",
+          "published": 1797001761,
+          "sentiment": 0.401
         },
         {
-          "title": "Is Google Workspace Backup Altering The Investment Case For N-able (NABL)?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/google-workspace-backup-altering-investment-062343291.html",
-          "published": 1796970223,
+          "title": "Goldman Sachs Plans To Cut Junior Hires By 10% Amid AI Push",
+          "publisher": "Investor's Business Daily",
+          "url": "https://www.investors.com/news/goldman-sachs-ai-hiring-cuts-artificial-intelligence-dow-jones-bank-gs-stock/?src=A00220&yptr=yahoo",
+          "published": 1797001321,
+          "sentiment": -0.273
+        },
+        {
+          "title": "Cyberattacks hit Australia, weigh on Huntington Bank stock",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/cyberattacks-hit-australia-weigh-on-huntington-bank-stock-143819589.html",
+          "published": 1796999899,
           "sentiment": 0.0
         },
         {
-          "title": "Tech\u2019s Forward Earnings Estimates Topped 90% Growth, \u201cWhich We Have Just Never Seen Before,\u201d Says Schwab\u2019s Gordon. Can Nvidia Deliver?",
+          "title": "Even in the Worst Case, OpenAI Is a \u201c$40 Billion Revenue Company\u201d Doubling, per a Top VC. Microsoft Can Breathe",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/techs-forward-earnings-estimates-topped-90-growth-which-we-have-just-never-seen-before-says-schwabs-gordon-can-nvidia-deliver?ref=yahoofinance&tlnk=yf-261210-52mxv39h",
-          "published": 1796960411,
-          "sentiment": 0.382
+          "url": "https://www.tikr.com/blog/even-in-the-worst-case-openai-is-a-40-billion-revenue-company-doubling-per-a-top-vc-microsoft-can-breathe?ref=yahoofinance&tlnk=yf-261211-ch8ghp25",
+          "published": 1796999781,
+          "sentiment": -0.511
         },
         {
-          "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
-          "published": 1796957157,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+          "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
-          "published": 1796950472,
-          "sentiment": 0.494
+          "url": "https://www.fool.com/investing/2026/12/11/is-the-ai-bubble-about-to-burst-3-hyperscaler-trends-investors-should-watch-in-2027/",
+          "published": 1796998622,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.15,
+      "news_sentiment": -0.077,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2314,26 +2314,26 @@
       "t212": "yes",
       "isin": "US5949181045",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "AMZN",
       "company_name": "Amazon",
       "category": "hyperscalers",
       "exchange": "NASDAQ",
-      "price_gbp": 193.21,
-      "price_usd": 249.89,
-      "change_1d": -2.97,
-      "change_1w": -3.44,
-      "change_1m": -7.75,
-      "change_ytd": 8.26,
-      "return_1yr": 8,
+      "price_gbp": 196.84,
+      "price_usd": 254.59,
+      "change_1d": 1.88,
+      "change_1w": 0.03,
+      "change_1m": -4.35,
+      "change_ytd": 10.3,
+      "return_1yr": 11,
       "low_gbp": 151.54,
       "low_usd": 196.0,
-      "high_gbp": 222.06,
+      "high_gbp": 222.05,
       "high_usd": 287.2,
-      "bar_pct": 59,
-      "market_cap_gbp_b": 2089.206,
+      "bar_pct": 64,
+      "market_cap_gbp_b": 2089.152,
       "market_cap_usd_b": 2702.095,
       "beta": 1.46,
       "pe_ratio": 19.88,
@@ -2342,47 +2342,47 @@
       "short_pct": 1.03,
       "analyst": "strong_buy",
       "analyst_score": 1.32,
-      "vol_1d": 35268900,
-      "vol_1w": 162893400,
-      "vol_1m": 893089200,
+      "vol_1d": 6065804,
+      "vol_1w": 131204304,
+      "vol_1m": 861211704,
       "news": [
         {
-          "title": "Can Amazon afford to play hardball with New York City?",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/can-amazon-afford-to-play-hardball-with-new-york-city-195404531.html",
-          "published": 1796932444,
-          "sentiment": 0.477
+          "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+          "publisher": "Benzinga Private Markets",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "published": 1797001311,
+          "sentiment": 0.459
         },
         {
-          "title": "Amazon is losing the fight against Mamdani-backed delivery worker bill",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/amazon-is-losing-the-fight-against-mamdani-backed-delivery-worker-bill-183825979.html",
-          "published": 1796927905,
-          "sentiment": -0.542
+          "title": "SpaceX Faces Fresh Competition as Ex-Google CEO Eric Schmidt Lands Massive Amazon Rocket Deal",
+          "publisher": "Benzinga Prediction Markets",
+          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64074235/eric-schmidt-amazon-spacex-rocket-deal?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
+          "published": 1797001311,
+          "sentiment": 0.459
         },
         {
-          "title": "Amazon's rocket deals show why catching up to SpaceX's Starlink will be so hard",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/technology/article/amazons-rocket-deals-show-why-catching-up-to-spacexs-starlink-will-be-so-hard-180122383.html",
-          "published": 1796925682,
-          "sentiment": -0.218
+          "title": "Amazon Is in Talks With SK Hynix and Samsung for Trainium4 Memory. Where\u2019s Micron?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/amazon-trainium4-hbm-sk-hynix-samsung-micron?ref=yahoofinance&tlnk=yf-261211-7qwwrgwf",
+          "published": 1797000723,
+          "sentiment": 0.178
         },
         {
-          "title": "5 Biggest Companies in the World by Market Cap Heading into 2027",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/5-biggest-companies-world-market-024557662.html",
-          "published": 1796957157,
+          "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2026/12/11/is-the-ai-bubble-about-to-burst-3-hyperscaler-trends-investors-should-watch-in-2027/",
+          "published": 1796998622,
           "sentiment": 0.0
         },
         {
-          "title": "Rich Parents Spend $1M on Tutors While Others Spend More at McDonald's and Amazon, Ramit Sethi Says",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/small-business/articles/rich-parents-spend-1m-tutors-020006754.html",
-          "published": 1796954406,
-          "sentiment": 0.649
+          "title": "\u2018We Knew There Were Problems,\u2019 Says Larry Ellison of the $27 Billion VA Health Records Deal. Oracle Is Down 50% in 2026 Ahead of Earnings",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/11/we-knew-there-were-problems-says-larry-ellison-of-the-27-billion-va-health-records-deal-oracle-is-down-50-in-2026-ahead-of-earnings/",
+          "published": 1796998387,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.073,
+      "news_sentiment": 0.219,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2397,26 +2397,26 @@
       "t212": "yes",
       "isin": "US0231351067",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "META",
       "company_name": "Meta Platforms",
       "category": "hyperscalers",
       "exchange": "NASDAQ",
-      "price_gbp": 502.06,
-      "price_usd": 649.34,
-      "change_1d": -0.28,
-      "change_1w": 3.48,
-      "change_1m": 1.24,
-      "change_ytd": -1.38,
-      "return_1yr": 0,
-      "low_gbp": 402.25,
+      "price_gbp": 523.46,
+      "price_usd": 677.04,
+      "change_1d": 4.27,
+      "change_1w": 8.21,
+      "change_1m": 7.68,
+      "change_ytd": 2.83,
+      "return_1yr": 4,
+      "low_gbp": 402.24,
       "low_usd": 520.26,
-      "high_gbp": 602.94,
+      "high_gbp": 602.93,
       "high_usd": 779.82,
-      "bar_pct": 50,
-      "market_cap_gbp_b": 1283.378,
+      "bar_pct": 60,
+      "market_cap_gbp_b": 1283.345,
       "market_cap_usd_b": 1659.87,
       "beta": 1.258,
       "pe_ratio": 21.42,
@@ -2425,47 +2425,47 @@
       "short_pct": 2.68,
       "analyst": "strong_buy",
       "analyst_score": 1.4,
-      "vol_1d": 14842900,
-      "vol_1w": 73581400,
-      "vol_1m": 308708200,
+      "vol_1d": 6276296,
+      "vol_1w": 66223596,
+      "vol_1m": 299355896,
       "news": [
         {
-          "title": "Anthropic CEO flags mounting AI risks, bashes tech CEOs for misunderstanding AI",
-          "publisher": "Investing.com",
-          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-flags-mounting-ai-065626320.html",
-          "published": 1796972186,
-          "sentiment": -0.599
+          "title": "Why Meta will win the AI agent race",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/why-meta-win-ai-agent-120000739.html",
+          "published": 1796990400,
+          "sentiment": 0.586
         },
         {
-          "title": "Meta Platforms (META) is Amongst the Most Promising Names Within the Trillion Dollar Club",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-amongst-most-025202760.html",
-          "published": 1796957522,
-          "sentiment": 0.458
+          "title": "Anthropic CEO Takes Aim at Nvidia CEO With Stark AI Warning",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/anthropic-ceo-takes-aim-nvidia-151830533.html",
+          "published": 1797002310,
+          "sentiment": -0.34
         },
         {
-          "title": "Activists invoke new U.S. law to challenge Meta\u2019s Louisiana data centre",
-          "publisher": "Investing.com",
-          "url": "https://finance.yahoo.com/economy/policy/articles/activists-invoke-u-law-challenge-021909356.html",
-          "published": 1796955549,
-          "sentiment": 0.077
+          "title": "Meta Faces AI Competition as WhatsApp Restrictions Loom",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/meta-faces-ai-competition-whatsapp-150659496.html",
+          "published": 1797001619,
+          "sentiment": -0.226
         },
         {
-          "title": "Constellation Energy vs. GE Vernova: Which Energy Stock Comes Out Ahead?",
+          "title": "Billionaire Paul Marshall\u2019s Marshall Wace Reported a $114 Billion 13F Portfolio, and Nvidia Is Its Largest Individual Stock",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/11/billionaire-paul-marshalls-marshall-wace-reported-a-114-billion-13f-portfolio-and-nvidia-is-its-largest-individual-stock/",
+          "published": 1796999467,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Is the AI Bubble About to Burst? 3 Hyperscaler Trends Investors Should Watch in 2027.",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/10/constellation-energy-vs-ge-vernova-which-energy-stock-comes-out-ahead/",
-          "published": 1796950472,
-          "sentiment": 0.494
-        },
-        {
-          "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
-          "publisher": "CorpGov.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html",
-          "published": 1796939804,
+          "url": "https://www.fool.com/investing/2026/12/11/is-the-ai-bubble-about-to-burst-3-hyperscaler-trends-investors-should-watch-in-2027/",
+          "published": 1796998622,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.086,
+      "news_sentiment": 0.004,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2480,27 +2480,27 @@
       "t212": "yes",
       "isin": "US30303M1027",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "IREN",
       "company_name": "Iris Energy",
       "category": "ai-compute",
       "exchange": "NASDAQ",
-      "price_gbp": 10.62,
-      "price_usd": 13.74,
-      "change_1d": -3.85,
-      "change_1w": -15.71,
-      "change_1m": -30.36,
-      "change_ytd": -63.62,
-      "return_1yr": -69,
+      "price_gbp": 9.79,
+      "price_usd": 12.67,
+      "change_1d": -7.82,
+      "change_1w": -12.53,
+      "change_1m": -39.22,
+      "change_ytd": -66.47,
+      "return_1yr": -71,
       "low_gbp": 8.77,
       "low_usd": 11.34,
       "high_gbp": 54.67,
       "high_usd": 70.71,
-      "bar_pct": 4,
+      "bar_pct": 2,
       "market_cap_gbp_b": 4.508,
-      "market_cap_usd_b": 5.83,
+      "market_cap_usd_b": 5.831,
       "beta": 4.426,
       "pe_ratio": null,
       "avg_volume_m": 62.72,
@@ -2508,47 +2508,47 @@
       "short_pct": 31.68,
       "analyst": "buy",
       "analyst_score": 1.55,
-      "vol_1d": 57800900,
-      "vol_1w": 309407900,
-      "vol_1m": 1741016400,
+      "vol_1d": 31971438,
+      "vol_1w": 263859438,
+      "vol_1m": 1688090838,
       "news": [
         {
-          "title": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won\u2019t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/crwv-nbis-iren-in-focus-broadcom-says-it-won-t-pursue-standalone-neocloud-deals-unless-top-5-chip-customers-are-behind-demand/cN5FxuNR9UY",
-          "published": 1796963455,
-          "sentiment": 0.077
+          "title": "\u2018Wildest Thing\u2019 About Nvidia 10-Q Is That Being CEO For Two Weeks Pays $20 Million: Wall Street Calls Delayed Filing A Relief",
+          "publisher": "Benzinga",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/wildest-thing-nvidia-10-q-143006435.html",
+          "published": 1796999406,
+          "sentiment": 0.296
         },
         {
-          "title": "Applied Digital (APLD) is Taking Another Hit. Here\u2019s What Happened",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/applied-digital-apld-taking-another-031637118.html",
-          "published": 1796958997,
+          "title": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: \u201cDon\u2019t Put Me in the NeoCloud ETF\u201d",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/terawulf-is-down-19-in-a-month-its-ceo-pushes-back-dont-put-me-in-the-neocloud-etf?ref=yahoofinance&tlnk=yf-261211-858mrg6p",
+          "published": 1796998681,
           "sentiment": 0.0
         },
         {
-          "title": "Jim Cramer: Neoclouds Are \u201cthe Most Endangered\u201d in AI. CoreWeave and Nebius Have Nowhere to Hide",
+          "title": "Wall St set for flat open as chip stocks rebound; rate-hike worries linger",
+          "publisher": "Reuters",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/us-stock-futures-inch-lower-104628627.html",
+          "published": 1796996874,
+          "sentiment": -0.421
+        },
+        {
+          "title": "AI Could See \u201ca Lot of Failure in the Sector, Probably Up to CoreWeave,\u201d Without Systemic Damage, per CNBC\u2019s Peterson",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/jim-cramer-neoclouds-are-the-most-endangered-in-ai-coreweave-and-nebius-have-nowhere-to-hide?ref=yahoofinance&tlnk=yf-261210-g8498vv9",
-          "published": 1796953525,
-          "sentiment": 0.133
+          "url": "https://www.tikr.com/blog/ai-could-see-a-lot-of-failure-in-the-sector-probably-up-to-coreweave-without-systemic-damage-per-cnbcs-peterson?ref=yahoofinance&tlnk=yf-261211-w84w26cp",
+          "published": 1796987135,
+          "sentiment": -0.171
         },
         {
-          "title": "Nvidia sends warning on CoreWeave stock after Bank of America nod",
-          "publisher": "TheStreet",
-          "url": "https://www.thestreet.com/investing/stocks/nvidia-sends-warning-on-coreweave-stock-after-bank-of-america-nod",
-          "published": 1796941980,
-          "sentiment": -0.34
-        },
-        {
-          "title": "CoreWeave, Nebius and Iren Shares Fall as Nvidia Flags Neocloud Risks",
-          "publisher": "GuruFocus.com",
-          "url": "https://finance.yahoo.com/technology/ai/articles/coreweave-nebius-iren-shares-fall-203527234.html",
-          "published": 1796934927,
-          "sentiment": 0.026
+          "title": "Debt-Funded AI Build-Out Is \u201cMuch More Sensitive to Interest Rate Hikes,\u201d per Diane Swonk. Oracle and CoreWeave Feel It First",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/debt-funded-ai-build-out-is-much-more-sensitive-to-interest-rate-hikes-per-diane-swonk-oracle-and-coreweave-feel-it-first?ref=yahoofinance&tlnk=yf-261211-mq6qx35v",
+          "published": 1796967818,
+          "sentiment": 0.505
         }
       ],
-      "news_sentiment": -0.021,
+      "news_sentiment": 0.042,
       "markets": [],
       "sector": "Technology",
       "industry": "Data Centers & Crypto Mining",
@@ -2558,7 +2558,7 @@
       "t212": "yes",
       "isin": "AU0000185993",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -2566,18 +2566,18 @@
       "company_name": "Core Scientific",
       "category": "ai-compute",
       "exchange": "NASDAQ",
-      "price_gbp": 8.57,
-      "price_usd": 11.09,
-      "change_1d": -6.33,
-      "change_1w": -12.26,
-      "change_1m": -15.54,
-      "change_ytd": -23.83,
-      "return_1yr": -36,
+      "price_gbp": 8.48,
+      "price_usd": 10.97,
+      "change_1d": -1.13,
+      "change_1w": -6.36,
+      "change_1m": -24.74,
+      "change_ytd": -24.69,
+      "return_1yr": -37,
       "low_gbp": 7.7,
       "low_usd": 9.96,
       "high_gbp": 23.55,
       "high_usd": 30.46,
-      "bar_pct": 6,
+      "bar_pct": 5,
       "market_cap_gbp_b": 2.763,
       "market_cap_usd_b": 3.574,
       "beta": 5.449,
@@ -2587,9 +2587,9 @@
       "short_pct": 26.22,
       "analyst": "strong_buy",
       "analyst_score": 1.32,
-      "vol_1d": 10814600,
-      "vol_1w": 62196400,
-      "vol_1m": 334185600,
+      "vol_1d": 5436418,
+      "vol_1w": 54673118,
+      "vol_1m": 310335518,
       "news": [
         {
           "title": "Core Scientific Stock Turns To AI Data Centers With $1.125b Bridge Loan",
@@ -2637,7 +2637,7 @@
       "t212": "yes",
       "isin": "US21874A1060",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -2645,18 +2645,18 @@
       "company_name": "TeraWulf",
       "category": "ai-compute",
       "exchange": "NASDAQ",
-      "price_gbp": 7.89,
-      "price_usd": 10.2,
-      "change_1d": -8.85,
-      "change_1w": -20.93,
-      "change_1m": -18.79,
-      "change_ytd": -11.23,
-      "return_1yr": -35,
+      "price_gbp": 7.47,
+      "price_usd": 9.66,
+      "change_1d": -5.25,
+      "change_1w": -12.38,
+      "change_1m": -27.66,
+      "change_ytd": -15.88,
+      "return_1yr": -39,
       "low_gbp": 7.0,
       "low_usd": 9.05,
       "high_gbp": 23.07,
       "high_usd": 29.84,
-      "bar_pct": 6,
+      "bar_pct": 3,
       "market_cap_gbp_b": 3.955,
       "market_cap_usd_b": 5.115,
       "beta": 4.236,
@@ -2666,10 +2666,17 @@
       "short_pct": 32.91,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 42235500,
-      "vol_1w": 237046900,
-      "vol_1m": 961822000,
+      "vol_1d": 17305155,
+      "vol_1w": 190002455,
+      "vol_1m": 929540155,
       "news": [
+        {
+          "title": "TeraWulf Is Down 19% in a Month. Its CEO Pushes Back: \u201cDon\u2019t Put Me in the NeoCloud ETF\u201d",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/terawulf-is-down-19-in-a-month-its-ceo-pushes-back-dont-put-me-in-the-neocloud-etf?ref=yahoofinance&tlnk=yf-261211-858mrg6p",
+          "published": 1796998681,
+          "sentiment": 0.0
+        },
         {
           "title": "Applied Digital (APLD) is Taking Another Hit. Here\u2019s What Happened",
           "publisher": "Insider Monkey",
@@ -2697,13 +2704,6 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/terawulf-wulf-run-ahead-sales-181129189.html",
           "published": 1796926289,
           "sentiment": 0.402
-        },
-        {
-          "title": "Learn Why The Bull Case For TeraWulf (WULF) Could Change Following Google Rent Backstop",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/learn-why-bull-case-terawulf-160823950.html",
-          "published": 1796918903,
-          "sentiment": 0.0
         }
       ],
       "news_sentiment": 0.026,
@@ -2716,7 +2716,7 @@
       "t212": "yes",
       "isin": "US88080T1043",
       "currency": "USD",
-      "price_as_of": "2026-12-10",
+      "price_as_of": "2026-12-11",
       "speculative": true
     },
     {
@@ -2724,18 +2724,18 @@
       "company_name": "Hut 8 Mining",
       "category": "ai-compute",
       "exchange": "NASDAQ",
-      "price_gbp": 45.79,
-      "price_usd": 59.22,
-      "change_1d": -5.23,
-      "change_1w": -7.83,
-      "change_1m": 4.32,
-      "change_ytd": 28.91,
-      "return_1yr": 29,
+      "price_gbp": 44.35,
+      "price_usd": 57.37,
+      "change_1d": -3.13,
+      "change_1w": -2.98,
+      "change_1m": -6.05,
+      "change_ytd": 24.87,
+      "return_1yr": 23,
       "low_gbp": 26.43,
       "low_usd": 34.18,
       "high_gbp": 108.86,
       "high_usd": 140.8,
-      "bar_pct": 23,
+      "bar_pct": 22,
       "market_cap_gbp_b": 5.496,
       "market_cap_usd_b": 7.108,
       "beta": 5.934,
@@ -2745,9 +2745,9 @@
       "short_pct": 16.39,
       "analyst": "strong_buy",
       "analyst_score": 1.32,
-      "vol_1d": 4044200,
-      "vol_1w": 21447400,
-      "vol_1m": 119718200,
+      "vol_1d": 2022812,
+      "vol_1w": 19229112,
+      "vol_1m": 115146812,
       "news": [
         {
           "title": "Applied Digital (APLD) is Taking Another Hit. Here\u2019s What Happened",
@@ -2795,25 +2795,25 @@
       "t212": "yes",
       "isin": "US44812J1043",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "SMCI",
       "company_name": "Super Micro Computer",
       "category": "ai-compute",
       "exchange": "NASDAQ",
-      "price_gbp": 17.3,
-      "price_usd": 22.37,
-      "change_1d": -6.28,
-      "change_1w": -13.73,
-      "change_1m": -19.5,
-      "change_ytd": -23.57,
+      "price_gbp": 16.79,
+      "price_usd": 21.72,
+      "change_1d": -2.93,
+      "change_1w": -11.48,
+      "change_1m": -28.64,
+      "change_ytd": -25.81,
       "return_1yr": -36,
       "low_gbp": 15.06,
       "low_usd": 19.48,
       "high_gbp": 39.74,
       "high_usd": 51.4,
-      "bar_pct": 9,
+      "bar_pct": 7,
       "market_cap_gbp_b": 11.402,
       "market_cap_usd_b": 14.747,
       "beta": 2.27,
@@ -2823,37 +2823,37 @@
       "short_pct": 14.17,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 37174700,
-      "vol_1w": 177514700,
-      "vol_1m": 874636000,
+      "vol_1d": 9716522,
+      "vol_1w": 159509622,
+      "vol_1m": 841501522,
       "news": [
         {
-          "title": "Nvidia-Linked Megaspeed Says Chinese Businessman's Activity Was 'Unrelated to the Company': Report Suggests Otherwise",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-linked-megaspeed-says-chinese-020710192.html",
-          "published": 1796954830,
-          "sentiment": 0.0
+          "title": "Super Micro Falls 4% as Nvidia Will Own Systems \u201cfor Their Entire Useful Life\u201d",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/super-micro-falls-4-as-nvidia-will-own-systems-for-their-entire-useful-life?ref=yahoofinance&tlnk=yf-261211-3jmrpr84",
+          "published": 1797002424,
+          "sentiment": 0.778
         },
         {
-          "title": "Super Micro Computer Sees AI Boom Extending Beyond 2027, Backs $72 Billion Revenue Outlook",
-          "publisher": "MarketBeat",
-          "url": "https://www.marketbeat.com/instant-alerts/event-super-micro-computer-sees-ai-boom-extending-beyond-2027-backs-72-billion-revenue-outlook-2026-12-10/?utm_source=yahoofinance&utm_medium=yahoofinance",
-          "published": 1796944336,
-          "sentiment": 0.572
-        },
-        {
-          "title": "Nvidia as a Board Issue: Vinson & Elkins Partner Zach Swartz, Live at Nasdaq",
-          "publisher": "CorpGov.com",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/nvidia-board-issue-vinson-elkins-215644294.html",
-          "published": 1796939804,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Super Micro Computer (SMCI) Falls More Steeply Than Broader Market: What Investors Need to Know",
+          "title": "Can Penguin Solutions' Record Backlog Sustain Strong Revenue Growth?",
           "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-falls-214504121.html",
-          "published": 1796939104,
-          "sentiment": 0.599
+          "url": "https://finance.yahoo.com/technology/ai/articles/penguin-solutions-record-backlog-sustain-133500599.html",
+          "published": 1796996100,
+          "sentiment": 0.765
+        },
+        {
+          "title": "Supermicro Integrates AI Infrastructure Management Services With Target of 99.9% Guaranteed Uptime",
+          "publisher": "InvestorsHub",
+          "url": "https://investorshub.advfn.com/market-news/article/41687/supermicro-integrates-ai-infrastructure-management-services-with-target-of-99-9-guaranteed-uptime",
+          "published": 1796995031,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Are These 11 Cheap Stocks Value Traps?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/nvda/articles/633820/are-these-11-cheap-stocks-value-traps/2026-12-11",
+          "published": 1796990966,
+          "sentiment": 0.34
         },
         {
           "title": "Nvidia CEO Huang lays out sweeping export controls in statement to House Intelligence Committee",
@@ -2863,7 +2863,7 @@
           "sentiment": 0.477
         }
       ],
-      "news_sentiment": 0.33,
+      "news_sentiment": 0.472,
       "markets": [
         "sp500"
       ],
@@ -2875,26 +2875,26 @@
       "t212": "yes",
       "isin": "US86800U3023",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "DELL",
       "company_name": "Dell Technologies",
       "category": "ai-compute",
       "exchange": "NYSE",
-      "price_gbp": 255.14,
-      "price_usd": 329.99,
-      "change_1d": -6.79,
-      "change_1w": -12.28,
-      "change_1m": -1.31,
-      "change_ytd": 164.91,
-      "return_1yr": 137,
+      "price_gbp": 235.71,
+      "price_usd": 304.86,
+      "change_1d": -7.62,
+      "change_1w": -14.17,
+      "change_1m": -18.42,
+      "change_ytd": 144.74,
+      "return_1yr": 122,
       "low_gbp": 85.22,
       "low_usd": 110.22,
-      "high_gbp": 460.44,
+      "high_gbp": 460.42,
       "high_usd": 595.51,
-      "bar_pct": 45,
-      "market_cap_gbp_b": 185.608,
+      "bar_pct": 40,
+      "market_cap_gbp_b": 185.603,
       "market_cap_usd_b": 240.058,
       "beta": 1.509,
       "pe_ratio": 13.91,
@@ -2903,47 +2903,47 @@
       "short_pct": 4.22,
       "analyst": "buy",
       "analyst_score": 1.86,
-      "vol_1d": 6546600,
-      "vol_1w": 33669500,
-      "vol_1m": 212938200,
+      "vol_1d": 5494726,
+      "vol_1w": 32253126,
+      "vol_1m": 209126726,
       "news": [
         {
-          "title": "Michael Dell Says 2027 Is the Year AI Goes From 'Answering Questions' to 'Getting Work Done,' Warns 'Nothing Else Will Matter' If Firms Get AI Wrong",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/technology/ai/articles/michael-dell-says-2027-ai-033005653.html",
-          "published": 1796959805,
-          "sentiment": -0.553
+          "title": "Nvidia's New AI Move Just Sent Dell Shares Tumbling",
+          "publisher": "GuruFocus.com",
+          "url": "https://finance.yahoo.com/technology/ai/articles/nvidias-ai-move-just-sent-152240456.html",
+          "published": 1797002560,
+          "sentiment": 0.296
         },
         {
-          "title": "ASML vs. Dell Technologies: Which Tech Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/10/asml-vs-dell-technologies-which-tech-stock-is-a-better-buy-for-2027/",
-          "published": 1796938501,
-          "sentiment": 0.44
+          "title": "Future Fed rate hike fears hit Dow, S&P 500, and Nasdaq",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/future-fed-rate-hike-fears-hit-dow-sp-500-and-nasdaq-151338825.html",
+          "published": 1797002018,
+          "sentiment": -0.421
         },
         {
-          "title": "Super Micro Falls 4%, Dell Down 6% as Rate-Hike Sell-Off Hits AI Server Stocks",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/super-micro-falls-4-dell-down-6-as-rate-hike-sell-off-hits-ai-server-stocks?ref=yahoofinance&tlnk=yf-261210-7qmjpjr9",
-          "published": 1796935239,
-          "sentiment": 0.599
-        },
-        {
-          "title": "Nvidia Stock Is a Hair From Key $125 Floor as Huang Unveils New Export Policy",
+          "title": "2 Threats That Are Dragging Dell Stock Down",
           "publisher": "Barrons.com",
-          "url": "https://www.barrons.com/articles/nvidia-stock-trading-today-10q-24a40de6?siteid=yhoof2&yptr=yahoo",
-          "published": 1796935200,
+          "url": "https://www.barrons.com/articles/dell-stock-price-threats-34f7f3e8?siteid=yhoof2&yptr=yahoo",
+          "published": 1797001800,
+          "sentiment": -0.421
+        },
+        {
+          "title": "Dell Sinks 9% as Nvidia Rents Rather Than Sells AI Systems in \u201cStunning Change\u201d",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/dell-sinks-9-as-nvidia-rents-rather-than-sells-ai-systems-in-stunning-change?ref=yahoofinance&tlnk=yf-261211-pxh6m643",
+          "published": 1797000102,
           "sentiment": 0.0
         },
         {
-          "title": "AI Server Forecast Cut \u201cby 21%\u201d per Bloomberg. Cue the AI Cliff.",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/ai-server-forecast-cut-by-21-per-bloomberg-cue-the-ai-cliff?ref=yahoofinance&tlnk=yf-261210-6f7863cg",
-          "published": 1796929586,
-          "sentiment": -0.273
+          "title": "Dell, Nvidia, Chevron, Planet Labs, GameStop, and More Stocks That Explain Today\u2019s Market",
+          "publisher": "Barrons.com",
+          "url": "https://www.barrons.com/articles/stock-movers-861279ef?siteid=yhoof2&yptr=yahoo",
+          "published": 1796998500,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.043,
+      "news_sentiment": -0.109,
       "markets": [
         "sp500"
       ],
@@ -2955,26 +2955,26 @@
       "t212": "yes",
       "isin": "US24703L2025",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "COHR",
       "company_name": "Coherent Corp",
       "category": "fibre-optical",
       "exchange": "NYSE",
-      "price_gbp": 184.94,
-      "price_usd": 239.19,
-      "change_1d": -0.65,
-      "change_1w": -11.42,
-      "change_1m": 11.43,
-      "change_ytd": 29.59,
-      "return_1yr": 21,
-      "low_gbp": 123.89,
+      "price_gbp": 193.1,
+      "price_usd": 249.76,
+      "change_1d": 4.42,
+      "change_1w": 2.23,
+      "change_1m": 6.5,
+      "change_ytd": 35.32,
+      "return_1yr": 26,
+      "low_gbp": 123.88,
       "low_usd": 160.23,
-      "high_gbp": 340.2,
+      "high_gbp": 340.19,
       "high_usd": 440.0,
-      "bar_pct": 28,
-      "market_cap_gbp_b": 36.425,
+      "bar_pct": 32,
+      "market_cap_gbp_b": 36.424,
       "market_cap_usd_b": 47.111,
       "beta": 2.164,
       "pe_ratio": 49.52,
@@ -2983,47 +2983,47 @@
       "short_pct": 5.97,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 6444400,
-      "vol_1w": 34537200,
-      "vol_1m": 186159200,
+      "vol_1d": 2296676,
+      "vol_1w": 27085976,
+      "vol_1m": 176984176,
       "news": [
         {
-          "title": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
+          "title": "Ciena\u2019s 45% 6-Month Downturn: The 2nd Largest U.S. Bank Predicts 135% Returns in the Next 12 Months",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/10/applied-optoelectronics-drops-6-and-is-down-33-in-a-month-as-ai-networking-stocks-get-swept-up-in-the-tech-selloff/",
-          "published": 1796932619,
+          "url": "https://247wallst.com/investing/2026/12/11/cienas-45-6-month-downturn-the-2nd-largest-u-s-bank-predicts-135-returns-in-the-next-12-months/",
+          "published": 1796996744,
           "sentiment": 0.0
         },
         {
-          "title": "Marvell\u2019s Scale-Up Optics Go From Zero to \u201ca $1 Billion Annualized Run Rate\u201d Next Year",
+          "title": "Can AXT's Integrated Supply Chain Strengthen Its Competitive Edge?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/axts-integrated-supply-chain-strengthen-132500911.html",
+          "published": 1796995500,
+          "sentiment": 0.459
+        },
+        {
+          "title": "Ciena Stock Fell On All 4 Raised Outlooks This Year. Buy Or Sell?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/cien/articles/633811/ciena-stock-fell-on-all-4-raised-outlooks-this-year-buy-or-sell/2026-12-11",
+          "published": 1796994270,
+          "sentiment": 0.0
+        },
+        {
+          "title": "The Marvell Deal Is \u201c50% Accretive\u201d for Lumentum\u2019s Holders, Says Its CEO. Here\u2019s the Catch",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-scale-up-optics-1-billion-run-rate-lumentum?ref=yahoofinance&tlnk=yf-261210-x5jh2vvx",
-          "published": 1796919717,
+          "url": "https://www.tikr.com/blog/lumentum-marvell-deal-50-percent-accretive?ref=yahoofinance&tlnk=yf-261211-6f9grxch",
+          "published": 1796992245,
           "sentiment": 0.0
         },
         {
-          "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
+          "title": "Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell\u2019s Deal?",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84",
-          "published": 1796917907,
-          "sentiment": 0.0
-        },
-        {
-          "title": "The Combined Company Is \u201cLike $33 Billion\u201d for 2027, Up From $26 Billion Three Months Ago, Says Marvell\u2019s CEO",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg",
-          "published": 1796917904,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Coherent (COHR) After Record Datacenter Revenue And Margin Goals Still Looks Undervalued",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/coherent-cohr-record-datacenter-revenue-151135105.html",
-          "published": 1796915495,
-          "sentiment": 0.0
+          "url": "https://www.tikr.com/blog/lumentum-is-up-51-in-a-year-but-half-off-its-high-should-holders-vote-yes-on-marvells-deal?ref=yahoofinance&tlnk=yf-261211-78f5g964",
+          "published": 1796965087,
+          "sentiment": 0.55
         }
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.202,
       "markets": [
         "sp500"
       ],
@@ -3035,26 +3035,26 @@
       "t212": "yes",
       "isin": "US19247G1076",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "LITE",
       "company_name": "Lumentum Holdings",
       "category": "fibre-optical",
       "exchange": "NASDAQ",
-      "price_gbp": 427.26,
-      "price_usd": 552.6,
-      "change_1d": -5.15,
-      "change_1w": -9.8,
-      "change_1m": -5.63,
-      "change_ytd": 49.92,
+      "price_gbp": 433.07,
+      "price_usd": 560.13,
+      "change_1d": 1.36,
+      "change_1w": -3.07,
+      "change_1m": -13.57,
+      "change_ytd": 51.97,
       "return_1yr": 51,
-      "low_gbp": 238.97,
+      "low_gbp": 238.96,
       "low_usd": 309.07,
-      "high_gbp": 883.74,
+      "high_gbp": 883.72,
       "high_usd": 1143.0,
-      "bar_pct": 29,
-      "market_cap_gbp_b": 38.746,
+      "bar_pct": 30,
+      "market_cap_gbp_b": 38.745,
       "market_cap_usd_b": 50.113,
       "beta": 1.759,
       "pe_ratio": null,
@@ -3063,47 +3063,47 @@
       "short_pct": 7.49,
       "analyst": "buy",
       "analyst_score": 1.58,
-      "vol_1d": 3576000,
-      "vol_1w": 17276000,
-      "vol_1m": 92945200,
+      "vol_1d": 1030331,
+      "vol_1w": 14546431,
+      "vol_1m": 87519331,
       "news": [
+        {
+          "title": "Ciena\u2019s 45% 6-Month Downturn: The 2nd Largest U.S. Bank Predicts 135% Returns in the Next 12 Months",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2026/12/11/cienas-45-6-month-downturn-the-2nd-largest-u-s-bank-predicts-135-returns-in-the-next-12-months/",
+          "published": 1796996744,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Ciena Stock Fell On All 4 Raised Outlooks This Year. Buy Or Sell?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/cien/articles/633811/ciena-stock-fell-on-all-4-raised-outlooks-this-year-buy-or-sell/2026-12-11",
+          "published": 1796994270,
+          "sentiment": 0.0
+        },
+        {
+          "title": "The Marvell Deal Is \u201c50% Accretive\u201d for Lumentum\u2019s Holders, Says Its CEO. Here\u2019s the Catch",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/lumentum-marvell-deal-50-percent-accretive?ref=yahoofinance&tlnk=yf-261211-6f9grxch",
+          "published": 1796992245,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Lumentum Is Up 51% in a Year but Half Off Its High. Should Holders Vote Yes on Marvell\u2019s Deal?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/lumentum-is-up-51-in-a-year-but-half-off-its-high-should-holders-vote-yes-on-marvells-deal?ref=yahoofinance&tlnk=yf-261211-78f5g964",
+          "published": 1796965087,
+          "sentiment": 0.55
+        },
         {
           "title": "Applied Optoelectronics Drops 6% and Is Down 33% in a Month as AI Networking Stocks Get Swept Up in the Tech Selloff",
           "publisher": "24/7 Wall St.",
           "url": "https://247wallst.com/investing/2026/12/10/applied-optoelectronics-drops-6-and-is-down-33-in-a-month-as-ai-networking-stocks-get-swept-up-in-the-tech-selloff/",
           "published": 1796932619,
           "sentiment": 0.0
-        },
-        {
-          "title": "Marvell Grew Data Center Sales 75%. Broadcom\u2019s AI Chips Just Grew 245%",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-grew-data-center-sales-75-broadcoms-ai-chips-just-grew-245?ref=yahoofinance&tlnk=yf-261210-c2jxvh38",
-          "published": 1796921490,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Marvell\u2019s Scale-Up Optics Go From Zero to \u201ca $1 Billion Annualized Run Rate\u201d Next Year",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-scale-up-optics-1-billion-run-rate-lumentum?ref=yahoofinance&tlnk=yf-261210-x5jh2vvx",
-          "published": 1796919717,
-          "sentiment": 0.0
-        },
-        {
-          "title": "The Combined Company Is \u201cLike $33 Billion\u201d for 2027, Up From $26 Billion Three Months Ago, Says Marvell\u2019s CEO",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg",
-          "published": 1796917904,
-          "sentiment": 0.0
-        },
-        {
-          "title": "AMD, Marvell, and TSMC Could Be Setting Up for a Massive AI Rally Before Year-End",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/10/amd-marvell-and-tsmc-could-be-setting-up-for-a-massive-ai-rally-before-year-end/",
-          "published": 1796915850,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.0,
+      "news_sentiment": 0.11,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -3116,23 +3116,23 @@
       "t212": "yes",
       "isin": "US55024U1097",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "AAOI",
       "company_name": "Applied Optoelectronics",
       "category": "fibre-optical",
       "exchange": "NASDAQ",
-      "price_gbp": 26.64,
-      "price_usd": 34.46,
-      "change_1d": -6.92,
-      "change_1w": -21.2,
-      "change_1m": -28.68,
-      "change_ytd": -1.15,
-      "return_1yr": -1,
+      "price_gbp": 27.1,
+      "price_usd": 35.05,
+      "change_1d": 1.71,
+      "change_1w": -10.7,
+      "change_1m": -37.25,
+      "change_ytd": 0.55,
+      "return_1yr": -4,
       "low_gbp": 20.72,
       "low_usd": 26.8,
-      "high_gbp": 180.67,
+      "high_gbp": 180.66,
       "high_usd": 233.67,
       "bar_pct": 4,
       "market_cap_gbp_b": 2.418,
@@ -3144,10 +3144,17 @@
       "short_pct": 23.0,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 7478100,
-      "vol_1w": 40726800,
-      "vol_1m": 250352300,
+      "vol_1d": 2011687,
+      "vol_1w": 31727687,
+      "vol_1m": 236457287,
       "news": [
+        {
+          "title": "The Marvell Deal Is \u201c50% Accretive\u201d for Lumentum\u2019s Holders, Says Its CEO. Here\u2019s the Catch",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/lumentum-marvell-deal-50-percent-accretive?ref=yahoofinance&tlnk=yf-261211-6f9grxch",
+          "published": 1796992245,
+          "sentiment": 0.0
+        },
         {
           "title": "Marvell Sinks 6% on Nvidia\u2019s Neocloud Warning; CEO Says Demand Isn\u2019t Slowing",
           "publisher": "TIKR",
@@ -3175,13 +3182,6 @@
           "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84",
           "published": 1796917907,
           "sentiment": 0.0
-        },
-        {
-          "title": "How Much Applied Optoelectronics Stock Should You Own?",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/aaoi/articles/633685/how-much-applied-optoelectronics-stock-should-you-own/2026-12-10",
-          "published": 1796915608,
-          "sentiment": 0.0
         }
       ],
       "news_sentiment": -0.119,
@@ -3194,27 +3194,27 @@
       "t212": "yes",
       "isin": "US03823U1025",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "FN",
       "company_name": "Fabrinet",
       "category": "fibre-optical",
       "exchange": "NYSE",
-      "price_gbp": 251.9,
-      "price_usd": 325.8,
-      "change_1d": -3.2,
-      "change_1w": -9.73,
-      "change_1m": -6.52,
-      "change_ytd": -28.44,
-      "return_1yr": -37,
+      "price_gbp": 253.65,
+      "price_usd": 328.07,
+      "change_1d": 0.7,
+      "change_1w": 1.53,
+      "change_1m": -11.09,
+      "change_ytd": -27.94,
+      "return_1yr": -38,
       "low_gbp": 204.31,
       "low_usd": 264.25,
-      "high_gbp": 579.03,
+      "high_gbp": 579.01,
       "high_usd": 748.89,
       "bar_pct": 13,
       "market_cap_gbp_b": 8.997,
-      "market_cap_usd_b": 11.636,
+      "market_cap_usd_b": 11.637,
       "beta": 1.36,
       "pe_ratio": 24.59,
       "avg_volume_m": 1.03,
@@ -3222,9 +3222,9 @@
       "short_pct": 7.99,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 813000,
-      "vol_1w": 4007300,
-      "vol_1m": 21345000,
+      "vol_1d": 105738,
+      "vol_1w": 3374638,
+      "vol_1m": 20421238,
       "news": [
         {
           "title": "3 AI Infrastructure Stocks With Revenue Growth Reaching 21%",
@@ -3272,27 +3272,27 @@
       "t212": "yes",
       "isin": "KYG3323L1005",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "MTSI",
       "company_name": "MACOM Technology",
       "category": "dsp-semi",
       "exchange": "NASDAQ",
-      "price_gbp": 168.09,
-      "price_usd": 217.4,
-      "change_1d": -5.2,
-      "change_1w": -12.29,
-      "change_1m": -4.01,
-      "change_ytd": 26.93,
-      "return_1yr": 17,
+      "price_gbp": 172.49,
+      "price_usd": 223.1,
+      "change_1d": 2.62,
+      "change_1w": -1.44,
+      "change_1m": -10.71,
+      "change_ytd": 30.25,
+      "return_1yr": 18,
       "low_gbp": 125.98,
       "low_usd": 162.94,
-      "high_gbp": 323.89,
+      "high_gbp": 323.88,
       "high_usd": 418.9,
-      "bar_pct": 21,
+      "bar_pct": 24,
       "market_cap_gbp_b": 12.907,
-      "market_cap_usd_b": 16.693,
+      "market_cap_usd_b": 16.694,
       "beta": 1.828,
       "pe_ratio": 51.03,
       "avg_volume_m": 1.64,
@@ -3300,9 +3300,9 @@
       "short_pct": 3.75,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 1248300,
-      "vol_1w": 6336400,
-      "vol_1m": 30312300,
+      "vol_1d": 97515,
+      "vol_1w": 4842015,
+      "vol_1m": 28707715,
       "news": [
         {
           "title": "Nvidia Hearing Puts Marvell Stock And Defense AI Chips In Focus",
@@ -3350,25 +3350,25 @@
       "t212": "yes",
       "isin": "US55405Y1001",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "SMTC",
       "company_name": "Semtech",
       "category": "dsp-semi",
       "exchange": "NASDAQ",
-      "price_gbp": 76.84,
-      "price_usd": 99.38,
-      "change_1d": -4.49,
-      "change_1w": -12.34,
-      "change_1m": -12.43,
-      "change_ytd": 34.86,
-      "return_1yr": 25,
+      "price_gbp": 78.21,
+      "price_usd": 101.15,
+      "change_1d": 1.78,
+      "change_1w": -4.0,
+      "change_1m": -19.22,
+      "change_ytd": 37.26,
+      "return_1yr": 27,
       "low_gbp": 51.61,
       "low_usd": 66.75,
       "high_gbp": 156.17,
       "high_usd": 201.99,
-      "bar_pct": 24,
+      "bar_pct": 25,
       "market_cap_gbp_b": 7.205,
       "market_cap_usd_b": 9.319,
       "beta": 2.548,
@@ -3378,10 +3378,17 @@
       "short_pct": 10.06,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 1353100,
-      "vol_1w": 6762500,
-      "vol_1m": 58421000,
+      "vol_1d": 158149,
+      "vol_1w": 5308849,
+      "vol_1m": 55516049,
       "news": [
+        {
+          "title": "Will Rising Industrial IoT Demand Boost Semtech's Revenue Growth?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/rising-industrial-iot-demand-boost-133100760.html",
+          "published": 1796995860,
+          "sentiment": 0.586
+        },
         {
           "title": "Can SMTC Stock Rally 30% After Its Drop?",
           "publisher": "Trefis",
@@ -3409,16 +3416,9 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-retail-051750684.html",
           "published": 1796620670,
           "sentiment": -0.296
-        },
-        {
-          "title": "Why Wall Street Is Selling AI Winners Like Dell and Semtech",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/videos/why-wall-street-is-selling-ai-winners-like-dell-and-semtech/",
-          "published": 1796400693,
-          "sentiment": 0.681
         }
       ],
-      "news_sentiment": 0.077,
+      "news_sentiment": 0.058,
       "markets": [],
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -3428,25 +3428,25 @@
       "t212": "yes",
       "isin": "US8168501018",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "CRDO",
       "company_name": "Credo Technology",
       "category": "dsp-semi",
       "exchange": "NASDAQ",
-      "price_gbp": 67.1,
-      "price_usd": 86.78,
-      "change_1d": -7.92,
-      "change_1w": -23.58,
-      "change_1m": -33.14,
-      "change_ytd": -39.69,
-      "return_1yr": -45,
-      "low_gbp": 66.87,
-      "low_usd": 86.49,
-      "high_gbp": 238.66,
+      "price_gbp": 69.96,
+      "price_usd": 90.49,
+      "change_1d": 4.28,
+      "change_1w": -11.5,
+      "change_1m": -36.01,
+      "change_ytd": -37.11,
+      "return_1yr": -41,
+      "low_gbp": 65.74,
+      "low_usd": 85.03,
+      "high_gbp": 238.65,
       "high_usd": 308.67,
-      "bar_pct": 1,
+      "bar_pct": 2,
       "market_cap_gbp_b": 12.687,
       "market_cap_usd_b": 16.409,
       "beta": 3.341,
@@ -3456,10 +3456,31 @@
       "short_pct": 5.87,
       "analyst": "strong_buy",
       "analyst_score": 1.35,
-      "vol_1d": 7203600,
-      "vol_1w": 39125700,
-      "vol_1m": 186631700,
+      "vol_1d": 1619188,
+      "vol_1w": 31927488,
+      "vol_1m": 179850188,
       "news": [
+        {
+          "title": "How Far Can Marvell Stock Fall In A Year?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/mrvl/articles/634065/how-far-can-marvell-stock-fall-in-a-year/2026-12-11",
+          "published": 1797002171,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Is Credo Stock's Real Risk One Giant Buyer?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/crdo/articles/634038/is-credo-stock-s-real-risk-one-giant-buyer/2026-12-11",
+          "published": 1796988344,
+          "sentiment": -0.273
+        },
+        {
+          "title": "Marvell Lost 10% in a Week. Barclays Sees 120% Upside From Here",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/marvell-lost-10-in-a-week-barclays-sees-120-upside-from-here?ref=yahoofinance&tlnk=yf-261211-5g8qf52h",
+          "published": 1796964628,
+          "sentiment": -0.318
+        },
         {
           "title": "Credo Sinks 8% as Ciena\u2019s Earnings Miss Deepens AI Networking Selloff: Barclays Sees \u201cEndless Pessimism\u201d",
           "publisher": "TIKR",
@@ -3473,30 +3494,9 @@
           "url": "https://www.tikr.com/blog/marvell-scale-up-optics-1-billion-run-rate-lumentum?ref=yahoofinance&tlnk=yf-261210-x5jh2vvx",
           "published": 1796919717,
           "sentiment": 0.0
-        },
-        {
-          "title": "Credo Technology (CRDO) Stock Could Trade Below Fair Value Today",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/credo-technology-crdo-stock-could-161023301.html",
-          "published": 1796919023,
-          "sentiment": 0.572
-        },
-        {
-          "title": "Applied Optoelectronics Sinks 14% in a Week in the AI Selloff. Its Hyperscaler Deals Are Take-or-Pay. Time to Buy?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/applied-optoelectronics-sinks-14-in-a-week-in-the-ai-selloff-its-hyperscaler-deals-are-take-or-pay-time-to-buy?ref=yahoofinance&tlnk=yf-261210-37cwvr84",
-          "published": 1796917907,
-          "sentiment": 0.0
-        },
-        {
-          "title": "The Combined Company Is \u201cLike $33 Billion\u201d for 2027, Up From $26 Billion Three Months Ago, Says Marvell\u2019s CEO",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/marvell-lumentum-33-billion-revenue-2027?ref=yahoofinance&tlnk=yf-261210-h44frhxg",
-          "published": 1796917904,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.084,
+      "news_sentiment": -0.149,
       "markets": [],
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -3506,25 +3506,25 @@
       "t212": "yes",
       "isin": "KYG254571055",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "MXL",
       "company_name": "MaxLinear",
       "category": "dsp-semi",
       "exchange": "NASDAQ",
-      "price_gbp": 32.8,
-      "price_usd": 42.42,
-      "change_1d": -5.52,
-      "change_1w": -17.26,
-      "change_1m": -21.2,
-      "change_ytd": 143.37,
-      "return_1yr": 116,
+      "price_gbp": 32.93,
+      "price_usd": 42.59,
+      "change_1d": 0.39,
+      "change_1w": -8.22,
+      "change_1m": -28.96,
+      "change_ytd": 144.33,
+      "return_1yr": 129,
       "low_gbp": 11.37,
       "low_usd": 14.7,
       "high_gbp": 99.2,
       "high_usd": 128.3,
-      "bar_pct": 24,
+      "bar_pct": 25,
       "market_cap_gbp_b": 2.985,
       "market_cap_usd_b": 3.861,
       "beta": 4.058,
@@ -3534,9 +3534,9 @@
       "short_pct": 8.14,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 1595900,
-      "vol_1w": 7967200,
-      "vol_1m": 44326400,
+      "vol_1d": 172617,
+      "vol_1w": 6489117,
+      "vol_1m": 41338817,
       "news": [
         {
           "title": "What MaxLinear Holders Bought Into Before A 126% Run",
@@ -3584,26 +3584,26 @@
       "t212": "yes",
       "isin": "US57776J1007",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "KEYS",
       "company_name": "Keysight Technologies",
       "category": "test-equip",
       "exchange": "NYSE",
-      "price_gbp": 222.51,
-      "price_usd": 287.78,
-      "change_1d": -4.29,
-      "change_1w": -5.03,
-      "change_1m": -1.26,
-      "change_ytd": 41.63,
-      "return_1yr": 35,
+      "price_gbp": 225.84,
+      "price_usd": 292.1,
+      "change_1d": 1.5,
+      "change_1w": 0.12,
+      "change_1m": -4.43,
+      "change_ytd": 43.76,
+      "return_1yr": 36,
       "low_gbp": 151.84,
       "low_usd": 196.39,
-      "high_gbp": 301.49,
+      "high_gbp": 301.48,
       "high_usd": 389.93,
-      "bar_pct": 47,
-      "market_cap_gbp_b": 37.804,
+      "bar_pct": 49,
+      "market_cap_gbp_b": 37.803,
       "market_cap_usd_b": 48.894,
       "beta": 1.219,
       "pe_ratio": 32.37,
@@ -3612,10 +3612,17 @@
       "short_pct": 1.83,
       "analyst": "strong_buy",
       "analyst_score": 1.5,
-      "vol_1d": 1463700,
-      "vol_1w": 6305300,
-      "vol_1m": 34878500,
+      "vol_1d": 247707,
+      "vol_1w": 5632807,
+      "vol_1m": 33844507,
       "news": [
+        {
+          "title": "Can Rising Multi-Die Chip Demand Boost Synopsys' EDA Business?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/rising-multi-die-chip-demand-125500829.html",
+          "published": 1796993700,
+          "sentiment": 0.296
+        },
         {
           "title": "SNPS Stock Rises 9% Post Q4 Results: Should You Buy, Sell or Hold?",
           "publisher": "Zacks",
@@ -3643,16 +3650,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/10-tech-stocks-insiders-selling-205025424.html",
           "published": 1796849425,
           "sentiment": 0.0
-        },
-        {
-          "title": "3 Stocks With Broker Rating Upgrades to Navigate Year-End Volatility",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/3-stocks-broker-rating-upgrades-125900941.html",
-          "published": 1796821140,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.102,
+      "news_sentiment": 0.161,
       "markets": [
         "sp500"
       ],
@@ -3664,20 +3664,20 @@
       "t212": "yes",
       "isin": "US49338L1035",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "VIAV",
       "company_name": "Viavi Solutions",
       "category": "test-equip",
       "exchange": "NASDAQ",
-      "price_gbp": 23.43,
-      "price_usd": 30.3,
-      "change_1d": -6.65,
-      "change_1w": -8.24,
-      "change_1m": -2.29,
-      "change_ytd": 70.03,
-      "return_1yr": 58,
+      "price_gbp": 23.57,
+      "price_usd": 30.48,
+      "change_1d": 0.59,
+      "change_1w": -1.52,
+      "change_1m": -7.64,
+      "change_ytd": 71.04,
+      "return_1yr": 56,
       "low_gbp": 13.07,
       "low_usd": 16.91,
       "high_gbp": 46.72,
@@ -3692,9 +3692,9 @@
       "short_pct": 4.63,
       "analyst": "strong_buy",
       "analyst_score": 1.38,
-      "vol_1d": 4766300,
-      "vol_1w": 22090300,
-      "vol_1m": 104723400,
+      "vol_1d": 933063,
+      "vol_1w": 18894463,
+      "vol_1m": 101300263,
       "news": [
         {
           "title": "CIEN Q4 Earnings Miss as Inventory Charge Weighs on Margins",
@@ -3742,20 +3742,20 @@
       "t212": "yes",
       "isin": "US9255501051",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     },
     {
       "ticker": "AXTI",
       "company_name": "AXT Inc",
       "category": "materials",
       "exchange": "NASDAQ",
-      "price_gbp": 25.26,
-      "price_usd": 32.67,
-      "change_1d": -5.63,
-      "change_1w": -21.03,
-      "change_1m": -16.89,
-      "change_ytd": 99.82,
-      "return_1yr": 111,
+      "price_gbp": 25.37,
+      "price_usd": 32.81,
+      "change_1d": 0.44,
+      "change_1w": -10.59,
+      "change_1m": -30.14,
+      "change_ytd": 100.7,
+      "return_1yr": 100,
       "low_gbp": 9.53,
       "low_usd": 12.33,
       "high_gbp": 110.69,
@@ -3770,10 +3770,17 @@
       "short_pct": 28.47,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 4463000,
-      "vol_1w": 32927900,
-      "vol_1m": 208851500,
+      "vol_1d": 1539578,
+      "vol_1w": 25067278,
+      "vol_1m": 195370578,
       "news": [
+        {
+          "title": "Can AXT's Integrated Supply Chain Strengthen Its Competitive Edge?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/technology/articles/axts-integrated-supply-chain-strengthen-132500911.html",
+          "published": 1796995500,
+          "sentiment": 0.459
+        },
         {
           "title": "Top 3 Automation Stocks With Earnings Growth Over 49% To Watch",
           "publisher": "Simply Wall St.",
@@ -3801,16 +3808,9 @@
           "url": "https://finance.yahoo.com/technology/ai/articles/axt-axti-puts-ai-optical-011356886.html",
           "published": 1796174036,
           "sentiment": -0.128
-        },
-        {
-          "title": "AXT Stock Has The Bull Case Changed After Capacity Expansion Plans",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/axt-stock-bull-case-changed-001501358.html",
-          "published": 1796170501,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.026,
+      "news_sentiment": 0.066,
       "markets": [],
       "sector": "Technology",
       "industry": "Semiconductor Equipment & Materials",
@@ -3820,7 +3820,7 @@
       "t212": "yes",
       "isin": "US00246W1036",
       "currency": "USD",
-      "price_as_of": "2026-12-10"
+      "price_as_of": "2026-12-11"
     }
   ]
 }
