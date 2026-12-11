@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-11T00:30:41Z",
+  "generated": "2026-12-11T06:42:56Z",
   "date": "2026-12-11",
-  "price": 161.471,
+  "price": 161.476,
   "atr": 0.828,
   "atr_pips": 83,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.19305e-05,
+  "pip_value": 6.19287e-05,
   "decimals": 3,
   "ema50": 159.327,
-  "ema200": 158.447,
-  "rsi": 66.43,
-  "macd_line": 0.711488,
-  "macd_signal": 0.587509,
-  "macd_hist": 0.123979,
+  "ema200": 158.448,
+  "rsi": 66.49,
+  "macd_line": 0.711862,
+  "macd_signal": 0.587584,
+  "macd_hist": 0.124278,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [],
@@ -720,7 +720,7 @@
       "open": 161.675,
       "high": 161.75,
       "low": 161.304,
-      "close": 161.471
+      "close": 161.476
     }
   ],
   "history": [
@@ -2036,7 +2036,7 @@
     ],
     [
       "2026-12-11",
-      161.471,
+      161.476,
       0.828
     ]
   ]
