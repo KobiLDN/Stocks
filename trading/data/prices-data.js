@@ -1,21 +1,21 @@
 window.PRICES_DATA = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-11T06:42:55Z",
+  "generated": "2026-12-11T11:00:47Z",
   "date": "2026-12-11",
-  "price": 1.29125,
-  "atr": 0.00741,
-  "atr_pips": 74,
+  "price": 1.29594,
+  "atr": 0.00768,
+  "atr_pips": 77,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.3182,
-  "ema200": 1.3327,
-  "rsi": 29.94,
-  "macd_line": -0.008316,
-  "macd_signal": -0.007713,
-  "macd_hist": -0.000602,
+  "ema50": 1.31839,
+  "ema200": 1.33275,
+  "rsi": 35.91,
+  "macd_line": -0.007941,
+  "macd_signal": -0.007638,
+  "macd_hist": -0.000303,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -30,15 +30,9 @@ window.PRICES_DATA = {
       "name": "Bearish Engulfing",
       "signal": "STRONG BEARISH",
       "strength": 4
-    },
-    {
-      "date": "2026-12-11",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
-  "score": 9,
+  "score": 8,
   "verdict": "BUY/SELL",
   "candles": [
     {
@@ -737,9 +731,9 @@ window.PRICES_DATA = {
     {
       "date": "2026-12-11",
       "open": 1.29109,
-      "high": 1.29358,
+      "high": 1.29734,
       "low": 1.28971,
-      "close": 1.29125
+      "close": 1.29594
     }
   ],
   "history": [
@@ -2055,8 +2049,8 @@ window.PRICES_DATA = {
     ],
     [
       "2026-12-11",
-      1.29125,
-      0.00741
+      1.29594,
+      0.00768
     ]
   ]
 };

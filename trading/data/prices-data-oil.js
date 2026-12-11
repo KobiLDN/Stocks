@@ -1,7 +1,7 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-11T06:44:03Z",
+  "generated": "2026-12-11T11:01:54Z",
   "date": "2026-12-10",
   "price": 136.33,
   "atr": 4.33,

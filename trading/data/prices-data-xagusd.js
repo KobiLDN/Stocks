@@ -1,7 +1,7 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-11T06:44:03Z",
+  "generated": "2026-12-11T11:01:54Z",
   "date": "2026-12-10",
   "price": 39.27,
   "atr": 1.79,

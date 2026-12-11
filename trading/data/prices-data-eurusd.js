@@ -1,21 +1,21 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-11T06:42:56Z",
+  "generated": "2026-12-11T11:00:47Z",
   "date": "2026-12-11",
-  "price": 1.07763,
-  "atr": 0.00658,
-  "atr_pips": 66,
+  "price": 1.08349,
+  "atr": 0.00707,
+  "atr_pips": 71,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.10591,
-  "ema200": 1.13664,
-  "rsi": 29.5,
-  "macd_line": -0.008342,
-  "macd_signal": -0.008127,
-  "macd_hist": -0.000215,
+  "ema50": 1.10614,
+  "ema200": 1.1367,
+  "rsi": 37.57,
+  "macd_line": -0.007875,
+  "macd_signal": -0.008034,
+  "macd_hist": 0.000159,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -44,7 +44,7 @@ window.PRICES_DATA_EURUSD = {
       "strength": 4
     }
   ],
-  "score": 6,
+  "score": 5,
   "verdict": "WATCH",
   "candles": [
     {
@@ -743,9 +743,9 @@ window.PRICES_DATA_EURUSD = {
     {
       "date": "2026-12-11",
       "open": 1.07617,
-      "high": 1.07813,
+      "high": 1.08494,
       "low": 1.0755,
-      "close": 1.07763
+      "close": 1.08349
     }
   ],
   "history": [
@@ -2061,8 +2061,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2026-12-11",
-      1.07763,
-      0.00658
+      1.08349,
+      0.00707
     ]
   ]
 };
