@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 07:47",
+ "updated": "2026-12-11 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 24,
+ "count": 28,
  "situations": [
   {
    "ticker": "RXRX",
@@ -49,6 +49,39 @@
    "first_flagged": "2026-12-10",
    "last_seen": "2026-12-10",
    "price_at_flag": 3.12
+  },
+  {
+   "ticker": "ASML.AS",
+   "type": "regulatory",
+   "source": "Major Chip Stock Sounds Alarm on Looming U.S. Export Controls",
+   "title": "MATCH Act export controls pending",
+   "summary": "U.S. MATCH Act could impose broader semiconductor export controls, impacting ASML's sales to China. Bill not yet passed; outcome uncertain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate controls enacted",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Strict controls enacted",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Bill fails",
+     "probability": 0.3,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -7.0,
+   "lean": "down",
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 1305.72
   },
   {
    "ticker": "AVAV",
@@ -148,6 +181,34 @@
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-09",
    "price_at_flag": 178.39
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "2 key reasons AI stocks are getting hammered",
+   "title": "Export control penalties under review",
+   "summary": "Nvidia faces potential fines and export restrictions from US authorities over alleged export control violations; outcome of investigation uncertain and could significantly impact operations.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Favorable resolution (no/minimal fines)",
+     "probability": 0.6,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Significant fines or restrictions",
+     "probability": 0.4,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 1.2,
+   "lean": "up",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 131.11
   },
   {
    "ticker": "LDOS",
@@ -280,39 +341,6 @@
    "first_flagged": "2026-12-08",
    "last_seen": "2026-12-11",
    "price_at_flag": 214.91
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-   "title": "Melrose Industries receives £8.8bn takeover proposal from Advent",
-   "summary": "Melrose is considering an £8.8bn takeover proposal from Advent International. The board is evaluating the offer, and the outcome is unresolved, with potential for acceptance, rejection, or a higher bid.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Advent bid accepted",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Advent bid rejected, stock falls",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid emerges",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-11",
-   "price_at_flag": 8.57
   },
   {
    "ticker": "NVDA",
@@ -452,39 +480,6 @@
    "price_at_flag": 132.82
   },
   {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Huang's third appearance before lawmakers Thursday will be different from the first two. Why? It's classified.",
-   "title": "Jensen Huang's classified congressional hearing",
-   "summary": "CEO Jensen Huang testifies before lawmakers on Dec 12 in a classified hearing. The nature of the hearing (likely AI chip export controls or national security) is unknown but could lead to new restrictions or clarity, impacting NVDA's China revenue.",
-   "key_date": "2026-12-12",
-   "outcomes": [
-    {
-     "label": "No new restrictions announced",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Moderate new export curbs",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Severe new restrictions",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.5,
-   "expected_move": -4.5,
-   "lean": "either way",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 131.11
-  },
-  {
    "ticker": "APP",
    "type": "activist",
    "source": "AppLovin shares volatile after Culper Research short report",
@@ -551,6 +546,39 @@
    "price_at_flag": 301.08
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Advent takeover proposal for Melrose Industries",
+   "summary": "Advent International proposed £8.8bn bid; board considering. Shareholder vote pending. Could lead to higher bid or rejection.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal accepted at current offer",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal rejected, stock falls back",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.2,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": -0.5,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 8.57
+  },
+  {
    "ticker": "SMCI",
    "type": "legal",
    "source": null,
@@ -582,6 +610,67 @@
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-09",
    "price_at_flag": 22.34
+  },
+  {
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": "The Marvell Deal Is “50% Accretive” for Lumentum’s Holders, Says Its CEO. Here’s the Catch",
+   "title": "Marvell acquisition of Lumentum pending shareholder vote",
+   "summary": "Lumentum shareholders to vote on Marvell's acquisition. CEO says deal is 50% accretive. Outcome could affect stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal approved",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal rejected",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.1,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.7,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 575.84
+  },
+  {
+   "ticker": "COIN",
+   "type": "product",
+   "source": "Coinbase sets Jan 19th deadline for quantum readiness",
+   "title": "Coinbase quantum readiness deadline Jan 19",
+   "summary": "Coinbase set Jan 19, 2027 deadline for quantum readiness to protect bitcoin. Failure could pose security risk and hurt stock.",
+   "key_date": "2027-01-19",
+   "outcomes": [
+    {
+     "label": "Successfully meets deadline",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Fails to meet deadline",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -1.0,
+   "lean": "up",
+   "id": "COIN:product",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 99.74
   },
   {
    "ticker": "AVGO",
@@ -617,70 +706,131 @@
    "price_at_flag": 322.66
   },
   {
-   "ticker": "ASML.AS",
+   "ticker": "D",
+   "type": "takeover",
+   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+   "title": "NextEra-Dominion merger pending regulatory approval",
+   "summary": "South Carolina PSC final order expected by Jan 29, 2027; settlement reached but PJM market monitor opposes. Approval, rejection, or conditions could move stock.",
+   "key_date": "2027-01-29",
+   "outcomes": [
+    {
+     "label": "Approved as proposed",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Rejected",
+     "probability": 0.2,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Approved with additional conditions",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.6,
+   "expected_move": -1.0,
+   "lean": "up",
+   "id": "D:takeover",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 65.0
+  },
+  {
+   "ticker": "LDOS",
+   "type": "policy",
+   "source": "A Government Shutdown Could Start Friday Night. Here’s What It Means for Your Stocks",
+   "title": "Potential U.S. government shutdown",
+   "summary": "Government shutdown could start Friday night (Dec 11). Leidos, as defense contractor, may face payment delays and contract uncertainty.",
+   "key_date": "2026-12-11",
+   "outcomes": [
+    {
+     "label": "Shutdown avoided",
+     "probability": 0.6,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Short shutdown (days)",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Prolonged shutdown (weeks)",
+     "probability": 0.1,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.6,
+   "expected_move": -1.8,
+   "lean": "up",
+   "id": "LDOS:policy",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 142.78
+  },
+  {
+   "ticker": "REGN",
    "type": "regulatory",
-   "source": "Market Chatter: ASML Says MATCH Act to Have Broader Impact for Semiconductor Ecosystem",
-   "title": "MATCH Act export control impact",
-   "summary": "ASML warned the MATCH Act could have a broader impact on the semiconductor ecosystem. The final scope and timing of new US export controls on chip equipment are unresolved.",
+   "source": "Correction: Regeneron Pharmaceuticals' Pasatru Recommended for EU Approval to Prevent Heterotopic Ossification",
+   "title": "EU decision on Pasatru approval",
+   "summary": "Regeneron's Pasatru recommended for EU approval to prevent heterotopic ossification; final European Commission decision pending and could affect revenue expectations.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Limited restrictions enacted",
+     "label": "EU approval granted",
+     "probability": 0.9,
+     "move_pct": 2.0
+    },
+    {
+     "label": "EU approval denied",
+     "probability": 0.1,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.9,
+   "expected_move": 0.3,
+   "lean": "up",
+   "id": "REGN:regulatory",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 1060.48
+  },
+  {
+   "ticker": "DRI",
+   "type": "results",
+   "source": "Darden Restaurants (DRI) Reports Next Week: Wall Street Expects Earnings Growth",
+   "title": "Darden Restaurants Q2 earnings report due next week",
+   "summary": "Darden Restaurants reports fiscal Q2 earnings next week. Wall Street expects earnings growth. The stock may move significantly on results and guidance.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Beat estimates",
      "probability": 0.4,
      "move_pct": 5.0
     },
     {
-     "label": "Moderate restrictions",
-     "probability": 0.4,
-     "move_pct": -5.0
+     "label": "In-line results",
+     "probability": 0.35,
+     "move_pct": 1.0
     },
     {
-     "label": "Severe restrictions",
-     "probability": 0.2,
-     "move_pct": -15.0
+     "label": "Miss estimates",
+     "probability": 0.25,
+     "move_pct": -6.0
     }
    ],
-   "p_big": 0.2,
-   "p_up": 0.4,
-   "expected_move": -3.0,
-   "lean": "down",
-   "id": "ASML.AS:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 1305.72
-  },
-  {
-   "ticker": "LITE",
-   "type": "takeover",
-   "source": "Marvell CEO Bets on $40 EPS Payday With $115 Billion Lumentum Mega Deal",
-   "title": "Pending acquisition by Marvell Technology",
-   "summary": "Marvell announced a $115 billion acquisition of Lumentum; deal pending shareholder and regulatory approvals. Outcome could significantly impact LITE stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal closes as agreed",
-     "probability": 0.85,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Deal fails or blocked",
-     "probability": 0.1,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Deal delayed or renegotiated",
-     "probability": 0.05,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.15,
-   "p_up": 0.85,
-   "expected_move": -1.3,
+   "p_big": 0,
+   "p_up": 0.75,
+   "expected_move": 0.8,
    "lean": "up",
-   "id": "LITE:takeover",
-   "first_flagged": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 575.84
+   "id": "DRI:results",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 235.2
   },
   {
    "ticker": "TM",
@@ -747,34 +897,6 @@
    "first_flagged": "2026-12-10",
    "last_seen": "2026-12-11",
    "price_at_flag": 67.25
-  },
-  {
-   "ticker": "REGN",
-   "type": "regulatory",
-   "source": null,
-   "title": "FDA decision on Eylea HD prefilled syringes pending",
-   "summary": "FDA decision on prefilled syringes for Eylea HD expected by year-end; approval could boost convenience and sales growth, while delay or rejection would pressure the franchise.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "FDA approves prefilled syringes",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "FDA delays or rejects",
-     "probability": 0.4,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.6,
-   "expected_move": -0.2,
-   "lean": "up",
-   "id": "REGN:regulatory",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-09",
-   "price_at_flag": 1060.48
   },
   {
    "ticker": "META",

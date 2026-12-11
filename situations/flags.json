@@ -1956,5 +1956,49 @@
 "p_up": 0.7,
 "expected_move": -0.1,
 "lean": "up"
+},
+{
+"id": "D:takeover",
+"date": "2026-12-11",
+"ticker": "D",
+"type": "takeover",
+"price_usd": 65.0,
+"p_big": 0.2,
+"p_up": 0.6,
+"expected_move": -1.0,
+"lean": "up"
+},
+{
+"id": "COIN:product",
+"date": "2026-12-11",
+"ticker": "COIN",
+"type": "product",
+"price_usd": 99.74,
+"p_big": 0.3,
+"p_up": 0.7,
+"expected_move": -1.0,
+"lean": "up"
+},
+{
+"id": "LDOS:policy",
+"date": "2026-12-11",
+"ticker": "LDOS",
+"type": "policy",
+"price_usd": 142.78,
+"p_big": 0.1,
+"p_up": 0.6,
+"expected_move": -1.8,
+"lean": "up"
+},
+{
+"id": "DRI:results",
+"date": "2026-12-11",
+"ticker": "DRI",
+"type": "results",
+"price_usd": 235.2,
+"p_big": 0,
+"p_up": 0.75,
+"expected_move": 0.8,
+"lean": "up"
 }
 ]
