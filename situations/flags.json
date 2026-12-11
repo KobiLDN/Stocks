@@ -1934,5 +1934,27 @@
 "p_up": 0.45,
 "expected_move": 2.2,
 "lean": "either way"
+},
+{
+"id": "AVGO:product",
+"date": "2026-12-11",
+"ticker": "AVGO",
+"type": "product",
+"price_usd": 322.66,
+"p_big": 0.25,
+"p_up": 0.6,
+"expected_move": 0.8,
+"lean": "up"
+},
+{
+"id": "META:regulatory",
+"date": "2026-12-11",
+"ticker": "META",
+"type": "regulatory",
+"price_usd": 649.34,
+"p_big": 0,
+"p_up": 0.7,
+"expected_move": -0.1,
+"lean": "up"
 }
 ]

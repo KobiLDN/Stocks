@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 20:37",
+ "updated": "2026-12-11 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,36 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 33,
+ "count": 24,
  "situations": [
-  {
-   "ticker": "DOT",
-   "type": "regulatory",
-   "source": "4 Altcoins Tumble After Binance Announces December Delisting",
-   "title": "Polkadot faces Binance delisting",
-   "summary": "Binance announced the delisting of Polkadot and other altcoins in December, an unresolved event that threatens liquidity and price stability.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Delisted as scheduled",
-     "probability": 0.7,
-     "move_pct": -30.0
-    },
-    {
-     "label": "Delisting postponed/canceled",
-     "probability": 0.3,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -15.0,
-   "lean": "down",
-   "id": "DOT:regulatory",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 0.526671
-  },
   {
    "ticker": "RXRX",
    "type": "trial",
@@ -143,95 +115,6 @@
    "first_flagged": "2026-12-09",
    "last_seen": "2026-12-10",
    "price_at_flag": 3.16
-  },
-  {
-   "ticker": "SMCI",
-   "type": "regulatory",
-   "source": "Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First”",
-   "title": "Super Micro 10-Q Filing Due",
-   "summary": "Super Micro must file delayed 10-Q by Dec 10; filing could reveal financial health and accounting issues.",
-   "key_date": "2026-12-10",
-   "outcomes": [
-    {
-     "label": "File on time, clean audit",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "File on time, material weaknesses",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Delay or miss filing",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -3.0,
-   "lean": "down",
-   "id": "SMCI:regulatory",
-   "first_flagged": "2026-12-02",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 25.73
-  },
-  {
-   "ticker": "AZN",
-   "type": "trial",
-   "source": "AstraZeneca’s Weight-Loss Pill Faces a Tolerability Test in Phase 3",
-   "title": "AstraZeneca weight-loss pill Phase 3 tolerability test",
-   "summary": "Phase 3 trial results for AZN's weight-loss drug will test tolerability; outcome could significantly impact stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Passes tolerability test",
-     "probability": 0.65,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Fails tolerability test",
-     "probability": 0.35,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.65,
-   "expected_move": 2.6,
-   "lean": "up",
-   "id": "AZN:trial",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 189.3
-  },
-  {
-   "ticker": "SMCI",
-   "type": "results",
-   "source": "Nvidia’s Delayed 10-Q Is Due Wednesday With the Fed. Bernstein’s Stacy Rasgon Warns Investors May “Shoot First”",
-   "title": "Nvidia's delayed 10-Q filing due Wednesday",
-   "summary": "Nvidia's 10-Q, due Dec 10, may contain details about blocked deals with Super Micro over China fears. The outcome could clarify the extent of regulatory risk for SMCI's business with Nvidia.",
-   "key_date": "2026-12-10",
-   "outcomes": [
-    {
-     "label": "Filing reveals no further SMCI issues",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Filing reveals more blocked deals or regulatory concerns",
-     "probability": 0.5,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -2.5,
-   "lean": "either way",
-   "id": "SMCI:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 22.28
   },
   {
    "ticker": "CHTR",
@@ -366,37 +249,70 @@
    "price_at_flag": 5.05
   },
   {
-   "ticker": "PL",
+   "ticker": "ADBE",
    "type": "results",
-   "source": "Planet Labs Ahead of Q3 Earnings: How to Approach the Stock Now?",
-   "title": "Planet Labs Q3 Earnings Report Due",
-   "summary": "Planet Labs reports Q3 earnings soon; after a 45% YTD decline, the results could significantly impact the stock price given high expectations for growth and profitability.",
-   "key_date": null,
+   "source": "Adobe Stocks Fall 3.16% After Guiding Recurring Revenue Growth Down to 3%",
+   "title": "Adobe Q4 results miss on ARR growth guidance",
+   "summary": "Adobe reported Q4 earnings but guided recurring revenue growth down to 3%, disappointing the market. The stock fell 3.16% and is down 6.33% in a week. The unresolved event is whether the market will further reprice the stock based on the full implications of this slowdown.",
+   "key_date": "2026-12-11",
    "outcomes": [
     {
-     "label": "In-line results with mixed outlook",
+     "label": "Further sell-off on growth concerns",
      "probability": 0.4,
-     "move_pct": 2.0
+     "move_pct": -10.0
     },
     {
-     "label": "Miss on revenue or guidance cut",
+     "label": "Stabilization as value narrative emerges",
      "probability": 0.35,
-     "move_pct": -18.0
+     "move_pct": 5.0
     },
     {
-     "label": "Beat expectations with strong guidance",
+     "label": "Recovery on AI monetization hopes",
      "probability": 0.25,
      "move_pct": 15.0
     }
    ],
-   "p_big": 0.6,
-   "p_up": 0.65,
-   "expected_move": -1.7,
+   "p_big": 0.65,
+   "p_up": 0.6,
+   "expected_move": 1.5,
    "lean": "up",
-   "id": "PL:results",
+   "id": "ADBE:results",
    "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 10.82
+   "last_seen": "2026-12-11",
+   "price_at_flag": 214.91
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
+   "title": "Melrose Industries receives £8.8bn takeover proposal from Advent",
+   "summary": "Melrose is considering an £8.8bn takeover proposal from Advent International. The board is evaluating the offer, and the outcome is unresolved, with potential for acceptance, rejection, or a higher bid.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Advent bid accepted",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Advent bid rejected, stock falls",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 3.5,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 8.57
   },
   {
    "ticker": "NVDA",
@@ -503,39 +419,6 @@
    "price_at_flag": 676.23
   },
   {
-   "ticker": "ORCL",
-   "type": "results",
-   "source": "Citi, RBC, and Cantor cut Oracle price targets ahead of earnings",
-   "title": "Oracle Q2 Earnings Report",
-   "summary": "Oracle reports fiscal Q2 results; stock down 50% YTD, earnings could determine near-term direction.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "In line with guidance",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Miss and lower guidance",
-     "probability": 0.35,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.25,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.65,
-   "expected_move": 0.4,
-   "lean": "up",
-   "id": "ORCL:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 97.52
-  },
-  {
    "ticker": "NVDA",
    "type": "legal",
    "source": "Nvidia files delayed 10-Q revealing 'multiple securities lawsuits' related to Megaspeed, Jensen Huang's salary falls to $1",
@@ -635,39 +518,6 @@
    "price_at_flag": 433.38
   },
   {
-   "ticker": "DGE.L",
-   "type": "other",
-   "source": "FTSE emergency as latest stock market giant heads for exit",
-   "title": "Diageo considers FTSE exit",
-   "summary": "Diageo is reportedly considering leaving the FTSE index, an unresolved decision that could dramatically alter its investor base and valuation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Denies exit, remains listed",
-     "probability": 0.5,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Confirms FTSE exit plan",
-     "probability": 0.3,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Acquired by another giant",
-     "probability": 0.2,
-     "move_pct": 25.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": 2.9,
-   "lean": "up",
-   "id": "DGE.L:other",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 26.25
-  },
-  {
    "ticker": "AVGO",
    "type": "results",
    "source": "Wall Street Now Discounts Broadcom’s AI Pipeline. Its December 9 Report Has to Show the Cash",
@@ -734,103 +584,37 @@
    "price_at_flag": 22.34
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Melrose Industries Considering $11.44 Billion Takeover Proposal From Advent",
-   "title": "Melrose receives $11.44B takeover proposal from Advent",
-   "summary": "Melrose Industries, an aerospace parts maker, is considering a £8.8 billion takeover proposal from Advent International. The outcome is unresolved as the board evaluates the offer.",
+   "ticker": "AVGO",
+   "type": "product",
+   "source": "CRWV, NBIS, IREN In Focus: Broadcom Says It Won’t Pursue Standalone Neocloud Deals Unless Top 5 Chip Customers Are Behind Demand",
+   "title": "Broadcom AI chip growth vs. neocloud stance",
+   "summary": "Broadcom said it won't pursue standalone neocloud deals unless top 5 chip customers are behind demand, raising questions about its AI revenue trajectory. The stock is down 6.23% in a week amid sector selloff. The unresolved event is how this policy impacts its AI growth narrative.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bid accepted and deal proceeds",
-     "probability": 0.6,
-     "move_pct": 5.0
+     "label": "AI growth concerns persist",
+     "probability": 0.4,
+     "move_pct": -8.0
     },
     {
-     "label": "Bid rejected, no higher offer",
+     "label": "Market accepts cautious stance",
+     "probability": 0.35,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Strong AI chip demand reassures",
      "probability": 0.25,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid emerges or talks extend",
-     "probability": 0.15,
-     "move_pct": 10.0
+     "move_pct": 12.0
     }
    ],
-   "p_big": 0.4,
-   "p_up": 0.75,
-   "expected_move": 2.0,
+   "p_big": 0.25,
+   "p_up": 0.6,
+   "expected_move": 0.8,
    "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 8.57
-  },
-  {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": null,
-   "title": "US MATCH Act targeting ASML China servicing",
-   "summary": "The bipartisan MATCH Act in the US defense bill would tighten export controls on ASML's DUV lithography machines to China, including a ban on servicing installed machines. Passage is uncertain and could significantly impact ASML's China revenue (~1/3 of sales) and high-margin service revenue.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "MATCH Act passes with watered-down provisions",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "MATCH Act passes with strict provisions",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "MATCH Act fails to pass",
-     "probability": 0.3,
-     "move_pct": 8.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -4.1,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 1330.29
-  },
-  {
-   "ticker": "ADBE",
-   "type": "results",
-   "source": "Adobe (ADBE) Heads Into Earnings On A Fair Value Debate",
-   "title": "Adobe fiscal Q4 earnings report",
-   "summary": "Adobe reports quarterly earnings; results will show if subscription growth and AI features offset decline.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Earnings in line",
-     "probability": 0.4,
-     "move_pct": 1.0
-    },
-    {
-     "label": "Earnings beat expectations",
-     "probability": 0.3,
-     "move_pct": 7.0
-    },
-    {
-     "label": "Earnings miss",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -1.1,
-   "lean": "up",
-   "id": "ADBE:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 214.91
+   "id": "AVGO:product",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 322.66
   },
   {
    "ticker": "ASML.AS",
@@ -899,105 +683,6 @@
    "price_at_flag": 575.84
   },
   {
-   "ticker": "D",
-   "type": "regulatory",
-   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
-   "title": "NextEra-Dominion merger PSC decision due Jan 29",
-   "summary": "The $66.8B merger of NextEra and Dominion is pending final approval from the South Carolina Public Service Commission, with a decision expected by Jan 29, 2027. A settlement was reached with key stakeholders, but the PJM market monitor opposes it.",
-   "key_date": "2027-01-29",
-   "outcomes": [
-    {
-     "label": "Approved with current terms",
-     "probability": 0.7,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Approved with tougher conditions",
-     "probability": 0.2,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Rejected or delayed significantly",
-     "probability": 0.1,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.1,
-   "p_up": 0.7,
-   "expected_move": 0.7,
-   "lean": "up",
-   "id": "D:regulatory",
-   "first_flagged": "2026-12-10",
-   "last_seen": "2026-12-10",
-   "price_at_flag": 67.25
-  },
-  {
-   "ticker": "AZO",
-   "type": "results",
-   "source": null,
-   "title": "AutoZone Q1 earnings with CFO transition",
-   "summary": "AutoZone reports Q1 earnings before the bell on Dec 8. The CFO resigned in late November, and the DIY consumer is under pressure from fuel prices. The stock has a history of mixed earnings reactions.",
-   "key_date": "2026-12-08",
-   "outcomes": [
-    {
-     "label": "In-line with soft DIY commentary",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Miss and cut outlook",
-     "probability": 0.3,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.3,
-   "expected_move": -1.7,
-   "lean": "down",
-   "id": "AZO:results",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 3237.06
-  },
-  {
-   "ticker": "EQNR",
-   "type": "other",
-   "source": "Equinor (OB:EQNR) Said To Eye Up To 40% In India Refinery Project",
-   "title": "Equinor eyes India refinery stake",
-   "summary": "Equinor is reportedly considering acquiring up to a 40% stake in an Indian refinery project, a pending decision with significant capital allocation implications.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal falls through",
-     "probability": 0.5,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Deal confirmed",
-     "probability": 0.3,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Larger strategic pivot announced",
-     "probability": 0.2,
-     "move_pct": 8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.7,
-   "expected_move": 1.7,
-   "lean": "up",
-   "id": "EQNR:other",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 39.59
-  },
-  {
    "ticker": "TM",
    "type": "regulatory",
    "source": "Congress is set to move today toward banning Chinese cars until at least 2042",
@@ -1031,6 +716,39 @@
    "price_at_flag": 208.79
   },
   {
+   "ticker": "D",
+   "type": "regulatory",
+   "source": "NextEra, Dominion reach agreement with South Carolina stakeholders on $66.8B merger",
+   "title": "NextEra-Dominion merger awaits South Carolina PSC decision",
+   "summary": "The $66.8B merger between NextEra and Dominion is pending final approval from the South Carolina Public Service Commission, with a decision expected by Jan 29, 2027. A settlement with stakeholders has been reached, but the PSC must still rule.",
+   "key_date": "2027-01-29",
+   "outcomes": [
+    {
+     "label": "Merger approved",
+     "probability": 0.7,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Merger denied",
+     "probability": 0.2,
+     "move_pct": -8.0
+    },
+    {
+     "label": "Decision delayed",
+     "probability": 0.1,
+     "move_pct": -2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.7,
+   "expected_move": 0.3,
+   "lean": "up",
+   "id": "D:regulatory",
+   "first_flagged": "2026-12-10",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 67.25
+  },
+  {
    "ticker": "REGN",
    "type": "regulatory",
    "source": null,
@@ -1059,37 +777,32 @@
    "price_at_flag": 1060.48
   },
   {
-   "ticker": "BAC",
-   "type": "policy",
-   "source": "Why the Fed’s Dot Plot Could Steal the Show Tomorrow",
-   "title": "Fed dot plot decision tomorrow",
-   "summary": "The Federal Reserve's dot plot release tomorrow will signal the path of interest rates, an unresolved policy event that directly impacts Bank of America's net interest margin and valuation.",
-   "key_date": "2026-12-09",
+   "ticker": "META",
+   "type": "regulatory",
+   "source": "Activists invoke new U.S. law to challenge Meta’s Louisiana data centre",
+   "title": "Activists challenge Meta's Louisiana data centre under new U.S. law",
+   "summary": "Sierra Club invokes new federal law (BAAJA) to demand Meta bear all incremental costs of gas plants for its data centre, preventing cost shifting. Louisiana commission must decide whether to reopen the case.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Hawkish dot plot (higher for longer)",
-     "probability": 0.35,
-     "move_pct": -6.0
+     "label": "Commission rejects challenge, plan proceeds",
+     "probability": 0.7,
+     "move_pct": 2.0
     },
     {
-     "label": "Dovish dot plot (rate cuts signaled)",
-     "probability": 0.35,
-     "move_pct": 7.0
-    },
-    {
-     "label": "Mixed / no clear signal",
+     "label": "Commission reopens, imposes cost allocation on Meta",
      "probability": 0.3,
-     "move_pct": -1.0
+     "move_pct": -5.0
     }
    ],
    "p_big": 0,
-   "p_up": 0.35,
-   "expected_move": 0.1,
-   "lean": "down",
-   "id": "BAC:policy",
-   "first_flagged": "2026-12-08",
-   "last_seen": "2026-12-08",
-   "price_at_flag": 46.44
+   "p_up": 0.7,
+   "expected_move": -0.1,
+   "lean": "up",
+   "id": "META:regulatory",
+   "first_flagged": "2026-12-11",
+   "last_seen": "2026-12-11",
+   "price_at_flag": 649.34
   }
  ]
 }
