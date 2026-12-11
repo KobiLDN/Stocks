@@ -25,10 +25,10 @@ It **refuses to run without the three D1 variables** (exit 2), so a scheduled ru
 
 ## One-off setup
 
-1. **Clone:** `git clone https://github.com/KobiLDN/Stocks.git` into a folder that will stay put, e.g. `C:\Stocks`. Keep it on `main`, and don't edit files in it; it's only for this job.
-2. **Python 3.12 venv:** in that folder, run:
+1. **Clone:** `git clone https://github.com/KobiLDN/Stocks.git` into a folder that will stay put: on the owner's PC it's `C:\ai\Programs\Stocks\jobs`. Keep it on `main`, and don't edit files in it; it's only for this job.
+2. **Python venv:** in that folder, run (the owner's PC has Python 3.11, which the job runs on):
    ```powershell
-   py -3.12 -m venv .venv
+   py -3.11 -m venv .venv
    .venv\Scripts\python -m pip install -r history\requirements.txt
    ```
    **If `history/requirements.txt` changes, re-run this step.** The weekly job doesn't install anything, and a missing package shows up as a `ModuleNotFoundError` in the log.
@@ -64,10 +64,10 @@ It **refuses to run without the three D1 variables** (exit 2), so a scheduled ru
 Register it once, in PowerShell, as the owner (it runs as them, only when they're logged on, so no stored password):
 
 ```powershell
-$repo = "C:\Stocks"      # the clone from step 1
+$repo = "C:\ai\Programs\Stocks\jobs"      # the clone from step 1
 $action = New-ScheduledTaskAction -Execute "powershell.exe" `
   -Argument "-NoProfile -ExecutionPolicy Bypass -File `"$repo\history\run_fundamentals.ps1`""
-$trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Sunday -At 07:23
+$trigger = New-ScheduledTaskTrigger -Weekly -DaysOfWeek Sunday -At 12:23
 $settings = New-ScheduledTaskSettingsSet -StartWhenAvailable -ExecutionTimeLimit (New-TimeSpan -Hours 2)
 Register-ScheduledTask -TaskName "Stocks SEC earnings" -Action $action -Trigger $trigger -Settings $settings
 ```
