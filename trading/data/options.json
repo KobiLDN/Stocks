@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-12T00:44:16Z",
+  "generated": "2026-12-12T06:40:57Z",
   "source": "CBOE delayed quotes (previous session totals)",
   "rule": {
     "vol_oi_ratio": 3,
@@ -8,12 +8,12 @@
   },
   "tickers": {
     "SPY": {
-      "price": 707.27,
+      "price": 707.9,
       "price_change": 1.79,
       "price_change_pct": 0.25,
       "iv30": 19.41,
       "iv30_change": 0.0,
-      "as_of": "2026-12-12 00:43:41",
+      "as_of": "2026-12-12 01:04:42",
       "contracts": 13338,
       "total_call_oi": 6599105,
       "total_put_oi": 9853107,
@@ -26,37 +26,37 @@
           "label": "Weekly / Nearest",
           "expiry": "2026-12-17",
           "dte": 5,
-          "atm_strike": 707.0,
-          "straddle": 15.32,
-          "expected_move": 13.02,
-          "expected_move_pct": 1.84,
-          "upper": 720.29,
-          "lower": 694.25,
-          "atm_iv": 21.1
+          "atm_strike": 708.0,
+          "straddle": 15.2,
+          "expected_move": 12.92,
+          "expected_move_pct": 1.83,
+          "upper": 720.82,
+          "lower": 694.98,
+          "atm_iv": 20.9
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 27,
-          "atm_strike": 707.0,
-          "straddle": 30.61,
-          "expected_move": 26.01,
-          "expected_move_pct": 3.68,
-          "upper": 733.28,
-          "lower": 681.26,
-          "atm_iv": 19.5
+          "atm_strike": 708.0,
+          "straddle": 30.48,
+          "expected_move": 25.91,
+          "expected_move_pct": 3.66,
+          "upper": 733.81,
+          "lower": 681.99,
+          "atm_iv": 19.4
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-26",
           "dte": 76,
-          "atm_strike": 707.0,
-          "straddle": 50.96,
-          "expected_move": 43.32,
-          "expected_move_pct": 6.12,
-          "upper": 750.59,
-          "lower": 663.95,
-          "atm_iv": 19.5
+          "atm_strike": 708.0,
+          "straddle": 50.73,
+          "expected_move": 43.12,
+          "expected_move_pct": 6.09,
+          "upper": 751.02,
+          "lower": 664.78,
+          "atm_iv": 19.4
         }
       ],
       "walls": {
@@ -119,37 +119,37 @@
         "gamma_walls": [
           {
             "strike": 700.0,
-            "net_gex": -1124877873,
+            "net_gex": -1126882733,
             "call_oi": 27178,
             "put_oi": 185676
           },
           {
             "strike": 690.0,
-            "net_gex": -650177102,
+            "net_gex": -651335907,
             "call_oi": 9385,
             "put_oi": 126023
           },
           {
             "strike": 695.0,
-            "net_gex": -649727444,
+            "net_gex": -650885448,
             "call_oi": 8500,
             "put_oi": 110012
           },
           {
             "strike": 680.0,
-            "net_gex": -636816436,
+            "net_gex": -637951429,
             "call_oi": 15601,
             "put_oi": 180211
           },
           {
             "strike": 710.0,
-            "net_gex": -513677058,
+            "net_gex": -514592580,
             "call_oi": 33047,
             "put_oi": 103887
           },
           {
             "strike": 685.0,
-            "net_gex": -471698235,
+            "net_gex": -472538939,
             "call_oi": 7716,
             "put_oi": 106651
           }
@@ -286,12 +286,12 @@
       ]
     },
     "QQQ": {
-      "price": 641.46,
+      "price": 641.77,
       "price_change": 7.97,
       "price_change_pct": 1.26,
       "iv30": 27.63,
       "iv30_change": 0.0,
-      "as_of": "2026-12-12 00:43:41",
+      "as_of": "2026-12-12 01:04:42",
       "contracts": 12314,
       "total_call_oi": 6826865,
       "total_put_oi": 7543288,
@@ -304,37 +304,37 @@
           "label": "Weekly / Nearest",
           "expiry": "2026-12-17",
           "dte": 5,
-          "atm_strike": 641.0,
-          "straddle": 19.75,
-          "expected_move": 16.79,
-          "expected_move_pct": 2.62,
-          "upper": 658.25,
-          "lower": 624.67,
-          "atm_iv": 30.0
+          "atm_strike": 642.0,
+          "straddle": 19.67,
+          "expected_move": 16.72,
+          "expected_move_pct": 2.61,
+          "upper": 658.49,
+          "lower": 625.05,
+          "atm_iv": 29.9
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-08",
           "dte": 27,
-          "atm_strike": 641.0,
-          "straddle": 39.5,
-          "expected_move": 33.57,
-          "expected_move_pct": 5.23,
-          "upper": 675.04,
-          "lower": 607.88,
-          "atm_iv": 27.8
+          "atm_strike": 642.0,
+          "straddle": 39.39,
+          "expected_move": 33.49,
+          "expected_move_pct": 5.22,
+          "upper": 675.26,
+          "lower": 608.28,
+          "atm_iv": 27.7
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-26",
           "dte": 76,
-          "atm_strike": 641.0,
-          "straddle": 64.94,
-          "expected_move": 55.2,
-          "expected_move_pct": 8.61,
-          "upper": 696.66,
-          "lower": 586.26,
-          "atm_iv": 27.5
+          "atm_strike": 642.0,
+          "straddle": 64.78,
+          "expected_move": 55.06,
+          "expected_move_pct": 8.58,
+          "upper": 696.83,
+          "lower": 586.71,
+          "atm_iv": 27.4
         }
       ],
       "walls": {
@@ -397,37 +397,37 @@
         "gamma_walls": [
           {
             "strike": 640.0,
-            "net_gex": -512093597,
+            "net_gex": -512588678,
             "call_oi": 26800,
             "put_oi": 126356
           },
           {
             "strike": 635.0,
-            "net_gex": -460944551,
+            "net_gex": -461390182,
             "call_oi": 12256,
             "put_oi": 103664
           },
           {
             "strike": 630.0,
-            "net_gex": -439808976,
+            "net_gex": -440234174,
             "call_oi": 18182,
             "put_oi": 123495
           },
           {
             "strike": 620.0,
-            "net_gex": -439044051,
+            "net_gex": -439468510,
             "call_oi": 15564,
             "put_oi": 144092
           },
           {
             "strike": 625.0,
-            "net_gex": -396040525,
+            "net_gex": -396423408,
             "call_oi": 7538,
             "put_oi": 113890
           },
           {
             "strike": 610.0,
-            "net_gex": -335376090,
+            "net_gex": -335700324,
             "call_oi": 16093,
             "put_oi": 142977
           }
@@ -564,12 +564,12 @@
       ]
     },
     "IWM": {
-      "price": 263.83,
+      "price": 263.9,
       "price_change": -0.88,
       "price_change_pct": -0.33,
       "iv30": 21.1,
       "iv30_change": 0.0,
-      "as_of": "2026-12-12 00:43:43",
+      "as_of": "2026-12-12 01:04:44",
       "contracts": 6288,
       "total_call_oi": 3203092,
       "total_put_oi": 7233662,
@@ -586,8 +586,8 @@
           "straddle": 5.97,
           "expected_move": 5.07,
           "expected_move_pct": 1.92,
-          "upper": 268.9,
-          "lower": 258.76,
+          "upper": 268.97,
+          "lower": 258.83,
           "atm_iv": 20.9
         },
         {
@@ -597,9 +597,9 @@
           "atm_strike": 264.0,
           "straddle": 12.18,
           "expected_move": 10.36,
-          "expected_move_pct": 3.93,
-          "upper": 274.19,
-          "lower": 253.47,
+          "expected_move_pct": 3.92,
+          "upper": 274.26,
+          "lower": 253.54,
           "atm_iv": 20.9
         },
         {
@@ -610,8 +610,8 @@
           "straddle": 19.84,
           "expected_move": 16.87,
           "expected_move_pct": 6.39,
-          "upper": 280.7,
-          "lower": 246.96,
+          "upper": 280.77,
+          "lower": 247.03,
           "atm_iv": 21.4
         }
       ],
@@ -675,37 +675,37 @@
         "gamma_walls": [
           {
             "strike": 260.0,
-            "net_gex": -568530995,
+            "net_gex": -568832723,
             "call_oi": 30705,
             "put_oi": 264854
           },
           {
             "strike": 255.0,
-            "net_gex": -300617969,
+            "net_gex": -300777512,
             "call_oi": 8542,
             "put_oi": 190941
           },
           {
             "strike": 250.0,
-            "net_gex": -289851446,
+            "net_gex": -290005274,
             "call_oi": 20173,
             "put_oi": 276122
           },
           {
             "strike": 265.0,
-            "net_gex": -268571027,
+            "net_gex": -268713562,
             "call_oi": 43590,
             "put_oi": 145050
           },
           {
             "strike": 262.0,
-            "net_gex": -209850567,
+            "net_gex": -209961937,
             "call_oi": 1679,
             "put_oi": 67522
           },
           {
             "strike": 270.0,
-            "net_gex": -202436218,
+            "net_gex": -202543654,
             "call_oi": 48903,
             "put_oi": 148156
           }
@@ -842,12 +842,12 @@
       ]
     },
     "GLD": {
-      "price": 341.6819,
+      "price": 341.54,
       "price_change": 2.65,
       "price_change_pct": 0.78,
       "iv30": 26.49,
       "iv30_change": 0.0,
-      "as_of": "2026-12-12 00:43:51",
+      "as_of": "2026-12-12 01:04:51",
       "contracts": 8004,
       "total_call_oi": 3592200,
       "total_put_oi": 1471077,
@@ -864,8 +864,8 @@
           "straddle": 9.6,
           "expected_move": 8.16,
           "expected_move_pct": 2.39,
-          "upper": 349.84,
-          "lower": 333.52,
+          "upper": 349.7,
+          "lower": 333.38,
           "atm_iv": 27.4
         },
         {
@@ -875,9 +875,9 @@
           "atm_strike": 342.0,
           "straddle": 19.95,
           "expected_move": 16.96,
-          "expected_move_pct": 4.96,
-          "upper": 358.64,
-          "lower": 324.72,
+          "expected_move_pct": 4.97,
+          "upper": 358.5,
+          "lower": 324.58,
           "atm_iv": 26.3
         },
         {
@@ -888,8 +888,8 @@
           "straddle": 31.55,
           "expected_move": 26.82,
           "expected_move_pct": 7.85,
-          "upper": 368.5,
-          "lower": 314.86,
+          "upper": 368.36,
+          "lower": 314.72,
           "atm_iv": 26.3
         }
       ],
@@ -953,37 +953,37 @@
         "gamma_walls": [
           {
             "strike": 335.0,
-            "net_gex": -129126684,
+            "net_gex": -129019454,
             "call_oi": 3939,
             "put_oi": 79786
           },
           {
             "strike": 330.0,
-            "net_gex": -114101196,
+            "net_gex": -114006444,
             "call_oi": 8015,
             "put_oi": 84580
           },
           {
             "strike": 320.0,
-            "net_gex": -37176330,
+            "net_gex": -37145458,
             "call_oi": 6362,
             "put_oi": 39348
           },
           {
             "strike": 355.0,
-            "net_gex": -35016298,
+            "net_gex": -34987219,
             "call_oi": 17670,
             "put_oi": 40567
           },
           {
             "strike": 353.0,
-            "net_gex": 33859363,
+            "net_gex": 33831245,
             "call_oi": 19891,
             "put_oi": 967
           },
           {
             "strike": 340.0,
-            "net_gex": -33549915,
+            "net_gex": -33522054,
             "call_oi": 12170,
             "put_oi": 22871
           }
@@ -1194,12 +1194,12 @@
       ]
     },
     "SLV": {
-      "price": 39.47,
+      "price": 39.52,
       "price_change": 0.05,
       "price_change_pct": 0.13,
       "iv30": 47.93,
       "iv30_change": -3.5,
-      "as_of": "2026-12-12 00:43:51",
+      "as_of": "2026-12-12 01:04:52",
       "contracts": 5008,
       "total_call_oi": 4264441,
       "total_put_oi": 1557703,
@@ -1216,8 +1216,8 @@
           "straddle": 1.76,
           "expected_move": 1.5,
           "expected_move_pct": 3.8,
-          "upper": 40.97,
-          "lower": 37.97,
+          "upper": 41.02,
+          "lower": 38.02,
           "atm_iv": 47.9
         },
         {
@@ -1227,22 +1227,22 @@
           "atm_strike": 39.5,
           "straddle": 4.17,
           "expected_move": 3.55,
-          "expected_move_pct": 8.99,
-          "upper": 43.02,
-          "lower": 35.92,
+          "expected_move_pct": 8.98,
+          "upper": 43.07,
+          "lower": 35.97,
           "atm_iv": 47.9
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 69,
-          "atm_strike": 39.0,
-          "straddle": 6.49,
-          "expected_move": 5.51,
-          "expected_move_pct": 13.97,
-          "upper": 44.98,
-          "lower": 33.96,
-          "atm_iv": 47.3
+          "atm_strike": 40.0,
+          "straddle": 6.52,
+          "expected_move": 5.55,
+          "expected_move_pct": 14.03,
+          "upper": 45.07,
+          "lower": 33.97,
+          "atm_iv": 47.1
         }
       ],
       "walls": {
@@ -1305,37 +1305,37 @@
         "gamma_walls": [
           {
             "strike": 40.0,
-            "net_gex": 3795305,
+            "net_gex": 3804926,
             "call_oi": 60330,
             "put_oi": 33178
           },
           {
             "strike": 43.5,
-            "net_gex": 3478353,
+            "net_gex": 3487171,
             "call_oi": 40693,
             "put_oi": 2387
           },
           {
             "strike": 36.5,
-            "net_gex": -2724270,
+            "net_gex": -2731177,
             "call_oi": 337,
             "put_oi": 30134
           },
           {
             "strike": 35.0,
-            "net_gex": -2690944,
+            "net_gex": -2697766,
             "call_oi": 25611,
             "put_oi": 65380
           },
           {
             "strike": 43.0,
-            "net_gex": 2260360,
+            "net_gex": 2266091,
             "call_oi": 40056,
             "put_oi": 15634
           },
           {
             "strike": 46.0,
-            "net_gex": 1684527,
+            "net_gex": 1688798,
             "call_oi": 53892,
             "put_oi": 20772
           }
