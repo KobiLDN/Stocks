@@ -1,21 +1,21 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-11T11:01:53Z",
-  "date": "2026-12-10",
-  "price": 703.5,
-  "atr": 13.21,
+  "generated": "2026-12-12T00:44:11Z",
+  "date": "2026-12-11",
+  "price": 705.29,
+  "atr": 12.96,
   "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 742.44,
-  "ema200": 732.95,
-  "rsi": 35.71,
-  "macd_line": -8.234663,
-  "macd_signal": -7.813739,
-  "macd_hist": -0.420924,
+  "ema50": 740.98,
+  "ema200": 733.01,
+  "rsi": 36.79,
+  "macd_line": -9.187017,
+  "macd_signal": -8.088394,
+  "macd_hist": -1.098622,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
@@ -30,18 +30,17 @@
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Inverted Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
-  "score": 5,
-  "verdict": "WATCH",
+  "score": 4,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-22",
-      "open": 746.62,
-      "high": 750.02,
-      "low": 746.37,
-      "close": 747.41
-    },
     {
       "date": "2026-07-23",
       "open": 739.37,
@@ -734,14 +733,16 @@
       "high": 725.58,
       "low": 702.75,
       "close": 703.5
+    },
+    {
+      "date": "2026-12-11",
+      "open": 702.84,
+      "high": 711.43,
+      "low": 701.8,
+      "close": 705.29
     }
   ],
   "history": [
-    [
-      "2025-12-09",
-      683.04,
-      7.26
-    ],
     [
       "2025-12-10",
       687.57,
@@ -2001,6 +2002,11 @@
       "2026-12-10",
       703.5,
       13.21
+    ],
+    [
+      "2026-12-11",
+      705.29,
+      12.96
     ]
   ]
 }

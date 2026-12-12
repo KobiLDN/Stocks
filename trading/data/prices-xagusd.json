@@ -1,47 +1,40 @@
 {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-11T11:01:54Z",
-  "date": "2026-12-10",
-  "price": 39.27,
-  "atr": 1.79,
+  "generated": "2026-12-12T00:44:12Z",
+  "date": "2026-12-11",
+  "price": 39.32,
+  "atr": 1.73,
   "atr_pips": 2,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 45.57,
-  "ema200": 53.79,
-  "rsi": 40.28,
-  "macd_line": -1.613215,
-  "macd_signal": -2.183542,
-  "macd_hist": 0.570327,
+  "ema50": 45.32,
+  "ema200": 53.64,
+  "rsi": 40.47,
+  "macd_line": -1.600248,
+  "macd_signal": -2.066883,
+  "macd_hist": 0.466636,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-04",
-      "name": "Bullish Engulfing",
-      "signal": "STRONG BULLISH",
-      "strength": 4
-    },
     {
       "date": "2026-12-08",
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-11",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
     }
   ],
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-22",
-      "open": 53.78,
-      "high": 55.08,
-      "low": 53.78,
-      "close": 53.92
-    },
     {
       "date": "2026-07-23",
       "open": 52.09,
@@ -734,14 +727,16 @@
       "high": 41.14,
       "low": 39.25,
       "close": 39.27
+    },
+    {
+      "date": "2026-12-11",
+      "open": 39.31,
+      "high": 39.49,
+      "low": 38.51,
+      "close": 39.32
     }
   ],
   "history": [
-    [
-      "2025-12-09",
-      55.17,
-      1.54
-    ],
     [
       "2025-12-10",
       56.07,
@@ -2001,6 +1996,11 @@
       "2026-12-10",
       39.27,
       1.79
+    ],
+    [
+      "2026-12-11",
+      39.32,
+      1.73
     ]
   ]
 }
