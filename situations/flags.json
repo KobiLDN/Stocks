@@ -2077,5 +2077,104 @@
 "p_up": 0.6,
 "expected_move": -1.2,
 "lean": "up"
+},
+{
+"id": "HBAN:regulatory",
+"date": "2026-12-14",
+"ticker": "HBAN",
+"type": "regulatory",
+"price_usd": 12.64,
+"p_big": 0.6,
+"p_up": 0.3,
+"expected_move": -3.5,
+"lean": "down"
+},
+{
+"id": "PFG:regulatory",
+"date": "2026-12-14",
+"ticker": "PFG",
+"type": "regulatory",
+"price_usd": 89.64,
+"p_big": 0.5,
+"p_up": 0.7,
+"expected_move": 0.0,
+"lean": "up"
+},
+{
+"id": "MRNA:product",
+"date": "2026-12-14",
+"ticker": "MRNA",
+"type": "product",
+"price_usd": 235.11,
+"p_big": 1.0,
+"p_up": 0.85,
+"expected_move": 6.2,
+"lean": "up"
+},
+{
+"id": "MRNA:results",
+"date": "2026-12-14",
+"ticker": "MRNA",
+"type": "results",
+"price_usd": 235.11,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": -2.5,
+"lean": "either way"
+},
+{
+"id": "NBIS:regulatory",
+"date": "2026-12-14",
+"ticker": "NBIS",
+"type": "regulatory",
+"price_usd": 84.29,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -7.0,
+"lean": "down"
+},
+{
+"id": "OKLO:product",
+"date": "2026-12-14",
+"ticker": "OKLO",
+"type": "product",
+"price_usd": 18.13,
+"p_big": 1.0,
+"p_up": 0.2,
+"expected_move": -11.0,
+"lean": "down"
+},
+{
+"id": "SMR:regulatory",
+"date": "2026-12-14",
+"ticker": "SMR",
+"type": "regulatory",
+"price_usd": 2.74,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": 0.0,
+"lean": "down"
+},
+{
+"id": "TKO:takeover",
+"date": "2026-12-14",
+"ticker": "TKO",
+"type": "takeover",
+"price_usd": 214.55,
+"p_big": 1.0,
+"p_up": 0.2,
+"expected_move": -3.0,
+"lean": "down"
+},
+{
+"id": "PEP:leadership",
+"date": "2026-12-14",
+"ticker": "PEP",
+"type": "leadership",
+"price_usd": 133.97,
+"p_big": 0.2,
+"p_up": 0.4,
+"expected_move": -2.0,
+"lean": "down"
 }
 ]
