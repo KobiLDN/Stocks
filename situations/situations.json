@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 07:47",
+ "updated": "2026-12-14 15:39",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 11,
+ "count": 19,
  "situations": [
   {
    "ticker": "OKLO",
@@ -112,6 +112,34 @@
    "price_at_flag": 235.11
   },
   {
+   "ticker": "MRNA",
+   "type": "regulatory",
+   "source": "Moderna’s Potential $1B Flu Vaccine Gets Regulatory Recommendation For EU Approval",
+   "title": "EU flu vaccine final approval decision",
+   "summary": "Moderna's flu vaccine received positive EU recommendation; final approval decision pending, could unlock $1B market.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Approved",
+     "probability": 0.8,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Rejected",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.8,
+   "expected_move": 4.0,
+   "lean": "up",
+   "id": "MRNA:regulatory",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 232.7
+  },
+  {
    "ticker": "TKO",
    "type": "takeover",
    "source": "Update: Market Chatter: TKO Has Held Early Talks to Acquire Formula 1",
@@ -168,6 +196,34 @@
    "price_at_flag": 235.11
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Market Chatter: Apollo, CVC Explore Potential Bids for Part of Melrose Industries",
+   "title": "Potential bids for Melrose Industries division",
+   "summary": "Apollo and CVC are exploring bids for a part of Melrose Industries; a deal could unlock significant value.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid materializes",
+     "probability": 0.5,
+     "move_pct": 15.0
+    },
+    {
+     "label": "No bid",
+     "probability": 0.5,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 2.5,
+   "lean": "either way",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 8.57
+  },
+  {
    "ticker": "SMR",
    "type": "regulatory",
    "source": "NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026",
@@ -201,37 +257,65 @@
    "price_at_flag": 2.74
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Apollo and CVC explore bids for part of Melrose Industries",
-   "summary": "Apollo and CVC are reportedly exploring potential bids for part of Melrose Industries. The stock jumped 29% in a week on the news. The outcome of these exploratory talks is unresolved.",
+   "ticker": "PFG",
+   "type": "other",
+   "source": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow",
+   "title": "Extended cyber outage resolution",
+   "summary": "Principal Financial's systems have been down for 12 days, causing 401(k) blackouts; resolution and potential regulatory fines are pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Formal bid announced",
-     "probability": 0.4,
-     "move_pct": 15.0
+     "label": "Prolonged outage, regulatory action",
+     "probability": 0.7,
+     "move_pct": -10.0
     },
     {
-     "label": "Talks continue without bid",
+     "label": "Quick resolution, minimal impact",
      "probability": 0.3,
-     "move_pct": -5.0
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.3,
+   "expected_move": -5.5,
+   "lean": "down",
+   "id": "PFG:other",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 92.65
+  },
+  {
+   "ticker": "MU",
+   "type": "results",
+   "source": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+   "title": "Q1 fiscal 2027 earnings report",
+   "summary": "Micron reports quarterly earnings; results and guidance will indicate memory chip demand and AI spending trends.",
+   "key_date": "2026-12-18",
+   "outcomes": [
+    {
+     "label": "Beat and raise",
+     "probability": 0.5,
+     "move_pct": 10.0
     },
     {
-     "label": "Talks collapse",
+     "label": "In line",
      "probability": 0.3,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Miss",
+     "probability": 0.2,
      "move_pct": -15.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
+   "p_up": 0.8,
+   "expected_move": 2.6,
+   "lean": "up",
+   "id": "MU:results",
+   "first_flagged": "2026-12-07",
    "last_seen": "2026-12-14",
-   "price_at_flag": 8.57
+   "price_at_flag": 676.23
   },
   {
    "ticker": "HBAN",
@@ -267,6 +351,105 @@
    "price_at_flag": 12.64
   },
   {
+   "ticker": "ORCL",
+   "type": "results",
+   "source": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
+   "title": "Oracle earnings due today after close",
+   "summary": "Oracle reports Q2 FY2027 earnings today. The stock is down ~50% YTD on debt-fueled AI spending and OpenAI exposure. Options imply a 14% move. Results and guidance will test whether the AI infrastructure build can generate returns.",
+   "key_date": "2026-12-14",
+   "outcomes": [
+    {
+     "label": "In-line results, guidance reiterated",
+     "probability": 0.4,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Miss or weak guidance, debt concerns escalate",
+     "probability": 0.35,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Strong beat with raised guidance",
+     "probability": 0.25,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.65,
+   "expected_move": 0.8,
+   "lean": "up",
+   "id": "ORCL:results",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 102.74
+  },
+  {
+   "ticker": "APO",
+   "type": "leadership",
+   "source": "What Is Apollo Global Management (APO) Changing With Its New AI Leadership Reset?",
+   "title": "Apollo Global Management AI leadership reset",
+   "summary": "Apollo announced an AI leadership reset and tied executive pay to a $220 share price target. The market is assessing whether this strategic shift can revive growth after a 23% YTD decline.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed execution, uncertainty persists",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "New strategy gains investor confidence",
+     "probability": 0.3,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Leadership changes fail to address concerns",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 2.6,
+   "lean": "up",
+   "id": "APO:leadership",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 109.6
+  },
+  {
+   "ticker": "EIX",
+   "type": "leadership",
+   "source": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
+   "title": "Edison CEO retires amid wildfire scrutiny",
+   "summary": "CEO Pedro Pizarro retires amid scrutiny over the utility's role in the deadly Eaton fire. Steven Powell named successor. The transition and ongoing wildfire liability investigations create uncertainty.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Transition smooth, but liability overhang remains",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "New CEO reduces wildfire risk perception",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Wildfire liabilities worsen, leadership change fails",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "EIX:leadership",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 62.78
+  },
+  {
    "ticker": "PFG",
    "type": "regulatory",
    "source": null,
@@ -300,65 +483,116 @@
    "price_at_flag": 89.64
   },
   {
-   "ticker": "MU",
-   "type": "results",
-   "source": null,
-   "title": "Micron Technology earnings report due",
-   "summary": "Micron reports earnings next week, with focus on AI spending and memory chip demand. The stock is up 165% YTD but down 6.7% in the last month. The earnings outcome is unresolved.",
-   "key_date": null,
+   "ticker": "FLEX",
+   "type": "other",
+   "source": "Flex shares gain after board sets January 2027 launch for Axiom spin-off",
+   "title": "Flex board sets Axiom spin-off launch for Jan 2027",
+   "summary": "Flex announced its board set a January 2027 launch for the spin-off of its Axiom business. The separation is a key catalyst, with the market awaiting details on valuation and structure.",
+   "key_date": "2027-01-01",
    "outcomes": [
     {
-     "label": "In-line results",
+     "label": "Spin-off completed on favorable terms",
      "probability": 0.4,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.35,
      "move_pct": 8.0
     },
     {
-     "label": "Miss and lower guidance",
-     "probability": 0.25,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.25,
-   "p_up": 0.35,
-   "expected_move": 0.3,
-   "lean": "down",
-   "id": "MU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-14",
-   "price_at_flag": 676.23
-  },
-  {
-   "ticker": "PEP",
-   "type": "leadership",
-   "source": "PepsiCo weighs CEO succession and strategic overhaul as stock, US sales lag - WSJ",
-   "title": "CEO succession and strategic overhaul",
-   "summary": "PepsiCo is weighing CEO succession and a strategic overhaul as US sales lag. Leadership change could signal new direction or uncertainty.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "New CEO announced with clear strategy",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "CEO stays, no major changes",
+     "label": "Spin-off delayed or terms disappointing",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Uncertainty drags on",
+     "label": "Spin-off canceled or blocked",
      "probability": 0.2,
-     "move_pct": -10.0
+     "move_pct": -15.0
     }
    ],
    "p_big": 0.2,
    "p_up": 0.4,
-   "expected_move": -2.0,
+   "expected_move": -1.8,
+   "lean": "down",
+   "id": "FLEX:other",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 73.98
+  },
+  {
+   "ticker": "HBAN",
+   "type": "other",
+   "source": "Huntington Bancshares (HBAN) Investigates Potential Tier 1 Cybersecurity Breach",
+   "title": "Cybersecurity breach investigation outcome",
+   "summary": "Huntington is investigating a claimed Tier-1 data breach; outcome could lead to regulatory fines and reputational damage or be cleared.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No material impact",
+     "probability": 0.8,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Breach confirmed with material impact",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.8,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "HBAN:other",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 13.01
+  },
+  {
+   "ticker": "REGN",
+   "type": "regulatory",
+   "source": null,
+   "title": "EU Decision on Pasatru Approval",
+   "summary": "Regeneron's Pasatru recommended for EU approval to prevent heterotopic ossification; final European Commission decision pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "EU approval granted",
+     "probability": 0.95,
+     "move_pct": 2.0
+    },
+    {
+     "label": "EU approval rejected",
+     "probability": 0.05,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.05,
+   "p_up": 0.95,
+   "expected_move": 0.9,
+   "lean": "up",
+   "id": "REGN:regulatory",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-14",
+   "price_at_flag": 1038.31
+  },
+  {
+   "ticker": "PEP",
+   "type": "leadership",
+   "source": "PepsiCo board considering replacements for CEO Ramon Laguarta: WSJ",
+   "title": "CEO succession planning at PepsiCo",
+   "summary": "PepsiCo board is considering replacements for CEO Ramon Laguarta; a change could signal strategic shift.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No CEO change",
+     "probability": 0.6,
+     "move_pct": -2.0
+    },
+    {
+     "label": "CEO change",
+     "probability": 0.4,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.4,
+   "expected_move": 0.8,
    "lean": "down",
    "id": "PEP:leadership",
    "first_flagged": "2026-12-14",
