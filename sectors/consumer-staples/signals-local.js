@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-11 08:02",
+  "updated": "2026-12-14 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "a3eb8a9bd152",
+  "code_commit": "512f6a62ced0",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CCH.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +19.45%, 1M +5.96%, P/E 19.36, analyst buy, dividend raised 19.9% and revenue guidance lifted on strong Q3.",
+      "drivers": [
+        "+5.96% 1M momentum",
+        "P/E 19.36 reasonable",
+        "dividend hike 19.9%",
+        "raised revenue guidance"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "1M +26.87% on Altria takeover speculation, P/E 15.21, dividend 4.55%, low beta 0.056.",
+      "drivers": [
+        "+26.87% 1M on bid talk",
+        "P/E 15.21 cheap",
+        "dividend 4.55%",
+        "Altria deadline catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CCEP",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "YTD +32.52%, P/E 22.34, analyst buy consensus 2.08, strong momentum.",
+      "drivers": [
+        "+32.52% YTD",
+        "P/E 22.34",
+        "buy consensus",
+        "solid 1M +0.9%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ABI.BR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +33.38%, P/E 16.97, strong buy consensus 1.69, low beta 0.739.",
+      "drivers": [
+        "+33.38% YTD",
+        "P/E 16.97",
+        "analyst score 1.69",
+        "low beta"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "KO",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +38.10%, P/E 27.62, buy consensus 1.77, brand strength.",
+      "drivers": [
+        "+38.10% YTD",
+        "P/E 27.62",
+        "buy consensus",
+        "strong brand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DGE.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +24.07%, 1M +3.51%, P/E 34.29, buy consensus 2.0.",
+      "drivers": [
+        "+24.07% YTD",
+        "1M +3.51%",
+        "P/E 34.29",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "MDLZ",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +23.12%, P/E 20.38, strong buy consensus 1.83, dividend 3.22%.",
+      "drivers": [
+        "+23.12% YTD",
+        "P/E 20.38",
+        "analyst score 1.83",
+        "dividend 3.22%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +24.26%, 1M +3.21%, P/E 26.06, buy consensus 2.04.",
+      "drivers": [
+        "+24.26% YTD",
+        "1M +3.21%",
+        "P/E 26.06",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CASY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +34.32%, 1M +3.62%, strong buy consensus 1.74, but P/E 34.94.",
+      "drivers": [
+        "+34.32% YTD",
+        "1M +3.62%",
+        "analyst score 1.74",
+        "high P/E 34.94"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MKC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD -26.79% but P/E 8.76 cheap, dividend 4.21%, buy consensus 2.27, potential value rebound.",
+      "drivers": [
+        "P/E 8.76 value",
+        "dividend 4.21%",
+        "buy consensus",
+        "negative YTD contrarian"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CCH.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "Analyst buy (1.69)",
         "P/E 16.81",
         "Brand strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Takeover speculation from Altria/Japan Tobacco drove a +21.98% 1M surge; P/E of 14.94 and 4.6% dividend yield offer deep value with a 24 Dec deadline catalyst.",
-      "drivers": [
-        "+21.98% 1M momentum",
-        "P/E 14.94",
-        "dividend 4.6%",
-        "takeover speculation"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "PG",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "TD Cowen upgraded to Buy citing operational turnaround; +7.06% 1M, +27.15% YTD, P/E 26.67, and only 47% analyst Buys leave room for upgrades.",
-      "drivers": [
-        "+7.06% 1M",
-        "analyst upgrade to Buy",
-        "P/E 26.67",
-        "turnaround momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CCEP",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Strong +38.27% YTD and +6.85% 1M, P/E 23.63, with Barclays raising price target to $124; robust pricing power in non-alcoholic beverages.",
-      "drivers": [
-        "+38.27% YTD",
-        "+6.85% 1M",
-        "Barclays price target raise",
-        "P/E 23.63"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "TGT",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "Exceptional +83.86% YTD and +10.41% 1M, P/E 16.14 remains reasonable; retail momentum and margin recovery drive continued upside.",
-      "drivers": [
-        "+83.86% YTD",
-        "+10.41% 1M",
-        "P/E 16.14",
-        "retail momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DLTR",
-      "signal": "buy",
-      "confidence": 0.74,
-      "rationale": "Strong +21.86% YTD and +14.31% 1M, P/E 18.17; discount retail tailwinds and value positioning support further gains.",
-      "drivers": [
-        "+14.31% 1M",
-        "+21.86% YTD",
-        "P/E 18.17",
-        "discount retail tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Impressive +27.26% YTD and +8.37% 1M, P/E 34.25; premium spirits demand and pricing power sustain momentum.",
-      "drivers": [
-        "+27.26% YTD",
-        "+8.37% 1M",
-        "premium spirits demand",
-        "pricing power"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CLX",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +18.17% YTD and +13.44% 1M, P/E 20.39 with a 4.4% dividend yield; household products demand and cost efficiencies drive recovery.",
-      "drivers": [
-        "+13.44% 1M",
-        "+18.17% YTD",
-        "P/E 20.39",
-        "dividend 4.4%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TSN",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Solid +12.96% YTD and +8.13% 1M, P/E 50.0 but improving protein margins and volume recovery support the buy thesis.",
-      "drivers": [
-        "+8.13% 1M",
-        "+12.96% YTD",
-        "improving protein margins",
-        "volume recovery"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SYY",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Steady +15.30% YTD and +7.43% 1M, P/E 21.96; foodservice demand recovery and operational leverage drive consistent performance.",
-      "drivers": [
-        "+7.43% 1M",
-        "+15.30% YTD",
-        "P/E 21.96",
-        "foodservice demand recovery"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "HEN3.DE",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "Strong +32.18% YTD and +6.95% 1M, P/E 19.04; adhesive and consumer brands benefit from industrial demand and cost control.",
-      "drivers": [
-        "+32.18% YTD",
-        "+6.95% 1M",
-        "P/E 19.04",
-        "industrial demand"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

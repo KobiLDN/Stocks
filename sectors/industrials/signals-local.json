@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 08:02",
+  "updated": "2026-12-14 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "a3eb8a9bd152",
+  "code_commit": "512f6a62ced0",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "MRO.L surged +41.31% in 1M and +29.24% in 1W on a \u00a38.79bn takeover approach from Advent/Bain Capital at 705.4p/share, with the board minded to recommend; the stock still trades ~3% below the offer price, leaving limited but near-certain upside. [londonstockexchange.com](https://www.londonstockexchange.com/en/news/article/statement-regarding-possible-offer-for-melrose/fda0-59-43-0a-e4-4898a4)",
+      "drivers": [
+        "+41.31% 1M return",
+        "Takeover approach at 705.4p",
+        "Board minded to recommend",
+        "P/E 52.63"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "AVAV jumped +30.52% in 1W after reporting record funded backlog of $2.0B (+80% YoY) and raising FY2027 guidance across all metrics, including revenue of $2.175B-$2.275B; analyst consensus is 'buy' with a score of 1.64. [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge)",
+      "drivers": [
+        "+30.52% 1W return",
+        "Record $2.0B funded backlog",
+        "Raised FY2027 guidance",
+        "Analyst score 1.64 (buy)"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Thales (HO.PA) gained +19.23% in 1M and +5.07% in 1W, with a beta of just 0.103 indicating low volatility; the stock benefits from strong defence spending tailwinds and a P/E of 37.67, supported by a 'buy' analyst consensus.",
+      "drivers": [
+        "+19.23% 1M return",
+        "Beta 0.103 (low volatility)",
+        "Defence spending tailwinds",
+        "Analyst consensus 'buy'"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "AXON rebounded +24.94% in 1M and +7.34% in 1W, with Bank of America maintaining a Buy rating and a $630 target (60% upside) despite recent headwinds; software & services revenue grew 43% in Q3, and the stock trades at 46x forward P/E vs. a 5-year average of 75x. [tikr.com](https://www.tikr.com/blog/axon-has-disappointed-for-a-year-why-bank-of-america-still-sees-64-upside?.tsrc=rss&tlnk=yf-261212-37cwv6m5)",
+      "drivers": [
+        "+24.94% 1M return",
+        "BofA Buy rating, $630 target",
+        "43% software revenue growth",
+        "Forward P/E 46x vs 5-yr avg 75x"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Booz Allen Hamilton (BAH) rose +24.54% in 1M and +4.87% in 1W, with a low beta of 0.285 and a P/E of 16.69, making it a relatively defensive play in the defence IT services space; YTD return is +31.22%.",
+      "drivers": [
+        "+24.54% 1M return",
+        "P/E 16.69 (attractive)",
+        "Beta 0.285 (low risk)",
+        "+31.22% YTD"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "BAE Systems (BA.L) delivered a +11.08% 1M return and +24.29% YTD, with a negative beta of -0.023 offering unique diversification; the company benefits from sustained European defence budget increases and a P/E of 30.43.",
+      "drivers": [
+        "+11.08% 1M return",
+        "+24.29% YTD",
+        "Negative beta (-0.023)",
+        "Defence budget tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Babcock International (BAB.L) gained +17.79% in 1M and +3.90% in 1W, with a P/E of 30.62 and a 'buy' analyst consensus; the stock is benefiting from UK defence spending momentum and a strong order pipeline.",
+      "drivers": [
+        "+17.79% 1M return",
+        "UK defence spending momentum",
+        "Analyst consensus 'buy'",
+        "P/E 30.62"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CHRW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "C.H. Robinson (CHRW) has a +7.33% 1M return and a 'buy' analyst consensus with a score of 1.61, the most bullish among the requested tickers; the stock trades at a P/E of 25.66 with a 1.79% dividend yield, offering a balanced risk/reward in logistics.",
+      "drivers": [
+        "Analyst score 1.61 (strong buy)",
+        "+7.33% 1M return",
+        "P/E 25.66",
+        "Dividend yield 1.79%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BVI.PA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Bureau Veritas (BVI.PA) posted a +8.89% 1M return and +24.62% YTD, with a low beta of 0.696 and a 'buy' analyst consensus (score 1.65); the company benefits from resilient testing/inspection demand and a 2.81% dividend yield.",
+      "drivers": [
+        "+8.89% 1M return",
+        "+24.62% YTD",
+        "Beta 0.696 (low risk)",
+        "Dividend yield 2.81%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RTO.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Rentokil Initial (RTO.L) has a +8.20% 1M return and a 'buy' analyst consensus with a score of 1.75, despite a -15.07% YTD; the stock trades at a P/E of 42.22 but offers a 2.47% dividend yield, with potential for operational recovery.",
+      "drivers": [
+        "+8.20% 1M return",
+        "Analyst score 1.75 (buy)",
+        "Dividend yield 2.47%",
+        "Operational recovery potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MRO.L",
@@ -175,179 +348,6 @@
         "YTD +24.93%",
         "Buy consensus",
         "Defence sector exposure"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "BAH",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Booz Allen Hamilton has +33.32% YTD, a P/E of 16.96, and a 2.23% dividend yield. Morgan Stanley initiated with Overweight and a $123 price target, citing accelerating growth as DOGE headwinds fade, a $41B backlog, and strong free cash flow.",
-      "drivers": [
-        "+33% YTD",
-        "P/E 16.96",
-        "Morgan Stanley Overweight",
-        "$41B backlog"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "POWL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Powell Industries has +50.03% YTD, a P/E of 26.92, and a record $2.7B backlog up 96% YoY. New orders surged to $710M in Q4, driven by data center and LNG mega orders, with earnings beating estimates by $0.66.",
-      "drivers": [
-        "+50% YTD",
-        "Record $2.7B backlog",
-        "Q4 EPS beat by $0.66",
-        "Data center & LNG orders"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "PWR",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Quanta Services has +47.26% YTD and a strong_buy analyst consensus (score 1.44). The company benefits from infrastructure and energy transition spending, with strong momentum (+14.82% 1M).",
-      "drivers": [
-        "+47% YTD",
-        "Strong_buy consensus",
-        "+14.8% 1M",
-        "Infrastructure spending tailwind"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "GNRC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Generac has +55.96% YTD, a P/E of 41.95, and a buy analyst consensus (score 1.64). The stock has strong momentum (+20.31% 1M) driven by demand for backup power and grid resilience.",
-      "drivers": [
-        "+56% YTD",
-        "+20.3% 1M",
-        "Buy consensus",
-        "Backup power demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HO.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Thales has +15.28% YTD, a P/E of 36.12, and a buy analyst consensus (score 2.05). The stock has strong momentum (+17.88% 1M, +9.85% 1W) driven by European defense spending and a low beta of 0.103.",
-      "drivers": [
-        "+15% YTD",
-        "+17.9% 1M",
-        "Low beta 0.103",
-        "European defense spending"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Axon Enterprise has -30.02% YTD but a strong 1M rebound of +26.97% and a buy analyst consensus (score 1.71). Software growth accelerated to 43% and future contracted bookings rose 39% to $15.8B, suggesting a bottom.",
-      "drivers": [
-        "+27% 1M rebound",
-        "Buy consensus",
-        "43% software growth",
-        "$15.8B contracted bookings"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Mercury Systems has +18.81% YTD, a P/E of N/A (negative earnings), and a buy analyst consensus (score 1.92). The stock has strong momentum (+17.93% 1M, +5.85% 1W) driven by defense electronics demand.",
-      "drivers": [
-        "+19% YTD",
-        "+17.9% 1M",
-        "Buy consensus",
-        "Defense electronics demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CHRW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "C.H. Robinson has -8.40% YTD, a P/E of 26.41, and a strong buy analyst consensus (score 1.61). The stock has strong momentum (+16.20% 1M) driven by improving freight market conditions and cost-cutting initiatives.",
-      "drivers": [
-        "+16.2% 1M",
-        "Strong buy consensus",
-        "Improving freight market",
-        "Cost-cutting initiatives"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Babcock International has -6.27% YTD, a P/E of 29.16, and a buy analyst consensus (score 2.08). The stock has strong momentum (+15.75% 1M, +6.39% 1W) driven by UK defense spending and a growing order book.",
-      "drivers": [
-        "+15.8% 1M",
-        "Buy consensus",
-        "UK defense spending",
-        "Growing order book"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Melrose Industries has -10.01% YTD, a P/E of 41.34, and a buy analyst consensus (score 2.00). The stock has strong momentum (+13.78% 1M, +6.71% 1W) driven by aerospace aftermarket recovery and restructuring benefits.",
-      "drivers": [
-        "+13.8% 1M",
-        "Buy consensus",
-        "Aerospace aftermarket recovery",
-        "Restructuring benefits"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

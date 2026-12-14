@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-11 08:02",
+  "updated": "2026-12-14 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,172 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "a3eb8a9bd152",
+  "code_commit": "512f6a62ced0",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "YTD +60.6%, 1M -0.33% resilient amid sector sell-off, analyst strong_buy with score 1.26, benefiting from gas infrastructure demand.",
+      "drivers": [
+        "strong buy consensus",
+        "resilient 1M performance",
+        "gas infrastructure growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "YTD +17.57%, 1M +0.33% positive, strong_buy rating, Project Argo catalyst from Wells Fargo symposium [Investing.com](https://www.investing.com/news/transcripts/williams-at-wells-fargo-symposium-argo-lifts-power-ambitions-93CH-5074727).",
+      "drivers": [
+        "positive 1M return",
+        "strong buy rating",
+        "Project Argo power catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DVN",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "YTD +13.8%, P/E 9.6, strong_buy rating with score 1.31, attractive valuation in E&P.",
+      "drivers": [
+        "low P/E",
+        "strong buy",
+        "value opportunity"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SHEL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +30.44%, P/E 8.03, RBC upgraded to Outperform citing Pearl restart could add $2B earnings [TradingView News](https://www.tradingview.com/news/tradingview:fe83b1cfd3996:0-weekly-recap-louisiana-refinery-sale-plans-and-rbc-upgrades-shell-adr/).",
+      "drivers": [
+        "low P/E",
+        "RBC upgrade",
+        "Pearl plant catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ENI.MI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +55.05%, BofA raised PT to \u20ac30, $51B LNG project advances with YPF and XRG [TradingView News](https://www.tradingview.com/news/tradingview:8b609cb3261df:0-weekly-recap-lng-project-advances-and-algeria-energy-cooperation-talks/).",
+      "drivers": [
+        "strong YTD",
+        "BofA upgrade",
+        "LNG project catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +17.13%, record $14.4B project backlog, gas boom outlook from Wells Fargo symposium [Investing.com](https://www.investing.com/news/transcripts/kinder-morgan-at-wells-fargo-energy-symposium-gas-boom-lifts-outlook-93CH-5076567).",
+      "drivers": [
+        "record backlog",
+        "gas demand",
+        "stable dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +24.57%, P/E 13.57, dividend yield 4.91%, stable midstream with strong income profile.",
+      "drivers": [
+        "high dividend yield",
+        "low P/E",
+        "stable midstream"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "TTE.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +41.76%, P/E 8.83, dividend yield 4.73%, cheap integrated oil with strong capital returns.",
+      "drivers": [
+        "low P/E",
+        "high yield",
+        "strong YTD"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "COP",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +41.08%, P/E 13.46, strong production growth and capital discipline, attractive after pullback.",
+      "drivers": [
+        "strong YTD",
+        "low P/E",
+        "capital discipline"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CVX",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +34.97%, P/E 14.57, dividend yield 3.59%, analyst score 1.62 near strong_buy, quality integrated.",
+      "drivers": [
+        "solid yield",
+        "near strong buy",
+        "integrated quality"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -175,170 +338,6 @@
         "div 5.05%",
         "PE 14.53",
         "low beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +73.74%, 1M +18.91%, P/E 27.84; pending Kinetik acquisition and multiple price target raises to $372 signal strong upside.",
-      "drivers": [
-        "+73.74% YTD",
-        "+18.91% 1M",
-        "Kinetik acquisition catalyst",
-        "Strong Buy analyst consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +25.02%, 1M +14.75%, P/E 28.39; strong_buy analyst score of 1.4 reflects solid midstream outlook.",
-      "drivers": [
-        "+14.75% 1M",
-        "strong_buy consensus (1.4)",
-        "midstream growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +33.65%, 1M +9.86%, P/E 14.53, dividend yield 4.65%; attractive valuation and income.",
-      "drivers": [
-        "+33.65% YTD",
-        "low P/E 14.53",
-        "high dividend 4.65%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +39.06%, P/E 8.83, dividend 3.16%; upgraded by RBC on improved outlook.",
-      "drivers": [
-        "+39.06% YTD",
-        "low P/E 8.83",
-        "RBC upgrade catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BP.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +32.07%, dividend 4.46%, P/E 22.68; record Oman gas output boosts production.",
-      "drivers": [
-        "+32.07% YTD",
-        "high dividend 4.46%",
-        "Oman gas output record"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DVN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +20.67%, P/E 10.18, strong_buy analyst score 1.32; compelling value with strong consensus.",
-      "drivers": [
-        "low P/E 10.18",
-        "strong_buy consensus (1.32)",
-        "value play"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "EQT",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD -4.73% but 1M +2.15%, P/E 11.9, strong_buy 1.48; permitting reforms could spark pipeline demand.",
-      "drivers": [
-        "strong_buy consensus (1.48)",
-        "low P/E 11.9",
-        "permitting reform catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "FANG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +23.32%, P/E 24.24, buy consensus 1.53; disciplined capital returns and production growth.",
-      "drivers": [
-        "+23.32% YTD",
-        "buy consensus (1.53)",
-        "capital discipline"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +25.59%, 1M +11.05%, dividend 3.6%, buy consensus 2.04; dividend increase supports income.",
-      "drivers": [
-        "+11.05% 1M",
-        "dividend 3.6%",
-        "dividend increase catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "2222.SR",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD +17.87%, dividend 5.07%, P/E 14.37, buy consensus 2.11; stable income with low beta.",
-      "drivers": [
-        "high dividend 5.07%",
-        "low beta -0.028",
-        "stable income"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
