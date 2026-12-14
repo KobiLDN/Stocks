@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-11 20:35",
+ "updated": "2026-12-14 07:35",
  "fx": {
-  "USD": 1.2917393445968628,
-  "EUR": 1.197100043296814,
-  "JPY": 208.41700744628906,
-  "CHF": 1.1141999959945679,
-  "CAD": 1.856850028038025,
-  "AUD": 1.9796099662780762,
-  "HKD": 10.112000465393066
+  "USD": 1.2901893854141235,
+  "EUR": 1.1966999769210815,
+  "JPY": 208.5399932861328,
+  "CHF": 1.1149499416351318,
+  "CAD": 1.8558199405670166,
+  "AUD": 1.9824399948120117,
+  "HKD": 10.102999687194824
  },
  "groups": {
   "sp500": {
@@ -948,11 +948,443 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-11T20:37:30Z",
+  "checked_at": "2026-12-14T07:47:12Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
+   {
+    "file": "Defence/prices-data.js",
+    "ticker": "BA.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "Defence/prices-data.js",
+    "ticker": "QQ.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "AAF.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ABDN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ABF.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ALW.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ANTO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "AUTO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "AV.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BAB.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BARC.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BATS.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BBOX.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BBY.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BGEO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BLND.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BP.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BRBY.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BT-A.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "BTRW.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CCC.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CCEP.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CCH.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CNA.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CRDA.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "CTEC.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "DCC.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "EDV.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "EXPN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "EZJ.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "FCIT.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "FRES.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "GAW.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "GLEN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "HLN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "HSX.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "HWDN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "IAG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ICG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "IGG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "III.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "IMB.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "IMI.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "INVP.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "ITH.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "JD.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "KGF.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "LGEN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "LLOY.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "LMP.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "LSEG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "MNG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "MTLN.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "NG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "NWG.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "NXT.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "PCT.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "PSH.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "PSON.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "RIO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "RTO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "SBRY.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "SHEL.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "SMT.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "SSE.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "STJ.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "TSCO.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "UU.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "VOD.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "WEIR.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "WPP.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "WTB.L",
+    "check": "behind",
+    "detail": "price from 2026-12-11, LSE has 2026-12-14"
+   },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
