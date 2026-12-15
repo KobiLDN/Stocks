@@ -1,21 +1,21 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-12T11:21:29Z",
-  "date": "2026-12-11",
-  "price": 705.29,
-  "atr": 12.96,
+  "generated": "2026-12-15T03:58:12Z",
+  "date": "2026-12-14",
+  "price": 697.43,
+  "atr": 13.06,
   "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 740.98,
-  "ema200": 733.01,
-  "rsi": 36.79,
-  "macd_line": -9.187017,
-  "macd_signal": -8.088394,
-  "macd_hist": -1.098622,
+  "ema50": 739.28,
+  "ema200": 732.73,
+  "rsi": 34.1,
+  "macd_line": -10.455475,
+  "macd_signal": -8.561811,
+  "macd_hist": -1.893665,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
@@ -36,18 +36,17 @@
       "name": "Inverted Hammer",
       "signal": "BULLISH REVERSAL",
       "strength": 3
+    },
+    {
+      "date": "2026-12-14",
+      "name": "Bearish Engulfing",
+      "signal": "STRONG BEARISH",
+      "strength": 4
     }
   ],
   "score": 4,
   "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-23",
-      "open": 739.37,
-      "high": 742.56,
-      "low": 735.21,
-      "close": 738.18
-    },
     {
       "date": "2026-07-24",
       "open": 738.51,
@@ -740,24 +739,16 @@
       "high": 711.43,
       "low": 701.79,
       "close": 705.29
+    },
+    {
+      "date": "2026-12-14",
+      "open": 707.55,
+      "high": 711.64,
+      "low": 697.33,
+      "close": 697.43
     }
   ],
   "history": [
-    [
-      "2025-12-10",
-      687.57,
-      7.28
-    ],
-    [
-      "2025-12-11",
-      689.17,
-      7.27
-    ],
-    [
-      "2025-12-12",
-      681.76,
-      7.46
-    ],
     [
       "2025-12-15",
       680.73,
@@ -2007,6 +1998,11 @@
       "2026-12-11",
       705.29,
       12.96
+    ],
+    [
+      "2026-12-14",
+      697.43,
+      13.06
     ]
   ]
 }
