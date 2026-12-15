@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 20:37",
+ "updated": "2026-12-15 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,41 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 19,
+ "count": 24,
  "situations": [
+  {
+   "ticker": "IREN",
+   "type": "financing",
+   "source": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
+   "title": "IREN faces $6B funding gap",
+   "summary": "IREN has a $20.3B backlog but a $6B funding gap. The company needs to raise capital soon, which could dilute shareholders or lead to distress.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Dilutive equity raise at steep discount",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Successful financing at reasonable terms",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Failure to raise, risk of restructuring",
+     "probability": 0.3,
+     "move_pct": -40.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -12.0,
+   "lean": "down",
+   "id": "IREN:financing",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 11.54
+  },
   {
    "ticker": "OKLO",
    "type": "product",
@@ -168,37 +201,32 @@
    "price_at_flag": 235.11
   },
   {
-   "ticker": "MRO.L",
+   "ticker": "IMB.L",
    "type": "takeover",
-   "source": "Market Chatter: Apollo, CVC Explore Potential Bids for Part of Melrose Industries",
-   "title": "Potential bid from Apollo/CVC",
-   "summary": "Apollo and CVC are exploring bids for part of Melrose Industries; outcome could lead to premium or no deal.",
-   "key_date": null,
+   "source": null,
+   "title": "Altria bid deadline for Imperial Brands",
+   "summary": "Altria has until Christmas Eve to bid for Imperial Brands; stock has risen on speculation. Outcome of bid will determine near-term price.",
+   "key_date": "2026-12-24",
    "outcomes": [
     {
-     "label": "No bid materializes",
-     "probability": 0.5,
+     "label": "Altria announces bid",
+     "probability": 0.6,
+     "move_pct": 10.0
+    },
+    {
+     "label": "No bid",
+     "probability": 0.4,
      "move_pct": -20.0
-    },
-    {
-     "label": "Bid announced at premium",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Competing bid emerges",
-     "probability": 0.2,
-     "move_pct": 25.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -0.5,
-   "lean": "either way",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-14",
-   "price_at_flag": 8.57
+   "p_up": 0.6,
+   "expected_move": -2.0,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "SMR",
@@ -234,6 +262,72 @@
    "price_at_flag": 2.74
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Market Chatter: Apollo, CVC Explore Potential Bids for Part of Melrose Industries",
+   "title": "Apollo and CVC Explore Bids for Melrose Industries Part",
+   "summary": "Apollo and CVC are considering bids for a part of Melrose Industries. The stock surged on the news, but deal terms and likelihood are uncertain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid, stock corrects",
+     "probability": 0.5,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Formal bid at premium",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bid at lower price",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.3,
+   "expected_move": -8.0,
+   "lean": "down",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 8.57
+  },
+  {
+   "ticker": "HBAN",
+   "type": "regulatory",
+   "source": null,
+   "title": "Huntington Bancshares Cyber Incident Investigation",
+   "summary": "Huntington is investigating a social engineering cyber attack; hackers claim to have stolen over 1TB of data. The outcome could lead to regulatory fines or reputational damage.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Minimal impact, no material loss",
+     "probability": 0.6,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Significant breach confirmed, fines and lawsuits",
+     "probability": 0.2,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Prolonged investigation, uncertainty",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.6,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "HBAN:regulatory",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 12.64
+  },
+  {
    "ticker": "PFG",
    "type": "other",
    "source": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow",
@@ -260,6 +354,72 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 92.65
+  },
+  {
+   "ticker": "EIX",
+   "type": "legal",
+   "source": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
+   "title": "Edison International CEO Retirement and Eaton Fire Liability",
+   "summary": "CEO to retire amid investigation into utility's role in deadly Eaton fire. Potential liability could be significant.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Utility found not liable, new CEO",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Utility found liable, large fines",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Settlement, moderate impact",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "EIX:legal",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 62.88
+  },
+  {
+   "ticker": "TKO",
+   "type": "other",
+   "source": "Update: Market Chatter: TKO Has Held Early Talks to Acquire Formula 1",
+   "title": "TKO Group in Early Talks to Acquire Formula 1",
+   "summary": "TKO has held early talks to acquire Formula 1, which could transform the company. Deal is uncertain and may face regulatory hurdles.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Talks collapse",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Deal progresses, positive market view",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "No news, status quo",
+     "probability": 0.3,
+     "move_pct": -2.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.3,
+   "expected_move": -0.1,
+   "lean": "down",
+   "id": "TKO:other",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 218.98
   },
   {
    "ticker": "ORCL",
@@ -326,39 +486,6 @@
    "first_flagged": "2026-12-07",
    "last_seen": "2026-12-14",
    "price_at_flag": 676.23
-  },
-  {
-   "ticker": "HBAN",
-   "type": "regulatory",
-   "source": null,
-   "title": "Cybersecurity breach investigation",
-   "summary": "Huntington is investigating a claimed Tier-1 data breach; outcome could affect costs, reputation, and regulatory standing.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No material impact",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Moderate impact",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Significant breach with fines",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "HBAN:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "price_at_flag": 12.64
   },
   {
    "ticker": "APO",
@@ -493,6 +620,39 @@
    "price_at_flag": 214.55
   },
   {
+   "ticker": "APO",
+   "type": "regulatory",
+   "source": "Apollo Global’s Athene Says Customer Data Accessed in Hack",
+   "title": "Apollo's Athene Cyber Data Breach Investigation",
+   "summary": "Apollo's insurance unit Athene detected unauthorized access; investigation ongoing. Potential regulatory fines and reputational damage.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Limited impact, no material loss",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Significant breach, fines and lawsuits",
+     "probability": 0.2,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Prolonged investigation",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.6,
+   "expected_move": -1.0,
+   "lean": "up",
+   "id": "APO:regulatory",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 106.49
+  },
+  {
    "ticker": "HBAN",
    "type": "other",
    "source": "Huntington Bancshares (HBAN) Investigates Potential Tier 1 Cybersecurity Breach",
@@ -519,6 +679,39 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 13.01
+  },
+  {
+   "ticker": "FLEX",
+   "type": "other",
+   "source": "Flex shares gain after board sets January 2027 launch for Axiom spin-off",
+   "title": "Flex Axiom Spin-Off in January 2027",
+   "summary": "Flex's board set January 2027 for the spin-off of its Axiom business. The separation could unlock value but also carries execution risk.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Successful spin-off, value unlocked",
+     "probability": 0.7,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Spin-off delayed or terms unfavorable",
+     "probability": 0.2,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Spin-off cancelled",
+     "probability": 0.1,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.7,
+   "expected_move": 3.4,
+   "lean": "up",
+   "id": "FLEX:other",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 73.98
   },
   {
    "ticker": "REGN",
@@ -554,69 +747,36 @@
    "price_at_flag": 1038.31
   },
   {
-   "ticker": "FLEX",
-   "type": "other",
-   "source": "Flex shares gain after board sets January 2027 launch for Axiom spin-off",
-   "title": "Axiom spin-off launch",
-   "summary": "Flex board set January 2027 launch for Axiom spin-off; execution and terms could impact shareholder value.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Completed as planned",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Delayed",
-     "probability": 0.2,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Cancelled",
-     "probability": 0.1,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.1,
-   "p_up": 0.7,
-   "expected_move": 1.5,
-   "lean": "up",
-   "id": "FLEX:other",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "price_at_flag": 73.98
-  },
-  {
    "ticker": "PEP",
    "type": "leadership",
    "source": "PepsiCo board considering replacements for CEO Ramon Laguarta: WSJ",
-   "title": "CEO succession uncertainty",
-   "summary": "WSJ reports PepsiCo board is considering replacements for CEO Ramon Laguarta; decision could affect strategy and stock.",
+   "title": "PepsiCo CEO Succession Uncertainty",
+   "summary": "Board is considering replacing CEO Ramon Laguarta amid reports of his wife's interference. A decision could significantly impact strategy and stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Laguarta stays",
+     "label": "CEO stays",
      "probability": 0.5,
-     "move_pct": -1.0
+     "move_pct": -3.0
     },
     {
-     "label": "Internal replacement",
+     "label": "CEO replaced with strong successor",
      "probability": 0.3,
-     "move_pct": 3.0
+     "move_pct": 8.0
     },
     {
-     "label": "External replacement",
+     "label": "CEO replaced with weak successor",
      "probability": 0.2,
-     "move_pct": 8.0
+     "move_pct": -8.0
     }
    ],
    "p_big": 0,
-   "p_up": 0.5,
-   "expected_move": 2.0,
-   "lean": "either way",
+   "p_up": 0.3,
+   "expected_move": -0.7,
+   "lean": "down",
    "id": "PEP:leadership",
    "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_at_flag": 133.97
   }
  ]

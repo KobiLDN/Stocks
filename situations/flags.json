@@ -2264,5 +2264,60 @@
 "p_up": 0.95,
 "expected_move": 0.9,
 "lean": "up"
+},
+{
+"id": "APO:regulatory",
+"date": "2026-12-15",
+"ticker": "APO",
+"type": "regulatory",
+"price_usd": 106.49,
+"p_big": 0.2,
+"p_up": 0.6,
+"expected_move": -1.0,
+"lean": "up"
+},
+{
+"id": "TKO:other",
+"date": "2026-12-15",
+"ticker": "TKO",
+"type": "other",
+"price_usd": 218.98,
+"p_big": 0.7,
+"p_up": 0.3,
+"expected_move": -0.1,
+"lean": "down"
+},
+{
+"id": "EIX:legal",
+"date": "2026-12-15",
+"ticker": "EIX",
+"type": "legal",
+"price_usd": 62.88,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -3.5,
+"lean": "down"
+},
+{
+"id": "IMB.L:takeover",
+"date": "2026-12-15",
+"ticker": "IMB.L",
+"type": "takeover",
+"price_usd": 47.37,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": -2.0,
+"lean": "up"
+},
+{
+"id": "IREN:financing",
+"date": "2026-12-15",
+"ticker": "IREN",
+"type": "financing",
+"price_usd": 11.54,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -12.0,
+"lean": "down"
 }
 ]
