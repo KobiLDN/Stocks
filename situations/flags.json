@@ -2319,5 +2319,27 @@
 "p_up": 0.3,
 "expected_move": -12.0,
 "lean": "down"
+},
+{
+"id": "EIX:regulatory",
+"date": "2026-12-15",
+"ticker": "EIX",
+"type": "regulatory",
+"price_usd": 64.01,
+"p_big": 0.8,
+"p_up": 0.6,
+"expected_move": 3.0,
+"lean": "up"
+},
+{
+"id": "ABBV:takeover",
+"date": "2026-12-15",
+"ticker": "ABBV",
+"type": "takeover",
+"price_usd": 284.01,
+"p_big": 0.9,
+"p_up": 0.25,
+"expected_move": -4.0,
+"lean": "down"
 }
 ]

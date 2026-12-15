@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 07:47",
+ "updated": "2026-12-15 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 24,
+ "count": 26,
  "situations": [
   {
    "ticker": "IREN",
@@ -173,6 +173,72 @@
    "price_at_flag": 232.7
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Altria bid for Imperial Brands deadline approaches",
+   "summary": "Altria has until Christmas Eve to bid for Imperial Brands. A bid at a premium could lift the stock significantly; no bid would likely cause a sharp decline.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "No bid, stock falls back",
+     "probability": 0.5,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Altria makes a bid at premium",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Another bidder emerges",
+     "probability": 0.1,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 3.0,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 47.37
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Apollo and CVC explore bids for part of Melrose Industries",
+   "summary": "Apollo and CVC are exploring potential bids for part of Melrose Industries. A formal bid could drive the stock higher; failure to materialize could reverse recent gains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid, interest fades",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Formal bid announced",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Competing bid emerges",
+     "probability": 0.1,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 3.0,
+   "lean": "either way",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-09",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 8.57
+  },
+  {
    "ticker": "MRNA",
    "type": "results",
    "source": "Moderna Is Up 697% in 2026. Its CEO Says It’s “Going to Work in More Cancers.” Time to Buy?",
@@ -201,158 +267,135 @@
    "price_at_flag": 235.11
   },
   {
-   "ticker": "IMB.L",
+   "ticker": "ABBV",
    "type": "takeover",
-   "source": null,
-   "title": "Altria bid deadline for Imperial Brands",
-   "summary": "Altria has until Christmas Eve to bid for Imperial Brands; stock has risen on speculation. Outcome of bid will determine near-term price.",
-   "key_date": "2026-12-24",
+   "source": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching",
+   "title": "AbbVie potential acquisition of Viking Therapeutics",
+   "summary": "Flight tracking shows multiple AbbVie-linked jets visiting San Diego near Viking Therapeutics, fueling buyout speculation. Levin Capital estimates 10-20% probability of a deal within 12 months.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Altria announces bid",
-     "probability": 0.6,
-     "move_pct": 10.0
+     "label": "No deal, speculation fades",
+     "probability": 0.75,
+     "move_pct": -10.0
     },
     {
-     "label": "No bid",
-     "probability": 0.4,
-     "move_pct": -20.0
+     "label": "Acquisition announced within 1 month",
+     "probability": 0.15,
+     "move_pct": 20.0
+    },
+    {
+     "label": "AbbVie acquires another obesity biotech",
+     "probability": 0.1,
+     "move_pct": 5.0
     }
    ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": -2.0,
-   "lean": "up",
-   "id": "IMB.L:takeover",
+   "p_big": 0.9,
+   "p_up": 0.25,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "ABBV:takeover",
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
-   "price_at_flag": 47.37
+   "price_at_flag": 284.01
   },
   {
    "ticker": "SMR",
    "type": "regulatory",
-   "source": "NuScale Fires Back at Romania Over “Substantial Risk.” Its Stock Is Down 83% in 2026",
-   "title": "Romania project dispute resolution",
-   "summary": "NuScale is in a dispute with Romania over 'substantial risk' claims. Resolution could restore confidence or lead to project loss, impacting stock already down 83% YTD.",
+   "source": null,
+   "title": "NuScale's Romania project misses essential conditions",
+   "summary": "NuScale's Romania project missed 'essential conditions,' putting the deal at risk. A negative resolution could severely impact the stock; a positive outcome could provide a boost.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Dispute continues unresolved",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Dispute resolved favorably",
-     "probability": 0.3,
-     "move_pct": 50.0
-    },
-    {
-     "label": "Project canceled or major penalty",
-     "probability": 0.2,
-     "move_pct": -50.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "SMR:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-14",
-   "price_at_flag": 2.74
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Market Chatter: Apollo, CVC Explore Potential Bids for Part of Melrose Industries",
-   "title": "Apollo and CVC Explore Bids for Melrose Industries Part",
-   "summary": "Apollo and CVC are considering bids for a part of Melrose Industries. The stock surged on the news, but deal terms and likelihood are uncertain.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No bid, stock corrects",
+     "label": "Project canceled or delayed",
      "probability": 0.5,
      "move_pct": -20.0
     },
     {
-     "label": "Formal bid at premium",
+     "label": "Conditions resolved, project continues",
      "probability": 0.3,
-     "move_pct": 10.0
+     "move_pct": 25.0
     },
     {
-     "label": "Bid at lower price",
+     "label": "Partial resolution, uncertainty remains",
      "probability": 0.2,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
    "p_up": 0.3,
-   "expected_move": -8.0,
+   "expected_move": -3.5,
    "lean": "down",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
+   "id": "SMR:regulatory",
+   "first_flagged": "2026-12-14",
    "last_seen": "2026-12-15",
-   "price_at_flag": 8.57
+   "price_at_flag": 2.74
   },
   {
-   "ticker": "HBAN",
+   "ticker": "EIX",
    "type": "regulatory",
-   "source": null,
-   "title": "Huntington Bancshares Cyber Incident Investigation",
-   "summary": "Huntington is investigating a social engineering cyber attack; hackers claim to have stolen over 1TB of data. The outcome could lead to regulatory fines or reputational damage.",
+   "source": "Is Edison Stock A Real Bargain?",
+   "title": "California wildfire liability reform for Edison",
+   "summary": "Edison International faces unresolved California wildfire liability reform. The Eaton fire liability could cost billions. Legislative action or court decisions on liability cap could significantly impact stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Minimal impact, no material loss",
-     "probability": 0.6,
-     "move_pct": 10.0
+     "label": "Reform passes with liability cap",
+     "probability": 0.4,
+     "move_pct": 25.0
     },
     {
-     "label": "Significant breach confirmed, fines and lawsuits",
-     "probability": 0.2,
+     "label": "Reform fails or delayed, large liability",
+     "probability": 0.4,
      "move_pct": -20.0
     },
     {
-     "label": "Prolonged investigation, uncertainty",
+     "label": "Partial reform or mixed outcome",
      "probability": 0.2,
-     "move_pct": -5.0
+     "move_pct": 5.0
     }
    ],
    "p_big": 0.8,
    "p_up": 0.6,
-   "expected_move": 1.0,
+   "expected_move": 3.0,
    "lean": "up",
-   "id": "HBAN:regulatory",
-   "first_flagged": "2026-12-14",
+   "id": "EIX:regulatory",
+   "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
-   "price_at_flag": 12.64
+   "price_at_flag": 64.01
   },
   {
    "ticker": "PFG",
    "type": "other",
-   "source": "Principal shares rebound as cyber outage enters 12th day, 401(k) blackouts grow",
-   "title": "Extended cyber outage resolution",
-   "summary": "Principal Financial's systems have been down for 12 days, causing 401(k) blackouts; resolution and potential regulatory fines are pending.",
+   "source": "Principal Financial restores partial access to 401(k) accounts after outage",
+   "title": "Principal Financial cyber outage resolution",
+   "summary": "Principal Financial's 401(k) systems were offline for 12 days due to suspicious activity. Full restoration and investigation outcome pending. Potential data breach could lead to lawsuits and fines.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Prolonged outage, regulatory action",
-     "probability": 0.7,
-     "move_pct": -10.0
+     "label": "No significant data breach, full recovery",
+     "probability": 0.5,
+     "move_pct": 10.0
     },
     {
-     "label": "Quick resolution, minimal impact",
+     "label": "Major data breach with lawsuits and fines",
      "probability": 0.3,
-     "move_pct": 5.0
+     "move_pct": -15.0
+    },
+    {
+     "label": "Limited breach with manageable impact",
+     "probability": 0.2,
+     "move_pct": -5.0
     }
    ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -5.5,
-   "lean": "down",
+   "p_big": 0.8,
+   "p_up": 0.5,
+   "expected_move": -0.5,
+   "lean": "either way",
    "id": "PFG:other",
    "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-15",
    "price_at_flag": 92.65
   },
   {
@@ -420,6 +463,39 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
    "price_at_flag": 218.98
+  },
+  {
+   "ticker": "HBAN",
+   "type": "regulatory",
+   "source": null,
+   "title": "Huntington Bancshares investigates potential Tier 1 cybersecurity breach",
+   "summary": "Huntington is investigating a potential Tier 1 cybersecurity breach. A confirmed breach could lead to regulatory fines, customer churn, and reputational damage, significantly impacting the stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Breach confirmed, limited impact",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Breach confirmed, material impact",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Breach not confirmed or minor",
+     "probability": 0.3,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "HBAN:regulatory",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-15",
+   "price_at_flag": 12.64
   },
   {
    "ticker": "ORCL",
