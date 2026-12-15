@@ -1,23 +1,23 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-15T10:54:55Z",
+  "generated": "2026-12-15T15:34:53Z",
   "date": "2026-12-15",
-  "price": 1.07425,
-  "atr": 0.00663,
-  "atr_pips": 66,
+  "price": 1.0748,
+  "atr": 0.00671,
+  "atr_pips": 67,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.1035,
+  "ema50": 1.10352,
   "ema200": 1.13471,
-  "rsi": 27.84,
-  "macd_line": -0.008779,
-  "macd_signal": -0.00833,
-  "macd_hist": -0.000449,
+  "rsi": 28.73,
+  "macd_line": -0.008736,
+  "macd_signal": -0.008321,
+  "macd_hist": -0.000414,
   "trend": "STRONG DOWNTREND",
-  "divergence": "None",
+  "divergence": "BULLISH",
   "patterns": [
     {
       "date": "2026-12-09",
@@ -42,16 +42,10 @@ window.PRICES_DATA_EURUSD = {
       "name": "Inverted Hammer",
       "signal": "BULLISH REVERSAL",
       "strength": 3
-    },
-    {
-      "date": "2026-12-15",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
-  "score": 6,
-  "verdict": "WATCH",
+  "score": 9,
+  "verdict": "BUY/SELL",
   "candles": [
     {
       "date": "2026-07-29",
@@ -749,9 +743,9 @@ window.PRICES_DATA_EURUSD = {
     {
       "date": "2026-12-15",
       "open": 1.07423,
-      "high": 1.07467,
+      "high": 1.07582,
       "low": 1.07235,
-      "close": 1.07425
+      "close": 1.0748
     }
   ],
   "history": [
@@ -2062,8 +2056,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2026-12-15",
-      1.07425,
-      0.00663
+      1.0748,
+      0.00671
     ]
   ]
 };

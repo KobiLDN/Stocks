@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-15T10:54:55Z",
+  "generated": "2026-12-15T15:34:54Z",
   "date": "2026-12-15",
-  "price": 161.852,
-  "atr": 0.806,
-  "atr_pips": 81,
+  "price": 161.938,
+  "atr": 0.815,
+  "atr_pips": 82,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.1785e-05,
+  "pip_value": 6.17522e-05,
   "decimals": 3,
-  "ema50": 159.518,
-  "ema200": 158.627,
-  "rsi": 68.52,
-  "macd_line": 0.774532,
-  "macd_signal": 0.649991,
-  "macd_hist": 0.124541,
+  "ema50": 159.521,
+  "ema200": 158.628,
+  "rsi": 69.06,
+  "macd_line": 0.781393,
+  "macd_signal": 0.651363,
+  "macd_hist": 0.13003,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -26,8 +26,8 @@
       "strength": 4
     }
   ],
-  "score": 5,
-  "verdict": "WATCH",
+  "score": 4,
+  "verdict": "NO TRADE",
   "candles": [
     {
       "date": "2026-07-29",
@@ -725,9 +725,9 @@
     {
       "date": "2026-12-15",
       "open": 161.834,
-      "high": 161.989,
+      "high": 162.114,
       "low": 161.719,
-      "close": 161.852
+      "close": 161.938
     }
   ],
   "history": [
@@ -2038,8 +2038,8 @@
     ],
     [
       "2026-12-15",
-      161.852,
-      0.806
+      161.938,
+      0.815
     ]
   ]
 }
