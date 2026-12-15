@@ -1,9 +1,9 @@
 window.ANALYSIS_DATA_EURUSD = {
-  "generated": "2026-12-12T06:41:35Z",
+  "generated": "2026-12-15T10:56:39Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "date": "2026-12-11",
+  "date": "2026-12-15",
   "decision": "WAIT",
   "confidence": "LOW",
   "entry": "N/A",
@@ -11,17 +11,17 @@ window.ANALYSIS_DATA_EURUSD = {
   "target_1": "N/A",
   "target_2": "N/A",
   "risk_reward": "N/A",
-  "score": "4/10 confirmed",
-  "analysis": "The EMA structure confirms a strong downtrend: price (1.07826) is well below both the 50 EMA (1.10594) and 200 EMA (1.13636), with a bearish MACD crossover and histogram deepening. However, the RSI at 30.46 is approaching oversold territory but has not yet triggered a divergence, indicating momentum is still bearish but weakening. The candlestick patterns over the last five sessions show a chaotic mix of reversal signals (Morning Star, Bullish Engulfing, Inverted Hammer) and continuation patterns (Hanging Man, Bearish Engulfing), reflecting indecision near a potential support zone rather than a clear directional bias.\n\nNo clear chart patterns such as triangles, flags, or double tops/bottoms are evident on the daily timeframe. The nearest support is the psychological 1.0700\u20131.0720 area, which aligns with prior swing lows from late November. Resistance sits at 1.0850 (recent minor high) and 1.0950 (prior consolidation zone), with the 50 EMA at 1.1059 acting as major overhead resistance. The RSI and MACD both agree with the bearish trend, but the RSI\u2019s proximity to oversold and the mixed candlestick signals suggest the downtrend may be exhausting rather than accelerating.\n\nThe single best trade setup right now is no trade. The signal score of 4/10 reflects low conviction due to conflicting short-term patterns, a neutral RSI that could tip either way, and a price sitting at a potential support level without a clear breakout or reversal confirmation. A bearish continuation would require a clean break below 1.0720 with increased volume, while a bullish reversal would need a close above 1.0850 and a MACD histogram turn positive. Until one of these conditions is met, the risk of a false move is elevated.",
-  "invalidation": "A daily close above 1.0850 would invalidate the bearish bias and suggest a potential trend reversal, while a close below 1.0720 would confirm further downside and open a sell setup.",
+  "score": "4/10",
+  "analysis": "The trend is unequivocally bearish, with price trading well below both the EMA 50 (1.1035) and EMA 200 (1.1347), confirming a strong downtrend. Price action aligns with the EMA structure, as each rally has been met with lower highs. However, the recent candlestick patterns\u2014a Hanging Man, Bullish Engulfing, Bearish Engulfing, Inverted Hammer, and Doji\u2014indicate extreme indecision and a potential loss of downside momentum near current levels. No clear chart patterns like flags or double tops/bottoms are evident, but the clustering of reversal candlesticks suggests a possible short-term bottoming process.\n\nRSI at 27.84 (oversold) signals that the selling pressure is exhausted in the short term, but without a bullish divergence, this alone is not a reliable buy signal. MACD remains bearish with the line below the signal line and a negative histogram, confirming the dominant downtrend. The confluence here is bearish, but the oversold RSI and mixed candlestick patterns create a conflict: the trend says sell, but the momentum and price action say a bounce is possible. The signal score of 6/10 appears too optimistic given the lack of clear entry triggers; I revise it down to 4/10.\n\nThe best trade setup is to wait. A short entry near current price is risky because of oversold conditions and potential for a snap-back rally. A long entry is premature without confirmation of a trend reversal (e.g., a break above 1.0800 or a bullish MACD crossover). The prudent approach is to let the market resolve the indecision\u2014either a breakdown below 1.0700 to confirm continuation, or a rally above 1.0800 to signal a reversal.",
+  "invalidation": "A daily close above 1.0800 would invalidate the bearish bias and suggest a short-term reversal, while a close below 1.0700 would confirm continued downside and open the door for a sell setup.",
   "support_levels": [
-    1.072,
+    1.07,
     1.065,
-    1.05
+    1.06
   ],
   "resistance_levels": [
-    1.085,
-    1.095,
-    1.1059
+    1.08,
+    1.09,
+    1.1035
   ]
 };

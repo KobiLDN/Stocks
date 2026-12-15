@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_OIL = {
-  "generated": "2026-12-12T06:41:54Z",
+  "generated": "2026-12-15T10:56:56Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "USO",
   "slug": "oil",
-  "date": "2026-12-11",
-  "decision": "SELL",
-  "confidence": "MEDIUM",
-  "entry": "128.87",
-  "stop_loss": "133.58",
-  "target_1": "124.16",
-  "target_2": "119.45",
-  "risk_reward": "1:1.5",
-  "score": "5/10 confirmed",
-  "analysis": "Trend confirmation is bearish. Price at 128.87 is below the EMA 50 (143.22) and only marginally above the EMA 200 (129.6). The EMA 200 is acting as a dynamic resistance ceiling, and price has already broken below it intraday. The EMA 50 is sloping downward and well above price, confirming a bearish bias. The recent candlestick patterns \u2014 Bearish Engulfing and Evening Star \u2014 are powerful reversal signals that occurred after a failed test of the EMA 50 area, reinforcing the downtrend. The Hammer that followed suggests a brief pause, but it has not yet reversed the bearish momentum.\n\nAdditional chart patterns: The price action from the October high near 150 to the current level forms a descending channel, with lower highs and lower lows. The recent rejection at the EMA 50 (143.22) and subsequent breakdown below the EMA 200 (129.6) suggests a potential flag or pennant breakdown continuation. No clear double top/bottom or triangle is evident, but the structure favors further downside toward the next major support zone around 124.16 (prior swing low from November).\n\nRSI and MACD confluence: RSI at 34.52 is neutral but leaning bearish, not yet oversold, leaving room for further downside. MACD is bearish with the line below the signal line and a negative histogram, confirming momentum is to the downside. There is no RSI divergence to suggest a reversal. Both indicators agree with the bearish trend, providing confluence for a short trade.\n\nThe single best trade setup is a short entry at current price (128.87) with a stop loss above the recent swing high and EMA 200 resistance at 133.58. Targets are derived from the next support levels: T1 at 124.16 (prior low) and T2 at 119.45 (next major support from September). Risk/reward is approximately 1:1.5, which is acceptable for a swing trade. The 5/10 score reflects the bearish alignment but also the proximity to the EMA 200, which could cause a brief bounce.\n\nRISK ASSESSMENT: The primary risk is a false breakdown below the EMA 200, which could lead to a sharp reversal back above 130. The stop loss at 133.58 protects against a failed breakdown and a move back above the EMA 50. Additionally, the RSI is not oversold, so a relief rally is possible. Position size should be reduced given the medium confidence.",
-  "invalidation": "This setup is invalidated if price closes above 133.58, breaking back above the EMA 200 and the recent swing high.",
+  "date": "2026-12-14",
+  "decision": "WAIT",
+  "confidence": "LOW",
+  "entry": "N/A",
+  "stop_loss": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "risk_reward": "N/A",
+  "score": "4/10 confirmed",
+  "analysis": "The trend is bearish-biased with price trading well below the EMA 50 (142.68) and essentially at the EMA 200 (129.63). The price action does confirm the EMA trend, as the current price of 129.57 is just fractionally below the EMA 200, indicating a potential breakdown below the long-term moving average. However, the presence of both an Evening Star (bearish) and a Hammer (bullish reversal) within the last five candles creates significant ambiguity, suggesting indecision and a potential tug-of-war between sellers and buyers near this critical moving average.\n\nNo clear additional chart patterns such as triangles, flags, or double tops/bottoms are immediately inferable from the given data. The price is hovering near the EMA 200, which often acts as a major support/resistance level. Key support is the EMA 200 itself at 129.63, followed by the recent swing low near 125.04. Resistance is the prior breakdown zone around 134.10, then the EMA 50 at 142.68. The RSI at 35.68 is in neutral territory but leaning toward oversold, while the MACD remains bearish with a negative histogram. These indicators agree on the bearish trend but lack strong momentum confirmation for an immediate entry.\n\nThe single best trade setup right now is to wait. The conflicting candlestick signals (Evening Star vs. Hammer) at a critical moving average (EMA 200) create a high-risk, low-probability environment. A decisive close below 129.63 with follow-through would confirm a bearish breakdown, while a strong bounce off the EMA 200 could trigger a short-covering rally. Until price resolves this ambiguity, entering a trade is premature. The current signal score of 4/10 accurately reflects the mixed technical picture.\n\nRISK ASSESSMENT: The primary risk is a false breakdown or a sharp reversal from the EMA 200, which could trap late sellers. The ATR of 4.53 indicates high daily volatility, meaning stop-losses would need to be wide, further reducing the risk/reward appeal. Additionally, the RSI is not yet oversold, so there is room for further downside, but the lack of a clear catalyst makes a short entry unattractive.",
+  "invalidation": "A daily close above 134.10 would invalidate the bearish bias and suggest a potential trend reversal.",
   "support_levels": [
-    124.16,
-    119.45,
-    115.0
+    129.63,
+    125.04,
+    120.5
   ],
   "resistance_levels": [
-    133.58,
-    143.22,
-    145.0
+    134.1,
+    142.68,
+    147.2
   ]
 };

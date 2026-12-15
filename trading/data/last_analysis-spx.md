@@ -1,7 +1,7 @@
 # Last AI Analysis — SPY
 
-**Date:** 2026-12-11
-**Generated:** 2026-12-12T06:41:45Z
+**Date:** 2026-12-14
+**Generated:** 2026-12-15T10:56:49Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -12,30 +12,32 @@
 |-------|-------|
 | **Decision** | SELL |
 | **Confidence** | MEDIUM |
-| **Entry** | 705.29 |
-| **Stop Loss** | 718.25 |
-| **Target 1** | 692.33 |
-| **Target 2** | 679.37 |
-| **Risk/Reward** | 1:1.8 |
-| **Score** | 4/10 confirmed |
-| **Support** | 692.33, 679.37, 666.41 |
-| **Resistance** | 718.25, 733.01, 740.98 |
+| **Entry** | 697.43 |
+| **Stop Loss** | 710.50 |
+| **Target 1** | 684.00 |
+| **Target 2** | 670.00 |
+| **Risk/Reward** | 1:1.5 |
+| **Score** | 6/10 |
+| **Support** | 684.0, 670.0, 650.0 |
+| **Resistance** | 710.0, 725.0, 739.28 |
 
 ---
 
 ## Analysis
 
-The EMA structure confirms a clear bearish bias, with price (705.29) trading well below both the EMA 50 (740.98) and EMA 200 (733.01). This indicates sustained downside momentum and a failure to reclaim key moving averages. The price action aligns with the trend — there is no bullish crossover or flattening of the EMAs. The recent candlestick patterns (Morning Star, Evening Star, Inverted Hammer) suggest short-term volatility and potential exhaustion of selling pressure, but they do not override the dominant bearish structure. These patterns often precede a minor bounce, which could be used to enter a short position at a better price.
+Price at 697.43 is trading well below both the EMA 50 (739.28) and EMA 200 (732.73), confirming a strong bearish bias. The EMA 50 is below the EMA 200 (death cross configuration), and price has not reclaimed either moving average, indicating sustained downside momentum. The recent candlestick patterns — Evening Star followed by Bearish Engulfing — reinforce selling pressure, despite a prior Morning Star that failed to reverse the trend. The Inverted Hammer suggests a temporary rejection of higher prices, consistent with bearish continuation.
 
-RSI at 36.79 is neutral but leaning toward oversold territory, which typically warns against aggressive selling. However, the MACD histogram at -1.0986 with the line below the signal confirms bearish momentum is still in play. There is no RSI divergence, meaning price and RSI are moving in sync — no hidden bullish reversal signal. The confluence between RSI and MACD is mixed: MACD says sell, RSI says caution. This reduces conviction but does not invalidate the bearish trend. The signal score of 4/10 reflects this tension.
+The RSI at 34.1 is in neutral territory but approaching oversold, with no divergence to suggest a reversal. MACD remains bearish with the line below the signal line and a negative histogram, confirming declining momentum. There is no clear chart pattern like a flag or triangle; instead, price appears to be in a steady downtrend with lower highs and lower lows. Key support lies near 684.00 (prior swing low), with resistance at 710.00 (recent minor high) and the broken EMA 50 at 739.28.
 
-Key support lies near 692.33 (a prior reaction area) and 679.37 (next structural floor). Resistance is at 718.25 (recent local high), then the EMAs at 733.01 and 740.98. The best trade setup is a short entry at current price with a stop-loss just above 718.25 to allow for a minor counter-trend bounce. Targets are set at the nearest support levels. Risk/reward is favorable at 1:1.8 if the move is managed tightly. However, the low RSI and candlestick patterns increase the risk of a snap-back, so position size should be reduced.
+The single best trade setup is a short entry at current price, targeting a retest of the 684.00 support level. The stop-loss is placed above the 710.00 resistance to allow for minor pullbacks. The risk-reward ratio is favorable at 1:1.5, and the signal score is revised upward to 6/10 due to strong trend alignment and bearish candlestick confirmation, despite the lower initial score.
+
+Risk assessment: The primary risk is a short squeeze or oversold bounce, as RSI is near 30. However, the bearish EMA structure and MACD alignment suggest any bounce is likely to be sold into. Volume should be monitored for confirmation; a spike in volume on a breakdown below 684.00 would strengthen the bearish case.
 
 ---
 
 ## Invalidation
 
-This setup is invalidated if price closes above 718.25 with strong volume or if RSI rises above 45 without a corresponding price drop, indicating a shift in momentum.
+A daily close above 710.50 would invalidate the short setup, as it would break the immediate resistance and suggest a potential trend reversal or consolidation.
 
 ---
 
