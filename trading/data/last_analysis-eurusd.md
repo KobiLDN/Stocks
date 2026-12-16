@@ -1,7 +1,7 @@
 # Last AI Analysis — EUR/USD
 
 **Date:** 2026-12-16
-**Generated:** 2026-12-16T06:43:25Z
+**Generated:** 2026-12-16T09:36:30Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -12,30 +12,30 @@
 |-------|-------|
 | **Decision** | BUY |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.07378 |
-| **Stop Loss** | 1.06711 (ATR-based, 67 pips below entry) |
-| **Target 1** | 1.08045 (50% retracement of recent swing low to EMA 50) |
-| **Target 2** | 1.08712 (next resistance cluster) |
-| **Risk/Reward** | 1:1 (T1) / 1:2 (T2) |
-| **Score** | 7/10 (confirmed) |
-| **Support** | 1.07, 1.065, 1.06 |
-| **Resistance** | 1.08, 1.087, 1.092 |
+| **Entry** | 1.07177 |
+| **Stop Loss** | 1.06492 |
+| **Target 1** | 1.07862 |
+| **Target 2** | 1.08547 |
+| **Risk/Reward** | 1:1.98 |
+| **Score** | 7/10 |
+| **Support** | 1.068, 1.0625, 1.055 |
+| **Resistance** | 1.0785, 1.085, 1.092 |
 
 ---
 
 ## Analysis
 
-The dominant trend is a strong downtrend, confirmed by price trading well below both the EMA 50 (1.10246) and EMA 200 (1.13413). However, the current price at 1.07378 is near the lower end of the recent range, and the RSI at 30.21 is just above oversold territory, with a **bullish divergence** forming — price made a lower low while RSI made a higher low. This divergence often precedes a trend reversal or at least a significant bounce. The MACD remains bearish (line below signal, negative histogram), but the histogram is flattening, suggesting selling momentum is waning.
+The price at 1.07177 is well below both the EMA 50 (1.10238) and EMA 200 (1.13411), confirming the strong downtrend. However, price action over the last five candles shows a Bearish Engulfing pattern followed by an Inverted Hammer, which suggests potential exhaustion of selling pressure near current levels. The Inverted Hammer, in particular, can indicate a bullish reversal when appearing in a downtrend, especially given the oversold RSI. No clear triangle, flag, or double top/bottom patterns are visible on the daily chart, but the proximity to the 1.06800 support zone (a prior swing low from early December) adds significance to this area as a potential bounce point.
 
-The candlestick pattern sequence is critical: a **Bearish Engulfing** followed by an **Inverted Hammer** at the same price level indicates a potential exhaustion of selling pressure. The Inverted Hammer, especially after a bearish move, can signal a bullish reversal if confirmed by the next candle. No clear triangle, flag, or double top/bottom patterns are visible, but the price is testing a key psychological support at 1.07000, which has held as a floor in recent sessions.
+The RSI at 28.96 is in oversold territory, and the bullish divergence (price making lower lows while RSI makes higher lows) is a strong counter-trend signal. The MACD remains bearish with the line below the signal line and a negative histogram, but the histogram is flattening, hinting at slowing downside momentum. This creates a mixed picture: the trend is clearly down, but the RSI divergence and oversold condition suggest a short-term corrective rally is likely. The bearish MACD keeps the overall bias cautious, but the divergence provides a tactical opportunity for a counter-trend long.
 
-The RSI divergence and the Inverted Hammer provide a contrarian bullish signal against the strong downtrend. The MACD does not yet agree, but its flattening histogram suggests convergence may follow. The risk/reward is favorable if a bounce occurs, with the stop loss placed just below the recent swing low (1.06700) to allow for volatility. The 7/10 signal score reflects the high-quality divergence and pattern, tempered by the overarching bearish trend.
+Key support is at 1.06800 (recent swing low), with further support at 1.06250 (November low) and 1.05500 (psychological round number). Resistance is at 1.07850 (prior consolidation zone), 1.08500 (near the 20-day moving average), and 1.09200 (a former support turned resistance). The best trade setup here is a contrarian buy, targeting a bounce toward the first resistance level, with a stop below the recent low to limit downside risk. The risk-reward ratio of nearly 1:2 is favorable for a swing trade, but the strong downtrend means this is a high-risk, high-probability reversal play.
 
 ---
 
 ## Invalidation
 
-A close below 1.06700 (the recent swing low) would cancel this bullish setup, confirming continued downtrend momentum and likely triggering a move toward 1.06000.
+A daily close below 1.06800 would cancel this setup, confirming continued bearish momentum and invalidating the bullish divergence.
 
 ---
 

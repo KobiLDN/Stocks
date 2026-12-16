@@ -1,5 +1,5 @@
 window.NEWS_DATA = {
-  "generated": "2026-12-16T06:43:44Z",
+  "generated": "2026-12-16T09:36:49Z",
   "assets": {
     "gbpusd": [
       {
@@ -119,6 +119,13 @@ window.NEWS_DATA = {
     ],
     "usdjpy": [
       {
+        "title": "Japan's imports soar as energy costs rise, resulting in a bigger trade deficit",
+        "url": "https://finance.yahoo.com/economy/articles/japans-imports-soar-energy-costs-040730297.html?.tsrc=rss",
+        "time_published": "2026-12-16 04:07",
+        "source": "Finance",
+        "summary": "TOKYO (AP) \u2014 Japan said Wednesday it recorded its seventh straight month of trade deficits, logging a 1.5 billion) negative balance in November as costs of energy imports surged."
+      },
+      {
         "title": "BC-Nikkei 225 Futures",
         "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013581.html?.tsrc=rss",
         "time_published": "2026-12-15 23:30",
@@ -161,27 +168,34 @@ window.NEWS_DATA = {
         "summary": "Seventy economists agree the Bank of Japan will raise rates this week, yet the last hike like it sent Bitcoin tumbling within days. The real danger may hide in places traders aren't watching."
       },
       {
-        "title": "Asia FX weakens as dollar holds at 21-mth peak on rate hike bets",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-dollar-holds-054245175.html?.tsrc=rss",
-        "time_published": "2026-12-16 05:42",
+        "title": "Japan\u2019s Crude Oil Import Prices Soar 82% to Record High",
+        "url": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss",
+        "time_published": "2026-12-16 07:30",
         "source": "Finance",
-        "summary": "Investing.com-- Most Asian currencies weakened on Wednesday, extending recent declines as the dollar held at 21-month highs amid growing conviction in more interest rate hikes by the Federal Reserve."
-      },
-      {
-        "title": "Is United Super Markets Holdings (TSE:3222) Undervalued On Sales?",
-        "url": "https://finance.yahoo.com/markets/stocks/articles/united-super-markets-holdings-tse-161209409.html?.tsrc=rss",
-        "time_published": "2026-12-15 16:12",
-        "source": "Finance",
-        "summary": "United Super Markets Holdings has seen its share price decline over several years and that track record puts a spotlight on whether the current market value is properly grounded in its sales base. With the stock recently closing at \u00a5783, the question for you is how well that price lines up with what"
+        "summary": "Japan\u2019s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs."
       }
     ],
     "xauusd": [
+      {
+        "title": "Year in review: Alkane Resources targets gold expansion in 2027",
+        "url": "https://finance.yahoo.com/video/review-alkane-resources-targets-gold-071529162.html?.tsrc=rss",
+        "time_published": "2026-12-16 07:15",
+        "source": "Finance",
+        "summary": "Alkane Resources Ltd (ASX:ALK) managing director Nic Earner joins Proactive\u2019s 2026 Company Wrapped series to reflect on a transformational year for the gold and antimony producer and outline its strategic priorities for 2027. Alkane achieved a steady-state annual production rate of approximately 170"
+      },
+      {
+        "title": "Can You Get a Gold Loan Against Hallmarked and Non-Hallmarked Gold Jewellery?",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-loan-against-hallmarked-non-063500167.html?.tsrc=rss",
+        "time_published": "2026-12-16 06:35",
+        "source": "Finance",
+        "summary": "The company is not FINRA/FinCEN registered and information contained in this press release is not a recommendation to invest, work with or make a determination, each party should do their diligence accordingly.DELHI, IN / ACCESS Newswire / December 16, 2026 / Open a family locker anywhere in India a"
+      },
       {
         "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
         "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss",
         "time_published": "2026-12-16 04:29",
         "source": "Finance",
-        "summary": "Spot gold fell 0.5% to $3,684.82 per ounce by 22:48 ET (03:48 GMT), while U.S. Gold Futures slipped 0.9% to $3,705.67."
+        "summary": "Spot gold fell 0.7% to $3,678.31 per ounce by 02:21 ET (07:21 GMT), while U.S. Gold Futures slipped 1% to $3,699.67."
       },
       {
         "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
@@ -217,20 +231,6 @@ window.NEWS_DATA = {
         "time_published": "2026-12-15 23:15",
         "source": "Finance",
         "summary": "- Temporary pause on certain activities - Project continues on track to achieve milestones TORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Osisko Gold Group Inc. (NYSE: OGG, TSXV: OGG) (\"Osisko Gold\" or the \"Company\") announces that certain limited construction activities at the Mine Services Complex (th"
-      },
-      {
-        "title": "Austral Gold Extends Los Nanos and Starts Drilling at Juncal",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/austral-gold-extends-los-nanos-230500014.html?.tsrc=rss",
-        "time_published": "2026-12-15 23:05",
-        "source": "Finance",
-        "summary": "Drilling results support a new interpretation of Los Nanos as a mineralised corridor near the Guanaco plant; drilling under way at JuncalHIGHLIGHTSLos Nanos: Drilling Extends Mineralised TrendsFollow-up reverse circulation (\"RC\") drilling of 17 holes for 1,392 m takes the 2026 Los Nanos program to 4"
-      },
-      {
-        "title": "Q-Gold Resources Becomes a Signatory to the International Cyanide Management Code",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/q-gold-resources-becomes-signatory-223000748.html?.tsrc=rss",
-        "time_published": "2026-12-15 22:30",
-        "source": "Finance",
-        "summary": "Membership places QGold alongside leading global gold producers in adhering to rigorous environmental, safety, and operational stewardship as it advances the Quartz Mountain Gold Project in OregonTORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Q-Gold Resources Ltd. (TSXV: QGR; OTCQB: QGLDF; B\u00f6rse Frankfu"
       }
     ],
     "xagusd": [

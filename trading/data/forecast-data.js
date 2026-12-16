@@ -1,5 +1,5 @@
 window.FORECAST_DATA = {
-  "generated": "2026-12-16T06:43:45Z",
+  "generated": "2026-12-16T09:36:50Z",
   "horizons": [1, 5],
   "assets": {
     "gbpusd": [
@@ -130,7 +130,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":1.30315,"atr":0.00698,"entry":1.30315,"stop":1.29315,"t1":1.31977,"t2":1.33357,"h1":{"close":1.29125,"move_pct":-0.913,"dir_ok":false,"stop":true,"t1":false,"t2":false,"first":"stop","ambiguous":false},"h5":null},
       {"date":"2026-12-11","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":1.29152,"atr":0.00768,"entry":1.29152,"stop":1.28384,"t1":1.2992,"t2":1.307,"h1":{"close":1.28491,"move_pct":-0.512,"dir_ok":false,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
       {"date":"2026-12-15","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":1.2839,"atr":0.0075,"entry":1.2839,"stop":1.2764,"t1":1.2914,"t2":1.299,"h1":{"close":1.28144,"move_pct":-0.192,"dir_ok":false,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
-      {"date":"2026-12-16","decision":"SELL","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":1.28144,"atr":0.00733,"entry":1.28144,"stop":1.28877,"t1":1.27411,"t2":1.26678,"h1":null,"h5":null}
+      {"date":"2026-12-16","decision":"SELL","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":1.27735,"atr":0.00767,"entry":1.27735,"stop":1.2851,"t1":1.2697,"t2":1.262,"h1":null,"h5":null}
     ],
     "eurusd": [
       {"date":"2026-07-02","decision":"WAIT","confidence":"LOW","score":4,"model":"deepseek/deepseek-v4-flash","price":1.14268,"atr":0.00542,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":1.14363,"move_pct":0.083,"dir_ok":null,"big_move":false},"h5":{"close":1.14121,"move_pct":-0.129,"dir_ok":null,"big_move":false}},
@@ -226,7 +226,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"BUY","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":1.08663,"atr":0.00627,"entry":1.08663,"stop":1.07993,"t1":1.097,"t2":1.10747,"h1":{"close":1.07763,"move_pct":-0.828,"dir_ok":false,"stop":true,"t1":false,"t2":false,"first":"stop","ambiguous":false},"h5":null},
       {"date":"2026-12-11","decision":"WAIT","confidence":"LOW","score":4,"model":"deepseek/deepseek-v4-flash","price":1.07826,"atr":0.00707,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":1.07427,"move_pct":-0.37,"dir_ok":null,"big_move":false},"h5":null},
       {"date":"2026-12-15","decision":"WAIT","confidence":"LOW","score":4,"model":"deepseek/deepseek-v4-flash","price":1.07425,"atr":0.00663,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":1.07378,"move_pct":-0.044,"dir_ok":null,"big_move":false},"h5":null},
-      {"date":"2026-12-16","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":1.07378,"atr":0.00667,"entry":1.07378,"stop":1.06711,"t1":1.08045,"t2":1.08712,"h1":null,"h5":null}
+      {"date":"2026-12-16","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":1.07177,"atr":0.00685,"entry":1.07177,"stop":1.06492,"t1":1.07862,"t2":1.08547,"h1":null,"h5":null}
     ],
     "usdjpy": [
       {"date":"2026-11-30","decision":"BUY","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":159.649,"atr":0.629,"entry":159.649,"stop":158.704,"t1":160.278,"t2":160.9,"h1":{"close":159.779,"move_pct":0.081,"dir_ok":true,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":{"close":160.327,"move_pct":0.425,"dir_ok":true,"stop":false,"t1":true,"t2":true,"first":"t1","ambiguous":false}},
@@ -238,7 +238,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"WAIT","confidence":"LOW","score":3,"model":"deepseek/deepseek-v4-flash","price":161.123,"atr":0.827,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":161.476,"move_pct":0.219,"dir_ok":null,"big_move":false},"h5":null},
       {"date":"2026-12-11","decision":"BUY","confidence":"MEDIUM","score":5,"model":"deepseek/deepseek-v4-flash","price":161.407,"atr":0.851,"entry":161.407,"stop":160.556,"t1":162.258,"t2":163.109,"h1":{"close":161.83,"move_pct":0.262,"dir_ok":true,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
       {"date":"2026-12-15","decision":"BUY","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":161.852,"atr":0.806,"entry":161.852,"stop":160.74,"t1":162.65,"t2":163.45,"h1":{"close":162.049,"move_pct":0.122,"dir_ok":true,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
-      {"date":"2026-12-16","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":162.049,"atr":0.786,"entry":162.05,"stop":161.26,"t1":162.83,"t2":163.5,"h1":null,"h5":null}
+      {"date":"2026-12-16","decision":"BUY","confidence":"MEDIUM","score":7,"model":"deepseek/deepseek-v4-flash","price":162.111,"atr":0.797,"entry":162.111,"stop":161.314,"t1":162.908,"t2":163.7,"h1":null,"h5":null}
     ],
     "xauusd": [
       {"date":"2026-06-06","decision":"WAIT","confidence":"LOW","score":0,"model":"deepseek/deepseek-v4-flash","price":4330.15,"atr":74.64,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":4330.15,"move_pct":0.0,"dir_ok":null,"big_move":false},"h5":{"close":4211.08,"move_pct":-2.75,"dir_ok":null,"big_move":true}},
@@ -356,7 +356,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":3766.6,"atr":102.92,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":3657.27,"move_pct":-2.903,"dir_ok":null,"big_move":true},"h5":null},
       {"date":"2026-12-11","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":3721.05,"atr":105.3,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":3663.79,"move_pct":-1.539,"dir_ok":null,"big_move":false},"h5":null},
       {"date":"2026-12-15","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":3702.94,"atr":101.21,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":3679.17,"move_pct":-0.642,"dir_ok":null,"big_move":false},"h5":null},
-      {"date":"2026-12-16","decision":"SELL","confidence":"MEDIUM","score":5,"model":"deepseek/deepseek-v4-flash","price":3679.17,"atr":98.65,"entry":3679.17,"stop":3778.0,"t1":3580.0,"t2":3480.0,"h1":null,"h5":null}
+      {"date":"2026-12-16","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":3660.12,"atr":100.37,"entry":null,"stop":null,"t1":null,"t2":null,"h1":null,"h5":null}
     ],
     "xagusd": [
       {"date":"2026-07-02","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":55.02,"atr":2.51,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":56.11,"move_pct":1.981,"dir_ok":null,"big_move":false},"h5":{"close":53.95,"move_pct":-1.945,"dir_ok":null,"big_move":false}},
@@ -567,7 +567,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"SELL","confidence":"MEDIUM","score":5,"model":"deepseek/deepseek-v4-flash","price":703.5,"atr":13.21,"entry":703.5,"stop":716.0,"t1":690.0,"t2":677.0,"h1":{"close":705.29,"move_pct":0.254,"dir_ok":false,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
       {"date":"2026-12-11","decision":"SELL","confidence":"MEDIUM","score":4,"model":"deepseek/deepseek-v4-flash","price":705.29,"atr":12.96,"entry":705.29,"stop":718.25,"t1":692.33,"t2":679.37,"h1":{"close":697.43,"move_pct":-1.114,"dir_ok":true,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
       {"date":"2026-12-14","decision":"SELL","confidence":"MEDIUM","score":6,"model":"deepseek/deepseek-v4-flash","price":697.43,"atr":13.06,"entry":697.43,"stop":710.5,"t1":684.0,"t2":670.0,"h1":{"close":688.57,"move_pct":-1.27,"dir_ok":true,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
-      {"date":"2026-12-15","decision":"WAIT","confidence":"LOW","score":4,"model":"deepseek/deepseek-v4-flash","price":688.57,"atr":13.08,"entry":null,"stop":null,"t1":null,"t2":null,"h1":null,"h5":null}
+      {"date":"2026-12-15","decision":"SELL","confidence":"MEDIUM","score":4,"model":"deepseek/deepseek-v4-flash","price":688.57,"atr":13.08,"entry":688.57,"stop":701.65,"t1":675.49,"t2":662.41,"h1":null,"h5":null}
     ],
     "oil": [
       {"date":"2026-07-02","decision":"SELL","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":103.98,"atr":4.84,"entry":103.98,"stop":105.5,"t1":100.0,"t2":95.0,"h1":{"close":104.35,"move_pct":0.356,"dir_ok":false,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":{"close":108.7,"move_pct":4.539,"dir_ok":false,"stop":true,"t1":false,"t2":false,"first":"stop","ambiguous":false}},
@@ -657,7 +657,7 @@ window.FORECAST_DATA = {
       {"date":"2026-12-10","decision":"WAIT","confidence":"LOW","score":5,"model":"deepseek/deepseek-v4-flash","price":136.33,"atr":4.33,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":128.87,"move_pct":-5.472,"dir_ok":null,"big_move":true},"h5":null},
       {"date":"2026-12-11","decision":"SELL","confidence":"MEDIUM","score":5,"model":"deepseek/deepseek-v4-flash","price":128.87,"atr":4.71,"entry":128.87,"stop":133.58,"t1":124.16,"t2":119.45,"h1":{"close":129.57,"move_pct":0.543,"dir_ok":false,"stop":false,"t1":false,"t2":false,"first":null,"ambiguous":false},"h5":null},
       {"date":"2026-12-14","decision":"WAIT","confidence":"LOW","score":4,"model":"deepseek/deepseek-v4-flash","price":129.57,"atr":4.53,"entry":null,"stop":null,"t1":null,"t2":null,"h1":{"close":127.39,"move_pct":-1.682,"dir_ok":null,"big_move":false},"h5":null},
-      {"date":"2026-12-15","decision":"SELL","confidence":"MEDIUM","score":4,"model":"deepseek/deepseek-v4-flash","price":127.39,"atr":4.39,"entry":127.39,"stop":131.78,"t1":123.0,"t2":119.5,"h1":null,"h5":null}
+      {"date":"2026-12-15","decision":"SELL","confidence":"MEDIUM","score":5,"model":"deepseek/deepseek-v4-flash","price":127.39,"atr":4.39,"entry":127.39,"stop":131.78,"t1":123.0,"t2":119.5,"h1":null,"h5":null}
     ]
   }
 };
