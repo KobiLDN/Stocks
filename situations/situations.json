@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 07:49",
+ "updated": "2026-12-16 15:41",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 41,
+ "count": 46,
  "situations": [
   {
    "ticker": "OKLO",
@@ -51,32 +51,37 @@
    "price_at_flag": 18.13
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports",
-   "title": "Imperial Brands takeover bid by Altria/Japan Tobacco",
-   "summary": "Imperial Brands rejected initial joint bid from Altria and Japan Tobacco; bidders preparing sweetened offer ahead of Dec 24 deadline under UK takeover rules.",
-   "key_date": "2026-12-24",
+   "ticker": "SMR",
+   "type": "regulatory",
+   "source": "How Investors Are Reacting To NuScale Power (SMR) Romanian Project Ends",
+   "title": "NuScale Romanian project termination",
+   "summary": "NuScale's Romanian SMR project has ended, raising doubts about its international pipeline. The stock is down 81% YTD. Further project cancellations or lack of new orders could drive additional downside.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Bidders walk away",
-     "probability": 0.6,
-     "move_pct": -20.0
+     "label": "No new catalysts, continued cash burn",
+     "probability": 0.5,
+     "move_pct": -10.0
     },
     {
-     "label": "Sweetened bid accepted",
-     "probability": 0.4,
-     "move_pct": 10.0
+     "label": "Major customer cancellation or bankruptcy risk",
+     "probability": 0.3,
+     "move_pct": -30.0
+    },
+    {
+     "label": "New project announcements or DOE support",
+     "probability": 0.2,
+     "move_pct": 20.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -8.0,
+   "p_up": 0.2,
+   "expected_move": -10.0,
    "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "id": "SMR:regulatory",
+   "first_flagged": "2026-12-14",
    "last_seen": "2026-12-16",
-   "price_at_flag": 47.37
+   "price_at_flag": 2.74
   },
   {
    "ticker": "IREN",
@@ -145,6 +150,39 @@
    "price_at_flag": 84.29
   },
   {
+   "ticker": "NVDA",
+   "type": "leadership",
+   "source": null,
+   "title": "CEO resignation and export compliance probe",
+   "summary": "CEO Jensen Huang resigned amid personal conduct issues; interim CEO Colette Kress is in place. A material weakness in internal controls and potential material fines for export-control violations are unresolved, creating uncertainty about leadership stability and regulatory risk.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Prolonged CEO search, export fines materialize",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "New permanent CEO named quickly, export fines manageable",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Further leadership departures or criminal probe",
+     "probability": 0.3,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -7.0,
+   "lean": "down",
+   "id": "NVDA:leadership",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 119.89
+  },
+  {
    "ticker": "MRNA",
    "type": "product",
    "source": "Moderna’s Potential $1B Flu Vaccine Gets Regulatory Recommendation For EU Approval",
@@ -171,6 +209,72 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 235.11
+  },
+  {
+   "ticker": "OKLO",
+   "type": "regulatory",
+   "source": "Is Rothschild & Co Redburn Wrong About Oklo? Wall Street Still Sees $48",
+   "title": "Oklo nuclear regulatory and funding uncertainty",
+   "summary": "Oklo is down 75% YTD amid nuclear sector weakness. Rothschild initiated with a Sell rating. The company needs NRC approval and funding for its reactor designs; delays or denials could be severe.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Regulatory delays, no near-term catalysts",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "NRC approval or DOE funding award",
+     "probability": 0.25,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Major partnership termination or cash crunch",
+     "probability": 0.25,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.25,
+   "expected_move": -6.2,
+   "lean": "down",
+   "id": "OKLO:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 17.94
+  },
+  {
+   "ticker": "HBAN",
+   "type": "activist",
+   "source": "Huntington Stock Jumps After Analyst Asks if the Bank Should Sell",
+   "title": "Huntington Bancshares activist pressure and potential sale",
+   "summary": "Huntington stock jumped after an analyst questioned whether the bank should sell itself. The bank is underperforming, with shares down 25% YTD and facing cybersecurity issues. Activist pressure or a sale process could unlock value.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No action, status quo continues",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Activist builds stake, pushes changes",
+     "probability": 0.35,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bank announces strategic review or sale",
+     "probability": 0.25,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 4.5,
+   "lean": "up",
+   "id": "HBAN:activist",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 12.65
   },
   {
    "ticker": "MRNA",
@@ -262,37 +366,37 @@
    "price_at_flag": 235.11
   },
   {
-   "ticker": "SMR",
-   "type": "regulatory",
-   "source": "NuScale Sinks 14% in a Week as Romania Says It Missed “Essential Conditions.” Is the Selling Overdone?",
-   "title": "NuScale Romania project misses conditions",
-   "summary": "Romania says NuScale missed essential conditions for its project. This could jeopardize the deal or lead to renegotiation.",
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Shares Hit Multiyear Highs on Altria Bid Rejection Report",
+   "title": "Altria bid speculation for Imperial Brands",
+   "summary": "Imperial Brands shares surged on a report that Altria made a takeover approach which was rejected. The situation is unresolved: Altria may return with a higher bid, walk away, or another suitor could emerge. A deal would be transformative.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Project canceled or delayed",
+     "label": "No deal, Altria walks away",
      "probability": 0.5,
-     "move_pct": -20.0
+     "move_pct": -10.0
     },
     {
-     "label": "Conditions renegotiated",
+     "label": "Altria returns with higher bid",
      "probability": 0.3,
-     "move_pct": 10.0
+     "move_pct": 15.0
     },
     {
-     "label": "Project proceeds as planned",
+     "label": "Another bidder emerges",
      "probability": 0.2,
-     "move_pct": 25.0
+     "move_pct": 10.0
     }
    ],
    "p_big": 1.0,
    "p_up": 0.5,
-   "expected_move": -2.0,
+   "expected_move": 1.5,
    "lean": "either way",
-   "id": "SMR:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 2.74
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "ABBV",
@@ -425,6 +529,39 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-15",
    "price_at_flag": 92.65
+  },
+  {
+   "ticker": "NBIS",
+   "type": "results",
+   "source": null,
+   "title": "Nebius ARR target delay and Q4 report",
+   "summary": "Nebius pushed its $7-9B ARR target to Feb/Mar 2027 from Dec 2026. Q4 earnings due early 2027 will show if annualized revenue exceeds $7B and if NJ data center capacity is on track for Q2 2027. A second slip would threaten 2027 revenue estimates of $12.4B.",
+   "key_date": "2027-02-01",
+   "outcomes": [
+    {
+     "label": "ARR above $7B, NJ on track",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "ARR below $7B or NJ delayed again",
+     "probability": 0.35,
+     "move_pct": -20.0
+    },
+    {
+     "label": "In-line ARR, mixed NJ update",
+     "probability": 0.25,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.75,
+   "p_up": 0.4,
+   "expected_move": -2.2,
+   "lean": "down",
+   "id": "NBIS:results",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 86.91
   },
   {
    "ticker": "SRPT",
@@ -689,39 +826,6 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 102.74
-  },
-  {
-   "ticker": "MU",
-   "type": "results",
-   "source": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
-   "title": "Micron Technology Q1 earnings report",
-   "summary": "Micron reports fiscal Q1 earnings on Thursday; analysts cut price targets amid memory boom durability concerns.",
-   "key_date": "2026-12-18",
-   "outcomes": [
-    {
-     "label": "Earnings in-line",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Earnings beat",
-     "probability": 0.3,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Earnings miss",
-     "probability": 0.3,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -1.7,
-   "lean": "down",
-   "id": "MU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 676.23
   },
   {
    "ticker": "AMAT",
@@ -1087,6 +1191,34 @@
    "price_at_flag": 109.15
   },
   {
+   "ticker": "GILD",
+   "type": "regulatory",
+   "source": "GILD's Anito-Cel Delivers Durable Responses Ahead of FDA Decision",
+   "title": "Anito-Cel FDA Decision Imminent",
+   "summary": "Gilead's CAR-T therapy Anito-Cel for multiple myeloma is awaiting FDA decision; positive data could boost stock, rejection could cause significant decline.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "FDA Approval",
+     "probability": 0.75,
+     "move_pct": 8.0
+    },
+    {
+     "label": "FDA Rejection",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.25,
+   "p_up": 0.75,
+   "expected_move": 2.2,
+   "lean": "up",
+   "id": "GILD:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 155.27
+  },
+  {
    "ticker": "NVDA",
    "type": "regulatory",
    "source": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
@@ -1179,6 +1311,39 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 13.01
+  },
+  {
+   "ticker": "MU",
+   "type": "results",
+   "source": "Nvidia, Micron lead stocks' bid to claw back $4 trillion December wipeout: Chart of the Day",
+   "title": "Micron earnings report due Thursday",
+   "summary": "Micron reports fiscal Q1 earnings after the bell on Dec 17. Revenue expected ~$62B (4x YoY). The stock has rallied 9% in a month on anticipation; any miss or weak guidance could reverse gains sharply.",
+   "key_date": "2026-12-17",
+   "outcomes": [
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "In-line results, cautious outlook",
+     "probability": 0.4,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Miss and cut guidance",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "MU:results",
+   "first_flagged": "2026-12-07",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 676.23
   },
   {
    "ticker": "SLB",

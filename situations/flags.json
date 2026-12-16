@@ -2506,5 +2506,60 @@
 "p_up": 0.4,
 "expected_move": -1.1,
 "lean": "down"
+},
+{
+"id": "NBIS:results",
+"date": "2026-12-16",
+"ticker": "NBIS",
+"type": "results",
+"price_usd": 86.91,
+"p_big": 0.75,
+"p_up": 0.4,
+"expected_move": -2.2,
+"lean": "down"
+},
+{
+"id": "HBAN:activist",
+"date": "2026-12-16",
+"ticker": "HBAN",
+"type": "activist",
+"price_usd": 12.65,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": 4.5,
+"lean": "up"
+},
+{
+"id": "NVDA:leadership",
+"date": "2026-12-16",
+"ticker": "NVDA",
+"type": "leadership",
+"price_usd": 119.89,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -7.0,
+"lean": "down"
+},
+{
+"id": "OKLO:regulatory",
+"date": "2026-12-16",
+"ticker": "OKLO",
+"type": "regulatory",
+"price_usd": 17.94,
+"p_big": 1.0,
+"p_up": 0.25,
+"expected_move": -6.2,
+"lean": "down"
+},
+{
+"id": "GILD:regulatory",
+"date": "2026-12-16",
+"ticker": "GILD",
+"type": "regulatory",
+"price_usd": 155.27,
+"p_big": 0.25,
+"p_up": 0.75,
+"expected_move": 2.2,
+"lean": "up"
 }
 ]
