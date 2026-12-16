@@ -1,21 +1,21 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-16T18:13:43Z",
+  "generated": "2026-12-16T21:52:06Z",
   "date": "2026-12-16",
-  "price": 37.58,
+  "price": 38.23,
   "atr": 1.67,
   "atr_pips": 2,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 44.49,
+  "ema50": 44.51,
   "ema200": 53.18,
-  "rsi": 37.4,
-  "macd_line": -1.740381,
-  "macd_signal": -1.893535,
-  "macd_hist": 0.153154,
+  "rsi": 38.99,
+  "macd_line": -1.68813,
+  "macd_signal": -1.883085,
+  "macd_hist": 0.194955,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -30,10 +30,22 @@ window.PRICES_DATA_XAGUSD = {
       "name": "Inverted Hammer",
       "signal": "BULLISH REVERSAL",
       "strength": 3
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Morning Star",
+      "signal": "STRONG BULLISH REVERSAL",
+      "strength": 5
     }
   ],
-  "score": 3,
-  "verdict": "NO TRADE",
+  "score": 5,
+  "verdict": "WATCH",
   "candles": [
     {
       "date": "2026-07-28",
@@ -730,10 +742,10 @@ window.PRICES_DATA_XAGUSD = {
     },
     {
       "date": "2026-12-16",
-      "open": 37.98,
-      "high": 38.04,
-      "low": 37.33,
-      "close": 37.58
+      "open": 38.0,
+      "high": 38.26,
+      "low": 37.31,
+      "close": 38.23
     }
   ],
   "history": [
@@ -1999,7 +2011,7 @@ window.PRICES_DATA_XAGUSD = {
     ],
     [
       "2026-12-16",
-      37.58,
+      38.23,
       1.67
     ]
   ]

@@ -1,21 +1,21 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-16T18:13:43Z",
+  "generated": "2026-12-16T21:52:06Z",
   "date": "2026-12-16",
-  "price": 131.76,
-  "atr": 4.41,
+  "price": 132.35,
+  "atr": 4.44,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 141.68,
-  "ema200": 129.59,
-  "rsi": 40.81,
-  "macd_line": -4.24273,
-  "macd_signal": -3.745687,
-  "macd_hist": -0.497042,
+  "ema50": 141.7,
+  "ema200": 129.6,
+  "rsi": 41.67,
+  "macd_line": -4.195265,
+  "macd_signal": -3.736194,
+  "macd_hist": -0.459071,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -730,10 +730,10 @@
     },
     {
       "date": "2026-12-16",
-      "open": 130.98,
-      "high": 132.04,
+      "open": 130.9,
+      "high": 132.46,
       "low": 130.28,
-      "close": 131.76
+      "close": 132.35
     }
   ],
   "history": [
@@ -1999,8 +1999,8 @@
     ],
     [
       "2026-12-16",
-      131.76,
-      4.41
+      132.35,
+      4.44
     ]
   ]
 }
