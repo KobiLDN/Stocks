@@ -2561,5 +2561,38 @@
 "p_up": 0.75,
 "expected_move": 2.2,
 "lean": "up"
+},
+{
+"id": "NBIS:financing",
+"date": "2026-12-16",
+"ticker": "NBIS",
+"type": "financing",
+"price_usd": 93.4,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": 3.5,
+"lean": "up"
+},
+{
+"id": "UNH:results",
+"date": "2026-12-16",
+"ticker": "UNH",
+"type": "results",
+"price_usd": 339.56,
+"p_big": 0,
+"p_up": 0.3,
+"expected_move": -0.1,
+"lean": "down"
+},
+{
+"id": "WDC:results",
+"date": "2026-12-16",
+"ticker": "WDC",
+"type": "results",
+"price_usd": 347.22,
+"p_big": 0,
+"p_up": 0.35,
+"expected_move": -0.8,
+"lean": "down"
 }
 ]
