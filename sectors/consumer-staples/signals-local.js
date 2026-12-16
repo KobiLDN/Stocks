@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Altria confirmed it is considering a cash offer for Imperial Brands, sending the stock up +22.97% in the past month; with a P/E of 15.14 and 4.52% dividend yield, the bid premium and defensive yield make it highly attractive.",
+      "drivers": [
+        "+22.97% 1M momentum",
+        "Altria bid speculation",
+        "P/E 15.14",
+        "4.52% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CCH.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Coca-Cola HBC rallied after Putin confirmed Russian assets won't be seized, easing a key risk; +8.54% 1M, +19.76% YTD, P/E 19.41, and analyst consensus 'buy' with strong momentum.",
+      "drivers": [
+        "Russian asset relief",
+        "+8.54% 1M",
+        "P/E 19.41",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CCEP.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Coca-Cola Europacific Partners shows +33.91% YTD and +34% 1-year return, with a P/E of 23.57 and 2.08% dividend yield; recent Barclays upgrade to Overweight with price target raised supports continued upside.",
+      "drivers": [
+        "+33.91% YTD",
+        "Barclays upgrade",
+        "P/E 23.57",
+        "2.08% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CASY",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Casey's has strong momentum with +37.49% YTD, +6.36% 1M, and +5.41% 1W, backed by a 'buy' analyst consensus; P/E of 36.12 is elevated but justified by consistent growth in convenience retail.",
+      "drivers": [
+        "+37.49% YTD",
+        "+6.36% 1M",
+        "analyst buy consensus",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "TSN",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Bernstein upgraded Tyson Foods to Outperform, citing supply chain cost savings in beef and a turning beef cycle; +7.33% 1M, +10.51% YTD, P/E 49.55 is high but sum-of-parts valuation suggests hidden value.",
+      "drivers": [
+        "Bernstein upgrade",
+        "+7.33% 1M",
+        "beef cycle turnaround",
+        "sum-of-parts value"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DG",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Dollar General offers a defensive retail play with +6.83% YTD, +3.75% 1M, a low P/E of 17.82, and a 'buy' analyst consensus; low beta of 0.173 provides stability in uncertain markets.",
+      "drivers": [
+        "low P/E 17.82",
+        "+3.75% 1M",
+        "analyst buy consensus",
+        "low beta 0.173"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DLTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Dollar Tree shows +18.63% YTD and +5.69% 1M momentum, with a P/E of 17.24; 'hold' consensus is neutral but recent price action and discount retail resilience support a buy.",
+      "drivers": [
+        "+18.63% YTD",
+        "+5.69% 1M",
+        "P/E 17.24",
+        "discount retail resilience"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "HSY",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Hershey has modest +1% YTD but +3.17% 1M, a reasonable P/E of 19.62, and a 3.26% dividend yield; stable demand for confectionery and low beta of 0.042 offer defensive appeal.",
+      "drivers": [
+        "P/E 19.62",
+        "3.26% dividend yield",
+        "low beta 0.042",
+        "defensive demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MKC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "McCormick is down -26.42% YTD but has a compelling P/E of 8.68 and 4.19% dividend yield; recent Bernstein downgrade to Market-Perform is a headwind, but value-oriented investors may find a turnaround opportunity.",
+      "drivers": [
+        "low P/E 8.68",
+        "4.19% dividend yield",
+        "value opportunity",
+        "recent weakness"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "OR.PA",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "L'Or\u00e9al has strong +28.97% YTD and +2.77% 1M, with a 'buy' analyst consensus; P/E of 39.15 is high but reflects premium brand power in beauty and personal care.",
+      "drivers": [
+        "+28.97% YTD",
+        "+2.77% 1M",
+        "analyst buy consensus",
+        "brand power"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CCH.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "dividend 4.21%",
         "buy consensus",
         "negative YTD contrarian"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CCH.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Raised full-year revenue guidance and grew dividend 19.9% after a solid Q3, with YTD return of +19.35% and strong 1M momentum of +7.91% [kalkine.co.uk](https://kalkine.co.uk/news/dividend-stocks/coca-cola-hbc-lsecch-grows-its-dividend-199-to-1039p-and-lifts-full-year-revenue-guidance-after-a-solid-third-quarter). P/E of 19.34 and analyst buy rating support a balanced risk/reward.",
-      "drivers": [
-        "+7.91% 1M momentum",
-        "+19.35% YTD",
-        "P/E 19.34",
-        "Dividend raised 19.9%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Takeover interest from Altria and Japan Tobacco drove a +22.80% 1M surge, its best day since 1999 [investing.com](https://www.investing.com/news/stock-market-news/imperial-shares-jump-to-highest-since-2017-on-japan-tobacco-deal-report-5052501). Attractive P/E of 15.05 and safe 4.63% dividend yield.",
-      "drivers": [
-        "+22.80% 1M surge",
-        "M&A catalyst (Altria/JT)",
-        "P/E 15.05",
-        "Div yield 4.63%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CASY",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional YTD return of +34.57% and strong near-term momentum (+6.13% 1M, +4.32% 1W) combined with a strong analyst buy consensus (score 1.74).",
-      "drivers": [
-        "+34.57% YTD",
-        "+6.13% 1M",
-        "Analyst buy (1.74)",
-        "Convenience retail resilience"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "KO",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Outstanding YTD performance of +39.56% with a strong analyst buy rating (1.77) and a reasonable P/E of 27.91, underpinned by unmatched brand strength.",
-      "drivers": [
-        "+39.56% YTD",
-        "Analyst buy (1.77)",
-        "P/E 27.91",
-        "Brand strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HEN3.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong YTD gain of +32.06% and excellent 1M momentum of +6.24%, supported by a reasonable P/E of 18.74 and diversified consumer staples exposure.",
-      "drivers": [
-        "+32.06% YTD",
-        "+6.24% 1M",
-        "P/E 18.74",
-        "Diversified portfolio"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Robust YTD return of +23.51% and strong 1M momentum of +4.46%, backed by an analyst buy rating (2.0) and premium brand strength in spirits.",
-      "drivers": [
-        "+23.51% YTD",
-        "+4.46% 1M",
-        "Analyst buy (2.0)",
-        "Premium brand strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CCEP.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong YTD performance of +34.86% and 1M momentum of +5.26%, with full-year guidance reaffirmed after a solid Q3 [londonstockexchange.com](https://www.londonstockexchange.com/en/news/article/CCEP/q3-trading-update-interim-dividend-declaration/b5f8-80-26-f1-bf-447499). P/E of 23.74 is reasonable.",
-      "drivers": [
-        "+34.86% YTD",
-        "+5.26% 1M",
-        "Guidance reaffirmed",
-        "P/E 23.74"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RI.PA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Attractive dividend yield of 6.51% with solid momentum (+4.68% 1M, +2.12% 1W) and an analyst buy rating (2.5). P/E of 14.98 offers good value.",
-      "drivers": [
-        "Div yield 6.51%",
-        "+4.68% 1M",
-        "Analyst buy (2.5)",
-        "P/E 14.98"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TSN",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Positive near-term momentum (+5.85% 1M, +1.09% 1D) and a solid YTD of +11.71%, with an analyst buy rating (2.5) and a safe 3.29% dividend yield.",
-      "drivers": [
-        "+5.85% 1M",
-        "+11.71% YTD",
-        "Analyst buy (2.5)",
-        "Div yield 3.29%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ABI.BR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong YTD return of +33.86% with a strong analyst buy rating (1.69) and an attractive P/E of 16.81, reflecting pricing power and brand strength in beverages.",
-      "drivers": [
-        "+33.86% YTD",
-        "Analyst buy (1.69)",
-        "P/E 16.81",
-        "Brand strength"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

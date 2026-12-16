@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "WMB shows strong momentum with a +1.49% 1M return and +1.40% 1D gain, a strong_buy consensus (an_score 1.4), and Barclays raised its price target to $86, citing a 20.9% upside. [americanbankingnews.com](https://www.americanbankingnews.com/2026/12/11/williams-companies-nysewmb-stock-price-expected-to-rise-barclays-analyst-says.html)",
+      "drivers": [
+        "+1.49% 1M return",
+        "strong_buy consensus (1.4)",
+        "Barclays PT $86 (+20.9%)",
+        "low short interest 2.39%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "TRGP has a strong_buy consensus (an_score 1.26), a resilient +1.43% 1D gain, and a +62.89% YTD return, supported by midstream tailwinds and high-single-digit growth outlook. [watchlistnews.com](https://www.watchlistnews.com/oneok-sees-2027-growth-tailwinds-from-new-projects-and-higher-hedge-prices/11340840.html)",
+      "drivers": [
+        "strong_buy consensus (1.26)",
+        "+62.89% YTD",
+        "+1.43% 1D gain",
+        "midstream growth tailwinds"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "OKE offers a 4.87% dividend yield, a low P/E of 13.42, and management sees 2027 tailwinds from new projects and higher hedge prices, despite a 4.9% drop on oil price weakness. [watchlistnews.com](https://www.watchlistnews.com/oneok-sees-2027-growth-tailwinds-from-new-projects-and-higher-hedge-prices/11340840.html)",
+      "drivers": [
+        "4.87% dividend yield",
+        "P/E 13.42",
+        "2027 growth tailwinds",
+        "+0.68% 1D gain"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "KMI has a stable 3.84% dividend yield, a P/E of 19.04, and a +17.13% YTD return, with a flat 1D performance and low beta of 0.589, making it a defensive midstream pick.",
+      "drivers": [
+        "3.84% dividend yield",
+        "+17.13% YTD",
+        "low beta 0.589",
+        "flat 1D performance"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SHEL",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "SHEL has a low P/E of 7.8, a 3.39% dividend yield, and RBC upgraded it to Outperform, citing the ARC Resources deal and Pearl plant restart that could boost free cash flow. [tradingview.com](https://www.tradingview.com/news/tradingview:fe83b1cfd3996:0-weekly-recap-louisiana-refinery-sale-plans-and-rbc-upgrades-shell-adr/)",
+      "drivers": [
+        "P/E 7.8",
+        "RBC upgrade to Outperform",
+        "Pearl plant restart catalyst",
+        "3.39% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SHEL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "SHEL.L mirrors SHEL with a P/E of 8.16, a 3.35% dividend yield, and the same RBC upgrade catalyst, offering a slightly higher YTD return of +28.11%.",
+      "drivers": [
+        "P/E 8.16",
+        "RBC upgrade catalyst",
+        "+28.11% YTD",
+        "3.35% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "TTE.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "TTE.PA has a low P/E of 8.57, a high 4.87% dividend yield, and a +41.52% YTD return, with a resilient -0.17% 1D move and a buy consensus (an_score 1.86).",
+      "drivers": [
+        "P/E 8.57",
+        "4.87% dividend yield",
+        "+41.52% YTD",
+        "buy consensus (1.86)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ENI.MI",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "ENI.MI offers a 4.77% dividend yield, a P/E of 15.11, and a strong +54.06% YTD return, with a -0.64% 1D move and low beta of 0.246, appealing for income and value.",
+      "drivers": [
+        "4.77% dividend yield",
+        "+54.06% YTD",
+        "low beta 0.246",
+        "P/E 15.11"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "EXE",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "EXE has a low P/E of 6.96, a 2.82% dividend yield, and a slight +0.10% 1D gain, with a -24.18% YTD that offers a contrarian value play if natural gas prices recover.",
+      "drivers": [
+        "P/E 6.96",
+        "2.82% dividend yield",
+        "+0.10% 1D gain",
+        "contrarian value"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "2222.SR",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Saudi Aramco has a low P/E of 13.83, a 5.2% dividend yield, and a massive $1.68T market cap, but negative beta and recent -1.51% 1D decline limit upside in a volatile oil market.",
+      "drivers": [
+        "5.2% dividend yield",
+        "P/E 13.83",
+        "massive market cap",
+        "negative beta -0.028"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -165,179 +338,6 @@
         "solid yield",
         "near strong buy",
         "integrated quality"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +69.86%, strong_buy consensus (score 1.26), 1M +9.34% momentum, and recent price target raises to $363 with 20% dividend increase for 2027 [targaresources.gcs-web.com](https://targaresources.gcs-web.com/static-files/b58093e0-22cd-4344-aed9-1eedb4425dca).",
-      "drivers": [
-        "YTD +69.86%",
-        "strong_buy consensus",
-        "1M +9.34% momentum",
-        "20% dividend increase"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BP.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +31.79%, PE 21.93, div 4.49%, with catalysts from $12.8B debt reduction and record Oman gas production of 1.7B cf/d [benzinga.com](https://www.benzinga.com/markets/large-cap/26/12/63921410/whats-going-on-with-bp-stock-monday).",
-      "drivers": [
-        "YTD +31.79%",
-        "debt reduction $12.8B",
-        "record Oman production",
-        "div 4.49%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "TTE.PA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +50.63%, low PE of 9.25, high div 4.45%, and low beta 0.069.",
-      "drivers": [
-        "YTD +50.63%",
-        "PE 9.25",
-        "div 4.45%",
-        "low beta 0.069"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +37.93%, low PE of 8.79, div 3.17%, and 1M +2.94% momentum.",
-      "drivers": [
-        "YTD +37.93%",
-        "PE 8.79",
-        "div 3.17%",
-        "1M +2.94%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +31.60%, PE 14.33, high div 4.64%, and 1M +5.47% strong momentum.",
-      "drivers": [
-        "YTD +31.60%",
-        "PE 14.33",
-        "div 4.64%",
-        "1M +5.47%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD +21.02%, strong_buy consensus (score 1.4), 1M +5.51% momentum, and div 2.95%.",
-      "drivers": [
-        "strong_buy consensus",
-        "1M +5.51%",
-        "YTD +21.02%",
-        "div 2.95%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "FANG",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "YTD +22.92%, strong_buy consensus (score 1.5), 1M +2.02% momentum, and div 2.61%.",
-      "drivers": [
-        "strong_buy consensus",
-        "YTD +22.92%",
-        "1M +2.02%",
-        "div 2.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ENI.MI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +62.84%, PE 16.7, div 4.38%, and low beta 0.246.",
-      "drivers": [
-        "YTD +62.84%",
-        "PE 16.7",
-        "div 4.38%",
-        "low beta 0.246"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD +20.91%, div 3.72%, 1M +2.69% momentum, and announced 2027 dividend increase [seekingalpha.com](https://seekingalpha.com/market-news/energy).",
-      "drivers": [
-        "YTD +20.91%",
-        "div 3.72%",
-        "1M +2.69%",
-        "dividend increase"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "2222.SR",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "YTD +18.05%, high div 5.05%, low PE 14.53, and low beta -0.028.",
-      "drivers": [
-        "YTD +18.05%",
-        "div 5.05%",
-        "PE 14.53",
-        "low beta"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

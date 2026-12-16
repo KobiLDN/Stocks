@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "CACI has strong momentum (+35.65% YTD, +12.54% 1M), a solid P/E of 28.44, and a strong_buy analyst consensus (score 1.47) with positive news sentiment 0.259, reflecting robust demand for defense tech contracting.",
+      "drivers": [
+        "+35.65% YTD",
+        "strong_buy consensus",
+        "P/E 28.44",
+        "positive news sentiment 0.259"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "BA.L shows strong momentum (+24.64% YTD, +13.26% 1M) with a buy consensus (score 2.24) and high news sentiment 0.39, supported by UK defence spending tailwinds and Dreadnought programme activity.",
+      "drivers": [
+        "+24.64% YTD",
+        "+13.26% 1M",
+        "news sentiment 0.39",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "QQ.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "QQ.L has strong momentum (+23.44% YTD, +12.42% 1M) with the highest news sentiment in the universe (0.476) and a buy consensus (score 2.08), benefiting from UK defence growth.",
+      "drivers": [
+        "+23.44% YTD",
+        "news sentiment 0.476",
+        "buy consensus",
+        "low beta 0.377"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "BAH has exceptional 1M momentum (+23.03%) and a low P/E of 16.13, with a buy consensus despite a slightly negative news sentiment -0.029, driven by cyber defense demand.",
+      "drivers": [
+        "+23.03% 1M",
+        "P/E 16.13",
+        "buy consensus",
+        "cyber defense demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "MRCY has strong momentum (+21.82% YTD, +9.24% 1M) and recently secured $245M in weapons bookings from L3Harris for next-gen GPS guidance modules, with a buy consensus (score 1.92).",
+      "drivers": [
+        "+21.82% YTD",
+        "$245M weapons bookings",
+        "buy consensus",
+        "positive news sentiment 0.187"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "HEI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "HEI has solid momentum (+12.88% YTD, +7.29% 1M) with a buy consensus (score 2.0), though P/E is elevated at 59.58; recent earnings beat and dividend hike support the outlook.",
+      "drivers": [
+        "+12.88% YTD",
+        "buy consensus",
+        "earnings beat",
+        "dividend hike"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SPCX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "SPCX has strong short-term momentum (+14.63% 1W, +5.64% 1M) with a buy consensus (score 1.74) and positive news sentiment 0.167, catalyzed by FAA clearance for Starship Flight 16 dual-catch attempt.",
+      "drivers": [
+        "+14.63% 1W",
+        "buy consensus",
+        "Starship Flight 16 catalyst",
+        "positive news sentiment 0.167"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "AXON has strong 1M momentum (+24.30%) and positive news sentiment 0.335, but a high P/E of 126.03 and -30.96% YTD; recent BofA price target cut to $630 reflects mixed Q3 results.",
+      "drivers": [
+        "+24.30% 1M",
+        "news sentiment 0.335",
+        "buy consensus",
+        "BofA price target $630"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AVAV",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "AVAV has explosive 1W momentum (+30.76%) and positive news sentiment 0.385, but a -46.17% YTD and high short interest 14.87% indicate risk; buy consensus (score 1.64) suggests potential upside.",
+      "drivers": [
+        "+30.76% 1W",
+        "news sentiment 0.385",
+        "buy consensus",
+        "high short interest 14.87%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "LDOS",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "LDOS has strong 1M momentum (+7.31%) and a low P/E of 12.05, with a buy consensus (score 2.44) and positive news sentiment 0.198, offering value in cyber-intel despite -21.63% YTD.",
+      "drivers": [
+        "+7.31% 1M",
+        "P/E 12.05",
+        "buy consensus",
+        "positive news sentiment 0.198"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record funded backlog of $2.0B (+80% YoY) and raised FY2027 guidance drove a 33.84% one-day surge; revenue beat by $0.47 EPS and counter-drone systems (LOCUST) expected to generate >$1B annually. [seekingalpha.com](https://seekingalpha.com/news/4680675-aerovironment-rallies-as-record-backlog-and-revenue-lift-earnings-outlook)",
-      "drivers": [
-        "+28.70% 1W momentum",
-        "record $2B funded backlog",
-        "raised FY2027 guidance",
-        "strong buy analyst consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Up 26.41% in 1M and 11.93% in 1W on sector-wide repricing after SAIC guidance raise; P/E of 17.29 is attractive for a government IT contractor with $40.9B backlog. [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge)",
-      "drivers": [
-        "+26.41% 1M momentum",
-        "P/E 17.29",
-        "positive news sentiment 0.308",
-        "sector tailwind from SAIC raise"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CACI",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Up 35.79% YTD and 11.72% in 1M with strong buy consensus (an_score 1.47); P-8 ISR sole-source contract provides recurring revenue visibility, and CFO reiterated organic growth inflection at UBS conference. [executivegov.com](https://www.executivegov.com/articles/navy-navair-caci-p-8-isr-mission-systems-follow-on-sources-sought)",
-      "drivers": [
-        "+35.79% YTD",
-        "strong_buy consensus",
-        "P-8 ISR contract moat",
-        "positive news sentiment 0.259"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Weapons bookings reached $245M from L3Harris awards for Army precision weapons guidance modules; +24.93% YTD and +9.13% 1M with positive news sentiment 0.22. [seekingalpha.com](https://seekingalpha.com/news/4680751-mercury-systems-weapons-bookings-reach-245m-on-l3harris-awards)",
-      "drivers": [
-        "$245M weapons bookings",
-        "+24.93% YTD",
-        "positive news sentiment 0.22",
-        "buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SAIC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Up 65.78% YTD after raising FY2027 guidance and reporting 3% organic growth; P/E of 18.48 is reasonable for a government services firm with strong backlog. [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge)",
-      "drivers": [
-        "+65.78% YTD",
-        "raised FY2027 guidance",
-        "P/E 18.48",
-        "sector catalyst for peers"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Up 25.58% YTD and 11.79% in 1M on $5B Typhoon sustainment contract; positive news sentiment 0.271 and low beta -0.023 provide defensive appeal.",
-      "drivers": [
-        "+25.58% YTD",
-        "$5B Typhoon contract",
-        "positive news sentiment 0.271",
-        "low beta -0.023"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Up 22.95% YTD with strong_buy consensus (an_score 1.45); Deutsche Bank named it a top European defence pick for 2027, citing engine aftermarket growth.",
-      "drivers": [
-        "+22.95% YTD",
-        "strong_buy consensus",
-        "Deutsche Bank top pick",
-        "positive news sentiment 0.222"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Up 27.36% in 1M despite YTD decline; Q3 revenue grew 28% YoY and software/services revenue up 43%; lowered 2026 guidance due to federal delays but drone strategy adds optionality. [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge)",
-      "drivers": [
-        "+27.36% 1M momentum",
-        "Q3 revenue +28% YoY",
-        "software revenue +43%",
-        "buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "NOC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "P/E of 18.12 is the lowest among US primes; positive news sentiment 0.122 and 75-year NYSE listing highlight stability; YTD return of +2.34% offers upside if defence budgets accelerate.",
-      "drivers": [
-        "P/E 18.12 (lowest among primes)",
-        "positive news sentiment 0.122",
-        "low beta -0.131",
-        "defensive value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "DRS",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong_buy consensus (an_score 1.45) with P/E 26.86 and low beta 0.241; +8.07% YTD with exposure to space and missile defence programmes.",
-      "drivers": [
-        "strong_buy consensus",
-        "low beta 0.241",
-        "space defence exposure",
-        "positive YTD return"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

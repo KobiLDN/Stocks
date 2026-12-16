@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +17.1%, P/E 23.04, BofA raised PT to $195 and added to US 1 List [tipranks.com](https://www.tipranks.com/news/the-fly/disney-price-target-raised-to-195-from-135-at-bofa-thefly-news).",
+      "drivers": [
+        "BofA upgrade & US 1 List",
+        "+17% YTD",
+        "P/E 23",
+        "1M +11%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy consensus (score 1.41), early talks to acquire Formula One [tipranks.com](https://www.tipranks.com/news/the-fly/tko-held-early-talks-to-acquire-formula-one-semafor-reports-thefly-news), 1M +12.06%.",
+      "drivers": [
+        "M&A catalyst (F1 talks)",
+        "strong_buy consensus",
+        "1M +12%",
+        "low beta 0.62"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "P/E 8.16, dividend 5.06%, Wolfe upgrade to Outperform, mid-2027 separation on track [tipranks.com](https://www.tipranks.com/news/the-fly/now-streaming-comcasts-mid-2027-separation-remains-on-track-thefly-news).",
+      "drivers": [
+        "P/E 8.16",
+        "5% dividend yield",
+        "Wolfe upgrade",
+        "separation catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 4.05, dividend 4.57%, YTD +19.34%, buy consensus (score 1.56), low beta 0.25.",
+      "drivers": [
+        "P/E 4.05",
+        "4.6% dividend",
+        "YTD +19%",
+        "low beta 0.25"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "VZ",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +27.11%, P/E 12.13, dividend 5.83%, low beta 0.24, buy consensus (score 2.38).",
+      "drivers": [
+        "YTD +27%",
+        "5.8% dividend",
+        "P/E 12",
+        "low beta 0.24"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "LYV",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +35.87%, 1M +8.5%, buy consensus (score 1.64), strong live-event demand.",
+      "drivers": [
+        "YTD +36%",
+        "1M +8.5%",
+        "buy consensus",
+        "live-event tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "1M +26.13%, CEO $2B turnaround plan, P/E 16.3, but high short interest 40.76% [barchart.com](https://finance.yahoo.com/markets/stocks/articles/charter-stock-rallies-ceo-unveils-163003411.html).",
+      "drivers": [
+        "1M +26%",
+        "turnaround plan",
+        "P/E 16.3",
+        "high short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "APP",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1W +11.02%, 1M +5.58%, buy consensus (score 1.51), P/E 29.13, recovery from -36% YTD.",
+      "drivers": [
+        "1W +11%",
+        "buy consensus",
+        "recovery momentum",
+        "P/E 29"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SKYD",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "1W +20.19%, 1D +9.63%, plans to shift UFC start times to boost viewership [tipranks.com](https://www.tipranks.com/news/skydance-stock-nyseskyd-surges-over-10-amid-plans-to-shift-ufc-start-times).",
+      "drivers": [
+        "1W +20%",
+        "UFC start time catalyst",
+        "short-term momentum",
+        "high beta 1.68"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "VOD.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "YTD +21.66%, 1W +10.27%, dividend 3.3%, low beta 0.36, hold consensus but strong momentum.",
+      "drivers": [
+        "YTD +22%",
+        "1W +10%",
+        "low beta 0.36",
+        "dividend 3.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "APP",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "P/E 3.9x",
         "4.74% dividend yield",
         "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong buy signal (an_score 1.41) and positive catalysts from Florida partnership [investor.tkogrp.com] and F1 takeover talks [semafor.com]; YTD +0.9% with 1m +4.6% momentum.",
-      "drivers": [
-        "strong_buy analyst consensus",
-        "Florida partnership & F1 talks",
-        "1m +4.6% momentum",
-        "low beta 0.62"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Strong YTD +17.3% and 1y +23% returns with 1m +11.1% momentum; analyst buy (1.56) and low short interest 1.42%.",
-      "drivers": [
-        "YTD +17.3%",
-        "1y +23%",
-        "1m +11.1% momentum",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "LYV",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional YTD +35.7% and 1y +39% returns with 1m +8.5% momentum; analyst buy (1.64) despite high short interest 17.2%.",
-      "drivers": [
-        "YTD +35.7%",
-        "1y +39%",
-        "1m +8.5% momentum",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "PUB.PA",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Strong YTD +28.5% and 1y +31% returns with 1m +5.5% momentum; analyst buy (1.62) and reasonable P/E 16.4.",
-      "drivers": [
-        "YTD +28.5%",
-        "1y +31%",
-        "1m +5.5% momentum",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SPOT",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Positive YTD +9.5% and 1m +4.9% momentum; analyst buy (1.67) and catalyst from restructuring with ad revenue up 9% in Q3 [newsroom.spotify.com].",
-      "drivers": [
-        "YTD +9.5%",
-        "1m +4.9% momentum",
-        "analyst buy",
-        "restructuring & ad growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Strong YTD +25.7% and 1y +28% returns with low beta 0.24 and high dividend 5.9%; analyst buy (2.29).",
-      "drivers": [
-        "YTD +25.7%",
-        "1y +28%",
-        "low beta 0.24",
-        "high dividend 5.9%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Solid YTD +14.2% and 1y +18% returns with very low P/E 3.8 and beta 0.25; analyst buy (1.69) and high dividend 4.8%.",
-      "drivers": [
-        "YTD +14.2%",
-        "1y +18%",
-        "low P/E 3.8",
-        "high dividend 4.8%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong buy signal (an_score 1.40) with stable 1y return and recent 1w +3.5% momentum; large cap with reasonable P/E 21.4.",
-      "drivers": [
-        "strong_buy analyst consensus",
-        "stable performance",
-        "1w +3.5% momentum",
-        "large cap stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CMCSA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Attractive value with low P/E 8.3 and high dividend 5.0%; recent 1m +6.2% and 1w +5.5% momentum despite flat YTD.",
-      "drivers": [
-        "low P/E 8.3",
-        "high dividend 5.0%",
-        "1m +6.2% momentum",
-        "1w +5.5% momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Huge recent momentum with 1m +30.2% and 1w +15.6% driven by transformation overhaul and $2B cost cuts [uk.investing.com]; analyst hold but catalysts suggest turnaround.",
-      "drivers": [
-        "1m +30.2% momentum",
-        "1w +15.6% momentum",
-        "transformation overhaul",
-        "$2B cost cuts"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "08a53ee8abd4",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CPG.L",
+      "signal": "buy",
+      "confidence": 0.9,
+      "rationale": "YTD +58.49%, 1M +9.34%, low beta 0.589, analyst buy (1.80) \u2013 strong momentum with solid fundamentals.",
+      "drivers": [
+        "YTD +58.49%",
+        "1M +9.34%",
+        "low beta 0.589",
+        "analyst buy 1.80"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "YUM",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +14.87%, 1M +6.16%, P/E 13.56, Taco Bell recovery with 3% SSS in recent month per [cnbc.com](https://www.cnbc.com/2026/11/03/yum-brands-yum-q3-2026-earnings.html) \u2013 attractive valuation and catalyst.",
+      "drivers": [
+        "YTD +14.87%",
+        "1M +6.16%",
+        "P/E 13.56",
+        "Taco Bell SSS recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DPZ",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "1M +7.13%, P/E 19.84, Baird upgrade to Outperform with $400 target per [investing.com](https://www.investing.com/news/stock-market-news/dominos-pizza-shares-rise-after-baird-upgrades-stock-on-improving-sales-outlook-5025934) \u2013 improving sales outlook.",
+      "drivers": [
+        "1M +7.13%",
+        "Baird upgrade to $400",
+        "P/E 19.84",
+        "improving SSS trajectory"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PDD",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "1M +9.00%, P/E 9.64, Bernstein upgrade to Outperform citing 6.9x 2027 earnings per [investing.com](https://www.investing.com/news/stock-market-news/bernstein-gets-bullish-on-pdd-calls-it-a-vote-for-defensive-growth-5045945) \u2013 deep value with momentum.",
+      "drivers": [
+        "1M +9.00%",
+        "P/E 9.64",
+        "Bernstein upgrade",
+        "6.9x 2027 earnings"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +16.93%, 1M +3.17%, P/E 19.3, analyst buy (1.69) \u2013 steady momentum and reasonable valuation.",
+      "drivers": [
+        "YTD +16.93%",
+        "1M +3.17%",
+        "P/E 19.3",
+        "analyst buy 1.69"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "MCD",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "1M +6.46%, low beta 0.399, P/E 22.37, analyst buy \u2013 defensive strength with improving short-term momentum.",
+      "drivers": [
+        "1M +6.46%",
+        "low beta 0.399",
+        "P/E 22.37",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "TJX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "1D +2.40%, 1M +2.99%, low beta 0.588, analyst buy (1.70) \u2013 recent positive price action and solid fundamentals.",
+      "drivers": [
+        "1D +2.40%",
+        "1M +2.99%",
+        "low beta 0.588",
+        "analyst buy 1.70"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "DRI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +30.40%, 1M +1.67%, P/E 22.05, analyst buy \u2013 strong YTD return with consistent momentum.",
+      "drivers": [
+        "YTD +30.40%",
+        "1M +1.67%",
+        "P/E 22.05",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HAS",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "YTD +47.71%, P/E 17.31, strong_buy analyst consensus (1.50) \u2013 exceptional YTD performance with strong analyst support.",
+      "drivers": [
+        "YTD +47.71%",
+        "P/E 17.31",
+        "strong_buy consensus",
+        "low beta 0.38"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "IAG.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD +11.56%, 1M +2.04%, P/E 8.11, analyst buy (1.56) \u2013 cheap valuation and positive travel demand momentum.",
+      "drivers": [
+        "YTD +11.56%",
+        "1M +2.04%",
+        "P/E 8.11",
+        "analyst buy 1.56"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "ABNB",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "beta 0.614",
         "buy consensus (2.23)",
         "turnaround potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DPZ",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Strong 1M momentum (+10.9%), new CEO focused on innovation and franchisee profits, and BTIG reiterated Buy with $425 target; P/E 20.2 is below sector average.",
-      "drivers": [
-        "+10.9% 1M momentum",
-        "P/E 20.2 below sector",
-        "BTIG Buy $425 target",
-        "New CEO catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "YUM",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Solid Q3 beat (+2.8% revenue surprise), +5.3% 1M gain, low P/E of 13.5, and stock up 7.3% since earnings; strong fast-food portfolio with KFC/Taco Bell.",
-      "drivers": [
-        "Q3 revenue beat 2.8%",
-        "P/E 13.5 attractive",
-        "+5.3% 1M gain",
-        "Post-earnings momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "PDD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong 1M rebound (+10.15%), very low P/E of 9.6, and negative beta (-0.114) offers portfolio diversification; analyst consensus is Buy.",
-      "drivers": [
-        "+10.15% 1M rebound",
-        "P/E 9.6 value",
-        "Negative beta diversifier",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CPG.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Exceptional YTD (+56.2%) and 1Y (+59%) returns, +9.7% 1M momentum, low beta of 0.59, and strong analyst support; global catering demand tailwind.",
-      "drivers": [
-        "+56.2% YTD return",
-        "+9.7% 1M momentum",
-        "Low beta 0.59",
-        "Catering demand tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CMG",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Strong 1M gain (+9.69%), YTD +6.5%, and low beta of 0.92; premium P/E of 37.2 reflects brand strength and pricing power in fast-casual dining.",
-      "drivers": [
-        "+9.69% 1M momentum",
-        "YTD +6.5%",
-        "Low beta 0.92",
-        "Pricing power"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CON.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Strong 1W (+6.12%) and 1M (+4.74%) gains, YTD +16.7%, P/E 18.8 reasonable, and 3.56% dividend yield; automotive supplier benefiting from sector recovery.",
-      "drivers": [
-        "+6.12% 1W momentum",
-        "YTD +16.7%",
-        "P/E 18.8 reasonable",
-        "3.56% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DRI",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Strong YTD (+30.7%) and 1Y (+34%) returns, low beta of 0.59, P/E 22.6 reasonable, and 2.78% dividend yield; resilient restaurant demand.",
-      "drivers": [
-        "+30.7% YTD return",
-        "Low beta 0.59",
-        "P/E 22.6 reasonable",
-        "2.78% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RACE.MI",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Positive 1M (+1.91%) and 1W (+2.62%) momentum, YTD +20.4%, low beta 0.64, and strong brand pricing power; premium P/E 39 reflects exclusivity.",
-      "drivers": [
-        "+20.4% YTD return",
-        "Low beta 0.64",
-        "Brand pricing power",
-        "Positive short-term momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ZAL.DE",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "YTD +13.1%, 1M gain +4.5%, and analyst consensus Buy; high P/E of 122 reflects growth expectations in European e-commerce, but momentum is positive.",
-      "drivers": [
-        "+13.1% YTD return",
-        "+4.5% 1M gain",
-        "Buy consensus",
-        "E-commerce growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BRBY.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "1M gain +2.1% shows early recovery from YTD -11.4%, low beta 0.61, and analyst consensus Buy; luxury sector headwinds may be easing.",
-      "drivers": [
-        "+2.1% 1M recovery",
-        "Low beta 0.61",
-        "Buy consensus",
-        "Luxury sector easing"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

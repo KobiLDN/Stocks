@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,172 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Symrise leads the sector with +47% YTD and +51% 1-year returns, supported by a low beta of 0.57 and a buy consensus (an_score 2.0).",
+      "drivers": [
+        "+47% YTD momentum",
+        "low beta 0.57",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.82,
+      "rationale": "Croda International has surged +50% YTD with a +7.3% 1-month gain, backed by a buy rating (an_score 1.71) and strong momentum.",
+      "drivers": [
+        "+50% YTD return",
+        "+7.3% 1-month momentum",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "GIVN.SW",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Givaudan shows +40% YTD and +5% 1-month gains, with a low beta of 0.62 and a buy rating (an_score 2.41).",
+      "drivers": [
+        "+40% YTD return",
+        "+5% 1-month gain",
+        "low beta 0.62"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SIKA.SW",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Sika has +22% YTD and a flat 1-week performance; Jefferies raised its target to CHF 226 with a buy rating, while BNP Paribas downgrade to Neutral is a near-term headwind.",
+      "drivers": [
+        "+22% YTD return",
+        "Jefferies target raise to CHF 226",
+        "buy consensus (an_score 1.95)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MLM",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "Martin Marietta has +9.2% 1-month momentum and a buy rating (an_score 1.75); UBS cut its target to $640 but maintained Buy, citing flat volumes but strong pricing.",
+      "drivers": [
+        "+9.2% 1-month momentum",
+        "buy analyst consensus",
+        "UBS target $640, Buy maintained"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "VMC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Vulcan Materials has +1.4% 1-month gain and a buy rating (an_score 1.75); the aggregates pricing environment remains supportive despite flat volumes.",
+      "drivers": [
+        "+1.4% 1-month gain",
+        "buy analyst consensus",
+        "supportive aggregates pricing"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "IFF",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "IFF has +22% YTD and a buy rating (an_score 1.89), though a high P/E of 227 and elevated short interest of 7% temper conviction.",
+      "drivers": [
+        "+22% YTD return",
+        "buy analyst consensus",
+        "high short interest 7%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BALL",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Ball Corp has +23% YTD and a buy rating (an_score 1.71), but a P/E of 32 and short interest of 4.3% suggest caution.",
+      "drivers": [
+        "+23% YTD return",
+        "buy analyst consensus",
+        "short interest 4.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AMRZ.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Amrize has +8.4% 1-month momentum and a P/E of 21, but a hold rating (an_score 2.92) and -13% YTD limit conviction.",
+      "drivers": [
+        "+8.4% 1-month momentum",
+        "P/E 21",
+        "hold analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "HEI.DE",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Heidelberg Materials has +2.7% 1-month gain and a low P/E of 13.7 with a buy rating (an_score 1.79), but -17% YTD reflects sector headwinds.",
+      "drivers": [
+        "low P/E 13.7",
+        "buy analyst consensus",
+        "+2.7% 1-month momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MLM",
@@ -175,179 +338,6 @@ window.SIGNALS_DATA = {
         "+2.1% 1D",
         "P/E 32.4",
         "buy rating 2.07"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +35.28%, strong_buy consensus, low beta 0.59, P/E 32.51 reasonable for industrial gases.",
-      "drivers": [
-        "YTD +35.28%",
-        "strong_buy consensus",
-        "low beta 0.59",
-        "P/E 32.51"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +56.35%, strong_buy, P/E 16.13 attractive, steel demand supports.",
-      "drivers": [
-        "YTD +56.35%",
-        "strong_buy",
-        "P/E 16.13",
-        "beta 1.82"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "MT.AS",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +49.63%, buy, recent 1w +3.72% and 1d +1.54% positive momentum.",
-      "drivers": [
-        "YTD +49.63%",
-        "buy consensus",
-        "1w +3.72%",
-        "1d +1.54%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +47.44%, buy, 1m +9.09% strong momentum, P/E 68.48 high but growth justifies.",
-      "drivers": [
-        "YTD +47.44%",
-        "1m +9.09%",
-        "buy consensus",
-        "P/E 68.48"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SY1.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +43.74%, buy, 1m +3.20%, P/E 54.21, specialty chemicals demand.",
-      "drivers": [
-        "YTD +43.74%",
-        "buy consensus",
-        "1m +3.20%",
-        "P/E 54.21"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "GIVN.SW",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +37.94%, buy, 1m +4.32%, P/E 41.12, steady performance.",
-      "drivers": [
-        "YTD +37.94%",
-        "buy consensus",
-        "1m +4.32%",
-        "P/E 41.12"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "HEI.DE",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD -13.92% but 1m +4.47% recovery, buy, P/E 15.85 low, Q3 RCO +9% catalyst [TradingView](https://www.tradingview.com/news/urn:summary_document_report:quartr.com:3694945:0-hei-q3-rco-rose-9-as-fy-2026-guidance-was-reaffirmed/).",
-      "drivers": [
-        "1m +4.47%",
-        "P/E 15.85",
-        "buy consensus",
-        "Q3 RCO +9% catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "YTD +15.20%, strong_buy, P/E 40.82, low beta 0.84, stable chemicals demand.",
-      "drivers": [
-        "YTD +15.20%",
-        "strong_buy",
-        "P/E 40.82",
-        "beta 0.84"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MLM",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD -12.30% but 1m +2.94%, buy, P/E 40.51, infrastructure spending tailwind.",
-      "drivers": [
-        "1m +2.94%",
-        "buy consensus",
-        "P/E 40.51",
-        "infrastructure tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SIKA.SW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +20.75%, buy, 1m -1.60% slight, P/E 29.46 reasonable, specialty chemicals.",
-      "drivers": [
-        "YTD +20.75%",
-        "buy consensus",
-        "P/E 29.46",
-        "1m -1.60%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

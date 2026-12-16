@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "1610732a1b2f",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ENGI.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Engie has strong momentum (+27% 1Y, +22.86% YTD), a low P/E of 16.09, a high dividend yield of 5.15%, and a favorable analyst score of 1.53. The recent sale of 30% of Storengy France for \u20ac1.3bn reduces debt and funds the UK Power Networks acquisition, while the Belgian nuclear discussions provide a catalyst for de-risking.",
+      "drivers": [
+        "+27% 1Y return",
+        "P/E 16.09",
+        "div yield 5.15%",
+        "analyst score 1.53"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DNNGY",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "\u00d8rsted has a perfect analyst score of 1.0 (strong_buy), strong YTD return of +16.35%, and a 1M momentum of +5.32%. Despite a negative free cash flow, the 19% EBITDA growth and offshore wind recovery narrative support the bullish consensus.",
+      "drivers": [
+        "analyst score 1.0",
+        "YTD +16.35%",
+        "1M +5.32%",
+        "EBITDA +19%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Brookfield Renewable shows exceptional momentum with a +35.96% YTD return and +18.09% 1M gain, a low short interest of 0.99%, and a high dividend yield of 4.48%. The renewable electricity sector benefits from data centre demand and policy support.",
+      "drivers": [
+        "YTD +35.96%",
+        "1M +18.09%",
+        "div yield 4.48%",
+        "short interest 0.99%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "EIX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Edison International has a very low P/E of 6.74, a high dividend yield of 5.92%, and a 1M gain of +4.49%. The stock benefits from California's regulatory environment and data centre power demand, though analyst consensus is hold (3.19).",
+      "drivers": [
+        "P/E 6.74",
+        "div yield 5.92%",
+        "1M +4.49%",
+        "YTD +10.66%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ENEL.MI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Enel offers a strong dividend yield of 4.93%, a YTD return of +18.08%, and a buy analyst consensus (score 2.35). The large-cap utility benefits from European renewables build-out and stable regulation.",
+      "drivers": [
+        "div yield 4.93%",
+        "YTD +18.08%",
+        "analyst buy",
+        "market cap $106B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "PCG",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "PG&E has a low P/E of 10.94, a 1D surge of +6.18% on news of a 50% dividend increase and strategic review, and a 1M gain of +8.91%. The stock trades below its GF Value and the gas business separation could reduce wildfire risk.",
+      "drivers": [
+        "P/E 10.94",
+        "1D +6.18%",
+        "1M +8.91%",
+        "div increase 50%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "NRG Energy has a strong_buy analyst consensus (score 1.47) and a 1M gain of +2.83%, despite a -37% 1Y return. The low P/E of 17.65 and beta of 1.19 suggest a potential turnaround in the IPP sector.",
+      "drivers": [
+        "analyst score 1.47",
+        "1M +2.83%",
+        "P/E 17.65",
+        "beta 1.19"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "AWK",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "American Water Works has a strong YTD return of +24.49% and a 1M gain of +5.76%, with a P/E of 26.85. The water utility sector benefits from infrastructure spending, though short interest is high at 10.59%.",
+      "drivers": [
+        "YTD +24.49%",
+        "1M +5.76%",
+        "P/E 26.85",
+        "short interest 10.59%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AES",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "AES Corporation has a low P/E of 6.04, a YTD return of +10.01%, and a 1M gain of +1.42%. The IPP sector is supported by data centre demand, but the analyst consensus is hold (3.0), limiting upside conviction.",
+      "drivers": [
+        "P/E 6.04",
+        "YTD +10.01%",
+        "1M +1.42%",
+        "analyst hold"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Brookfield Renewable Corp has a 1M gain of +15.31% and a dividend yield of 4.48%, but a negative YTD return of -4.73% and no analyst coverage. The renewable sector tailwinds and recent momentum make it a speculative pick.",
+      "drivers": [
+        "1M +15.31%",
+        "div yield 4.48%",
+        "YTD -4.73%",
+        "no analyst coverage"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EOAN.DE",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "+8.68% 1-month",
         "hold consensus",
         "negative YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "SSE.L",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "+25% YTD, P/E 24.1, analyst buy. Lifted interim dividend and reaffirmed earnings targets; Ofgem selected Coire Glas for LDES support. [kalkinemedia.com](https://kalkinemedia.com/uk/stocks/dividend/sse-lsesse-lifts-its-interim-dividend-as-networks-do-the-heavy-lifting) [ad-hoc-news.de](https://www.ad-hoc-news.de/boerse/news/corporate-news/sse-stock-weighs-ofgem-decision-on-1-4gw-coire-glas-project/70650775)",
-      "drivers": [
-        "Strong YTD +25%",
-        "Interim dividend hike",
-        "Ofgem support for Coire Glas",
-        "Buy rating 1.88"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+22.95% YTD, P/E 16.06, dividend 5.15%, analyst buy (1.53). New storage projects in Italy and Brazil support growth. [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/engie-enxtpa-engi-overvalued-even-051829776.html)",
-      "drivers": [
-        "High dividend yield 5.15%",
-        "Low P/E 16.06",
-        "Storage project catalysts",
-        "Buy rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "EOAN.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+24.91% YTD, P/E 11.67, analyst buy (1.83). Strong momentum with low valuation, benefiting from grid investments and data centre demand.",
-      "drivers": [
-        "Low P/E 11.67",
-        "Strong YTD +24.91%",
-        "Buy rating",
-        "Grid investment theme"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "UU.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+31.61% YTD, P/E 14.96, dividend 3.33%. Strongest YTD in the sector, regulated water utility with stable cash flows.",
-      "drivers": [
-        "Top YTD +31.61%",
-        "Low P/E 14.96",
-        "Regulated water utility",
-        "Dividend 3.33%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+29.90% YTD, dividend 4.69%, analyst buy (2.18). Unitholders approved simplification with 99.66% vote, closing Dec 22. [wiseek.ai](https://wiseek.ai/industry/utilities/) [newsfilter.io](https://newsfilter.io/sectors/utilities)",
-      "drivers": [
-        "High dividend 4.69%",
-        "Simplification catalyst",
-        "Strong YTD +29.90%",
-        "Buy rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CNA.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "P/E 10.27, dividend 3.62%, analyst buy (1.62). Recent momentum +7.04% 1m, +5.76% 1w, undervalued multi-utility.",
-      "drivers": [
-        "Low P/E 10.27",
-        "Recent momentum +7% 1m",
-        "Buy rating 1.62",
-        "Dividend 3.62%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "EIX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P/E 6.66, dividend 5.61%, raised dividend 6% for 23rd consecutive year. CEO transition but strong outlook. [newsfilter.io](https://newsfilter.io/sectors/utilities)",
-      "drivers": [
-        "Very low P/E 6.66",
-        "High dividend 5.61%",
-        "Dividend increase 6%",
-        "Value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "+7.91% YTD, P/E 18.16, dividend 3.04%, analyst strong_buy (1.45). Low beta 0.34, stable regulated utility.",
-      "drivers": [
-        "Strong_buy rating 1.45",
-        "Low beta 0.34",
-        "Reasonable P/E 18.16",
-        "Stable dividend"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "DUK",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+13.98% YTD, P/E 18.93, dividend 3.36%, analyst buy (2.13). Low beta 0.30, large cap electric utility with data centre exposure.",
-      "drivers": [
-        "Low beta 0.30",
-        "Buy rating",
-        "Dividend 3.36%",
-        "Data centre demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ED",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+23.45% YTD, P/E 19.06, dividend 2.99%, low beta 0.22. Strong YTD performance with defensive characteristics.",
-      "drivers": [
-        "Strong YTD +23.45%",
-        "Low beta 0.22",
-        "Defensive utility",
-        "Dividend 2.99%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

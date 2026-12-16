@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "512f6a62ced0",
+  "code_commit": "cba76d3ddc91",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "M&A catalyst with Advent/Bain consortium offer, +42% 1M, YTD +16.88%, analyst buy.",
+      "drivers": [
+        "M&A takeover interest",
+        "+42% 1-month return",
+        "YTD +16.88%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BA.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Won \u00a33.85bn Typhoon contract, +13.26% 1M, YTD +24.64%, P/E 30.51.",
+      "drivers": [
+        "\u00a33.85bn Typhoon contract",
+        "+13.26% 1M",
+        "YTD +24.64%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Strong momentum +19.06% 1M, YTD +19.26%, analyst buy, P/E 37.71.",
+      "drivers": [
+        "+19% 1-month return",
+        "YTD +19.26%",
+        "analyst buy",
+        "defence exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +29.51%, 1M +23.03%, low P/E 16.13, analyst hold but strong value.",
+      "drivers": [
+        "YTD +29.51%",
+        "1M +23.03%",
+        "P/E 16.13",
+        "defence consulting"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "QQ.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +23.44%, 1M +12.42%, analyst buy, defence technology.",
+      "drivers": [
+        "YTD +23.44%",
+        "1M +12.42%",
+        "analyst buy",
+        "defence tech"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BVI.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +25.34%, 1M +7.94%, analyst buy, P/E 28.84.",
+      "drivers": [
+        "YTD +25.34%",
+        "1M +7.94%",
+        "analyst buy",
+        "testing/inspection"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +21.82%, 1M +9.24%, analyst buy, defence electronics.",
+      "drivers": [
+        "YTD +21.82%",
+        "1M +9.24%",
+        "analyst buy",
+        "defence electronics"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "HWM",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong_buy consensus, YTD +16.15%, 1M +7.60%, P/E 45.3, aerospace growth.",
+      "drivers": [
+        "strong_buy consensus",
+        "YTD +16.15%",
+        "1M +7.60%",
+        "aerospace"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AVAV",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Recent explosive 1W +30.76%, 1M +10.81%, analyst buy, high short interest 14.87%.",
+      "drivers": [
+        "1W +30.76%",
+        "1M +10.81%",
+        "analyst buy",
+        "high short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "1M +23.84%, analyst buy, defence services, YTD -1.40% but recovering.",
+      "drivers": [
+        "1M +23.84%",
+        "analyst buy",
+        "defence services",
+        "recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MRO.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "Analyst score 1.75 (buy)",
         "Dividend yield 2.47%",
         "Operational recovery potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "MRO.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Melrose is the target of an \u00a38.8bn takeover proposal from Advent/Bain at up to 705.4p/share, driving a +26.47% 1W surge and +39.01% 1M gain; P/E 51.23 is elevated but the deal premium offers a clear near-term catalyst.",
-      "drivers": [
-        "Takeover proposal at 705.4p/share",
-        "+26.47% 1W momentum",
-        "GKN Aerospace defence exposure",
-        "Board willing to recommend"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "AeroVironment surged +28.70% in 1W after reporting record funded backlog of $2.0B (+80% YoY) and raising FY27 revenue guidance to $2.175-2.275B; analyst consensus is buy (score 1.64) and the stock is rebounding from a -43% 1Y decline.",
-      "drivers": [
-        "Record funded backlog $2.0B",
-        "FY27 revenue guidance raised",
-        "+28.70% 1W momentum",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Booz Allen Hamilton gained +11.93% 1W and +26.41% 1M, lifted by a peer guidance raise and strong backlog of $40.9B; P/E 17.29 is attractive, YTD +34.00%, and adjusted EPS guidance was raised to $6.50-6.70.",
-      "drivers": [
-        "Backlog $40.9B",
-        "FY27 EPS guidance raised",
-        "+11.93% 1W momentum",
-        "P/E 17.29"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "HO.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Thales has strong momentum with +16.91% 1M and +7.95% 1W, driven by defence spending tailwinds and a low beta of 0.103; analyst consensus is buy (score 2.05) and YTD is +17.94%.",
-      "drivers": [
-        "+16.91% 1M momentum",
-        "Defence spending catalyst",
-        "Low beta 0.103",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Babcock International has rallied +13.94% 1M and +2.89% 1W, with a buy analyst consensus (score 2.08) and a P/E of 31.03; the stock is flat YTD but showing renewed momentum on UK defence budget expectations.",
-      "drivers": [
-        "+13.94% 1M momentum",
-        "UK defence budget catalyst",
-        "Buy analyst consensus",
-        "P/E 31.03"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Axon Enterprise has rebounded +27.36% 1M and +6.86% 1W despite a Q3 miss and Dedrone delays; revenue still grew 28% to $909M, software revenue +43%, and analyst consensus remains buy (score 1.71) with a price target of $527.21.",
-      "drivers": [
-        "Revenue +28% to $909M",
-        "Software revenue +43%",
-        "+27.36% 1M rebound",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "GNRC",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Generac has strong YTD performance of +49.05% and +11.82% 1M, though a -13.42% 1W pullback offers a potential entry; P/E 40.09 is high but analyst consensus is buy (score 1.64) and the stock benefits from backup power demand.",
-      "drivers": [
-        "YTD +49.05%",
-        "+11.82% 1M momentum",
-        "Buy analyst consensus",
-        "Backup power demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "BAE Systems has delivered +11.79% 1M and +4.42% 1W, with a YTD of +25.58% and a buy consensus (score 2.24); the stock benefits from elevated global defence budgets and a low beta of -0.023.",
-      "drivers": [
-        "+11.79% 1M momentum",
-        "Defence budget tailwinds",
-        "YTD +25.58%",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "DTG.DE",
-      "signal": "buy",
-      "confidence": 0.45,
-      "rationale": "Daimler Truck has gained +10.15% 1M and +4.12% 1W, with a YTD of +28.87% and a dividend yield of 4.13%; P/E 24.94 is reasonable and analyst consensus is buy (score 2.11).",
-      "drivers": [
-        "+10.15% 1M momentum",
-        "Dividend yield 4.13%",
-        "YTD +28.87%",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "Mercury Systems has rallied +9.13% 1M and +4.03% 1W, with a YTD of +24.93% and a buy analyst consensus (score 1.92); the stock is a smaller-cap defence play with no P/E due to negative earnings, but momentum is strong.",
-      "drivers": [
-        "+9.13% 1M momentum",
-        "YTD +24.93%",
-        "Buy consensus",
-        "Defence sector exposure"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

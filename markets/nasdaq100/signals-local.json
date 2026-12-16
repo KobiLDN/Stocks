@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-14 08:02",
+  "updated": "2026-12-16 08:03",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,189 @@
   "group_kind": "market",
   "note": "Picks from the 11 sector runs that are members of the Nasdaq-100; no separate AI run (too many stocks for one prompt).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "REGN",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "REGN has strong momentum (+34.68% YTD, +8.38% 1M), a reasonable P/E of 21.81, and recent positive catalysts: Ordspono showed a 73% response rate in a pivotal lymphoma trial and Pasatru received EU approval recommendation, with analysts raising price targets (Wells Fargo to $1,140, HSBC to $1,100).",
+      "drivers": [
+        "+34.68% YTD",
+        "P/E 21.81",
+        "Ordspono 73% ORR",
+        "EU approval recommendation for Pasatru"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +57.36%, 1M +24.44%, PE 31.5, strong networking demand tailwind from AI and cloud buildouts.",
+      "drivers": [
+        "YTD +57%",
+        "1M +24%",
+        "PE 31.5",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "WDC",
+      "signal": "strong_buy",
+      "confidence": 0.83,
+      "rationale": "YTD +83.35%, PE 11.02, strong_buy, 1W +5.53% \u2013 attractive valuation in storage with HDD/SSD tailwinds.",
+      "drivers": [
+        "YTD +83%",
+        "PE 11",
+        "1W +6%",
+        "strong_buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 5
+    },
+    {
+      "rank": 4,
+      "ticker": "MU",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "YTD +159.34%, PE 10.0, strong_buy consensus, 1W +9.07% as AI memory demand accelerates.",
+      "drivers": [
+        "YTD +159%",
+        "PE 10.0",
+        "1W +9%",
+        "strong_buy"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.636,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 2
+    },
+    {
+      "rank": 5,
+      "ticker": "CMCSA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "P/E 8.16, dividend 5.06%, Wolfe upgrade to Outperform, mid-2027 separation on track [tipranks.com](https://www.tipranks.com/news/the-fly/now-streaming-comcasts-mid-2027-separation-remains-on-track-thefly-news).",
+      "drivers": [
+        "P/E 8.16",
+        "5% dividend yield",
+        "Wolfe upgrade",
+        "separation catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 3
+    },
+    {
+      "rank": 6,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "YTD +133.51%, 1M +33.48%, Q1 FY27 earnings beat and raised guidance, NGS ARR surged 66% YoY [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/michael-burry-takes-aim-palo-215526767.html).",
+      "drivers": [
+        "YTD +134%",
+        "1M +33%",
+        "Q1 beat & raise",
+        "NGS ARR +66%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.533,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 3
+    },
+    {
+      "rank": 7,
+      "ticker": "PDD",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "1M +9.00%, P/E 9.64, Bernstein upgrade to Outperform citing 6.9x 2027 earnings per [investing.com](https://www.investing.com/news/stock-market-news/bernstein-gets-bullish-on-pdd-calls-it-a-vote-for-defensive-growth-5045945) \u2013 deep value with momentum.",
+      "drivers": [
+        "1M +9.00%",
+        "P/E 9.64",
+        "Bernstein upgrade",
+        "6.9x 2027 earnings"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 4
+    },
+    {
+      "rank": 8,
+      "ticker": "SHOP",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +2.03%, but 1W +11.71% showing recent momentum reversal, buy consensus, beta 2.68 high but e-commerce tailwind.",
+      "drivers": [
+        "1W +12%",
+        "buy consensus",
+        "e-commerce growth",
+        "momentum shift"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 9
+    },
+    {
+      "rank": 9,
+      "ticker": "APP",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1W +11.02%, 1M +5.58%, buy consensus (score 1.51), P/E 29.13, recovery from -36% YTD.",
+      "drivers": [
+        "1W +11%",
+        "buy consensus",
+        "recovery momentum",
+        "P/E 29"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 8
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "ABNB",
@@ -279,269 +462,6 @@
       "from_group": "technology",
       "from_group_name": "Technology",
       "group_rank": 9
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CSCO",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Cisco delivers +53.48% YTD and +18.27% 1M, with a buy rating (1.82), reasonable P/E of 29.17, and low beta of 1.014, benefiting from networking demand.",
-      "drivers": [
-        "+53.48% YTD",
-        "+18.27% 1M",
-        "P/E 29.17",
-        "buy analyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 2
-    },
-    {
-      "rank": 2,
-      "ticker": "REGN",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Solid +34.82% YTD and +13.16% 1M with a reasonable P/E of 22.35 and buy consensus (an_score 1.79).",
-      "drivers": [
-        "Strong YTD",
-        "Reasonable P/E",
-        "Positive 1M momentum",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 3
-    },
-    {
-      "rank": 3,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "+7.91% YTD, P/E 18.16, dividend 3.04%, analyst strong_buy (1.45). Low beta 0.34, stable regulated utility.",
-      "drivers": [
-        "Strong_buy rating 1.45",
-        "Low beta 0.34",
-        "Reasonable P/E 18.16",
-        "Stable dividend"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 8
-    },
-    {
-      "rank": 4,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Palo Alto Networks surged +138.39% YTD and +34.55% 1M, with analyst buy (1.64) and catalysts from AI threat surge and post-quantum refresh cycle [ph.investing.com], though P/E is high at 770.",
-      "drivers": [
-        "+138.39% YTD",
-        "+34.55% 1M",
-        "AI threat catalyst",
-        "buy analyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.553,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 3
-    },
-    {
-      "rank": 5,
-      "ticker": "PDD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong 1M rebound (+10.15%), very low P/E of 9.6, and negative beta (-0.114) offers portfolio diversification; analyst consensus is Buy.",
-      "drivers": [
-        "+10.15% 1M rebound",
-        "P/E 9.6 value",
-        "Negative beta diversifier",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 3
-    },
-    {
-      "rank": 6,
-      "ticker": "ALNY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Despite -56.36% YTD, a low P/E of 8.76 and +14.43% 1M recovery signal value; analyst consensus is buy (an_score 1.83).",
-      "drivers": [
-        "Low P/E",
-        "Monthly recovery",
-        "Buy consensus",
-        "Potential value"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 6
-    },
-    {
-      "rank": 7,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong buy signal (an_score 1.40) with stable 1y return and recent 1w +3.5% momentum; large cap with reasonable P/E 21.4.",
-      "drivers": [
-        "strong_buy analyst consensus",
-        "stable performance",
-        "1w +3.5% momentum",
-        "large cap stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 8
-    },
-    {
-      "rank": 8,
-      "ticker": "CMCSA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Attractive value with low P/E 8.3 and high dividend 5.0%; recent 1m +6.2% and 1w +5.5% momentum despite flat YTD.",
-      "drivers": [
-        "low P/E 8.3",
-        "high dividend 5.0%",
-        "1m +6.2% momentum",
-        "1w +5.5% momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 9
-    },
-    {
-      "rank": 9,
-      "ticker": "FANG",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "YTD +22.92%, strong_buy consensus (score 1.5), 1M +2.02% momentum, and div 2.61%.",
-      "drivers": [
-        "strong_buy consensus",
-        "YTD +22.92%",
-        "1M +2.02%",
-        "div 2.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 7
-    },
-    {
-      "rank": 10,
-      "ticker": "WDC",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Western Digital shows +72.53% YTD and +2.66% 1M, with a strong_buy rating (1.5) and low P/E of 10.5, though beta is high at 2.37.",
-      "drivers": [
-        "+72.53% YTD",
-        "P/E 10.5",
-        "strong_buy analyst",
-        "+2.66% 1M"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 9
-    },
-    {
-      "rank": 11,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Axon Enterprise has rebounded +27.36% 1M and +6.86% 1W despite a Q3 miss and Dedrone delays; revenue still grew 28% to $909M, software revenue +43%, and analyst consensus remains buy (score 1.71) with a price target of $527.21.",
-      "drivers": [
-        "Revenue +28% to $909M",
-        "Software revenue +43%",
-        "+27.36% 1M rebound",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 6
-    },
-    {
-      "rank": 12,
-      "ticker": "STX",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Seagate has +83.82% YTD and +0.59% 1M, with a strong_buy rating (1.5) and P/E of 26.46, benefiting from storage demand.",
-      "drivers": [
-        "+83.82% YTD",
-        "P/E 26.46",
-        "strong_buy analyst",
-        "storage demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 10
-    },
-    {
-      "rank": 13,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Fortinet gained +115.83% YTD and +38.70% 1M, with catalysts from Truist price target [seekingalpha.com] despite analyst hold (2.86) and vulnerability news [helpnetsecurity.com]; P/E 56.01.",
-      "drivers": [
-        "+115.83% YTD",
-        "+38.70% 1M",
-        "Truist catalyst",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 7
     }
   ]
 }
