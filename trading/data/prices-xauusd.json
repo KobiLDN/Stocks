@@ -1,21 +1,21 @@
 {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-16T03:03:34Z",
+  "generated": "2026-12-16T06:41:39Z",
   "date": "2026-12-16",
-  "price": 3688.42,
+  "price": 3679.17,
   "atr": 98.65,
   "atr_pips": 99,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3864.06,
-  "ema200": 4142.29,
-  "rsi": 44.12,
-  "macd_line": -46.24094,
-  "macd_signal": -61.91157,
-  "macd_hist": 15.67063,
+  "ema50": 3863.7,
+  "ema200": 4142.2,
+  "rsi": 43.52,
+  "macd_line": -46.978953,
+  "macd_signal": -62.059172,
+  "macd_hist": 15.080219,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -733,7 +733,7 @@
       "open": 3714.53,
       "high": 3723.29,
       "low": 3671.07,
-      "close": 3688.42
+      "close": 3679.17
     }
   ],
   "history": [
@@ -2049,7 +2049,7 @@
     ],
     [
       "2026-12-16",
-      3688.42,
+      3679.17,
       98.65
     ]
   ]
