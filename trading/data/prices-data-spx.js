@@ -1,30 +1,24 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-16T09:35:48Z",
-  "date": "2026-12-15",
-  "price": 688.57,
-  "atr": 13.08,
+  "generated": "2026-12-16T18:13:43Z",
+  "date": "2026-12-16",
+  "price": 693.4,
+  "atr": 12.64,
   "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 737.29,
-  "ema200": 732.3,
-  "rsi": 31.32,
-  "macd_line": -12.036911,
-  "macd_signal": -9.256831,
-  "macd_hist": -2.78008,
+  "ema50": 735.57,
+  "ema200": 731.97,
+  "rsi": 34.45,
+  "macd_line": -12.753455,
+  "macd_signal": -9.956156,
+  "macd_hist": -2.7973,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-09",
-      "name": "Morning Star",
-      "signal": "STRONG BULLISH REVERSAL",
-      "strength": 5
-    },
     {
       "date": "2026-12-10",
       "name": "Evening Star",
@@ -42,18 +36,17 @@ window.PRICES_DATA_SPX = {
       "name": "Bearish Engulfing",
       "signal": "STRONG BEARISH",
       "strength": 4
+    },
+    {
+      "date": "2026-12-16",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
   "score": 4,
   "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-27",
-      "open": 744.91,
-      "high": 745.53,
-      "low": 735.87,
-      "close": 739.09
-    },
     {
       "date": "2026-07-28",
       "open": 739.19,
@@ -746,6 +739,13 @@ window.PRICES_DATA_SPX = {
       "high": 701.88,
       "low": 688.45,
       "close": 688.57
+    },
+    {
+      "date": "2026-12-16",
+      "open": 691.94,
+      "high": 694.62,
+      "low": 687.78,
+      "close": 693.4
     }
   ],
   "history": [
@@ -2008,6 +2008,11 @@ window.PRICES_DATA_SPX = {
       "2026-12-15",
       688.57,
       13.08
+    ],
+    [
+      "2026-12-16",
+      693.4,
+      12.64
     ]
   ]
 };

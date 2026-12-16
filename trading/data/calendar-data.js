@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-16T09:35:49Z",
+  "generated": "2026-12-16T18:13:44Z",
   "events": [
     {
       "date": "2026-12-15",
