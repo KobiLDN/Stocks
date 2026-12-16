@@ -1,7 +1,7 @@
 # Last AI Analysis — GBP/USD
 
-**Date:** 2026-12-15
-**Generated:** 2026-12-15T10:56:36Z
+**Date:** 2026-12-16
+**Generated:** 2026-12-16T06:43:22Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,34 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | BUY |
+| **Decision** | SELL |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.2839 |
-| **Stop Loss** | 1.2764 |
-| **Target 1** | 1.2914 |
-| **Target 2** | 1.2990 |
-| **Risk/Reward** | 1:1.5 (based on 75-pip stop to 112-pip first target) |
-| **Score** | 7/10 (revised down from 9/10 due to conflicting trend strength) |
-| **Support** | 1.28, 1.275, 1.27 |
-| **Resistance** | 1.3 |
+| **Entry** | 1.28144 |
+| **Stop Loss** | 1.28877 (ATR-based, ~73 pips above entry) |
+| **Target 1** | 1.27411 (first support zone) |
+| **Target 2** | 1.26678 (next major support) |
+| **Risk/Reward** | 1:1 (T1) / 1:2 (T2) |
+| **Score** | 6/10 |
+| **Support** | 1.2741, 1.2668, 1.26 |
+| **Resistance** | 1.2888, 1.295, 1.3015 |
 
 ---
 
 ## Analysis
 
-The daily chart shows a strong downtrend confirmed by price trading well below both the EMA 50 (1.31561) and EMA 200 (1.33103). However, the current price at 1.2839 is significantly extended from these moving averages, suggesting the move may be overdone in the short term. The presence of two consecutive Bearish Engulfing patterns followed by a Hammer candle indicates potential exhaustion of selling pressure, with the Hammer specifically signaling a possible reversal near support.
+The price at 1.28144 is well below both the EMA 50 (1.31432) and EMA 200 (1.33055), confirming a strong downtrend. The EMA alignment is bearish, with the 50-day below the 200-day, and price action has consistently respected lower highs since the trend began. The two consecutive Bearish Engulfing candlestick patterns in the last five sessions reinforce selling pressure and suggest momentum remains to the downside, not exhaustion.
 
-The RSI at 25.99 is in oversold territory, and the bullish divergence (price making lower lows while RSI made higher lows) is a powerful contrarian signal that often precedes a trend reversal or at least a significant bounce. The MACD remains bearish with the line below the signal and a negative histogram, but the histogram’s value (-0.001221) is relatively shallow, suggesting waning downside momentum. This creates a divergence between the bearish MACD and the bullish RSI divergence, which typically resolves in favor of the RSI signal when oversold.
+RSI at 24.93 is in oversold territory, which typically warns of a potential bounce, but no bullish divergence is present. The MACD remains bearish with the line below the signal and a negative histogram, agreeing with the trend. However, the extreme RSI reading introduces a non-trivial risk of a short-term mean-reversion rally, which tempers confidence. No clear reversal patterns (double bottom, bullish divergence) are visible to suggest a trend change.
 
-No clear triangle, flag, or double top/bottom patterns are visible on the daily chart, but the recent price action near the 1.2800 psychological level (a prior support zone from early 2026) forms a potential base. The Hammer candle at this level adds weight to a support bounce scenario. Resistance is expected at 1.2914 (the recent swing low turned resistance) and then the 1.3000 round number, with the EMA 50 at 1.3156 acting as stronger resistance further above.
+Key support nearest below is 1.2741 (prior swing low from early December). Below that, 1.2668 and 1.2600 are logical targets. Resistance above sits at 1.2888 (recent minor high), 1.2950 (prior consolidation zone), and 1.3015 (50-period EMA). The ATR of 73 pips suggests a stop-loss of roughly that distance above entry is appropriate to avoid being stopped out by noise.
 
-The single best trade setup is a counter-trend buy based on the oversold RSI, bullish divergence, and Hammer candlestick pattern. While the trend is strongly bearish, the confluence of these reversal signals at a key support level offers a favorable risk-reward for a short-term swing trade. The stop loss is placed below the recent swing low (1.2764) to allow for minor volatility, with targets at the first resistance (1.2914) and then the 1.3000 level. The signal score is revised to 7/10 because the strong downtrend reduces confidence in a reversal, but the technical setup is compelling for a tactical long.
+The best trade setup is a continuation sell at current price, given the strong downtrend, bearish MACD, and bearish candlestick confirmation. The oversold RSI is the main counter-indicator, but without divergence, it is not sufficient to override the trend. A 6/10 score reflects the solid trend alignment weighed against the elevated risk of a snap-back rally.
 
 ---
 
 ## Invalidation
 
-A daily close below 1.2764 (the recent swing low) would invalidate the bullish reversal setup and confirm continued downtrend momentum.
+A daily close above 1.2888 (the nearest resistance level) would invalidate this setup, as it would signal a potential short-term reversal or at least a pause in the downtrend.
 
 ---
 
