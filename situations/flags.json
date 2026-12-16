@@ -2440,5 +2440,71 @@
 "p_up": 0.7,
 "expected_move": 0.5,
 "lean": "up"
+},
+{
+"id": "NKE:results",
+"date": "2026-12-16",
+"ticker": "NKE",
+"type": "results",
+"price_usd": 34.52,
+"p_big": 0.5,
+"p_up": 0.25,
+"expected_move": -1.8,
+"lean": "down"
+},
+{
+"id": "SLB:results",
+"date": "2026-12-16",
+"ticker": "SLB",
+"type": "results",
+"price_usd": 42.68,
+"p_big": 0.15,
+"p_up": 0.25,
+"expected_move": -1.6,
+"lean": "down"
+},
+{
+"id": "NVDA:regulatory",
+"date": "2026-12-16",
+"ticker": "NVDA",
+"type": "regulatory",
+"price_usd": 123.62,
+"p_big": 0.25,
+"p_up": 0.6,
+"expected_move": -1.5,
+"lean": "up"
+},
+{
+"id": "BP:other",
+"date": "2026-12-16",
+"ticker": "BP",
+"type": "other",
+"price_usd": 41.94,
+"p_big": 0.3,
+"p_up": 0.5,
+"expected_move": 1.5,
+"lean": "either way"
+},
+{
+"id": "SRPT:regulatory",
+"date": "2026-12-16",
+"ticker": "SRPT",
+"type": "regulatory",
+"price_usd": 12.97,
+"p_big": 0.75,
+"p_up": 0.4,
+"expected_move": -2.0,
+"lean": "down"
+},
+{
+"id": "UNH:regulatory",
+"date": "2026-12-16",
+"ticker": "UNH",
+"type": "regulatory",
+"price_usd": 339.82,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -1.1,
+"lean": "down"
 }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 20:37",
+ "updated": "2026-12-16 07:49",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 35,
+ "count": 41,
  "situations": [
   {
    "ticker": "OKLO",
@@ -51,36 +51,64 @@
    "price_at_flag": 18.13
   },
   {
-   "ticker": "IREN",
-   "type": "financing",
-   "source": "Stock Market Today, Dec. 14: IREN Falls Amid Sector-Wide Sell-Off and a $6 Billion Funding Gap",
-   "title": "Iris Energy $6 billion funding gap",
-   "summary": "Iris Energy faces a $6 billion funding gap. Ability to raise capital will determine its growth and stock performance.",
-   "key_date": null,
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands rejects takeover bid from Altria and Japan Tobacco, FT reports",
+   "title": "Imperial Brands takeover bid by Altria/Japan Tobacco",
+   "summary": "Imperial Brands rejected initial joint bid from Altria and Japan Tobacco; bidders preparing sweetened offer ahead of Dec 24 deadline under UK takeover rules.",
+   "key_date": "2026-12-24",
    "outcomes": [
     {
-     "label": "Funding secured with dilution",
+     "label": "Bidders walk away",
+     "probability": 0.6,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Sweetened bid accepted",
      "probability": 0.4,
-     "move_pct": -10.0
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -8.0,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 47.37
+  },
+  {
+   "ticker": "IREN",
+   "type": "financing",
+   "source": "BTIG’s $65 Target Says IREN’s 83% Selloff Went Too Far",
+   "title": "IREN's $6B funding gap and run-rate deadline",
+   "summary": "IREN needs to raise ~$6B of $15B planned capex by June 2027. A key milestone: reaching >$4B annualized run-rate revenue by end of January or February 2027. Failure to secure financing or meet the deadline could trigger further selloff.",
+   "key_date": "2027-01-31",
+   "outcomes": [
+    {
+     "label": "Partial funding, run-rate delayed but achieved",
+     "probability": 0.4,
+     "move_pct": 10.0
     },
     {
-     "label": "Funding secured on good terms",
+     "label": "Funding secured, run-rate met on time",
      "probability": 0.3,
-     "move_pct": 20.0
+     "move_pct": 40.0
     },
     {
-     "label": "Funding not secured",
+     "label": "Funding fails or run-rate missed significantly",
      "probability": 0.3,
      "move_pct": -30.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -7.0,
-   "lean": "down",
+   "p_up": 0.7,
+   "expected_move": 7.0,
+   "lean": "up",
    "id": "IREN:financing",
    "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
+   "last_seen": "2026-12-16",
    "price_at_flag": 11.54
   },
   {
@@ -143,39 +171,6 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 235.11
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Altria Paid Nearly $13 Billion for Juul and Lost Almost All of It. A Retiree Who Bought 1,000 Shares That Day Has Doubled His Money, and Altria Has Until Christmas Eve to Bid for a $34 Billion Rival",
-   "title": "Altria bid deadline for Imperial Brands",
-   "summary": "Altria has until Christmas Eve to bid for Imperial Brands. A deal could transform the company, while no bid would leave it independent.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "No bid, stock falls back",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Altria makes a bid",
-     "probability": 0.35,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Another bidder emerges",
-     "probability": 0.15,
-     "move_pct": 25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 5.8,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 47.37
   },
   {
    "ticker": "MRNA",
@@ -432,6 +427,39 @@
    "price_at_flag": 92.65
   },
   {
+   "ticker": "SRPT",
+   "type": "regulatory",
+   "source": "Sarepta Therapeutics Targets 2027 for FSHD Pivotal Study as DM1 Results Raise Questions",
+   "title": "Sarepta FSHD pivotal study target for 2027",
+   "summary": "Sarepta targets 2027 for a pivotal study in FSHD, but DM1 results raise questions. The stock has fallen 40% YTD as investors await clarity on gene-silencing pipeline.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "FSHD study design accepted by FDA",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "DM1 data disappoints, pipeline doubts",
+     "probability": 0.35,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Mixed updates, stock stays range-bound",
+     "probability": 0.25,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.75,
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "SRPT:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 12.97
+  },
+  {
    "ticker": "EIX",
    "type": "legal",
    "source": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
@@ -498,6 +526,39 @@
    "price_at_flag": 66.3
   },
   {
+   "ticker": "UNH",
+   "type": "regulatory",
+   "source": "UnitedHealth Boosts Earnings Expectations for 2027. These Key Regulatory Tests Are Coming.",
+   "title": "UnitedHealth faces key regulatory tests in 2027",
+   "summary": "UnitedHealth set 2027 earnings floor above consensus, but faces key regulatory tests that could impact its Medicare Advantage business and overall profitability.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Regulatory outcomes favorable",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Regulatory outcomes unfavorable",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Mixed or delayed decisions",
+     "probability": 0.3,
+     "move_pct": -2.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -1.1,
+   "lean": "down",
+   "id": "UNH:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 339.82
+  },
+  {
    "ticker": "TKO",
    "type": "other",
    "source": "Update: Market Chatter: TKO Has Held Early Talks to Acquire Formula 1",
@@ -529,39 +590,6 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
    "price_at_flag": 218.98
-  },
-  {
-   "ticker": "AMAT",
-   "type": "policy",
-   "source": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
-   "title": "US Congress moves to curb chip-equipment sales to China",
-   "summary": "Pending US legislative action to restrict semiconductor equipment exports to China could severely impact Applied Materials' revenue from China, which has been a key growth driver.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate restrictions with limited impact",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Strict restrictions imposed",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No restrictions or deal delayed/watered down",
-     "probability": 0.3,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "AMAT:policy",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 292.95
   },
   {
    "ticker": "HBAN",
@@ -665,35 +693,68 @@
   {
    "ticker": "MU",
    "type": "results",
-   "source": "Oracle, Micron earnings put AI spending and memory chip demand in focus",
-   "title": "Micron earnings report",
-   "summary": "Micron reports quarterly earnings; focus on memory chip demand and AI-related spending.",
-   "key_date": null,
+   "source": "Micron Results: Analysts Cut Price Targets Ahead Of Q1 Report As Memory Boom Faces Durability Test",
+   "title": "Micron Technology Q1 earnings report",
+   "summary": "Micron reports fiscal Q1 earnings on Thursday; analysts cut price targets amid memory boom durability concerns.",
+   "key_date": "2026-12-18",
    "outcomes": [
     {
-     "label": "In-line results",
+     "label": "Earnings in-line",
      "probability": 0.4,
-     "move_pct": 2.0
+     "move_pct": -2.0
     },
     {
-     "label": "Beat expectations",
+     "label": "Earnings beat",
      "probability": 0.3,
-     "move_pct": 10.0
+     "move_pct": 12.0
     },
     {
-     "label": "Miss expectations",
+     "label": "Earnings miss",
      "probability": 0.3,
-     "move_pct": -12.0
+     "move_pct": -15.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.2,
-   "lean": "up",
+   "p_up": 0.3,
+   "expected_move": -1.7,
+   "lean": "down",
    "id": "MU:results",
    "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-14",
+   "last_seen": "2026-12-16",
    "price_at_flag": 676.23
+  },
+  {
+   "ticker": "AMAT",
+   "type": "policy",
+   "source": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
+   "title": "US Congress move to curb chip-equipment sales to China",
+   "summary": "Congress is moving to curb sales of chip-making equipment to China; final legislation pending could impact Applied Materials' revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate restrictions",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strict restrictions enacted",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "No restrictions",
+     "probability": 0.2,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.2,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "AMAT:policy",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 292.95
   },
   {
    "ticker": "APO",
@@ -760,6 +821,39 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-15",
    "price_at_flag": 62.78
+  },
+  {
+   "ticker": "NKE",
+   "type": "results",
+   "source": "Nike Q2 Earnings Preview: Options Traders Expect an 8.29% Move in NKE Stock",
+   "title": "Nike Q2 earnings report due",
+   "summary": "Nike reports fiscal Q2 earnings on 19 Dec 2026. Options imply an 8.3% move. Analysts are split on whether the turnaround is gaining traction or if results will miss estimates. The outcome will signal demand trends and restructuring progress.",
+   "key_date": "2026-12-19",
+   "outcomes": [
+    {
+     "label": "In-line results, cautious outlook",
+     "probability": 0.5,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.25,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Miss and cut guidance",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.25,
+   "expected_move": -1.8,
+   "lean": "down",
+   "id": "NKE:results",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 34.52
   },
   {
    "ticker": "PFG",
@@ -927,6 +1021,39 @@
    "price_at_flag": 106.03
   },
   {
+   "ticker": "BP",
+   "type": "other",
+   "source": "Wall Street Wonders if BP Will Move to Houston, List Its Stock in New York",
+   "title": "BP mulls moving HQ to Houston, NY listing",
+   "summary": "Wall Street is speculating BP may move its headquarters to Houston and list its stock in New York, a major strategic shift that could unlock value or face political backlash.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No move, status quo maintained",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Move confirmed, NY listing announced",
+     "probability": 0.3,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Partial move or delayed decision",
+     "probability": 0.2,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.5,
+   "expected_move": 1.5,
+   "lean": "either way",
+   "id": "BP:other",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 41.94
+  },
+  {
    "ticker": "ORCL",
    "type": "regulatory",
    "source": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
@@ -958,6 +1085,39 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
    "price_at_flag": 109.15
+  },
+  {
+   "ticker": "NVDA",
+   "type": "regulatory",
+   "source": "Nvidia’s Huang Faces Fresh Scrutiny As New York Reportedly Probes Board Oversight — Lutnick Defends Export Controls",
+   "title": "NY probe into Nvidia board oversight",
+   "summary": "New York is reportedly investigating Nvidia's board oversight, adding regulatory risk to a stock already down 33% YTD. The probe's outcome could affect governance and investor confidence.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Probe finds no major issues",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Probe escalates with fines or restrictions",
+     "probability": 0.25,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Settlement or minor penalties",
+     "probability": 0.15,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.25,
+   "p_up": 0.6,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "NVDA:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 123.62
   },
   {
    "ticker": "APO",
@@ -1019,6 +1179,39 @@
    "first_flagged": "2026-12-14",
    "last_seen": "2026-12-14",
    "price_at_flag": 13.01
+  },
+  {
+   "ticker": "SLB",
+   "type": "results",
+   "source": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
+   "title": "SLB Q4 results likely at low end of guidance",
+   "summary": "UBS says SLB's Q4 results likely at low end of guidance due to North America weakness. The stock is down ~17% in a month. The pending earnings report will confirm whether weakness is cyclical or structural, impacting valuation at 20x earnings.",
+   "key_date": "2027-01-20",
+   "outcomes": [
+    {
+     "label": "Results in line with low-end guidance",
+     "probability": 0.6,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Results beat low-end expectations",
+     "probability": 0.25,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Results miss guidance",
+     "probability": 0.15,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.25,
+   "expected_move": -1.6,
+   "lean": "down",
+   "id": "SLB:results",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-16",
+   "price_at_flag": 42.68
   },
   {
    "ticker": "REGN",
