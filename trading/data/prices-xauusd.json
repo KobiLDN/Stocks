@@ -1,30 +1,24 @@
 {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-15T15:34:54Z",
-  "date": "2026-12-15",
-  "price": 3686.96,
-  "atr": 101.23,
-  "atr_pips": 101,
+  "generated": "2026-12-16T03:03:34Z",
+  "date": "2026-12-16",
+  "price": 3688.42,
+  "atr": 98.65,
+  "atr_pips": 99,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3870.13,
-  "ema200": 4145.78,
-  "rsi": 43.66,
-  "macd_line": -49.862099,
-  "macd_signal": -66.276779,
-  "macd_hist": 16.41468,
+  "ema50": 3864.06,
+  "ema200": 4142.29,
+  "rsi": 44.12,
+  "macd_line": -46.24094,
+  "macd_signal": -61.91157,
+  "macd_hist": 15.67063,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-09",
-      "name": "Morning Star",
-      "signal": "STRONG BULLISH REVERSAL",
-      "strength": 5
-    },
     {
       "date": "2026-12-11",
       "name": "Hammer",
@@ -41,13 +35,6 @@
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-29",
-      "open": 4027.86,
-      "high": 4116.68,
-      "low": 3995.78,
-      "close": 4066.16
-    },
     {
       "date": "2026-07-30",
       "open": 4064.68,
@@ -737,9 +724,16 @@
     {
       "date": "2026-12-15",
       "open": 3663.48,
-      "high": 3712.23,
+      "high": 3726.08,
       "low": 3654.97,
-      "close": 3686.96
+      "close": 3715.01
+    },
+    {
+      "date": "2026-12-16",
+      "open": 3714.53,
+      "high": 3723.29,
+      "low": 3671.07,
+      "close": 3688.42
     }
   ],
   "history": [
@@ -2050,8 +2044,13 @@
     ],
     [
       "2026-12-15",
-      3686.96,
-      101.23
+      3715.01,
+      102.22
+    ],
+    [
+      "2026-12-16",
+      3688.42,
+      98.65
     ]
   ]
 }

@@ -1,36 +1,24 @@
 {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-15T15:34:53Z",
-  "date": "2026-12-15",
-  "price": 1.0748,
-  "atr": 0.00671,
-  "atr_pips": 67,
+  "generated": "2026-12-16T03:03:33Z",
+  "date": "2026-12-16",
+  "price": 1.07438,
+  "atr": 0.00663,
+  "atr_pips": 66,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.10352,
-  "ema200": 1.13471,
-  "rsi": 28.73,
-  "macd_line": -0.008736,
-  "macd_signal": -0.008321,
-  "macd_hist": -0.000414,
+  "ema50": 1.10248,
+  "ema200": 1.13414,
+  "rsi": 30.6,
+  "macd_line": -0.008599,
+  "macd_signal": -0.008343,
+  "macd_hist": -0.000255,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
-    {
-      "date": "2026-12-09",
-      "name": "Hanging Man",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
-    },
-    {
-      "date": "2026-12-09",
-      "name": "Bullish Engulfing",
-      "signal": "STRONG BULLISH",
-      "strength": 4
-    },
     {
       "date": "2026-12-10",
       "name": "Bearish Engulfing",
@@ -44,16 +32,9 @@
       "strength": 3
     }
   ],
-  "score": 9,
-  "verdict": "BUY/SELL",
+  "score": 7,
+  "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-29",
-      "open": 1.13866,
-      "high": 1.14705,
-      "low": 1.13753,
-      "close": 1.1467
-    },
     {
       "date": "2026-07-30",
       "open": 1.14677,
@@ -743,9 +724,16 @@
     {
       "date": "2026-12-15",
       "open": 1.07423,
-      "high": 1.07582,
+      "high": 1.07782,
       "low": 1.07235,
-      "close": 1.0748
+      "close": 1.07743
+    },
+    {
+      "date": "2026-12-16",
+      "open": 1.07739,
+      "high": 1.07793,
+      "low": 1.07422,
+      "close": 1.07438
     }
   ],
   "history": [
@@ -2056,8 +2044,13 @@
     ],
     [
       "2026-12-15",
-      1.0748,
-      0.00671
+      1.07743,
+      0.00685
+    ],
+    [
+      "2026-12-16",
+      1.07438,
+      0.00663
     ]
   ]
 }
