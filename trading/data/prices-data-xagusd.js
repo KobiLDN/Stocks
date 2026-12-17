@@ -1,21 +1,21 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-17T14:32:16Z",
+  "generated": "2026-12-17T18:32:53Z",
   "date": "2026-12-17",
-  "price": 39.01,
-  "atr": 1.61,
+  "price": 39.19,
+  "atr": 1.63,
   "atr_pips": 2,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 44.3,
+  "ema50": 44.31,
   "ema200": 53.04,
-  "rsi": 42.08,
-  "macd_line": -1.607101,
-  "macd_signal": -1.827697,
-  "macd_hist": 0.220596,
+  "rsi": 42.76,
+  "macd_line": -1.592742,
+  "macd_signal": -1.824825,
+  "macd_hist": 0.232083,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -743,9 +743,9 @@ window.PRICES_DATA_XAGUSD = {
     {
       "date": "2026-12-17",
       "open": 38.95,
-      "high": 39.02,
-      "low": 38.92,
-      "close": 39.01
+      "high": 39.37,
+      "low": 38.77,
+      "close": 39.19
     }
   ],
   "history": [
@@ -2011,8 +2011,8 @@ window.PRICES_DATA_XAGUSD = {
     ],
     [
       "2026-12-17",
-      39.01,
-      1.61
+      39.19,
+      1.63
     ]
   ]
 };

@@ -1,21 +1,21 @@
 {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-17T14:31:09Z",
+  "generated": "2026-12-17T18:31:45Z",
   "date": "2026-12-17",
-  "price": 1.27357,
+  "price": 1.2773,
   "atr": 0.00792,
   "atr_pips": 79,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.31247,
-  "ema200": 1.32926,
-  "rsi": 21.51,
-  "macd_line": -0.011231,
-  "macd_signal": -0.009194,
-  "macd_hist": -0.002037,
+  "ema50": 1.31261,
+  "ema200": 1.3293,
+  "rsi": 25.67,
+  "macd_line": -0.010934,
+  "macd_signal": -0.009134,
+  "macd_hist": -0.001799,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -727,7 +727,7 @@
       "open": 1.27463,
       "high": 1.27954,
       "low": 1.27167,
-      "close": 1.27357
+      "close": 1.2773
     }
   ],
   "history": [
@@ -2043,7 +2043,7 @@
     ],
     [
       "2026-12-17",
-      1.27357,
+      1.2773,
       0.00792
     ]
   ]
