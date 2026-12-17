@@ -2627,5 +2627,82 @@
 "p_up": 0.7,
 "expected_move": 0.5,
 "lean": "up"
+},
+{
+"id": "MRNA:results",
+"date": "2026-12-17",
+"ticker": "MRNA",
+"type": "results",
+"price_usd": 245.84,
+"p_big": 0.6,
+"p_up": 0.8,
+"expected_move": 5.0,
+"lean": "up"
+},
+{
+"id": "CRSP:results",
+"date": "2026-12-17",
+"ticker": "CRSP",
+"type": "results",
+"price_usd": 42.4,
+"p_big": 0.6,
+"p_up": 0.4,
+"expected_move": 2.0,
+"lean": "down"
+},
+{
+"id": "CRSP:results",
+"date": "2026-12-17",
+"ticker": "CRSP",
+"type": "results",
+"price_usd": 42.4,
+"p_big": 0.8,
+"p_up": 0.3,
+"expected_move": 1.5,
+"lean": "down"
+},
+{
+"id": "DG:leadership",
+"date": "2026-12-17",
+"ticker": "DG",
+"type": "leadership",
+"price_usd": 140.01,
+"p_big": 0.2,
+"p_up": 0.4,
+"expected_move": 1.2,
+"lean": "down"
+},
+{
+"id": "BP:regulatory",
+"date": "2026-12-17",
+"ticker": "BP",
+"type": "regulatory",
+"price_usd": 41.33,
+"p_big": 0,
+"p_up": 0.6,
+"expected_move": 1.3,
+"lean": "up"
+},
+{
+"id": "LINK:regulatory",
+"date": "2026-12-17",
+"ticker": "LINK",
+"type": "regulatory",
+"price_usd": 7.632653,
+"p_big": 0,
+"p_up": 0.3,
+"expected_move": -2.6,
+"lean": "down"
+},
+{
+"id": "HOOD:regulatory",
+"date": "2026-12-17",
+"ticker": "HOOD",
+"type": "regulatory",
+"price_usd": 71.48,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": 0.0,
+"lean": "down"
 }
 ]
