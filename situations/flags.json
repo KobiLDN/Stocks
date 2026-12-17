@@ -2594,5 +2594,38 @@
 "p_up": 0.35,
 "expected_move": -0.8,
 "lean": "down"
+},
+{
+"id": "AAOI:results",
+"date": "2026-12-17",
+"ticker": "AAOI",
+"type": "results",
+"price_usd": 33.25,
+"p_big": 0.5,
+"p_up": 0.7,
+"expected_move": -0.5,
+"lean": "up"
+},
+{
+"id": "ACN:results",
+"date": "2026-12-17",
+"ticker": "ACN",
+"type": "results",
+"price_usd": 220.9,
+"p_big": 0.2,
+"p_up": 0.8,
+"expected_move": 1.4,
+"lean": "up"
+},
+{
+"id": "APP:takeover",
+"date": "2026-12-17",
+"ticker": "APP",
+"type": "takeover",
+"price_usd": 448.21,
+"p_big": 0,
+"p_up": 0.7,
+"expected_move": 0.5,
+"lean": "up"
 }
 ]
