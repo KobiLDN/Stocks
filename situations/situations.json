@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 07:46",
+ "updated": "2026-12-17 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -148,6 +148,39 @@
    "first_flagged": "2026-12-16",
    "last_seen": "2026-12-16",
    "price_at_flag": 17.94
+  },
+  {
+   "ticker": "NBIS",
+   "type": "financing",
+   "source": "Nebius Stock Faces Analyst Downgrade As Data Center Delays Raise Funding Risk",
+   "title": "Nebius faces funding risk from data center delays",
+   "summary": "Nebius stock was downgraded as data center delays raise funding concerns. The company's ability to secure financing for its AI cloud expansion is unresolved, threatening growth plans.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Funding secured",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Partial funding/delays",
+     "probability": 0.35,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Funding fails",
+     "probability": 0.25,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "NBIS:financing",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-17",
+   "price_at_flag": 93.4
   },
   {
    "ticker": "HBAN",
@@ -645,37 +678,42 @@
    "price_at_flag": 12.64
   },
   {
-   "ticker": "NBIS",
-   "type": "financing",
-   "source": "Nebius Stock Downgraded On Potential Funding Challenge That Could Impact 2027 Plans – Baird Slashes Price Target By 45%",
-   "title": "Nebius faces funding and data center execution risk for 2027 capex",
-   "summary": "Nebius needs to raise multi-billion dollar funding for 2027 capex amid data center delays and a colocation strategy review, creating uncertainty.",
-   "key_date": null,
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
+   "title": "Imperial Brands rejects third takeover bid from Altria/JT",
+   "summary": "Imperial Brands rejected a £38/share cash offer from Altria and Japan Tobacco, calling it too low. The bidders have until Dec 24 to announce a firm offer or walk away, leaving the deal unresolved.",
+   "key_date": "2026-12-24",
    "outcomes": [
     {
-     "label": "Mixed progress with continued uncertainty",
-     "probability": 0.4,
+     "label": "Improved offer accepted",
+     "probability": 0.35,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bidders extend deadline",
+     "probability": 0.3,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Bidders walk away",
+     "probability": 0.25,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Hostile bid or other bidder",
+     "probability": 0.1,
      "move_pct": 5.0
-    },
-    {
-     "label": "Successful capital raise and execution improvement",
-     "probability": 0.3,
-     "move_pct": 30.0
-    },
-    {
-     "label": "Major setback with funding or execution failure",
-     "probability": 0.3,
-     "move_pct": -25.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 3.5,
+   "p_up": 0.75,
+   "expected_move": 1.6,
    "lean": "up",
-   "id": "NBIS:financing",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 93.4
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-17",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "NKE",
@@ -843,39 +881,6 @@
    "price_at_flag": 12.72
   },
   {
-   "ticker": "PEP",
-   "type": "leadership",
-   "source": "PepsiCo CEO faces leadership threat as shares rally",
-   "title": "PepsiCo CEO leadership threat",
-   "summary": "PepsiCo's board is weighing a new CEO amid leadership threat. The decision could come soon and significantly impact the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "New CEO appointed",
-     "probability": 0.4,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Current CEO retained",
-     "probability": 0.4,
-     "move_pct": -8.0
-    },
-    {
-     "label": "No decision within month",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.6,
-   "expected_move": 2.0,
-   "lean": "up",
-   "id": "PEP:leadership",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 133.97
-  },
-  {
    "ticker": "MO",
    "type": "takeover",
    "source": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
@@ -935,39 +940,6 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
    "price_at_flag": 106.03
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
-   "title": "Imperial Brands takeover bid by Altria and Japan Tobacco",
-   "summary": "Altria and Japan Tobacco have made a £38/share offer for Imperial Brands, which the board rejected. A 'put-up or shut-up' deadline is Dec 24. The outcome is unresolved.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "Offer at £38 accepted",
-     "probability": 0.4,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Increased offer accepted",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "No deal, bidders walk",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -2.8,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 47.37
   },
   {
    "ticker": "BP",
@@ -1359,6 +1331,39 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-15",
    "price_at_flag": 178.97
+  },
+  {
+   "ticker": "PEP",
+   "type": "leadership",
+   "source": "PepsiCo CEO faces leadership threat as shares rally",
+   "title": "PepsiCo board weighs CEO change amid stock underperformance",
+   "summary": "PepsiCo's board is reportedly considering a new CEO after the stock fell 3.4% in 2026 vs Coca-Cola's 35% gain. The leadership decision is unresolved and could drive a significant strategic shift.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "CEO replaced",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "CEO stays with changes",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Board reaffirms CEO",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.4,
+   "expected_move": 0.2,
+   "lean": "down",
+   "id": "PEP:leadership",
+   "first_flagged": "2026-12-14",
+   "last_seen": "2026-12-17",
+   "price_at_flag": 133.97
   },
   {
    "ticker": "UNH",
