@@ -1,30 +1,24 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-17T01:53:20Z",
-  "date": "2026-12-16",
-  "price": 132.34,
-  "atr": 4.44,
+  "generated": "2026-12-17T14:32:17Z",
+  "date": "2026-12-17",
+  "price": 135.71,
+  "atr": 4.38,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 141.7,
-  "ema200": 129.6,
-  "rsi": 41.65,
-  "macd_line": -4.196462,
-  "macd_signal": -3.736434,
-  "macd_hist": -0.460028,
+  "ema50": 141.47,
+  "ema200": 129.67,
+  "rsi": 46.37,
+  "macd_line": -3.773582,
+  "macd_signal": -3.743863,
+  "macd_hist": -0.029719,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-10",
-      "name": "Evening Star",
-      "signal": "STRONG BEARISH REVERSAL",
-      "strength": 5
-    },
     {
       "date": "2026-12-11",
       "name": "Hammer",
@@ -32,16 +26,9 @@ window.PRICES_DATA_OIL = {
       "strength": 3
     }
   ],
-  "score": 5,
-  "verdict": "WATCH",
+  "score": 3,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-28",
-      "open": 123.67,
-      "high": 124.55,
-      "low": 118.48,
-      "close": 120.49
-    },
     {
       "date": "2026-07-29",
       "open": 128.46,
@@ -734,14 +721,16 @@ window.PRICES_DATA_OIL = {
       "high": 132.46,
       "low": 130.28,
       "close": 132.34
+    },
+    {
+      "date": "2026-12-17",
+      "open": 135.92,
+      "high": 135.92,
+      "low": 135.71,
+      "close": 135.71
     }
   ],
   "history": [
-    [
-      "2025-12-15",
-      67.89,
-      1.4
-    ],
     [
       "2025-12-16",
       66.17,
@@ -2001,6 +1990,11 @@ window.PRICES_DATA_OIL = {
       "2026-12-16",
       132.34,
       4.44
+    ],
+    [
+      "2026-12-17",
+      135.71,
+      4.38
     ]
   ]
 };

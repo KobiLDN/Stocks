@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-17T01:52:13Z",
+  "generated": "2026-12-17T14:31:10Z",
   "date": "2026-12-17",
-  "price": 162.045,
-  "atr": 0.762,
-  "atr_pips": 76,
+  "price": 161.407,
+  "atr": 0.83,
+  "atr_pips": 83,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.17111e-05,
+  "pip_value": 6.19552e-05,
   "decimals": 3,
-  "ema50": 159.717,
-  "ema200": 158.666,
-  "rsi": 67.72,
-  "macd_line": 0.822511,
-  "macd_signal": 0.709746,
-  "macd_hist": 0.112765,
+  "ema50": 159.692,
+  "ema200": 158.659,
+  "rsi": 59.9,
+  "macd_line": 0.771569,
+  "macd_signal": 0.699558,
+  "macd_hist": 0.072011,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -23,6 +23,12 @@
       "date": "2026-12-14",
       "name": "Bullish Engulfing",
       "signal": "STRONG BULLISH",
+      "strength": 4
+    },
+    {
+      "date": "2026-12-17",
+      "name": "Bearish Engulfing",
+      "signal": "STRONG BEARISH",
       "strength": 4
     }
   ],
@@ -726,8 +732,8 @@
       "date": "2026-12-17",
       "open": 162.248,
       "high": 162.264,
-      "low": 162.026,
-      "close": 162.045
+      "low": 161.072,
+      "close": 161.407
     }
   ],
   "history": [
@@ -2043,8 +2049,8 @@
     ],
     [
       "2026-12-17",
-      162.045,
-      0.762
+      161.407,
+      0.83
     ]
   ]
 }

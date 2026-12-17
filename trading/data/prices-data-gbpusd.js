@@ -1,21 +1,21 @@
 window.PRICES_DATA_GBPUSD = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-17T01:52:13Z",
+  "generated": "2026-12-17T14:31:09Z",
   "date": "2026-12-17",
-  "price": 1.27664,
-  "atr": 0.00753,
-  "atr_pips": 75,
+  "price": 1.27357,
+  "atr": 0.00792,
+  "atr_pips": 79,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.31259,
-  "ema200": 1.32929,
-  "rsi": 24.77,
-  "macd_line": -0.010986,
-  "macd_signal": -0.009145,
-  "macd_hist": -0.001841,
+  "ema50": 1.31247,
+  "ema200": 1.32926,
+  "rsi": 21.51,
+  "macd_line": -0.011231,
+  "macd_signal": -0.009194,
+  "macd_hist": -0.002037,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -725,9 +725,9 @@ window.PRICES_DATA_GBPUSD = {
     {
       "date": "2026-12-17",
       "open": 1.27463,
-      "high": 1.27696,
-      "low": 1.27461,
-      "close": 1.27664
+      "high": 1.27954,
+      "low": 1.27167,
+      "close": 1.27357
     }
   ],
   "history": [
@@ -2043,8 +2043,8 @@ window.PRICES_DATA_GBPUSD = {
     ],
     [
       "2026-12-17",
-      1.27664,
-      0.00753
+      1.27357,
+      0.00792
     ]
   ]
 };
