@@ -2704,5 +2704,27 @@
 "p_up": 0.4,
 "expected_move": 0.0,
 "lean": "down"
+},
+{
+"id": "PEP:activist",
+"date": "2026-12-18",
+"ticker": "PEP",
+"type": "activist",
+"price_usd": 136.47,
+"p_big": 0,
+"p_up": 0.75,
+"expected_move": 2.8,
+"lean": "up"
+},
+{
+"id": "APO:financing",
+"date": "2026-12-18",
+"ticker": "APO",
+"type": "financing",
+"price_usd": 113.34,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": 2.5,
+"lean": "either way"
 }
 ]

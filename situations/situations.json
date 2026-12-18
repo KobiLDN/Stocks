@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 20:38",
+ "updated": "2026-12-18 07:48",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 48,
+ "count": 34,
  "situations": [
   {
    "ticker": "IREN",
@@ -183,37 +183,32 @@
    "price_at_flag": 12.65
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Apollo and CVC explore bids for part of Melrose Industries",
-   "summary": "Apollo and CVC are exploring potential bids for part of Melrose Industries. A formal bid could drive the stock higher; failure to materialize could reverse recent gains.",
+   "ticker": "APO",
+   "type": "financing",
+   "source": "Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”",
+   "title": "Apollo in $17B Anthropic chip financing talks",
+   "summary": "Apollo Global Management is negotiating a $17 billion financing deal for Anthropic's chip projects. The outcome is unresolved and could significantly impact Apollo's earnings and stock price.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No bid, interest fades",
+     "label": "Deal completed",
      "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Formal bid announced",
-     "probability": 0.4,
      "move_pct": 15.0
     },
     {
-     "label": "Competing bid emerges",
-     "probability": 0.1,
-     "move_pct": 20.0
+     "label": "Deal fails",
+     "probability": 0.5,
+     "move_pct": -10.0
     }
    ],
    "p_big": 1.0,
    "p_up": 0.5,
-   "expected_move": 3.0,
+   "expected_move": 2.5,
    "lean": "either way",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-09",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 8.57
+   "id": "APO:financing",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 113.34
   },
   {
    "ticker": "FLEX",
@@ -343,105 +338,6 @@
    "price_at_flag": 71.48
   },
   {
-   "ticker": "ABBV",
-   "type": "takeover",
-   "source": "VKTX Stock Rallies 28% In Four Sessions As Buyout Speculation Builds – Here’s Why AbbVie’s Flight Trail Has Viking Traders Watching",
-   "title": "AbbVie potential acquisition of Viking Therapeutics",
-   "summary": "Flight tracking shows multiple AbbVie-linked jets visiting San Diego near Viking Therapeutics, fueling buyout speculation. Levin Capital estimates 10-20% probability of a deal within 12 months.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No deal, speculation fades",
-     "probability": 0.75,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Acquisition announced within 1 month",
-     "probability": 0.15,
-     "move_pct": 20.0
-    },
-    {
-     "label": "AbbVie acquires another obesity biotech",
-     "probability": 0.1,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.9,
-   "p_up": 0.25,
-   "expected_move": -4.0,
-   "lean": "down",
-   "id": "ABBV:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 284.01
-  },
-  {
-   "ticker": "BIIB",
-   "type": "regulatory",
-   "source": null,
-   "title": "Biogen plans FDA filing for lupus drug litifilimab",
-   "summary": "Biogen announced litifilimab met endpoints in Phase 3 CLE study and plans to engage regulators for approval; outcome could significantly impact revenue and stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FDA approves litifilimab",
-     "probability": 0.5,
-     "move_pct": 20.0
-    },
-    {
-     "label": "FDA rejects or delays",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Filing delay or no news",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": 4.5,
-   "lean": "either way",
-   "id": "BIIB:regulatory",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 295.0
-  },
-  {
-   "ticker": "EIX",
-   "type": "regulatory",
-   "source": "Is Edison Stock A Real Bargain?",
-   "title": "California wildfire liability reform for Edison",
-   "summary": "Edison International faces unresolved California wildfire liability reform. The Eaton fire liability could cost billions. Legislative action or court decisions on liability cap could significantly impact stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Reform passes with liability cap",
-     "probability": 0.4,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Reform fails or delayed, large liability",
-     "probability": 0.4,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Partial reform or mixed outcome",
-     "probability": 0.2,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.6,
-   "expected_move": 3.0,
-   "lean": "up",
-   "id": "EIX:regulatory",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 64.01
-  },
-  {
    "ticker": "CRSP",
    "type": "results",
    "source": null,
@@ -475,70 +371,37 @@
    "price_at_flag": 42.4
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Rejects Latest $36 Billion Takeover Approach From Altria Consortium",
-   "title": "Altria/Japan Tobacco must decide on Imperial bid by Dec 24",
-   "summary": "Imperial Brands rejected a £38/share bid; bidders face a Dec 24 deadline to announce a firm offer or walk away. A higher bid may emerge, or the stock could fall back to pre-bid levels.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "Higher bid accepted (~£41)",
-     "probability": 0.4,
-     "move_pct": 13.0
-    },
-    {
-     "label": "No bid, stock reverts to ~£30",
-     "probability": 0.4,
-     "move_pct": -16.0
-    },
-    {
-     "label": "Extended talks, uncertain outcome",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.6,
-   "expected_move": -0.8,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 47.37
-  },
-  {
-   "ticker": "PFG",
-   "type": "other",
-   "source": "Principal Financial restores partial access to 401(k) accounts after outage",
-   "title": "Principal Financial cyber outage resolution",
-   "summary": "Principal Financial's 401(k) systems were offline for 12 days due to suspicious activity. Full restoration and investigation outcome pending. Potential data breach could lead to lawsuits and fines.",
+   "ticker": "BP",
+   "type": "regulatory",
+   "source": "Six Weeks That Will Decide Namibia's Oil Future",
+   "title": "Namibia oil future decision due in 6 weeks",
+   "summary": "Namibia is expected to decide on oil exploration permits within six weeks, affecting BP's prospects. The pending decision could move BP shares significantly.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No significant data breach, full recovery",
-     "probability": 0.5,
-     "move_pct": 10.0
+     "label": "Permits approved",
+     "probability": 0.4,
+     "move_pct": 12.0
     },
     {
-     "label": "Major data breach with lawsuits and fines",
-     "probability": 0.3,
-     "move_pct": -15.0
+     "label": "Permits denied",
+     "probability": 0.4,
+     "move_pct": -10.0
     },
     {
-     "label": "Limited breach with manageable impact",
+     "label": "Decision delayed",
      "probability": 0.2,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": -0.5,
-   "lean": "either way",
-   "id": "PFG:other",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 92.65
+   "p_up": 0.4,
+   "expected_move": -0.2,
+   "lean": "down",
+   "id": "BP:regulatory",
+   "first_flagged": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 41.33
   },
   {
    "ticker": "NBIS",
@@ -607,72 +470,6 @@
    "price_at_flag": 12.97
   },
   {
-   "ticker": "EIX",
-   "type": "legal",
-   "source": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
-   "title": "Edison International CEO Retirement and Eaton Fire Liability",
-   "summary": "CEO to retire amid investigation into utility's role in deadly Eaton fire. Potential liability could be significant.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Utility found not liable, new CEO",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Utility found liable, large fines",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Settlement, moderate impact",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "EIX:legal",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 62.88
-  },
-  {
-   "ticker": "KR",
-   "type": "legal",
-   "source": "Why Consumer advocacy groups hope to block Kroger-Giant Eagle merger",
-   "title": "Kroger-Giant Eagle merger faces regulatory and legal challenges",
-   "summary": "Consumer advocacy groups hope to block Kroger's proposed merger with Giant Eagle; pending antitrust review could decide deal's fate and affect stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Merger blocked",
-     "probability": 0.4,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Merger approved",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Prolonged review",
-     "probability": 0.3,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -2.7,
-   "lean": "down",
-   "id": "KR:legal",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 66.3
-  },
-  {
    "ticker": "UNH",
    "type": "regulatory",
    "source": "UnitedHealth Boosts Earnings Expectations for 2027. These Key Regulatory Tests Are Coming.",
@@ -704,39 +501,6 @@
    "first_flagged": "2026-12-16",
    "last_seen": "2026-12-16",
    "price_at_flag": 339.82
-  },
-  {
-   "ticker": "TKO",
-   "type": "other",
-   "source": "Update: Market Chatter: TKO Has Held Early Talks to Acquire Formula 1",
-   "title": "TKO Group in Early Talks to Acquire Formula 1",
-   "summary": "TKO has held early talks to acquire Formula 1, which could transform the company. Deal is uncertain and may face regulatory hurdles.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Talks collapse",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Deal progresses, positive market view",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "No news, status quo",
-     "probability": 0.3,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -0.1,
-   "lean": "down",
-   "id": "TKO:other",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 218.98
   },
   {
    "ticker": "MRNA",
@@ -772,39 +536,6 @@
    "price_at_flag": 245.84
   },
   {
-   "ticker": "HBAN",
-   "type": "regulatory",
-   "source": null,
-   "title": "Huntington Bancshares investigates potential Tier 1 cybersecurity breach",
-   "summary": "Huntington is investigating a potential Tier 1 cybersecurity breach. A confirmed breach could lead to regulatory fines, customer churn, and reputational damage, significantly impacting the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Breach confirmed, limited impact",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Breach confirmed, material impact",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Breach not confirmed or minor",
-     "probability": 0.3,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "HBAN:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 12.64
-  },
-  {
    "ticker": "NKE",
    "type": "results",
    "source": "Nike Earnings Prediction Market Preview: Traders Bet on Caitlin Clark, Kardashian Talk",
@@ -836,6 +567,34 @@
    "first_flagged": "2026-12-16",
    "last_seen": "2026-12-17",
    "price_at_flag": 34.52
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Altria/Japan Tobacco bid for Imperial Brands with deadline Dec 24",
+   "summary": "Altria and Japan Tobacco have made three indicative proposals to acquire Imperial Brands, the latest at £38/share. The board rejected all, but a 'put-up or shut-up' deadline is Dec 24. Outcome will determine if a firm offer is made or bid withdrawn.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Firm offer at increased price (likely accepted)",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Bid withdrawn, no deal",
+     "probability": 0.5,
+     "move_pct": -18.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.5,
+   "expected_move": -6.5,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "AMAT",
@@ -871,39 +630,6 @@
    "price_at_flag": 292.95
   },
   {
-   "ticker": "EIX",
-   "type": "leadership",
-   "source": "Edison CEO to retire amid scrutiny of utility's role in deadly Eaton fire",
-   "title": "CEO retirement amid Eaton fire liability uncertainty",
-   "summary": "CEO Pedro Pizarro will retire in February 2027. The company faces billions in potential liability from the Eaton fire, with no legislative reform passed in 2026. The new CEO's strategy on liability and regulatory relations is unresolved.",
-   "key_date": "2027-02-01",
-   "outcomes": [
-    {
-     "label": "New CEO maintains status quo, no reform in sight",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "New CEO signals strong reform push, liability capped",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "New CEO announces liability worse than expected",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "EIX:leadership",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 62.78
-  },
-  {
    "ticker": "AAOI",
    "type": "results",
    "source": "Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong?",
@@ -937,39 +663,6 @@
    "price_at_flag": 33.25
   },
   {
-   "ticker": "HBAN",
-   "type": "legal",
-   "source": "Huntington Bancshares (HBAN) Investigates Potential Tier 1 Cybersecurity Breach",
-   "title": "Huntington Bank cybersecurity breach investigation",
-   "summary": "Huntington is investigating a potential Tier 1 cybersecurity breach. Outcome could lead to fines, customer loss, or reputational damage.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Breach confirmed, material impact",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Breach contained, minor impact",
-     "probability": 0.4,
-     "move_pct": -3.0
-    },
-    {
-     "label": "No significant breach found",
-     "probability": 0.2,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.2,
-   "expected_move": -6.2,
-   "lean": "down",
-   "id": "HBAN:legal",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 12.72
-  },
-  {
    "ticker": "MO",
    "type": "takeover",
    "source": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
@@ -996,39 +689,6 @@
    "first_flagged": "2026-12-15",
    "last_seen": "2026-12-17",
    "price_at_flag": 73.71
-  },
-  {
-   "ticker": "APO",
-   "type": "legal",
-   "source": "Apollo Global’s Athene Says Customer Data Accessed in Hack",
-   "title": "Apollo's Athene customer data hack",
-   "summary": "Apollo's Athene unit had customer data accessed in a hack. Potential regulatory fines, lawsuits, and reputational damage.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Limited impact, contained",
-     "probability": 0.5,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Significant data breach fallout",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "No material consequences",
-     "probability": 0.2,
-     "move_pct": 3.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.2,
-   "expected_move": -3.4,
-   "lean": "down",
-   "id": "APO:legal",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 106.03
   },
   {
    "ticker": "MU",
@@ -1095,39 +755,6 @@
    "first_flagged": "2026-12-16",
    "last_seen": "2026-12-16",
    "price_at_flag": 41.94
-  },
-  {
-   "ticker": "ORCL",
-   "type": "regulatory",
-   "source": "Oracle's data center secret: 70% of new AI capacity came from outside its biggest sites",
-   "title": "Oracle data center approvals pending",
-   "summary": "Oracle's Wisconsin and New Mexico data centers await power approvals. Delays could slow revenue growth, while approvals would accelerate it.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Approvals delayed further",
-     "probability": 0.5,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Approvals granted soon",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Partial approvals or alternative power",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.5,
-   "expected_move": -0.6,
-   "lean": "either way",
-   "id": "ORCL:regulatory",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 109.15
   },
   {
    "ticker": "NVDA",
@@ -1229,39 +856,6 @@
    "price_at_flag": 140.01
   },
   {
-   "ticker": "APO",
-   "type": "regulatory",
-   "source": "Apollo Global’s Athene Says Customer Data Accessed in Hack",
-   "title": "Apollo's Athene Cyber Data Breach Investigation",
-   "summary": "Apollo's insurance unit Athene detected unauthorized access; investigation ongoing. Potential regulatory fines and reputational damage.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Limited impact, no material loss",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Significant breach, fines and lawsuits",
-     "probability": 0.2,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Prolonged investigation",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.6,
-   "expected_move": -1.0,
-   "lean": "up",
-   "id": "APO:regulatory",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 106.49
-  },
-  {
    "ticker": "SLB",
    "type": "results",
    "source": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
@@ -1323,37 +917,37 @@
    "price_at_flag": 1038.31
   },
   {
-   "ticker": "BMY",
-   "type": "regulatory",
-   "source": "BMY and JNJ's Milvexian Misses Primary Goal in Phase III Stroke Study",
-   "title": "Milvexian fails Phase III stroke study",
-   "summary": "Bristol-Myers Squibb's milvexian missed the primary goal in a Phase III stroke study, causing an 8% drop. The unresolved question is whether the drug has any future in other indications or will be abandoned entirely, and what this means for pipeline value.",
+   "ticker": "PEP",
+   "type": "activist",
+   "source": null,
+   "title": "Elliott ramps up pressure on PepsiCo, weighs board nominations",
+   "summary": "Activist investor Elliott Management is increasing pressure on PepsiCo and considering nominating directors to the board, which could lead to strategic changes or a shake-up.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Milvexian discontinued, pipeline setback",
-     "probability": 0.6,
+     "label": "PepsiCo reaches settlement with Elliott",
+     "probability": 0.4,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Elliott gains board seats, pushes changes",
+     "probability": 0.35,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Elliott fails to secure board seats",
+     "probability": 0.25,
      "move_pct": -5.0
-    },
-    {
-     "label": "Milvexian repurposed for other indication",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Milvexian shows promise in subset analysis",
-     "probability": 0.1,
-     "move_pct": 15.0
     }
    ],
-   "p_big": 0.1,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "BMY:regulatory",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 53.81
+   "p_big": 0,
+   "p_up": 0.75,
+   "expected_move": 2.8,
+   "lean": "up",
+   "id": "PEP:activist",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 136.47
   },
   {
    "ticker": "LINK",
@@ -1382,39 +976,6 @@
    "first_flagged": "2026-12-17",
    "last_seen": "2026-12-17",
    "price_at_flag": 7.632653
-  },
-  {
-   "ticker": "BP",
-   "type": "regulatory",
-   "source": "Six Weeks That Will Decide Namibia's Oil Future",
-   "title": "Namibia oil drilling decision in six weeks",
-   "summary": "Namibia's government will decide on oil drilling licenses in the next six weeks, impacting BP's exploration prospects. Approval could unlock significant value; denial would be a setback for BP's African strategy.",
-   "key_date": "2027-01-28",
-   "outcomes": [
-    {
-     "label": "Namibia approves drilling licenses",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Namibia delays decision",
-     "probability": 0.25,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Namibia rejects drilling licenses",
-     "probability": 0.15,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.6,
-   "expected_move": 1.3,
-   "lean": "up",
-   "id": "BP:regulatory",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 41.33
   },
   {
    "ticker": "WDC",
@@ -1481,39 +1042,6 @@
    "first_flagged": "2026-12-17",
    "last_seen": "2026-12-17",
    "price_at_flag": 448.21
-  },
-  {
-   "ticker": "AZN",
-   "type": "takeover",
-   "source": "AstraZeneca strikes $11.2B deal for obesity drug maker Rhythm Pharmaceuticals",
-   "title": "AstraZeneca's $11.2B acquisition of Rhythm Pharmaceuticals pending",
-   "summary": "AstraZeneca announced a deal to acquire Rhythm Pharmaceuticals for its obesity drug; completion requires regulatory approvals and Rhythm shareholder vote, creating near-term uncertainty.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Regulatory approval granted",
-     "probability": 0.7,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Approval delayed or conditions imposed",
-     "probability": 0.2,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.1,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "AZN:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-15",
-   "price_at_flag": 178.97
   },
   {
    "ticker": "PEP",
