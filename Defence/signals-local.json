@@ -1,13 +1,186 @@
 {
-  "updated": "2026-12-16 08:02",
+  "updated": "2026-12-18 08:01",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "cba76d3ddc91",
+  "code_commit": "c7c901f341f2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "AVAV surged 33.84% in one day on record funded backlog of $2.0B (+80% YoY) and raised FY27 revenue guidance to $2.175-2.275B, plus a $465M Army contract win. Despite -44.64% YTD, the 1M momentum is +28.25% and analyst consensus is buy with a score of 1.64.",
+      "drivers": [
+        "Record funded backlog $2.0B",
+        "Raised FY27 guidance",
+        "$465M Army contract win",
+        "1M momentum +28.25%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "AXON has strong 1M momentum of +38.86% and 1W of +7.60%, with Q3 revenue up 28% YoY to $909M and software/services revenue up 43%. Analyst consensus is buy (score 1.73) and news sentiment is positive at 0.044.",
+      "drivers": [
+        "1M momentum +38.86%",
+        "Q3 revenue +28% YoY",
+        "Software/services revenue +43%",
+        "Analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PLTR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "PLTR shows strong 1M momentum of +24.43% and 1W of +7.70%, with news of an FAA Foundry framework deal and rising defense revenue. Despite a high P/E of 130.74, analyst consensus is buy (score 1.72) and the stock has a massive market cap of $469.37B.",
+      "drivers": [
+        "1M momentum +24.43%",
+        "FAA Foundry framework deal",
+        "Rising defense revenue",
+        "Analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "BAH has 1M momentum of +19.02% and YTD of +24.62%, with a low P/E of 15.85 and a dividend yield of 2.31%. Recent gains were driven by a peer guidance raise and post-quantum encryption mandates, though news sentiment is slightly negative at -0.029.",
+      "drivers": [
+        "1M momentum +19.02%",
+        "Low P/E of 15.85",
+        "Dividend yield 2.31%",
+        "Post-quantum encryption catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CACI",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "CACI has strong YTD momentum of +30.79% and 1M of +11.67%, with a low P/E of 27.96 and a strong_buy analyst consensus (score 1.47). News sentiment is positive at 0.259, and the stock is highlighted in industry outlooks.",
+      "drivers": [
+        "YTD momentum +30.79%",
+        "Strong_buy analyst consensus",
+        "Low P/E of 27.96",
+        "Positive news sentiment 0.259"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DRS",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "DRS has 1M momentum of +9.14% and YTD of +8.84%, with a low beta of 0.241 and a P/E of 27.05. Analyst consensus is strong_buy (score 1.45) and the stock has a low short interest of 1.65%.",
+      "drivers": [
+        "Strong_buy analyst consensus",
+        "Low beta 0.241",
+        "1M momentum +9.14%",
+        "Low short interest 1.65%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "MRCY has YTD momentum of +18.13% and 1M of +9.89%, with a beta of 0.968. Analyst consensus is buy (score 1.92) and news sentiment is positive at 0.187, though short interest is high at 10.02%.",
+      "drivers": [
+        "YTD momentum +18.13%",
+        "1M momentum +9.89%",
+        "Analyst consensus buy",
+        "Positive news sentiment 0.187"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "BA.L has YTD momentum of +18.63% and 1M of +6.50%, with a P/E of 29.04 and a dividend yield of 1.86%. Analyst consensus is buy (score 2.33) and news sentiment is positive at 0.08.",
+      "drivers": [
+        "YTD momentum +18.63%",
+        "1M momentum +6.50%",
+        "Dividend yield 1.86%",
+        "Analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "QQ.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "QQ.L has YTD momentum of +18.01% and 1M of +7.25%, with a dividend yield of 2.12% and a low beta of 0.377. News sentiment is positive at 0.476, though analyst consensus is buy with a score of 2.25.",
+      "drivers": [
+        "YTD momentum +18.01%",
+        "1M momentum +7.25%",
+        "Dividend yield 2.12%",
+        "Positive news sentiment 0.476"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SPCX",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "SPCX has 1M momentum of +7.56% and 1W of +9.47%, with a massive market cap of $2069.89B. Analyst consensus is buy (score 1.74) despite a high P/E of 635.04 and negative news sentiment of -0.009.",
+      "drivers": [
+        "1W momentum +9.47%",
+        "Massive market cap $2069.89B",
+        "Analyst consensus buy",
+        "1M momentum +7.56%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CACI",
@@ -172,179 +345,6 @@
         "P/E 12.05",
         "buy consensus",
         "positive news sentiment 0.198"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "AeroVironment surged 30.52% in the past week after reporting a record $2.0B funded backlog (up 80% YoY) and raising FY2027 guidance, with revenue guidance of $2.175B-$2.275B. The stock also won the Army's Enduring High Energy Laser program, and despite a high short interest of 14.87%, the momentum and backlog growth are compelling.",
-      "drivers": [
-        "+30.52% 1W momentum",
-        "record $2.0B funded backlog",
-        "raised FY2027 guidance",
-        "Army laser program win"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Booz Allen Hamilton gained 24.54% in the past month and 4.87% in the past week, boosted by SAIC's guidance raise and the U.S. Air Force's $16.1B propulsion IDIQ contract award. With a P/E of 16.69, a 2.2% dividend yield, and positive news sentiment of 0.254, the stock offers value with strong momentum.",
-      "drivers": [
-        "+24.54% 1M momentum",
-        "P/E 16.69",
-        "Air Force $16.1B contract",
-        "positive news sentiment 0.254"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CACI",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "CACI has strong momentum with +35.68% YTD and +11.92% in the past month, a strong_buy analyst consensus (score 1.47), and recent catalysts including DIFI certification for its TotalGround space system and an Aviation Week Laureate Award for its electronic warfare system. The P/E of 29.01 is reasonable for a defense tech contractor.",
-      "drivers": [
-        "+35.68% YTD",
-        "strong_buy consensus (1.47)",
-        "DIFI certification win",
-        "Aviation Week Laureate Award"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Axon Enterprise has surged 24.94% in the past month and 7.34% in the past week, driven by strong Q3 results (revenue up 28%, software revenue up 43%) and growing drone/public safety demand. Despite a high P/E of 126.71, the momentum and recurring revenue growth (ARR $1.75B, up 40%) support a buy.",
-      "drivers": [
-        "+24.94% 1M momentum",
-        "Q3 revenue +28% YoY",
-        "ARR $1.75B (+40%)",
-        "drone demand growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SAIC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "SAIC reported Q3 FY2027 revenues of $1.93B (+3.5% YoY), raised full-year guidance across all metrics, and posted net bookings of $2.0B. The stock is up 61.02% YTD with a P/E of 17.48, though the recent -5.73% weekly pullback and hold analyst consensus (score 3.0) temper the outlook.",
-      "drivers": [
-        "+61.02% YTD",
-        "Q3 revenue beat ($1.93B)",
-        "raised FY2027 guidance",
-        "P/E 17.48"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "BAE Systems is up 24.29% YTD and 11.08% in the past month, with a buy analyst consensus (score 2.24) and positive news sentiment of 0.271. The P/E of 30.43 reflects its premium positioning in European defence, supported by sustained geopolitical demand.",
-      "drivers": [
-        "+24.29% YTD",
-        "+11.08% 1M momentum",
-        "buy consensus",
-        "positive news sentiment 0.271"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Rolls-Royce has a strong_buy analyst consensus (score 1.45), up 23.89% YTD and 5.48% in the past month, with a market cap of $149.8B. The P/E of 39.57 is elevated but justified by its defence and aerospace engine backlog and recurring revenue streams.",
-      "drivers": [
-        "strong_buy consensus (1.45)",
-        "+23.89% YTD",
-        "large market cap $149.8B",
-        "defence engine backlog"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "QQ.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "QinetiQ is up 24.35% YTD and 6.81% in the past week, with a buy analyst consensus (score 2.08) and the highest news sentiment in the universe at 0.476. The 2.0% dividend yield adds income appeal, though the P/E is not available.",
-      "drivers": [
-        "+24.35% YTD",
-        "+6.81% 1W momentum",
-        "news sentiment 0.476",
-        "dividend yield 2.0%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "LDOS",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Leidos is down 20.79% YTD but has shown recent momentum (+5.74% 1M) and trades at a low P/E of 12.65 with a 1.27% dividend yield. News sentiment is positive at 0.334, and the stock is a value play in the cyber-intel space with potential for a turnaround.",
-      "drivers": [
-        "P/E 12.65",
-        "+5.74% 1M momentum",
-        "positive news sentiment 0.334",
-        "value play in cyber-intel"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "PLTR",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Palantir has a buy analyst consensus (score 1.72) and positive news sentiment of 0.216, with a modest +1.17% YTD and +4.31% 1M momentum. The P/E of 120.69 is extremely high, but its AI-driven defence and intelligence contracts provide long-term growth potential.",
-      "drivers": [
-        "buy consensus (1.72)",
-        "positive news sentiment 0.216",
-        "AI-driven defence contracts",
-        "large market cap $433.3B"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

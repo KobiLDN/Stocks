@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16 08:03",
+  "updated": "2026-12-18 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "cba76d3ddc91",
+  "code_commit": "c7c901f341f2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong momentum with +13.81% 1-month and +8.47% 1-week gains, P/E 24.01, and a strong_buy consensus (an_score 1.4). Recent analyst reiterations and a 21% upside target support the bullish view.",
+      "drivers": [
+        "+13.81% 1M momentum",
+        "strong_buy consensus",
+        "low P/E 24",
+        "analyst upside +21%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DIS",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +12.80%, 1-month +8.90%, P/E 22.45, and a buy consensus (an_score 1.58). Jefferies raised target to $155 on Dec 14, reflecting confidence in streaming and parks recovery.",
+      "drivers": [
+        "+12.80% YTD",
+        "buy consensus",
+        "P/E 22",
+        "Jefferies target raise to $155"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "LYV",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "1-year return +38%, YTD +32.01%, with a buy consensus (an_score 1.64). Strong live event demand and BTIG reiteration support the outlook despite high short interest.",
+      "drivers": [
+        "+38% 1Y return",
+        "+32% YTD",
+        "buy consensus",
+        "live event demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "VZ",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +26.92%, 1-year +26%, P/E 12.3, dividend yield 5.84%, and a buy consensus (an_score 2.35). Low beta 0.238 and steady telecom cash flows provide defensive appeal.",
+      "drivers": [
+        "+26.92% YTD",
+        "5.84% dividend yield",
+        "low P/E 12.3",
+        "low beta 0.238"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +22.10%, 1-month +8.23%, P/E 4.12, dividend yield 4.49%, and a buy consensus (an_score 1.56). Very low beta 0.248 and attractive valuation.",
+      "drivers": [
+        "+22.10% YTD",
+        "P/E 4.12",
+        "4.49% dividend yield",
+        "low beta 0.248"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "1-month +12.82%, strong_buy consensus (an_score 1.5), with recent analyst upgrades and target raises. High beta 2.212 reflects growth risk but momentum is positive.",
+      "drivers": [
+        "+12.82% 1M",
+        "strong_buy consensus",
+        "analyst upgrades",
+        "high beta growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "1-month +12.42%, strong_buy consensus (an_score 1.5), though a recent downgrade to Neutral by Seaport Global tempers confidence. P/E 56 is elevated.",
+      "drivers": [
+        "+12.42% 1M",
+        "strong_buy consensus",
+        "recent downgrade risk",
+        "high P/E 56"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1-month +25.01%, P/E 16.27, but YTD -17.06% and high short interest 40.76%. TD Cowen maintains Buy with $345 target despite new operating model risks.",
+      "drivers": [
+        "+25.01% 1M",
+        "P/E 16.27",
+        "high short interest 40.76%",
+        "TD Cowen Buy $345 target"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "RDDT",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "1-week +7.50%, 1-month +6.40%, P/E 20.52, but YTD -56.27%. Jefferies cut target to $125, yet consensus remains buy (an_score 2.18) with potential ad growth.",
+      "drivers": [
+        "+7.50% 1W",
+        "P/E 20.52",
+        "buy consensus",
+        "Jefferies target cut to $125"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SKYD",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "1-month +22.11%, 1-week +21.93%, 1-day +10.60%, but YTD -36.02% and hold consensus (an_score 3.08). UFC start time shift catalyst, but high debt and integration risks persist.",
+      "drivers": [
+        "+22.11% 1M",
+        "UFC start time catalyst",
+        "hold consensus",
+        "high debt risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "DIS",
@@ -175,179 +348,6 @@
         "1W +10%",
         "low beta 0.36",
         "dividend 3.3%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "APP surged +15.75% in the past week and +10.81% in the past month, driven by a JPMorgan upgrade to Overweight with a $525 price target, citing a P/E of 30.2x that is well below its 5-year median of 56.6x and a GF Value suggesting 33% upside.",
-      "drivers": [
-        "+15.75% 1W momentum",
-        "JPMorgan upgrade to Overweight",
-        "P/E 30.2x vs 5-yr median 56.6x",
-        "GF Value implies 33% upside"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "META shows strong momentum with +9.85% weekly and +9.32% monthly gains, a strong_buy consensus (an_score 1.40), and a reasonable P/E of 23.45x, supported by robust advertising spend and AI-driven growth.",
-      "drivers": [
-        "+9.85% 1W momentum",
-        "strong_buy analyst consensus",
-        "P/E 23.45x",
-        "AI & ad revenue growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CHTR rebounded +28.94% in the past month and +16.95% in the past week, with a low P/E of 14.82x, though short interest is high at 40.76% and TD Cowen cut its price target to $345 but maintained a Buy rating.",
-      "drivers": [
-        "+28.94% 1M rebound",
-        "P/E 14.82x",
-        "TD Cowen Buy rating",
-        "New operating model catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CMCSA",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "CMCSA gained +7.89% in the past week after Wolfe Research upgraded to Outperform, citing the planned NBCUniversal/Sky separation for mid-2027, record wireless subscriber additions, and a low P/E of 8.35x with a 5.0% dividend yield.",
-      "drivers": [
-        "+7.89% 1W gain",
-        "Wolfe upgrade to Outperform",
-        "P/E 8.35x",
-        "5.0% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "DIS is up +10.07% in the past month and +16.65% YTD, with a buy consensus (an_score 1.58) and a P/E of 23.39x, supported by Tigress Financial raising its price target to $170 on a new phase of profitable growth and strong IP portfolio.",
-      "drivers": [
-        "+10.07% 1M gain",
-        "+16.65% YTD",
-        "Tigress target $170",
-        "Strong IP & streaming growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LYV",
-      "signal": "buy",
-      "confidence": 0.74,
-      "rationale": "LYV has strong momentum with +37.49% YTD and +8.75% in the past month, a buy consensus (an_score 1.64), and benefits from robust live event demand, though it carries a high short interest of 17.23% and no P/E due to negative earnings.",
-      "drivers": [
-        "+37.49% YTD",
-        "+8.75% 1M",
-        "buy consensus",
-        "Live event demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.73,
-      "rationale": "TKO has a strong_buy consensus (an_score 1.41), +7.54% monthly gain, and +2.97% weekly gain, driven by WWE and UFC content strength, though its P/E of 57.37x is elevated and short interest is 10.71%.",
-      "drivers": [
-        "strong_buy consensus",
-        "+7.54% 1M",
-        "WWE/UFC content",
-        "Low beta 0.62"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "SPOT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "SPOT is up +9.17% YTD and +4.08% in the past month, with a buy consensus (an_score 1.67), though its P/E of 38.63x is high; growth is driven by advertising and subscriber expansion.",
-      "drivers": [
-        "+9.17% YTD",
-        "buy consensus",
-        "Ad & subscriber growth",
-        "P/E 38.63x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "FOX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "FOX gained +4.22% in the past month and +3.07% in the past week, with a low P/E of 13.44x and a focus on connected TV and streaming after the Roku acquisition, though it has no analyst consensus and a 4.29% short interest.",
-      "drivers": [
-        "+4.22% 1M",
-        "P/E 13.44x",
-        "Roku acquisition",
-        "CTV/streaming push"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "ORA.PA is up +16.58% YTD and +4.67% in the past month, with a very low P/E of 3.9x, a 4.74% dividend yield, and a buy consensus (an_score 1.69), offering defensive value in telecom.",
-      "drivers": [
-        "+16.58% YTD",
-        "P/E 3.9x",
-        "4.74% dividend yield",
-        "buy consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

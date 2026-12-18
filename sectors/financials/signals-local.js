@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-16 08:03",
+  "updated": "2026-12-18 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "5252af68367b",
-  "code_commit": "cba76d3ddc91",
+  "code_commit": "c7c901f341f2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CPAY",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Corpay has surged +53.69% YTD and +50% over 1 year, with strong 1D (+2.78%) and 1W (+3.37%) momentum, a P/E of 25.43, and a strong buy consensus (an_score 1.63).",
+      "drivers": [
+        "+53.69% YTD",
+        "strong 1W momentum",
+        "low P/E 25.43",
+        "strong analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IBKR",
+      "signal": "buy",
+      "confidence": 0.82,
+      "rationale": "Interactive Brokers shows robust momentum with +25.43% YTD, +5.18% 1M, +3.80% 1W, and +5.41% 1D, supported by a buy consensus (an_score 1.71) and a P/E of 31.85.",
+      "drivers": [
+        "+25.43% YTD",
+        "strong 1M/1W/1D momentum",
+        "buy consensus",
+        "P/E 31.85"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NDAQ",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Nasdaq has gained +15.19% YTD and +19% over 1 year, with a +5.35% 1M move, a buy consensus (an_score 1.78), and recent analyst upgrades and tokenization catalysts.",
+      "drivers": [
+        "+15.19% YTD",
+        "strong 1M momentum",
+        "analyst upgrades",
+        "tokenization catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "London Stock Exchange Group is up +17.54% YTD and +21% over 1 year, with a +6.39% 1M gain, a buy consensus (an_score 1.56), and a recent UBS price target raise to 12,800p.",
+      "drivers": [
+        "+17.54% YTD",
+        "strong 1M momentum",
+        "UBS target raise",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ADM.L",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Admiral Group has rallied +27.83% YTD and +29% over 1 year, with a +2.11% 1M gain and +2.99% 1D, a low beta of 0.199, and a buy consensus (an_score 2.29).",
+      "drivers": [
+        "+27.83% YTD",
+        "low beta 0.199",
+        "buy consensus",
+        "strong 1D momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.74,
+      "rationale": "Hiscox has surged +41.57% YTD and +44% over 1 year, with a +2.34% 1M gain and +1.92% 1D, a low beta of 0.354, and a buy consensus (an_score 1.92).",
+      "drivers": [
+        "+41.57% YTD",
+        "low beta 0.354",
+        "buy consensus",
+        "strong 1D momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "Scottish Mortgage Investment Trust is up +28.08% YTD and +31% over 1 year, with a +3.72% 1M gain, a very low P/E of 3.57, and strong momentum.",
+      "drivers": [
+        "+28.08% YTD",
+        "low P/E 3.57",
+        "strong 1M momentum",
+        "strong YTD performance"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ENX.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Euronext has gained +41.13% YTD and +45% over 1 year, with a +5.24% 1M move, a buy consensus (an_score 2.11), and a P/E of 23.17.",
+      "drivers": [
+        "+41.13% YTD",
+        "strong 1M momentum",
+        "buy consensus",
+        "P/E 23.17"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HOOD",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Robinhood shows strong short-term momentum with +4.68% 1M, +4.67% 1W, and +12.12% 1D, a buy consensus (an_score 1.61), despite a -35.96% YTD decline.",
+      "drivers": [
+        "strong 1D/1W/1M momentum",
+        "buy consensus",
+        "low P/E 33.38",
+        "reversal potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "WTW",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Willis Towers Watson is up +5.22% YTD and +5% over 1 year, with a +3.40% 1M gain, a low beta of 0.397, and a buy consensus (an_score 1.76).",
+      "drivers": [
+        "+5.22% YTD",
+        "low beta 0.397",
+        "buy consensus",
+        "strong 1M momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "+0.14% 1M gain",
         "buy consensus (2.39)",
         "low beta 0.492"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "WTW",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "WTW shows strong momentum (+4.81% 1M, +7.69% YTD), a low beta of 0.40, and a P/E of 21.51, with recent analyst upgrades (UBS raised PT to $415) and rising demand for risk advisory and technology investments.",
-      "drivers": [
-        "+4.81% 1M momentum",
-        "low beta 0.40",
-        "analyst PT raised to $415",
-        "risk advisory demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "LSEG delivered +8.32% 1M and +16.64% YTD, raised 2026 revenue guidance to \u22658% constant-currency, announced a \u00a30.8bn buyback, and is expanding into blockchain-based repo settlement with Broadridge.",
-      "drivers": [
-        "+8.32% 1M momentum",
-        "raised 2026 revenue guidance",
-        "\u00a30.8bn buyback",
-        "blockchain partnership"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "ENX.PA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Euronext has strong momentum (+3.58% 1M, +38.41% YTD) with a P/E of 23.56 and a buy analyst consensus, benefiting from increased trading volumes and exchange activity.",
-      "drivers": [
-        "+3.58% 1M momentum",
-        "+38.41% YTD",
-        "buy consensus",
-        "exchange activity"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "HSX.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Hiscox has outstanding YTD performance (+39.81%) and a 1M gain of +2.47%, with a low beta of 0.35 and a P/E of 14.11, supported by strong underwriting and insurance demand.",
-      "drivers": [
-        "+39.81% YTD",
-        "+2.47% 1M",
-        "low beta 0.35",
-        "strong underwriting"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "III.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "3i offers a compelling P/E of 7.32 with a +2.43% 1M gain and a buy analyst consensus, making it an attractive value play in the investment banking space.",
-      "drivers": [
-        "low P/E 7.32",
-        "+2.43% 1M",
-        "buy consensus",
-        "value play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BRO",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Brown & Brown shows a +2.40% 1M gain and a P/E of 23.13, with a buy analyst rating and a beta of 0.48, indicating stability in the insurance brokerage sector.",
-      "drivers": [
-        "+2.40% 1M",
-        "low beta 0.48",
-        "buy rating",
-        "insurance brokerage"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "NDAQ",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Nasdaq has a +1.79% 1M gain and +16.11% YTD, with a buy consensus and a beta of 0.94, benefiting from exchange data demand and market volatility.",
-      "drivers": [
-        "+1.79% 1M",
-        "+16.11% YTD",
-        "buy consensus",
-        "exchange data demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CBOE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Cboe has exceptional YTD performance (+50.66%) and a +1.68% 1M gain, with a low beta of 0.34 and a P/E of 26.65, driven by options and volatility trading.",
-      "drivers": [
-        "+50.66% YTD",
-        "+1.68% 1M",
-        "low beta 0.34",
-        "options trading"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MRSH",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Marsh McLennan has a +1.51% 1M gain and +16.03% YTD, with a P/E of 25.20 and a buy rating, supported by strong risk advisory and insurance brokerage demand.",
-      "drivers": [
-        "+1.51% 1M",
-        "+16.03% YTD",
-        "buy rating",
-        "risk advisory demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ZURN.SW",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Zurich Insurance has a +2.35% 1M gain and +14.43% YTD, with a P/E of 16.65 and a dividend yield of 4.6%, offering a balanced risk-reward profile in the insurance sector.",
-      "drivers": [
-        "+2.35% 1M",
-        "+14.43% YTD",
-        "dividend yield 4.6%",
-        "insurance stability"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

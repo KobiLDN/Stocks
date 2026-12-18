@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-16 08:03",
+  "updated": "2026-12-18 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "cba76d3ddc91",
+  "code_commit": "c7c901f341f2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +15.14% with 1-month +7.07% momentum, strong_buy consensus (score 1.5), and catalysts from SpaceX/AI tower demand and 3.65% dividend yield [seekingalpha.com](https://seekingalpha.com/article/4978583-american-tower-diversified-spectrum-6g-satellite-and-ai-tailwinds-debt-risks-entering-2027).",
+      "drivers": [
+        "YTD +15.14%",
+        "strong_buy consensus",
+        "SpaceX/AI catalysts",
+        "3.65% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +39.04% with buy rating (score 1.55), healthcare REIT benefiting from demographic tailwinds and low beta 0.769.",
+      "drivers": [
+        "YTD +39.04%",
+        "buy consensus",
+        "healthcare REIT demand",
+        "low beta 0.769"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong_buy consensus (score 1.45) with YTD +39.77% and 1-week +7.27%, driven by AI data center demand and 1.97% dividend.",
+      "drivers": [
+        "YTD +39.77%",
+        "strong_buy consensus",
+        "AI data center demand",
+        "1-week +7.27%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong_buy consensus (score 1.38) with YTD +14.41% and 1-week +7.20%, data center tailwinds from AI and cloud growth.",
+      "drivers": [
+        "YTD +14.41%",
+        "strong_buy consensus",
+        "data center tailwinds",
+        "1-week +7.20%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "PLD",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy rating (score 1.71) with 1-week +4.51% and reasonable P/E 28.43, logistics real estate demand supported by e-commerce.",
+      "drivers": [
+        "1-week +4.51%",
+        "buy consensus",
+        "P/E 28.43",
+        "logistics demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy rating with YTD +31.43% and 6.12% dividend yield, healthcare REIT with stable occupancy trends.",
+      "drivers": [
+        "YTD +31.43%",
+        "buy consensus",
+        "6.12% dividend yield",
+        "healthcare REIT"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CCI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy rating with 1-month +6.01% and 4.82% dividend yield, tower REIT benefiting from 5G densification.",
+      "drivers": [
+        "1-month +6.01%",
+        "buy consensus",
+        "4.82% dividend yield",
+        "5G densification"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "UDR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy rating with low P/E 17.55 and 4.68% dividend, multi-family residential with 1-month +3.54% momentum.",
+      "drivers": [
+        "P/E 17.55",
+        "buy consensus",
+        "4.68% dividend yield",
+        "1-month +3.54%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VMRK",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy rating with YTD +9.97% and 1-month +3.50%, large-cap multi-family REIT with low beta 0.465.",
+      "drivers": [
+        "YTD +9.97%",
+        "buy consensus",
+        "low beta 0.465",
+        "1-month +3.50%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SBAC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy rating with attractive P/E 19.87 and 1-month +5.41%, tower REIT with potential upside from spectrum auctions.",
+      "drivers": [
+        "P/E 19.87",
+        "buy consensus",
+        "1-month +5.41%",
+        "spectrum auction catalysts"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "WELL",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "analyst score 1.57 (buy)",
         "healthcare REIT demand",
         "P/E 168.92 high"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "VMRK",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Deutsche upgraded to Buy and named top pick, Wells raised target to $72; YTD +9.82%, 1M +2.38% with forward P/E ~13x on strong multifamily exposure.",
-      "drivers": [
-        "Deutsche upgrade to Buy",
-        "Wells Fargo PT raised to $72",
-        "1M momentum +2.38%",
-        "Forward P/E 12.98x"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WELL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional YTD +37.33% and analyst score 1.52 (strong_buy); healthcare REITs benefit from aging demographics despite high trailing P/E of 106x.",
-      "drivers": [
-        "YTD +37.33%",
-        "Analyst score 1.52",
-        "Healthcare demographic tailwind",
-        "1M +1.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "LAND.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +13.98%, P/E 10.73 and 8.55% dividend yield offer compelling value; analyst consensus 'buy' (score 1.94) with positive 1W +2.16%.",
-      "drivers": [
-        "P/E 10.73",
-        "Dividend yield 8.55%",
-        "YTD +13.98%",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "VNA.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong 1M rebound +7.88% on easing rate fears; P/E 9.97, dividend 6.81% with buy rating (2.31), poised for recovery from -20.80% YTD.",
-      "drivers": [
-        "1M momentum +7.88%",
-        "P/E 9.97",
-        "Dividend 6.81%",
-        "Recovery from -20.80% YTD"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CBRE",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Analyst score 1.54 (strong_buy) with 1M +0.33% and recent 3-month rally outpacing Nasdaq; real estate services leader trading at P/E 28.91 after -16% YTD.",
-      "drivers": [
-        "Analyst score 1.54",
-        "3-month rally +9.1%",
-        "Real estate services leader",
-        "Forward potential"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LMP.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Half-year earnings growth and deal pipeline cited, P/E 14.51 with 6.68% yield; analyst buy (1.73) and 1W +1.23% signal steady momentum.",
-      "drivers": [
-        "Earnings growth reported",
-        "P/E 14.51",
-        "Dividend 6.68%",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "URW.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Low P/E 8.77 with 4.75% dividend, analyst buy (1.67) and 1M +1.39%; retail REIT benefiting from stable occupancy and rate environment.",
-      "drivers": [
-        "P/E 8.77",
-        "Dividend 4.75%",
-        "1M +1.39%",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy analyst score 1.5, YTD +11.07%, P/E 26.65 and 3.78% dividend; telecom tower demand provides stable cash flows.",
-      "drivers": [
-        "Analyst score 1.5",
-        "YTD +11.07%",
-        "P/E 26.65",
-        "Telecom tower demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "EXR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +25.24%, P/E 32.04 with 4.11% dividend; self-storage benefits from housing mobility, analyst buy (2.19) despite slight 1M dip -0.99%.",
-      "drivers": [
-        "YTD +25.24%",
-        "Dividend 4.11%",
-        "Self-storage demand",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "INVH",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Steady single-family rental exposure, YTD +1.36% but 1M +1.34% and P/E 23.89 with 4.55% yield; analyst buy (2.16) with stable fundamentals.",
-      "drivers": [
-        "1M +1.34%",
-        "Dividend 4.55%",
-        "P/E 23.89",
-        "Buy analyst consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-16 08:03",
+  "updated": "2026-12-18 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "cba76d3ddc91",
+  "code_commit": "c7c901f341f2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "DG",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Upgraded to Buy at Citigroup with $165 PT, +5.2% 1M, P/E 18.2, low beta 0.17.",
+      "drivers": [
+        "Citigroup upgrade",
+        "1M momentum +5.2%",
+        "P/E 18.2 below 5-yr median",
+        "low beta 0.17"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "CASY",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Upgraded to Buy at Gordon Haskett, +36.7% YTD, +5.6% 1M, analyst score 1.74.",
+      "drivers": [
+        "Gordon Haskett upgrade",
+        "strong YTD +36.7%",
+        "analyst consensus buy",
+        "1M momentum +5.6%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CCH.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+6.1% 1M, +4.9% 1W, P/E 19.2, analyst buy 2.12, strong bottler momentum.",
+      "drivers": [
+        "1M momentum +6.1%",
+        "1W momentum +4.9%",
+        "P/E 19.2 reasonable",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+21% 1M, P/E 15.1, dividend 4.6%, analyst buy 2.44, strong tobacco cash flows.",
+      "drivers": [
+        "1M surge +21%",
+        "low P/E 15.1",
+        "high dividend 4.6%",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "KO",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+36% YTD, strong brand, analyst buy 1.77, P/E 27.2, safe dividend 2.3%.",
+      "drivers": [
+        "YTD +36%",
+        "analyst consensus strong buy",
+        "brand strength",
+        "dividend safety"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "MO",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+37.8% YTD, P/E 15.6, dividend 5.9%, low beta 0.47, defensive.",
+      "drivers": [
+        "YTD +37.8%",
+        "low P/E 15.6",
+        "high dividend 5.9%",
+        "defensive beta"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BATS.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "P/E 15.5, dividend 5.5%, analyst buy 1.57, steady performance.",
+      "drivers": [
+        "low P/E 15.5",
+        "high dividend 5.5%",
+        "analyst buy 1.57",
+        "stable cash flows"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ABI.BR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "+31% YTD, P/E 16.2, analyst buy 1.69, strong beer portfolio.",
+      "drivers": [
+        "YTD +31%",
+        "P/E 16.2 attractive",
+        "analyst buy",
+        "global brand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AD.AS",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "P/E 13.6, analyst buy 2.47, stable grocery, low beta 0.31, dividend 3.5%.",
+      "drivers": [
+        "low P/E 13.6",
+        "analyst buy",
+        "low beta 0.31",
+        "dividend 3.5%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CLX",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Upgraded to Neutral at Goldman Sachs, P/E 19.6, dividend 4.6%, YTD +13.3%.",
+      "drivers": [
+        "Goldman Sachs upgrade",
+        "dividend 4.6%",
+        "P/E 19.6 reasonable",
+        "YTD +13.3%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "IMB.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "+2.77% 1M",
         "analyst buy consensus",
         "brand power"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CCH.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +19.45%, 1M +5.96%, P/E 19.36, analyst buy, dividend raised 19.9% and revenue guidance lifted on strong Q3.",
-      "drivers": [
-        "+5.96% 1M momentum",
-        "P/E 19.36 reasonable",
-        "dividend hike 19.9%",
-        "raised revenue guidance"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "1M +26.87% on Altria takeover speculation, P/E 15.21, dividend 4.55%, low beta 0.056.",
-      "drivers": [
-        "+26.87% 1M on bid talk",
-        "P/E 15.21 cheap",
-        "dividend 4.55%",
-        "Altria deadline catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CCEP",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +32.52%, P/E 22.34, analyst buy consensus 2.08, strong momentum.",
-      "drivers": [
-        "+32.52% YTD",
-        "P/E 22.34",
-        "buy consensus",
-        "solid 1M +0.9%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ABI.BR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +33.38%, P/E 16.97, strong buy consensus 1.69, low beta 0.739.",
-      "drivers": [
-        "+33.38% YTD",
-        "P/E 16.97",
-        "analyst score 1.69",
-        "low beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "KO",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +38.10%, P/E 27.62, buy consensus 1.77, brand strength.",
-      "drivers": [
-        "+38.10% YTD",
-        "P/E 27.62",
-        "buy consensus",
-        "strong brand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DGE.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +24.07%, 1M +3.51%, P/E 34.29, buy consensus 2.0.",
-      "drivers": [
-        "+24.07% YTD",
-        "1M +3.51%",
-        "P/E 34.29",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "MDLZ",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +23.12%, P/E 20.38, strong buy consensus 1.83, dividend 3.22%.",
-      "drivers": [
-        "+23.12% YTD",
-        "P/E 20.38",
-        "analyst score 1.83",
-        "dividend 3.22%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "PG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +24.26%, 1M +3.21%, P/E 26.06, buy consensus 2.04.",
-      "drivers": [
-        "+24.26% YTD",
-        "1M +3.21%",
-        "P/E 26.06",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CASY",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +34.32%, 1M +3.62%, strong buy consensus 1.74, but P/E 34.94.",
-      "drivers": [
-        "+34.32% YTD",
-        "1M +3.62%",
-        "analyst score 1.74",
-        "high P/E 34.94"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MKC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD -26.79% but P/E 8.76 cheap, dividend 4.21%, buy consensus 2.27, potential value rebound.",
-      "drivers": [
-        "P/E 8.76 value",
-        "dividend 4.21%",
-        "buy consensus",
-        "negative YTD contrarian"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
