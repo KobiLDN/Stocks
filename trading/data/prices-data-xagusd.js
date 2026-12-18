@@ -1,30 +1,24 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-18T14:14:13Z",
-  "date": "2026-12-17",
-  "price": 39.29,
-  "atr": 1.64,
+  "generated": "2026-12-18T18:15:45Z",
+  "date": "2026-12-18",
+  "price": 38.8,
+  "atr": 1.61,
   "atr_pips": 2,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 44.31,
-  "ema200": 53.04,
-  "rsi": 43.15,
-  "macd_line": -1.584366,
-  "macd_signal": -1.82315,
-  "macd_hist": 0.238784,
+  "ema50": 44.09,
+  "ema200": 52.9,
+  "rsi": 41.7,
+  "macd_line": -1.525439,
+  "macd_signal": -1.763608,
+  "macd_hist": 0.238169,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-11",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    },
     {
       "date": "2026-12-15",
       "name": "Inverted Hammer",
@@ -44,16 +38,9 @@ window.PRICES_DATA_XAGUSD = {
       "strength": 5
     }
   ],
-  "score": 4,
-  "verdict": "NO TRADE",
+  "score": 5,
+  "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-07-29",
-      "open": 51.72,
-      "high": 53.56,
-      "low": 51.27,
-      "close": 51.77
-    },
     {
       "date": "2026-07-30",
       "open": 52.35,
@@ -746,14 +733,16 @@ window.PRICES_DATA_XAGUSD = {
       "high": 39.49,
       "low": 38.76,
       "close": 39.29
+    },
+    {
+      "date": "2026-12-18",
+      "open": 38.1,
+      "high": 38.86,
+      "low": 38.05,
+      "close": 38.8
     }
   ],
   "history": [
-    [
-      "2025-12-16",
-      57.73,
-      1.7
-    ],
     [
       "2025-12-17",
       60.26,
@@ -2013,6 +2002,11 @@ window.PRICES_DATA_XAGUSD = {
       "2026-12-17",
       39.29,
       1.64
+    ],
+    [
+      "2026-12-18",
+      38.8,
+      1.61
     ]
   ]
 };

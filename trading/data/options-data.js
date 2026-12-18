@@ -1,5 +1,5 @@
 window.OPTIONS_DATA = {
-  "generated": "2026-12-18T14:14:18Z",
+  "generated": "2026-12-18T18:15:47Z",
   "source": "CBOE delayed quotes (previous session totals)",
   "rule": {
     "vol_oi_ratio": 3,
@@ -8,55 +8,55 @@ window.OPTIONS_DATA = {
   },
   "tickers": {
     "SPY": {
-      "price": 715.1,
-      "price_change": -4.0,
-      "price_change_pct": -0.56,
-      "iv30": 17.11,
-      "iv30_change": 0.32,
-      "as_of": "2026-12-18 14:13:27",
-      "contracts": 14096,
+      "price": 725.99,
+      "price_change": 6.85,
+      "price_change_pct": 0.95,
+      "iv30": 14.68,
+      "iv30_change": -2.11,
+      "as_of": "2026-12-18 18:15:36",
+      "contracts": 13726,
       "total_call_oi": 7347646,
       "total_put_oi": 11066463,
-      "total_call_vol": 3583355,
-      "total_put_vol": 2269364,
+      "total_call_vol": 6451983,
+      "total_put_vol": 4222631,
       "put_call_oi_ratio": 1.51,
-      "put_call_vol_ratio": 0.63,
+      "put_call_vol_ratio": 0.65,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 715.0,
-          "straddle": 12.18,
-          "expected_move": 10.35,
-          "expected_move_pct": 1.45,
-          "upper": 725.45,
-          "lower": 704.75,
-          "atm_iv": 17.5
+          "atm_strike": 726.0,
+          "straddle": 9.07,
+          "expected_move": 7.71,
+          "expected_move_pct": 1.06,
+          "upper": 733.7,
+          "lower": 718.28,
+          "atm_iv": 13.1
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 715.0,
-          "straddle": 28.0,
-          "expected_move": 23.8,
-          "expected_move_pct": 3.33,
-          "upper": 738.9,
-          "lower": 691.3,
-          "atm_iv": 17.4
+          "atm_strike": 726.0,
+          "straddle": 24.59,
+          "expected_move": 20.91,
+          "expected_move_pct": 2.88,
+          "upper": 746.9,
+          "lower": 705.08,
+          "atm_iv": 15.1
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-26",
           "dte": 70,
-          "atm_strike": 715.0,
-          "straddle": 45.34,
-          "expected_move": 38.54,
-          "expected_move_pct": 5.39,
-          "upper": 753.64,
-          "lower": 676.56,
-          "atm_iv": 17.8
+          "atm_strike": 726.0,
+          "straddle": 41.98,
+          "expected_move": 35.68,
+          "expected_move_pct": 4.92,
+          "upper": 761.67,
+          "lower": 690.31,
+          "atm_iv": 16.2
         }
       ],
       "walls": {
@@ -64,12 +64,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 750.0,
           "oi": 246946,
-          "vol": 49671
+          "vol": 49546
         },
         "put_wall": {
           "strike": 480.0,
           "oi": 218474,
-          "vol": 62
+          "vol": 266
         },
         "max_pain": 725.0,
         "top_call_oi": [
@@ -118,223 +118,223 @@ window.OPTIONS_DATA = {
         ],
         "gamma_walls": [
           {
-            "strike": 710.0,
-            "net_gex": -951002645,
-            "call_oi": 45827,
-            "put_oi": 107998
-          },
-          {
-            "strike": 700.0,
-            "net_gex": -940790882,
-            "call_oi": 29063,
-            "put_oi": 193756
-          },
-          {
             "strike": 725.0,
-            "net_gex": 634120827,
+            "net_gex": 2058382847,
             "call_oi": 109945,
             "put_oi": 46906
           },
           {
+            "strike": 727.0,
+            "net_gex": 1186795508,
+            "call_oi": 34909,
+            "put_oi": 7763
+          },
+          {
+            "strike": 728.0,
+            "net_gex": 937489420,
+            "call_oi": 32131,
+            "put_oi": 13578
+          },
+          {
             "strike": 750.0,
-            "net_gex": 539378397,
+            "net_gex": 824267970,
             "call_oi": 246946,
             "put_oi": 52736
           },
           {
-            "strike": 695.0,
-            "net_gex": -469669682,
-            "call_oi": 9131,
-            "put_oi": 128345
+            "strike": 726.0,
+            "net_gex": 754568780,
+            "call_oi": 26506,
+            "put_oi": 10149
           },
           {
-            "strike": 690.0,
-            "net_gex": -433925314,
-            "call_oi": 8436,
-            "put_oi": 137029
+            "strike": 700.0,
+            "net_gex": -502116609,
+            "call_oi": 29063,
+            "put_oi": 193756
           }
         ]
       },
-      "flagged_count": 19,
-      "flagged_call_premium": 176892146,
-      "flagged_put_premium": 9448120,
+      "flagged_count": 33,
+      "flagged_call_premium": 60480758,
+      "flagged_put_premium": 65428324,
       "ok": true,
       "slug": "spx",
       "name": "S&P 500 ETF",
       "min_premium": 1000000,
       "flagged": [
         {
-          "expiry": "2027-01-15",
-          "type": "call",
-          "strike": 180.0,
-          "volume": 577,
-          "open_interest": 0,
-          "ratio": null,
-          "price": 537.52,
-          "premium": 31014904,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "call",
-          "strike": 350.0,
-          "volume": 726,
-          "open_interest": 22,
-          "ratio": 33.0,
-          "price": 369.2,
-          "premium": 26803920,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "call",
-          "strike": 575.0,
-          "volume": 1540,
-          "open_interest": 1,
-          "ratio": 1540.0,
-          "price": 142.7,
-          "premium": 21975800,
-          "iv": 0.4354,
-          "dte": 13
-        },
-        {
-          "expiry": "2026-12-29",
-          "type": "call",
-          "strike": 715.0,
-          "volume": 18994,
-          "open_interest": 3436,
-          "ratio": 5.5,
-          "price": 9.76,
-          "premium": 18538144,
-          "iv": 0.1581,
-          "dte": 11
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "call",
-          "strike": 570.0,
-          "volume": 1138,
-          "open_interest": 0,
-          "ratio": null,
-          "price": 147.94,
-          "premium": 16835572,
-          "iv": 0.0,
-          "dte": 13
-        },
-        {
-          "expiry": "2026-12-29",
-          "type": "call",
-          "strike": 722.0,
-          "volume": 18392,
-          "open_interest": 2703,
-          "ratio": 6.8,
-          "price": 5.64,
-          "premium": 10373088,
-          "iv": 0.1491,
-          "dte": 11
-        },
-        {
-          "expiry": "2026-12-28",
-          "type": "call",
-          "strike": 715.0,
-          "volume": 11569,
-          "open_interest": 1612,
-          "ratio": 7.2,
-          "price": 8.55,
-          "premium": 9891495,
-          "iv": 0.1533,
-          "dte": 10
-        },
-        {
-          "expiry": "2026-12-30",
-          "type": "call",
-          "strike": 717.0,
-          "volume": 9194,
-          "open_interest": 2280,
-          "ratio": 4.0,
-          "price": 9.04,
-          "premium": 8311376,
-          "iv": 0.1628,
-          "dte": 12
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "call",
-          "strike": 605.0,
-          "volume": 698,
-          "open_interest": 15,
-          "ratio": 46.5,
-          "price": 113.33,
-          "premium": 7910434,
-          "iv": 0.3749,
-          "dte": 13
+          "expiry": "2028-12-15",
+          "type": "put",
+          "strike": 865.0,
+          "volume": 898,
+          "open_interest": 20,
+          "ratio": 44.9,
+          "price": 136.88,
+          "premium": 12291824,
+          "iv": 0.1614,
+          "dte": 728
         },
         {
           "expiry": "2027-05-28",
           "type": "put",
-          "strike": 685.0,
-          "volume": 2400,
-          "open_interest": 674,
-          "ratio": 3.6,
-          "price": 20.97,
-          "premium": 5032800,
-          "iv": 0.2111,
+          "strike": 780.0,
+          "volume": 2151,
+          "open_interest": 1,
+          "ratio": 2151.0,
+          "price": 56.97,
+          "premium": 12254247,
+          "iv": 0.1445,
           "dte": 161
+        },
+        {
+          "expiry": "2027-04-30",
+          "type": "call",
+          "strike": 775.0,
+          "volume": 9077,
+          "open_interest": 272,
+          "ratio": 33.4,
+          "price": 11.64,
+          "premium": 10565628,
+          "iv": 0.1417,
+          "dte": 133
+        },
+        {
+          "expiry": "2027-03-31",
+          "type": "call",
+          "strike": 765.0,
+          "volume": 9121,
+          "open_interest": 2259,
+          "ratio": 4.0,
+          "price": 10.2,
+          "premium": 9303420,
+          "iv": 0.1384,
+          "dte": 103
+        },
+        {
+          "expiry": "2028-12-15",
+          "type": "put",
+          "strike": 870.0,
+          "volume": 570,
+          "open_interest": 63,
+          "ratio": 9.0,
+          "price": 142.63,
+          "premium": 8129910,
+          "iv": 0.1648,
+          "dte": 728
+        },
+        {
+          "expiry": "2027-05-21",
+          "type": "put",
+          "strike": 780.0,
+          "volume": 1128,
+          "open_interest": 4,
+          "ratio": 282.0,
+          "price": 55.53,
+          "premium": 6263784,
+          "iv": 0.1426,
+          "dte": 154
+        },
+        {
+          "expiry": "2027-05-21",
+          "type": "call",
+          "strike": 780.0,
+          "volume": 4611,
+          "open_interest": 153,
+          "ratio": 30.1,
+          "price": 12.91,
+          "premium": 5952801,
+          "iv": 0.144,
+          "dte": 154
+        },
+        {
+          "expiry": "2027-03-31",
+          "type": "call",
+          "strike": 775.0,
+          "volume": 7418,
+          "open_interest": 675,
+          "ratio": 11.0,
+          "price": 7.21,
+          "premium": 5348378,
+          "iv": 0.1336,
+          "dte": 103
+        },
+        {
+          "expiry": "2027-05-28",
+          "type": "call",
+          "strike": 790.0,
+          "volume": 4550,
+          "open_interest": 375,
+          "ratio": 12.1,
+          "price": 10.65,
+          "premium": 4845750,
+          "iv": 0.1405,
+          "dte": 161
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "put",
+          "strike": 684.0,
+          "volume": 16261,
+          "open_interest": 331,
+          "ratio": 49.1,
+          "price": 2.96,
+          "premium": 4813256,
+          "iv": 0.2096,
+          "dte": 28
         }
       ]
     },
     "QQQ": {
-      "price": 663.25,
-      "price_change": -4.11,
-      "price_change_pct": -0.62,
-      "iv30": 24.25,
-      "iv30_change": 0.41,
-      "as_of": "2026-12-18 14:13:26",
-      "contracts": 12120,
+      "price": 674.87,
+      "price_change": 7.48,
+      "price_change_pct": 1.12,
+      "iv30": 20.49,
+      "iv30_change": -3.35,
+      "as_of": "2026-12-18 18:15:34",
+      "contracts": 11734,
       "total_call_oi": 7448528,
       "total_put_oi": 8265737,
-      "total_call_vol": 1606426,
-      "total_put_vol": 2177482,
+      "total_call_vol": 3235943,
+      "total_put_vol": 2922459,
       "put_call_oi_ratio": 1.11,
-      "put_call_vol_ratio": 1.36,
+      "put_call_vol_ratio": 0.9,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 663.0,
-          "straddle": 15.82,
-          "expected_move": 13.45,
-          "expected_move_pct": 2.03,
-          "upper": 676.7,
-          "lower": 649.8,
-          "atm_iv": 24.7
+          "atm_strike": 675.0,
+          "straddle": 11.7,
+          "expected_move": 9.94,
+          "expected_move_pct": 1.47,
+          "upper": 684.82,
+          "lower": 664.92,
+          "atm_iv": 18.1
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 665.0,
-          "straddle": 35.39,
-          "expected_move": 30.08,
-          "expected_move_pct": 4.54,
-          "upper": 693.33,
-          "lower": 633.17,
-          "atm_iv": 23.8
+          "atm_strike": 675.0,
+          "straddle": 31.06,
+          "expected_move": 26.4,
+          "expected_move_pct": 3.91,
+          "upper": 701.27,
+          "lower": 648.47,
+          "atm_iv": 20.6
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-26",
           "dte": 70,
-          "atm_strike": 663.0,
-          "straddle": 58.49,
-          "expected_move": 49.72,
-          "expected_move_pct": 7.5,
-          "upper": 712.97,
-          "lower": 613.53,
-          "atm_iv": 25.0
+          "atm_strike": 675.0,
+          "straddle": 53.59,
+          "expected_move": 45.55,
+          "expected_move_pct": 6.75,
+          "upper": 720.42,
+          "lower": 629.32,
+          "atm_iv": 22.5
         }
       ],
       "walls": {
@@ -342,12 +342,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 700.0,
           "oi": 209654,
-          "vol": 64415
+          "vol": 41491
         },
         "put_wall": {
           "strike": 600.0,
           "oi": 207101,
-          "vol": 84516
+          "vol": 26756
         },
         "max_pain": 655.0,
         "top_call_oi": [
@@ -396,127 +396,223 @@ window.OPTIONS_DATA = {
         ],
         "gamma_walls": [
           {
-            "strike": 670.0,
-            "net_gex": 866492153,
-            "call_oi": 119346,
-            "put_oi": 34363
-          },
-          {
             "strike": 680.0,
-            "net_gex": 539707973,
+            "net_gex": 1554324317,
             "call_oi": 185222,
             "put_oi": 59100
           },
           {
             "strike": 675.0,
-            "net_gex": 334173410,
+            "net_gex": 1231129506,
             "call_oi": 78796,
             "put_oi": 28518
           },
           {
-            "strike": 664.0,
-            "net_gex": -327543668,
-            "call_oi": 8385,
-            "put_oi": 24533
+            "strike": 670.0,
+            "net_gex": 1215066849,
+            "call_oi": 119346,
+            "put_oi": 34363
           },
           {
-            "strike": 640.0,
-            "net_gex": -257427126,
-            "call_oi": 50606,
-            "put_oi": 132094
+            "strike": 677.0,
+            "net_gex": 504935428,
+            "call_oi": 14956,
+            "put_oi": 611
           },
           {
-            "strike": 630.0,
-            "net_gex": -247973355,
-            "call_oi": 30773,
-            "put_oi": 145793
+            "strike": 678.0,
+            "net_gex": 381532064,
+            "call_oi": 13112,
+            "put_oi": 932
+          },
+          {
+            "strike": 685.0,
+            "net_gex": 368498648,
+            "call_oi": 74363,
+            "put_oi": 9761
           }
         ]
       },
-      "flagged_count": 2,
-      "flagged_call_premium": 7216637,
-      "flagged_put_premium": 0,
+      "flagged_count": 12,
+      "flagged_call_premium": 19858824,
+      "flagged_put_premium": 15615057,
       "ok": true,
       "slug": "nasdaq",
       "name": "Nasdaq-100 ETF",
       "min_premium": 1000000,
       "flagged": [
         {
-          "expiry": "2028-03-17",
-          "type": "call",
+          "expiry": "2027-09-17",
+          "type": "put",
           "strike": 780.0,
-          "volume": 1031,
-          "open_interest": 236,
-          "ratio": 4.4,
-          "price": 38.17,
-          "premium": 3935327,
-          "iv": 0.2273,
-          "dte": 455
+          "volume": 684,
+          "open_interest": 159,
+          "ratio": 4.3,
+          "price": 110.27,
+          "premium": 7542468,
+          "iv": 0.2153,
+          "dte": 273
         },
         {
           "expiry": "2028-03-17",
           "type": "call",
           "strike": 775.0,
-          "volume": 810,
+          "volume": 995,
           "open_interest": 175,
-          "ratio": 4.6,
-          "price": 40.51,
-          "premium": 3281310,
-          "iv": 0.2282,
+          "ratio": 5.7,
+          "price": 45.75,
+          "premium": 4552125,
+          "iv": 0.2221,
           "dte": 455
+        },
+        {
+          "expiry": "2027-01-22",
+          "type": "call",
+          "strike": 660.0,
+          "volume": 1584,
+          "open_interest": 390,
+          "ratio": 4.1,
+          "price": 28.6,
+          "premium": 4530240,
+          "iv": 0.2233,
+          "dte": 35
+        },
+        {
+          "expiry": "2027-01-22",
+          "type": "call",
+          "strike": 661.0,
+          "volume": 1521,
+          "open_interest": 113,
+          "ratio": 13.5,
+          "price": 27.94,
+          "premium": 4249674,
+          "iv": 0.2222,
+          "dte": 35
+        },
+        {
+          "expiry": "2027-04-16",
+          "type": "put",
+          "strike": 625.0,
+          "volume": 1511,
+          "open_interest": 424,
+          "ratio": 3.6,
+          "price": 17.51,
+          "premium": 2645761,
+          "iv": 0.2723,
+          "dte": 119
+        },
+        {
+          "expiry": "2027-01-08",
+          "type": "put",
+          "strike": 660.0,
+          "volume": 3148,
+          "open_interest": 420,
+          "ratio": 7.5,
+          "price": 8.1,
+          "premium": 2549880,
+          "iv": 0.2192,
+          "dte": 21
+        },
+        {
+          "expiry": "2028-03-17",
+          "type": "call",
+          "strike": 895.0,
+          "volume": 1492,
+          "open_interest": 103,
+          "ratio": 14.5,
+          "price": 14.13,
+          "premium": 2108196,
+          "iv": 0.2009,
+          "dte": 455
+        },
+        {
+          "expiry": "2027-04-16",
+          "type": "put",
+          "strike": 675.0,
+          "volume": 541,
+          "open_interest": 35,
+          "ratio": 15.5,
+          "price": 33.08,
+          "premium": 1789628,
+          "iv": 0.2369,
+          "dte": 119
+        },
+        {
+          "expiry": "2028-03-17",
+          "type": "call",
+          "strike": 890.0,
+          "volume": 1021,
+          "open_interest": 324,
+          "ratio": 3.2,
+          "price": 15.41,
+          "premium": 1573361,
+          "iv": 0.201,
+          "dte": 455
+        },
+        {
+          "expiry": "2027-09-17",
+          "type": "call",
+          "strike": 930.0,
+          "volume": 5359,
+          "open_interest": 551,
+          "ratio": 9.7,
+          "price": 2.86,
+          "premium": 1532674,
+          "iv": 0.2023,
+          "dte": 273
         }
       ]
     },
     "IWM": {
-      "price": 264.82,
-      "price_change": -0.13,
-      "price_change_pct": -0.05,
-      "iv30": 18.69,
-      "iv30_change": 0.06,
-      "as_of": "2026-12-18 14:13:22",
-      "contracts": 6308,
+      "price": 266.8299,
+      "price_change": 1.91,
+      "price_change_pct": 0.72,
+      "iv30": 16.66,
+      "iv30_change": -1.97,
+      "as_of": "2026-12-18 18:14:31",
+      "contracts": 6142,
       "total_call_oi": 3386306,
       "total_put_oi": 7109337,
-      "total_call_vol": 345230,
-      "total_put_vol": 895012,
+      "total_call_vol": 605795,
+      "total_put_vol": 613025,
       "put_call_oi_ratio": 2.1,
-      "put_call_vol_ratio": 2.59,
+      "put_call_vol_ratio": 1.01,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 265.0,
-          "straddle": 4.53,
-          "expected_move": 3.85,
-          "expected_move_pct": 1.45,
-          "upper": 268.67,
-          "lower": 260.97,
-          "atm_iv": 17.7
+          "atm_strike": 267.0,
+          "straddle": 3.5,
+          "expected_move": 2.98,
+          "expected_move_pct": 1.11,
+          "upper": 269.8,
+          "lower": 263.85,
+          "atm_iv": 13.8
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 265.0,
-          "straddle": 11.24,
-          "expected_move": 9.55,
-          "expected_move_pct": 3.61,
-          "upper": 274.37,
-          "lower": 255.27,
-          "atm_iv": 18.9
+          "atm_strike": 267.0,
+          "straddle": 10.04,
+          "expected_move": 8.53,
+          "expected_move_pct": 3.2,
+          "upper": 275.36,
+          "lower": 258.3,
+          "atm_iv": 16.8
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 63,
-          "atm_strike": 265.0,
-          "straddle": 17.39,
-          "expected_move": 14.78,
-          "expected_move_pct": 5.58,
-          "upper": 279.6,
-          "lower": 250.04,
-          "atm_iv": 19.6
+          "atm_strike": 267.0,
+          "straddle": 16.27,
+          "expected_move": 13.83,
+          "expected_move_pct": 5.18,
+          "upper": 280.66,
+          "lower": 253.0,
+          "atm_iv": 18.2
         }
       ],
       "walls": {
@@ -524,12 +620,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 300.0,
           "oi": 132564,
-          "vol": 170
+          "vol": 163
         },
         "put_wall": {
           "strike": 250.0,
           "oi": 258682,
-          "vol": 37281
+          "vol": 3404
         },
         "max_pain": 267.0,
         "top_call_oi": [
@@ -578,126 +674,222 @@ window.OPTIONS_DATA = {
         ],
         "gamma_walls": [
           {
+            "strike": 267.0,
+            "net_gex": -386296931,
+            "call_oi": 37442,
+            "put_oi": 47816
+          },
+          {
+            "strike": 266.0,
+            "net_gex": -251524101,
+            "call_oi": 15595,
+            "put_oi": 26102
+          },
+          {
             "strike": 260.0,
-            "net_gex": -433996662,
+            "net_gex": -240025749,
             "call_oi": 44719,
             "put_oi": 222151
           },
           {
             "strike": 265.0,
-            "net_gex": -269991167,
+            "net_gex": -214264540,
             "call_oi": 77877,
             "put_oi": 121723
           },
           {
-            "strike": 263.0,
-            "net_gex": -254378242,
-            "call_oi": 11077,
-            "put_oi": 48698
-          },
-          {
             "strike": 255.0,
-            "net_gex": -254357414,
+            "net_gex": -186100919,
             "call_oi": 10353,
             "put_oi": 232386
           },
           {
-            "strike": 264.0,
-            "net_gex": -239537585,
-            "call_oi": 15930,
-            "put_oi": 39413
-          },
-          {
-            "strike": 262.0,
-            "net_gex": -236618607,
-            "call_oi": 13659,
-            "put_oi": 58753
+            "strike": 268.0,
+            "net_gex": -172546079,
+            "call_oi": 13956,
+            "put_oi": 23341
           }
         ]
       },
-      "flagged_count": 2,
-      "flagged_call_premium": 0,
-      "flagged_put_premium": 8316716,
+      "flagged_count": 11,
+      "flagged_call_premium": 946570,
+      "flagged_put_premium": 12960227,
       "ok": true,
       "slug": "russell",
       "name": "Russell 2000 ETF",
       "min_premium": 500000,
       "flagged": [
         {
-          "expiry": "2026-12-31",
+          "expiry": "2027-10-15",
           "type": "put",
-          "strike": 290.0,
-          "volume": 2091,
-          "open_interest": 661,
-          "ratio": 3.2,
-          "price": 24.84,
-          "premium": 5194044,
-          "iv": 0.2182,
-          "dte": 13
+          "strike": 200.0,
+          "volume": 7431,
+          "open_interest": 2165,
+          "ratio": 3.4,
+          "price": 3.4,
+          "premium": 2526540,
+          "iv": 0.2931,
+          "dte": 301
+        },
+        {
+          "expiry": "2027-09-30",
+          "type": "put",
+          "strike": 200.0,
+          "volume": 7313,
+          "open_interest": 1806,
+          "ratio": 4.0,
+          "price": 3.19,
+          "premium": 2332847,
+          "iv": 0.2938,
+          "dte": 286
         },
         {
           "expiry": "2027-01-15",
           "type": "put",
-          "strike": 305.0,
-          "volume": 784,
-          "open_interest": 261,
-          "ratio": 3.0,
-          "price": 39.83,
-          "premium": 3122672,
-          "iv": 0.2747,
+          "strike": 254.0,
+          "volume": 12100,
+          "open_interest": 512,
+          "ratio": 23.6,
+          "price": 1.43,
+          "premium": 1730300,
+          "iv": 0.2087,
+          "dte": 28
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "put",
+          "strike": 253.0,
+          "volume": 12086,
+          "open_interest": 622,
+          "ratio": 19.4,
+          "price": 1.2,
+          "premium": 1450320,
+          "iv": 0.2122,
+          "dte": 28
+        },
+        {
+          "expiry": "2028-12-15",
+          "type": "put",
+          "strike": 245.0,
+          "volume": 657,
+          "open_interest": 28,
+          "ratio": 23.5,
+          "price": 16.99,
+          "premium": 1116243,
+          "iv": 0.2344,
+          "dte": 728
+        },
+        {
+          "expiry": "2027-01-29",
+          "type": "put",
+          "strike": 260.0,
+          "volume": 3025,
+          "open_interest": 162,
+          "ratio": 18.7,
+          "price": 3.66,
+          "premium": 1107150,
+          "iv": 0.1929,
+          "dte": 42
+        },
+        {
+          "expiry": "2027-01-29",
+          "type": "call",
+          "strike": 264.0,
+          "volume": 1030,
+          "open_interest": 179,
+          "ratio": 5.8,
+          "price": 9.19,
+          "premium": 946570,
+          "iv": 0.1835,
+          "dte": 42
+        },
+        {
+          "expiry": "2027-01-29",
+          "type": "put",
+          "strike": 273.0,
+          "volume": 909,
+          "open_interest": 49,
+          "ratio": 18.6,
+          "price": 8.49,
+          "premium": 771741,
+          "iv": 0.1635,
+          "dte": 42
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "put",
+          "strike": 268.0,
+          "volume": 1517,
+          "open_interest": 85,
+          "ratio": 17.8,
+          "price": 5.0,
+          "premium": 758500,
+          "iv": 0.166,
+          "dte": 28
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "put",
+          "strike": 267.0,
+          "volume": 1354,
+          "open_interest": 237,
+          "ratio": 5.7,
+          "price": 4.65,
+          "premium": 629610,
+          "iv": 0.1684,
           "dte": 28
         }
       ]
     },
     "GLD": {
-      "price": 333.31,
-      "price_change": -5.92,
-      "price_change_pct": -1.75,
-      "iv30": 25.01,
-      "iv30_change": -0.07,
-      "as_of": "2026-12-18 14:13:27",
-      "contracts": 7878,
+      "price": 334.95,
+      "price_change": -4.24,
+      "price_change_pct": -1.25,
+      "iv30": 24.88,
+      "iv30_change": -0.2,
+      "as_of": "2026-12-18 18:15:36",
+      "contracts": 7616,
       "total_call_oi": 3730340,
       "total_put_oi": 1506233,
-      "total_call_vol": 103313,
-      "total_put_vol": 144165,
+      "total_call_vol": 127199,
+      "total_put_vol": 56593,
       "put_call_oi_ratio": 0.4,
-      "put_call_vol_ratio": 1.4,
+      "put_call_vol_ratio": 0.44,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 333.0,
-          "straddle": 7.9,
-          "expected_move": 6.71,
-          "expected_move_pct": 2.01,
-          "upper": 340.02,
-          "lower": 326.6,
-          "atm_iv": 24.6
+          "atm_strike": 335.0,
+          "straddle": 7.25,
+          "expected_move": 6.16,
+          "expected_move_pct": 1.84,
+          "upper": 341.11,
+          "lower": 328.79,
+          "atm_iv": 22.8
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 333.0,
-          "straddle": 18.73,
-          "expected_move": 15.92,
-          "expected_move_pct": 4.78,
-          "upper": 349.23,
-          "lower": 317.39,
-          "atm_iv": 25.2
+          "atm_strike": 335.0,
+          "straddle": 18.65,
+          "expected_move": 15.85,
+          "expected_move_pct": 4.73,
+          "upper": 350.8,
+          "lower": 319.1,
+          "atm_iv": 25.0
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 63,
           "atm_strike": 335.0,
-          "straddle": 27.73,
-          "expected_move": 23.57,
-          "expected_move_pct": 7.07,
-          "upper": 356.88,
-          "lower": 309.74,
+          "straddle": 27.8,
+          "expected_move": 23.63,
+          "expected_move_pct": 7.05,
+          "upper": 358.58,
+          "lower": 311.32,
           "atm_iv": 24.9
         }
       ],
@@ -706,12 +898,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 450.0,
           "oi": 154124,
-          "vol": 115
+          "vol": 56
         },
         "put_wall": {
           "strike": 330.0,
           "oi": 87411,
-          "vol": 5046
+          "vol": 4921
         },
         "max_pain": 350.0,
         "top_call_oi": [
@@ -761,210 +953,114 @@ window.OPTIONS_DATA = {
         "gamma_walls": [
           {
             "strike": 335.0,
-            "net_gex": -192631484,
+            "net_gex": -286305601,
             "call_oi": 4707,
             "put_oi": 81797
           },
           {
             "strike": 330.0,
-            "net_gex": -183874999,
+            "net_gex": -155669311,
             "call_oi": 7953,
             "put_oi": 87411
           },
           {
+            "strike": 334.0,
+            "net_gex": -50958906,
+            "call_oi": 1960,
+            "put_oi": 5434
+          },
+          {
             "strike": 320.0,
-            "net_gex": -52779854,
+            "net_gex": -48807174,
             "call_oi": 6181,
             "put_oi": 44533
           },
           {
             "strike": 355.0,
-            "net_gex": -42947009,
+            "net_gex": -45599821,
             "call_oi": 17680,
             "put_oi": 37541
           },
           {
-            "strike": 334.0,
-            "net_gex": -28091978,
-            "call_oi": 1960,
-            "put_oi": 5434
-          },
-          {
             "strike": 353.0,
-            "net_gex": 23320213,
+            "net_gex": 25046966,
             "call_oi": 20464,
             "put_oi": 730
           }
         ]
       },
-      "flagged_count": 9,
-      "flagged_call_premium": 0,
-      "flagged_put_premium": 358048826,
+      "flagged_count": 1,
+      "flagged_call_premium": 6246735,
+      "flagged_put_premium": 0,
       "ok": true,
       "slug": "xauusd",
       "name": "Gold ETF",
       "min_premium": 250000,
       "flagged": [
         {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 425.0,
-          "volume": 20790,
-          "open_interest": 3686,
-          "ratio": 5.6,
-          "price": 86.2,
-          "premium": 179209800,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 400.0,
-          "volume": 9233,
-          "open_interest": 2689,
-          "ratio": 3.4,
-          "price": 61.8,
-          "premium": 57059940,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "put",
-          "strike": 400.0,
-          "volume": 8192,
-          "open_interest": 1521,
-          "ratio": 5.4,
-          "price": 60.7,
-          "premium": 49725440,
-          "iv": 0.0,
-          "dte": 13
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 475.0,
-          "volume": 1445,
-          "open_interest": 250,
-          "ratio": 5.8,
-          "price": 136.05,
-          "premium": 19659225,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 395.0,
-          "volume": 3546,
-          "open_interest": 775,
-          "ratio": 4.6,
-          "price": 54.81,
-          "premium": 19435626,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
+          "expiry": "2027-09-17",
+          "type": "call",
           "strike": 420.0,
-          "volume": 1155,
-          "open_interest": 190,
-          "ratio": 6.1,
-          "price": 81.3,
-          "premium": 9390150,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 390.0,
-          "volume": 1670,
-          "open_interest": 394,
-          "ratio": 4.2,
-          "price": 50.2,
-          "premium": 8383400,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 405.0,
-          "volume": 1270,
-          "open_interest": 361,
-          "ratio": 3.5,
-          "price": 64.2,
-          "premium": 8153400,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 430.0,
-          "volume": 787,
-          "open_interest": 120,
-          "ratio": 6.6,
-          "price": 89.35,
-          "premium": 7031845,
-          "iv": 0.0,
-          "dte": 28
+          "volume": 7205,
+          "open_interest": 1853,
+          "ratio": 3.9,
+          "price": 8.67,
+          "premium": 6246735,
+          "iv": 0.256,
+          "dte": 273
         }
       ]
     },
     "USO": {
-      "price": 136.35,
-      "price_change": 0.32,
-      "price_change_pct": 0.23,
-      "iv30": 36.18,
-      "iv30_change": 0.09,
-      "as_of": "2026-12-18 14:13:23",
+      "price": 136.86,
+      "price_change": 0.84,
+      "price_change_pct": 0.62,
+      "iv30": 34.3,
+      "iv30_change": -1.8,
+      "as_of": "2026-12-18 18:15:32",
       "contracts": 5534,
       "total_call_oi": 659518,
       "total_put_oi": 796279,
-      "total_call_vol": 92953,
-      "total_put_vol": 68154,
+      "total_call_vol": 40274,
+      "total_put_vol": 22862,
       "put_call_oi_ratio": 1.21,
-      "put_call_vol_ratio": 0.73,
+      "put_call_vol_ratio": 0.57,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 136.0,
-          "straddle": 4.78,
-          "expected_move": 4.06,
-          "expected_move_pct": 2.98,
-          "upper": 140.41,
-          "lower": 132.29,
-          "atm_iv": 34.2
+          "atm_strike": 137.0,
+          "straddle": 3.99,
+          "expected_move": 3.39,
+          "expected_move_pct": 2.48,
+          "upper": 140.25,
+          "lower": 133.47,
+          "atm_iv": 30.7
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 136.0,
-          "straddle": 11.0,
-          "expected_move": 9.35,
-          "expected_move_pct": 6.86,
-          "upper": 145.7,
-          "lower": 127.0,
-          "atm_iv": 36.0
+          "atm_strike": 137.0,
+          "straddle": 10.27,
+          "expected_move": 8.73,
+          "expected_move_pct": 6.38,
+          "upper": 145.59,
+          "lower": 128.13,
+          "atm_iv": 34.0
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 63,
-          "atm_strike": 136.0,
-          "straddle": 17.3,
-          "expected_move": 14.71,
-          "expected_move_pct": 10.78,
-          "upper": 151.06,
-          "lower": 121.64,
-          "atm_iv": 38.2
+          "atm_strike": 137.0,
+          "straddle": 16.88,
+          "expected_move": 14.34,
+          "expected_move_pct": 10.48,
+          "upper": 151.2,
+          "lower": 122.52,
+          "atm_iv": 37.2
         }
       ],
       "walls": {
@@ -972,12 +1068,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 144.0,
           "oi": 21327,
-          "vol": 173
+          "vol": 1854
         },
         "put_wall": {
           "strike": 120.0,
           "oi": 31663,
-          "vol": 18216
+          "vol": 301
         },
         "max_pain": 130.0,
         "top_call_oi": [
@@ -1026,102 +1122,175 @@ window.OPTIONS_DATA = {
         ],
         "gamma_walls": [
           {
-            "strike": 144.0,
-            "net_gex": 9458241,
-            "call_oi": 21327,
-            "put_oi": 375
-          },
-          {
             "strike": 138.0,
-            "net_gex": 8204352,
+            "net_gex": 11750009,
             "call_oi": 7776,
             "put_oi": 1451
           },
           {
-            "strike": 145.0,
-            "net_gex": 6380042,
-            "call_oi": 20917,
-            "put_oi": 2282
+            "strike": 144.0,
+            "net_gex": 9919540,
+            "call_oi": 21327,
+            "put_oi": 375
           },
           {
             "strike": 136.0,
-            "net_gex": 4729755,
+            "net_gex": 8695100,
             "call_oi": 4184,
             "put_oi": 2144
           },
           {
-            "strike": 150.0,
-            "net_gex": 4420998,
-            "call_oi": 17502,
-            "put_oi": 2326
+            "strike": 137.0,
+            "net_gex": 6409199,
+            "call_oi": 2074,
+            "put_oi": 1339
           },
           {
-            "strike": 140.0,
-            "net_gex": 4044596,
-            "call_oi": 10425,
-            "put_oi": 6073
+            "strike": 145.0,
+            "net_gex": 5478012,
+            "call_oi": 20917,
+            "put_oi": 2282
+          },
+          {
+            "strike": 150.0,
+            "net_gex": 4463599,
+            "call_oi": 17502,
+            "put_oi": 2326
           }
         ]
       },
-      "flagged_count": 0,
-      "flagged_call_premium": 0,
-      "flagged_put_premium": 0,
+      "flagged_count": 6,
+      "flagged_call_premium": 730032,
+      "flagged_put_premium": 839955,
       "ok": true,
       "slug": "oil",
       "name": "WTI Crude Oil ETF",
       "min_premium": 100000,
-      "flagged": []
+      "flagged": [
+        {
+          "expiry": "2027-01-29",
+          "type": "put",
+          "strike": 122.0,
+          "volume": 2647,
+          "open_interest": 9,
+          "ratio": 294.1,
+          "price": 1.59,
+          "premium": 420873,
+          "iv": 0.3736,
+          "dte": 42
+        },
+        {
+          "expiry": "2027-01-29",
+          "type": "call",
+          "strike": 160.0,
+          "volume": 2669,
+          "open_interest": 308,
+          "ratio": 8.7,
+          "price": 1.37,
+          "premium": 365653,
+          "iv": 0.41,
+          "dte": 42
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "put",
+          "strike": 124.0,
+          "volume": 2630,
+          "open_interest": 615,
+          "ratio": 4.3,
+          "price": 1.11,
+          "premium": 291930,
+          "iv": 0.3609,
+          "dte": 28
+        },
+        {
+          "expiry": "2027-01-15",
+          "type": "call",
+          "strike": 156.0,
+          "volume": 2628,
+          "open_interest": 263,
+          "ratio": 10.0,
+          "price": 0.89,
+          "premium": 233892,
+          "iv": 0.3921,
+          "dte": 28
+        },
+        {
+          "expiry": "2026-12-31",
+          "type": "call",
+          "strike": 150.0,
+          "volume": 2663,
+          "open_interest": 760,
+          "ratio": 3.5,
+          "price": 0.49,
+          "premium": 130487,
+          "iv": 0.3748,
+          "dte": 13
+        },
+        {
+          "expiry": "2026-12-31",
+          "type": "put",
+          "strike": 126.0,
+          "volume": 2649,
+          "open_interest": 153,
+          "ratio": 17.3,
+          "price": 0.48,
+          "premium": 127152,
+          "iv": 0.3525,
+          "dte": 13
+        }
+      ]
     },
     "SLV": {
-      "price": 38.1989,
-      "price_change": -1.09,
-      "price_change_pct": -2.77,
-      "iv30": 46.81,
-      "iv30_change": -0.06,
-      "as_of": "2026-12-18 14:13:20",
+      "price": 38.755,
+      "price_change": -0.54,
+      "price_change_pct": -1.36,
+      "iv30": 44.91,
+      "iv30_change": -1.96,
+      "as_of": "2026-12-18 18:15:29",
       "contracts": 4796,
       "total_call_oi": 4496277,
       "total_put_oi": 1595263,
-      "total_call_vol": 210318,
-      "total_put_vol": 168485,
+      "total_call_vol": 152856,
+      "total_put_vol": 77511,
       "put_call_oi_ratio": 0.35,
-      "put_call_vol_ratio": 0.8,
+      "put_call_vol_ratio": 0.51,
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
           "expiry": "2026-12-23",
           "dte": 5,
-          "atm_strike": 38.0,
-          "straddle": 2.18,
-          "expected_move": 1.86,
-          "expected_move_pct": 4.86,
-          "upper": 40.06,
-          "lower": 36.34,
-          "atm_iv": 49.0
+          "atm_strike": 39.0,
+          "straddle": 1.54,
+          "expected_move": 1.31,
+          "expected_move_pct": 3.39,
+          "upper": 40.07,
+          "lower": 37.44,
+          "atm_iv": 41.6
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-15",
           "dte": 28,
-          "atm_strike": 38.0,
-          "straddle": 4.27,
-          "expected_move": 3.63,
-          "expected_move_pct": 9.5,
-          "upper": 41.83,
-          "lower": 34.57,
-          "atm_iv": 47.6
+          "atm_strike": 39.0,
+          "straddle": 3.9,
+          "expected_move": 3.32,
+          "expected_move_pct": 8.55,
+          "upper": 42.07,
+          "lower": 35.44,
+          "atm_iv": 45.2
         },
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-02-19",
           "dte": 63,
-          "atm_strike": 38.0,
-          "straddle": 6.12,
-          "expected_move": 5.2,
-          "expected_move_pct": 13.61,
-          "upper": 43.4,
-          "lower": 33.0,
-          "atm_iv": 46.7
+          "atm_strike": 39.0,
+          "straddle": 5.79,
+          "expected_move": 4.93,
+          "expected_move_pct": 12.71,
+          "upper": 43.68,
+          "lower": 33.83,
+          "atm_iv": 45.0
         }
       ],
       "walls": {
@@ -1129,12 +1298,12 @@ window.OPTIONS_DATA = {
         "call_wall": {
           "strike": 60.0,
           "oi": 122376,
-          "vol": 1021
+          "vol": 565
         },
         "put_wall": {
           "strike": 35.0,
           "oi": 67813,
-          "vol": 3957
+          "vol": 12550
         },
         "max_pain": 42.0,
         "top_call_oi": [
@@ -1183,86 +1352,62 @@ window.OPTIONS_DATA = {
         ],
         "gamma_walls": [
           {
+            "strike": 39.0,
+            "net_gex": 11215341,
+            "call_oi": 26370,
+            "put_oi": 19681
+          },
+          {
             "strike": 40.0,
-            "net_gex": 9210603,
+            "net_gex": 7294320,
             "call_oi": 79076,
             "put_oi": 32731
           },
           {
             "strike": 43.5,
-            "net_gex": 5534169,
+            "net_gex": 5366833,
             "call_oi": 67060,
             "put_oi": 2145
           },
           {
-            "strike": 39.0,
-            "net_gex": 3419483,
-            "call_oi": 26370,
-            "put_oi": 19681
-          },
-          {
-            "strike": 43.0,
-            "net_gex": 2726329,
-            "call_oi": 43126,
-            "put_oi": 15978
-          },
-          {
             "strike": 36.5,
-            "net_gex": -2712024,
+            "net_gex": -3002230,
             "call_oi": 922,
             "put_oi": 30974
           },
           {
-            "strike": 41.0,
-            "net_gex": 2095484,
-            "call_oi": 23449,
-            "put_oi": 11160
+            "strike": 43.0,
+            "net_gex": 2624007,
+            "call_oi": 43126,
+            "put_oi": 15978
+          },
+          {
+            "strike": 35.0,
+            "net_gex": -1963394,
+            "call_oi": 25798,
+            "put_oi": 67813
           }
         ]
       },
-      "flagged_count": 3,
+      "flagged_count": 1,
       "flagged_call_premium": 0,
-      "flagged_put_premium": 89578807,
+      "flagged_put_premium": 178800,
       "ok": true,
       "slug": "xagusd",
       "name": "Silver ETF",
       "min_premium": 100000,
       "flagged": [
         {
-          "expiry": "2027-01-15",
+          "expiry": "2027-01-08",
           "type": "put",
-          "strike": 95.0,
-          "volume": 12028,
-          "open_interest": 4009,
-          "ratio": 3.0,
-          "price": 55.44,
-          "premium": 66683232,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2027-01-15",
-          "type": "put",
-          "strike": 70.0,
-          "volume": 7075,
-          "open_interest": 2356,
-          "ratio": 3.0,
-          "price": 30.85,
-          "premium": 21826375,
-          "iv": 0.0,
-          "dte": 28
-        },
-        {
-          "expiry": "2026-12-31",
-          "type": "put",
-          "strike": 53.0,
-          "volume": 792,
-          "open_interest": 165,
-          "ratio": 4.8,
-          "price": 13.5,
-          "premium": 1069200,
-          "iv": 0.0,
-          "dte": 13
+          "strike": 38.5,
+          "volume": 1192,
+          "open_interest": 329,
+          "ratio": 3.6,
+          "price": 1.5,
+          "premium": 178800,
+          "iv": 0.4477,
+          "dte": 21
         }
       ]
     }
