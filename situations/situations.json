@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 07:48",
+ "updated": "2026-12-18 15:41",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 34,
+ "count": 35,
  "situations": [
   {
    "ticker": "IREN",
@@ -310,6 +310,34 @@
    "price_at_flag": 2.74
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands (LSE:IMB) Stock May Be 37% Undervalued As Bid Interest Builds",
+   "title": "Altria and Japan Tobacco bid for Imperial Brands",
+   "summary": "Imperial Brands rejected £38/share cash offer from Altria and JTI; consortium must decide by 24 Dec 2026. Higher bid expected, or stock could fall back to pre-bid levels.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Improved bid accepted",
+     "probability": 0.6,
+     "move_pct": 10.5
+    },
+    {
+     "label": "Bid fails, stock retreats",
+     "probability": 0.4,
+     "move_pct": -14.4
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 0.5,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 47.37
+  },
+  {
    "ticker": "HOOD",
    "type": "regulatory",
    "source": "Robinhood Applies for US Federal Bank Charter to Expand Crypto Custody Services",
@@ -369,39 +397,6 @@
    "first_flagged": "2026-12-17",
    "last_seen": "2026-12-17",
    "price_at_flag": 42.4
-  },
-  {
-   "ticker": "BP",
-   "type": "regulatory",
-   "source": "Six Weeks That Will Decide Namibia's Oil Future",
-   "title": "Namibia oil future decision due in 6 weeks",
-   "summary": "Namibia is expected to decide on oil exploration permits within six weeks, affecting BP's prospects. The pending decision could move BP shares significantly.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Permits approved",
-     "probability": 0.4,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Permits denied",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Decision delayed",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.4,
-   "expected_move": -0.2,
-   "lean": "down",
-   "id": "BP:regulatory",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 41.33
   },
   {
    "ticker": "NBIS",
@@ -569,34 +564,6 @@
    "price_at_flag": 34.52
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Altria/Japan Tobacco bid for Imperial Brands with deadline Dec 24",
-   "summary": "Altria and Japan Tobacco have made three indicative proposals to acquire Imperial Brands, the latest at £38/share. The board rejected all, but a 'put-up or shut-up' deadline is Dec 24. Outcome will determine if a firm offer is made or bid withdrawn.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "Firm offer at increased price (likely accepted)",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Bid withdrawn, no deal",
-     "probability": 0.5,
-     "move_pct": -18.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.5,
-   "expected_move": -6.5,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 47.37
-  },
-  {
    "ticker": "AMAT",
    "type": "policy",
    "source": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
@@ -663,32 +630,70 @@
    "price_at_flag": 33.25
   },
   {
-   "ticker": "MO",
-   "type": "takeover",
-   "source": "Imperial Brands Rejects a Takeover Bid From Altria and Japan Tobacco",
-   "title": "Altria's bid for Imperial Brands",
-   "summary": "Altria, with Japan Tobacco, has made a £38/share offer for Imperial Brands. The board rejected it. The outcome of the bid will impact Altria's stock.",
-   "key_date": "2026-12-24",
+   "ticker": "PEP",
+   "type": "activist",
+   "source": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
+   "title": "Elliott Management pressures PepsiCo",
+   "summary": "Elliott Management is weighing board nominations at PepsiCo, pushing for changes. Activist campaign could lead to strategic shifts or spin-offs.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Deal completed",
-     "probability": 0.6,
-     "move_pct": -8.0
+     "label": "Elliott wins board seats, drives change",
+     "probability": 0.4,
+     "move_pct": 12.0
     },
     {
-     "label": "No deal",
+     "label": "Elliott settles with PepsiCo",
      "probability": 0.4,
-     "move_pct": 10.0
+     "move_pct": 5.0
+    },
+    {
+     "label": "Elliott fails or withdraws",
+     "probability": 0.2,
+     "move_pct": -5.0
     }
    ],
    "p_big": 0.4,
-   "p_up": 0.4,
-   "expected_move": -0.8,
+   "p_up": 0.8,
+   "expected_move": 5.8,
+   "lean": "up",
+   "id": "PEP:activist",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 136.47
+  },
+  {
+   "ticker": "285A",
+   "type": "results",
+   "source": "Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results",
+   "title": "Micron Earnings Impact on Memory Sector",
+   "summary": "Micron Technology reports earnings after close on Dec 18. Results and guidance could drive Kioxia stock significantly due to memory market correlation.",
+   "key_date": "2026-12-18",
+   "outcomes": [
+    {
+     "label": "Micron meets expectations",
+     "probability": 0.4,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Micron beats and raises guidance",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Micron misses and lowers guidance",
+     "probability": 0.3,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.3,
+   "expected_move": -2.4,
    "lean": "down",
-   "id": "MO:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 73.71
+   "id": "285A:results",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 59.92
   },
   {
    "ticker": "MU",
@@ -755,6 +760,39 @@
    "first_flagged": "2026-12-16",
    "last_seen": "2026-12-16",
    "price_at_flag": 41.94
+  },
+  {
+   "ticker": "BP",
+   "type": "regulatory",
+   "source": "Six Weeks That Will Decide Namibia's Oil Future",
+   "title": "Namibia Oil Future Decision",
+   "summary": "A decision on Namibia's oil development, involving BP's exploration blocks, is expected within six weeks. Outcome could significantly impact BP's production outlook.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Positive regulatory decision",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Negative or delayed decision",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Neutral outcome / no clear catalyst",
+     "probability": 0.3,
+     "move_pct": -2.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.4,
+   "expected_move": -0.4,
+   "lean": "down",
+   "id": "BP:regulatory",
+   "first_flagged": "2026-12-17",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 41.33
   },
   {
    "ticker": "NVDA",
@@ -917,39 +955,6 @@
    "price_at_flag": 1038.31
   },
   {
-   "ticker": "PEP",
-   "type": "activist",
-   "source": null,
-   "title": "Elliott ramps up pressure on PepsiCo, weighs board nominations",
-   "summary": "Activist investor Elliott Management is increasing pressure on PepsiCo and considering nominating directors to the board, which could lead to strategic changes or a shake-up.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "PepsiCo reaches settlement with Elliott",
-     "probability": 0.4,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Elliott gains board seats, pushes changes",
-     "probability": 0.35,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Elliott fails to secure board seats",
-     "probability": 0.25,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.75,
-   "expected_move": 2.8,
-   "lean": "up",
-   "id": "PEP:activist",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 136.47
-  },
-  {
    "ticker": "LINK",
    "type": "regulatory",
    "source": "Aave Risk Adviser Moves to Close Borrowing on Four Volatile Tokens",
@@ -976,6 +981,34 @@
    "first_flagged": "2026-12-17",
    "last_seen": "2026-12-17",
    "price_at_flag": 7.632653
+  },
+  {
+   "ticker": "MO",
+   "type": "takeover",
+   "source": "Altria's $37 Billion Bid: Dividend Covered, Stock At Risk",
+   "title": "Altria's bid for Imperial Brands outcome",
+   "summary": "Altria, with Japan Tobacco, made a £38/share bid for Imperial Brands. Deadline 24 Dec. Outcome may affect Altria's stock due to financing and strategic impact.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Bid succeeds",
+     "probability": 0.6,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Bid fails",
+     "probability": 0.4,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "MO:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-18",
+   "price_at_flag": 73.71
   },
   {
    "ticker": "WDC",

@@ -2726,5 +2726,16 @@
 "p_up": 0.5,
 "expected_move": 2.5,
 "lean": "either way"
+},
+{
+"id": "285A:results",
+"date": "2026-12-18",
+"ticker": "285A",
+"type": "results",
+"price_usd": 59.92,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": -2.4,
+"lean": "down"
 }
 ]
