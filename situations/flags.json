@@ -2737,5 +2737,38 @@
 "p_up": 0.3,
 "expected_move": -2.4,
 "lean": "down"
+},
+{
+"id": "MRNA:regulatory",
+"date": "2026-12-18",
+"ticker": "MRNA",
+"type": "regulatory",
+"price_usd": 241.09,
+"p_big": 1.0,
+"p_up": 0.7,
+"expected_move": 1.0,
+"lean": "up"
+},
+{
+"id": "NVO:product",
+"date": "2026-12-18",
+"ticker": "NVO",
+"type": "product",
+"price_usd": 38.6,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": -2.5,
+"lean": "down"
+},
+{
+"id": "BAC:legal",
+"date": "2026-12-18",
+"ticker": "BAC",
+"type": "legal",
+"price_usd": 46.77,
+"p_big": 0.4,
+"p_up": 0.6,
+"expected_move": -1.0,
+"lean": "up"
 }
 ]
