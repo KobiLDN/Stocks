@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-18T00:55:28Z",
+  "generated": "2026-12-18T14:14:14Z",
   "events": [
     {
       "date": "2026-12-15",
@@ -147,7 +147,7 @@ window.CALENDAR_DATA = {
     },
     {
       "date": "2026-12-18",
-      "time": "03:30",
+      "time": "02:53",
       "currency": "JPY",
       "event": "BOJ Policy Rate",
       "impact": "high",
@@ -159,7 +159,7 @@ window.CALENDAR_DATA = {
     },
     {
       "date": "2026-12-18",
-      "time": "03:30",
+      "time": "02:53",
       "currency": "JPY",
       "event": "Monetary Policy Statement",
       "impact": "high",

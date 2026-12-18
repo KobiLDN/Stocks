@@ -1,21 +1,21 @@
 window.PRICES_DATA_USDJPY = {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-18T00:54:21Z",
+  "generated": "2026-12-18T14:13:07Z",
   "date": "2026-12-18",
-  "price": 161.462,
-  "atr": 0.783,
-  "atr_pips": 78,
+  "price": 161.673,
+  "atr": 0.835,
+  "atr_pips": 84,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.19339e-05,
+  "pip_value": 6.18534e-05,
   "decimals": 3,
-  "ema50": 159.763,
-  "ema200": 158.714,
-  "rsi": 60.49,
-  "macd_line": 0.738045,
-  "macd_signal": 0.707918,
-  "macd_hist": 0.030127,
+  "ema50": 159.772,
+  "ema200": 158.716,
+  "rsi": 62.06,
+  "macd_line": 0.754806,
+  "macd_signal": 0.71127,
+  "macd_hist": 0.043536,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -33,9 +33,9 @@ window.PRICES_DATA_USDJPY = {
     },
     {
       "date": "2026-12-18",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
   "score": 5,
@@ -737,9 +737,9 @@ window.PRICES_DATA_USDJPY = {
     {
       "date": "2026-12-18",
       "open": 161.462,
-      "high": 161.632,
-      "low": 161.453,
-      "close": 161.462
+      "high": 161.695,
+      "low": 160.787,
+      "close": 161.673
     }
   ],
   "history": [
@@ -2055,8 +2055,8 @@ window.PRICES_DATA_USDJPY = {
     ],
     [
       "2026-12-18",
-      161.462,
-      0.783
+      161.673,
+      0.835
     ]
   ]
 };
