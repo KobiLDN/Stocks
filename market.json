@@ -1,30 +1,30 @@
 {
-  "updated": "2026-12-17 20:35",
+  "updated": "2026-12-18 07:35",
   "spy": {
-    "price": 717.65,
-    "change_1d": 3.09,
-    "change_1w": 2.01,
-    "change_1m": -2.02,
-    "change_ytd": 5.24,
-    "change_1y": 6.89
+    "price": 719.14,
+    "change_1d": 3.3,
+    "change_1w": 2.22,
+    "change_1m": -1.82,
+    "change_ytd": 5.46,
+    "change_1y": 7.11
   },
   "qqq": {
-    "price": 665.16,
-    "change_1d": 4.1,
-    "change_1w": 5.15,
-    "change_1m": 1.25,
-    "change_ytd": 8.28,
-    "change_1y": 10.78
+    "price": 667.39,
+    "change_1d": 4.45,
+    "change_1w": 5.5,
+    "change_1m": 1.59,
+    "change_ytd": 8.64,
+    "change_1y": 11.16
   },
   "vix": {
-    "level": 20.17,
-    "change_1d": -15.15,
+    "level": 20.38,
+    "change_1d": -14.26,
     "regime": "rotation",
     "signal": "normal"
   },
   "market_regime": "rotation",
   "raw_regime": "rotation",
-  "spread_1w": 3.14,
+  "spread_1w": 3.28,
   "pending_regime": null,
   "consecutive_count": 0
 }
