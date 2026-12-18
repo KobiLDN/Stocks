@@ -1,21 +1,21 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-17T18:32:53Z",
+  "generated": "2026-12-18T00:55:27Z",
   "date": "2026-12-17",
-  "price": 717.58,
-  "atr": 13.55,
+  "price": 719.14,
+  "atr": 13.65,
   "atr_pips": 14,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.96,
-  "ema200": 731.92,
-  "rsi": 47.32,
-  "macd_line": -11.071249,
-  "macd_signal": -10.144074,
-  "macd_hist": -0.927175,
+  "ema50": 735.03,
+  "ema200": 731.94,
+  "rsi": 47.99,
+  "macd_line": -10.946804,
+  "macd_signal": -10.119185,
+  "macd_hist": -0.827618,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
@@ -731,9 +731,9 @@ window.PRICES_DATA_SPX = {
     {
       "date": "2026-12-17",
       "open": 704.91,
-      "high": 717.82,
-      "low": 704.89,
-      "close": 717.58
+      "high": 719.24,
+      "low": 704.87,
+      "close": 719.14
     }
   ],
   "history": [
@@ -1999,8 +1999,8 @@ window.PRICES_DATA_SPX = {
     ],
     [
       "2026-12-17",
-      717.58,
-      13.55
+      719.14,
+      13.65
     ]
   ]
 };

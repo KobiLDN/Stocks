@@ -1,9 +1,9 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-17T18:32:54Z",
+  "generated": "2026-12-18T00:55:28Z",
   "date": "2026-12-17",
-  "price": 136.05,
+  "price": 136.02,
   "atr": 4.49,
   "atr_pips": 4,
   "pip_label": "pts",
@@ -12,10 +12,10 @@ window.PRICES_DATA_OIL = {
   "decimals": 2,
   "ema50": 141.48,
   "ema200": 129.67,
-  "rsi": 46.8,
-  "macd_line": -3.746459,
-  "macd_signal": -3.738439,
-  "macd_hist": -0.008021,
+  "rsi": 46.76,
+  "macd_line": -3.748852,
+  "macd_signal": -3.738917,
+  "macd_hist": -0.009935,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -724,10 +724,10 @@ window.PRICES_DATA_OIL = {
     },
     {
       "date": "2026-12-17",
-      "open": 135.92,
+      "open": 135.84,
       "high": 137.4,
       "low": 135.36,
-      "close": 136.05
+      "close": 136.02
     }
   ],
   "history": [
@@ -1993,7 +1993,7 @@ window.PRICES_DATA_OIL = {
     ],
     [
       "2026-12-17",
-      136.05,
+      136.02,
       4.49
     ]
   ]

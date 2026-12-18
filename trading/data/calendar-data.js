@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-17T18:32:54Z",
+  "generated": "2026-12-18T00:55:28Z",
   "events": [
     {
       "date": "2026-12-15",
@@ -82,8 +82,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-17",
@@ -94,8 +94,8 @@ window.CALENDAR_DATA = {
       "forecast": "5-0-4",
       "previous": "9-0-0",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-17",
@@ -106,8 +106,8 @@ window.CALENDAR_DATA = {
       "forecast": "4.25%",
       "previous": "4.00%",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-17",
@@ -118,8 +118,8 @@ window.CALENDAR_DATA = {
       "forecast": "2.90%",
       "previous": "2.65%",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-17",
@@ -130,8 +130,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-17",
@@ -142,8 +142,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-18",
@@ -154,7 +154,7 @@ window.CALENDAR_DATA = {
       "forecast": "<1.50%",
       "previous": "<1.25%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -166,7 +166,7 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -178,7 +178,7 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     }
   ]
