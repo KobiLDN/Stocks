@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-18T18:15:46Z",
+  "generated": "2026-12-19T00:49:58Z",
   "events": [
     {
       "date": "2026-12-15",
@@ -154,8 +154,8 @@ window.CALENDAR_DATA = {
       "forecast": "<1.50%",
       "previous": "<1.25%",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-18",
@@ -166,8 +166,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     },
     {
       "date": "2026-12-18",
@@ -178,8 +178,8 @@ window.CALENDAR_DATA = {
       "forecast": "",
       "previous": "",
       "actual": "",
-      "today": true,
-      "past": false
+      "today": false,
+      "past": true
     }
   ]
 };
