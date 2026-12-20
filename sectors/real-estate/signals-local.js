@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-18 08:02",
+  "updated": "2026-12-20 22:18",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "c7c901f341f2",
+  "code_commit": "c1991712633c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus with +16.75% YTD, +7.61% 1M, P/E 27.6, and catalysts from SpaceX/5G/6G demand.",
+      "drivers": [
+        "+16.75% YTD",
+        "strong_buy consensus",
+        "SpaceX/5G catalyst",
+        "low short interest 1.65%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "SBAC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy rating, +8.68% 1M, P/E 19.9 cheapest tower REIT, SpaceX deal potential.",
+      "drivers": [
+        "+8.68% 1M",
+        "P/E 19.9",
+        "SpaceX catalyst",
+        "cheapest tower"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy, +15.2% YTD, +7.37% 1W, data center demand from AI.",
+      "drivers": [
+        "+15.2% YTD",
+        "strong_buy",
+        "AI data center demand",
+        "low short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy, +41.28% YTD, +7.61% 1W, leading data center REIT.",
+      "drivers": [
+        "+41.28% YTD",
+        "strong_buy",
+        "data center growth",
+        "low short interest 2.28%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DOC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy rating, +33.54% YTD, +4.65% 1M, 6.12% dividend yield, healthcare REIT.",
+      "drivers": [
+        "+33.54% YTD",
+        "6.12% dividend",
+        "healthcare demand",
+        "low beta 0.938"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "PLD",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy rating, +4.45% 1M, P/E 28.4, largest industrial REIT with e-commerce tailwinds.",
+      "drivers": [
+        "+4.45% 1M",
+        "P/E 28.4",
+        "industrial demand",
+        "large cap stability"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CBRE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy rating, +4.11% 1M, real estate services poised to benefit from rate cuts.",
+      "drivers": [
+        "+4.11% 1M",
+        "buy consensus",
+        "rate cut beneficiary",
+        "low short 2.03%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "VMRK",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy rating, +9.71% YTD, +4.06% 1M, low beta 0.465, multi-family residential.",
+      "drivers": [
+        "+9.71% YTD",
+        "low beta 0.465",
+        "multi-family demand",
+        "4.24% dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "IRM",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy rating, +40.05% YTD, +10.84% 1W, data storage and records management growth.",
+      "drivers": [
+        "+40.05% YTD",
+        "+10.84% 1W",
+        "buy consensus",
+        "data storage demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "EXR",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Buy rating, +25.51% YTD, P/E 31.6, self-storage REIT with stable occupancy.",
+      "drivers": [
+        "+25.51% YTD",
+        "P/E 31.6",
+        "self-storage demand",
+        "low short 2.49%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMT",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "buy consensus",
         "1-month +5.41%",
         "spectrum auction catalysts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +38.70%, 1M +3.83%, analyst consensus buy with score 1.55; strong senior-housing growth (FFO +24.6% YoY) and raised 2026 FFO guidance to ~$6.50, though new $7.5B ATM program and P/E 106.5 temper upside.",
-      "drivers": [
-        "+38.7% YTD",
-        "1M +3.83% momentum",
-        "analyst score 1.55 (buy)",
-        "FFO +24.6% YoY"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "VNA.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "1M +11.52%, P/E 9.86, dividend yield 6.69%; recent CFO appointment and Bavarian housing investment deal provide catalysts, though YTD -19.34% and beta 1.44 indicate volatility.",
-      "drivers": [
-        "1M +11.52% rebound",
-        "P/E 9.86 low",
-        "div yield 6.69%",
-        "new CFO & Bavarian deal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VMRK",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1M +3.30%, YTD +10.11%, analyst score 2.20 (buy); Wells Fargo raised target to $72, multiple analyst target hikes, but P/E is null (trailing loss) and revenue missed estimates by 10%.",
-      "drivers": [
-        "1M +3.30% momentum",
-        "Wells Fargo target $72",
-        "multiple analyst upgrades",
-        "YTD +10.11%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SGRO.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "1Y +38%, YTD +31.23%, 1M +2.83%; strong industrial/logistics demand, though P/E 42.95 is elevated and no analyst consensus available.",
-      "drivers": [
-        "YTD +31.23%",
-        "1M +2.83%",
-        "1Y +38%",
-        "industrial REIT demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "UDR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +2.19%, YTD +5.66%, P/E 17.41, dividend yield 4.69%; multi-family residential benefits from stable rents, though short interest 5.56% and analyst score 2.32 (buy) moderate conviction.",
-      "drivers": [
-        "1M +2.19%",
-        "P/E 17.41 reasonable",
-        "div yield 4.69%",
-        "multi-family stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "INVH",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +2.01%, YTD +1.92%, P/E 23.9, dividend yield 4.53%; single-family rental demand steady, though short interest 4.23% and analyst score 2.16 (buy) suggest caution.",
-      "drivers": [
-        "1M +2.01%",
-        "P/E 23.9",
-        "div yield 4.53%",
-        "SFR demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "URW.PA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "1M +2.08%, YTD +7.28%, P/E 8.7, dividend yield 4.79%; retail REIT with low valuation and analyst score 1.67 (buy), but beta 1.355 adds risk.",
-      "drivers": [
-        "P/E 8.7 low",
-        "div yield 4.79%",
-        "analyst score 1.67 (buy)",
-        "1M +2.08%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "O",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1M +1.00%, YTD +10.16%, dividend yield 5.57%; net-lease REIT with stable income, but P/E 40.06 and analyst score 2.52 (hold) limit upside.",
-      "drivers": [
-        "div yield 5.57%",
-        "YTD +10.16%",
-        "P/E 40.06 high",
-        "analyst hold"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "LAND.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "1W +2.45%, 1M +1.45%, YTD +14.54%, P/E 10.79, dividend yield 8.52%; UK office/retail REIT with high yield and low P/E, though beta 1.194 and analyst score 1.94 (buy) are positive.",
-      "drivers": [
-        "div yield 8.52%",
-        "P/E 10.79",
-        "1W +2.45%",
-        "YTD +14.54%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "VTR",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "YTD +17.94%, 1M +0.78%, analyst score 1.57 (buy); healthcare REIT with senior housing exposure, but P/E 168.92 is extremely high and dividend yield 2.32% is low.",
-      "drivers": [
-        "YTD +17.94%",
-        "analyst score 1.57 (buy)",
-        "healthcare REIT demand",
-        "P/E 168.92 high"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

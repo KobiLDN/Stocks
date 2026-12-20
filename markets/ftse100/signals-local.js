@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-18 08:02",
+  "updated": "2026-12-20 22:18",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "c7c901f341f2",
+  "code_commit": "c1991712633c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "LSEG.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "LSEG raised FY revenue guidance to \u22658% (from 7-7.5%), announced $3.5B Octus and $1.75B Trumid acquisitions, and plans \u00a31-1.5B buybacks in 2027; stock +18.6% YTD, P/E 37.3, analyst score 1.56 (buy).",
+      "drivers": [
+        "+18.6% YTD",
+        "FY revenue guidance raised to \u22658%",
+        "M&A catalysts (Octus, Trumid)",
+        "\u00a31-1.5B buyback plan"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Melrose is subject to a conditional bid of 705.4p from Advent/Bain and MTU Aero Engines is weighing a rival offer; stock surged +47.4% in 1M, P/E 52.7 reflects bid premium, analyst score 2.22 (buy).",
+      "drivers": [
+        "+47.4% 1M",
+        "Conditional bid 705.4p/share",
+        "MTU rival bid interest",
+        "Vanguard 5.4% stake"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SMIN.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Smiths Group +19.9% YTD, +9.9% 1M, P/E 56.4 but analyst score 2.12 (buy) and strong momentum; industrial exposure benefits from UK defence and aerospace cycle.",
+      "drivers": [
+        "+19.9% YTD",
+        "+9.9% 1M",
+        "Analyst consensus buy",
+        "Industrial/defence tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Scottish Mortgage +34.1% YTD, +9.7% 1M, P/E 3.6 (distorted by investment trust structure); strong momentum driven by tech/growth recovery, no analyst rating but price action bullish.",
+      "drivers": [
+        "+34.1% YTD",
+        "+9.7% 1M",
+        "Low P/E 3.6",
+        "Tech/growth recovery tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "REL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "RELX +7.7% YTD, +9.7% 1M, P/E 25.7, analyst score 1.59 (buy); data analytics and publishing resilience, recent momentum accelerating.",
+      "drivers": [
+        "+9.7% 1M",
+        "Analyst score 1.59",
+        "P/E 25.7",
+        "Data analytics growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EXPN.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Experian -6.7% YTD but +9.4% 1M, P/E 24.0, analyst score 1.67 (buy); recent rebound suggests turnaround, credit data demand stable.",
+      "drivers": [
+        "+9.4% 1M",
+        "Analyst score 1.67",
+        "P/E 24.0",
+        "Credit data demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Imperial Brands +14.8% YTD, +25.6% 1M, P/E 15.1, dividend yield 4.6%; strong momentum and defensive staple with high income, analyst score 2.44 (buy).",
+      "drivers": [
+        "+25.6% 1M",
+        "Dividend yield 4.6%",
+        "P/E 15.1",
+        "Defensive staple"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "BAE Systems +19% YTD, +11.6% 1M, P/E 29.0, analyst score 2.33 (buy); defence spending tailwinds and strong order book support momentum.",
+      "drivers": [
+        "+19% YTD",
+        "+11.6% 1M",
+        "Defence spending tailwind",
+        "Analyst consensus buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Babcock -4.9% YTD but +21.3% 1M, P/E 29.7, analyst score 2.08 (buy); recent surge on defence/engineering contract wins, turnaround potential.",
+      "drivers": [
+        "+21.3% 1M",
+        "Analyst score 2.08",
+        "Defence/engineering contracts",
+        "Turnaround momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "VOD.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Vodafone +25.9% YTD, +9.1% 1M, dividend yield 3.2%; recent Citigroup downgrade to Sell (target 100p) is a risk, but strong YTD and 1M momentum, analyst score 2.73 (hold).",
+      "drivers": [
+        "+25.9% YTD",
+        "+9.1% 1M",
+        "Dividend yield 3.2%",
+        "Citigroup downgrade risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MRO.L",
@@ -178,179 +351,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +32.93%, P/E 17.83, analyst consensus strong_buy (score 1.4) with solid 1M momentum of +6.48%.",
-      "drivers": [
-        "Strong buy consensus",
-        "YTD +32.93%",
-        "P/E 17.83",
-        "1M +6.48%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "1M +23.84% driven by record \u00a38.7bn UK submarine contract ( [marketbeat.com](https://www.marketbeat.com/stocks/LON/BAB/news/) ), P/E 30.64 with analyst buy rating.",
-      "drivers": [
-        "Record \u00a38.7bn MoD contract",
-        "1M +23.84%",
-        "P/E 30.64",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IMB.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "1M +22.97% with P/E 15.14, dividend yield 4.52%, and YTD +17.03% \u2014 strong value and momentum.",
-      "drivers": [
-        "1M +22.97%",
-        "P/E 15.14",
-        "Dividend 4.52%",
-        "YTD +17.03%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CPG.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +58.49%, 1M +9.34%, P/E 27.15, analyst buy \u2014 consistent momentum with reasonable valuation.",
-      "drivers": [
-        "YTD +58.49%",
-        "1M +9.34%",
-        "P/E 27.15",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "1M +13.26%, YTD +24.64%, P/E 30.51, analyst buy, supported by defence spending tailwinds.",
-      "drivers": [
-        "1M +13.26%",
-        "YTD +24.64%",
-        "P/E 30.51",
-        "Defence sector strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CCH.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +19.76%, 1M +8.54%, P/E 19.41, dividend 2.28%, analyst buy \u2014 steady consumer staples growth.",
-      "drivers": [
-        "YTD +19.76%",
-        "1M +8.54%",
-        "P/E 19.41",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Analyst consensus strong_buy (score 1.4), 1M +12.78%, YTD +19.76%, despite high P/E of 58.24.",
-      "drivers": [
-        "Strong buy consensus",
-        "1M +12.78%",
-        "YTD +19.76%",
-        "Healthcare sector"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +17.20%, 1M +7.52%, analyst buy (score 1.56), P/E 37.73, benefiting from market data demand.",
-      "drivers": [
-        "YTD +17.20%",
-        "1M +7.52%",
-        "Analyst buy",
-        "Market data leader"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +42.01% on takeover bid at \u00a37.054/share ( [investing.com](https://www.investing.com/news/stock-market-news/melrose-shares-rise-22-on-report-of-apollo-and-cvc-interest--report-93CH-5084626) ), but P/E 52.89 is high \u2014 momentum play.",
-      "drivers": [
-        "Takeover bid catalyst",
-        "1M +42.01%",
-        "P/E 52.89",
-        "Analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Analyst consensus strong_buy (score 1.45), YTD +22.57%, 1M +4.35%, P/E 39.15, aerospace defense leader.",
-      "drivers": [
-        "Strong buy consensus",
-        "YTD +22.57%",
-        "1M +4.35%",
-        "Aerospace demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

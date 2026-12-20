@@ -104,6 +104,47 @@ class GroupRuns(unittest.TestCase):
         self.assertIn("length limit", str(e.exception))
         self.assertNotIn("reasoning", sent)                          # not honoured for this model (25 Nov test)
 
+    def _reply(self):
+        class R:
+            status_code = 200
+            def json(self):
+                return {"choices": [{"finish_reason": "stop", "message": {"content": '{"picks": []}'}}], "usage": {}}
+        return R()
+
+    def test_dropped_connection_is_retried(self):
+        """18 Dec 2026: 'Response ended prematurely' lost a whole group. One or two drops are retried."""
+        calls = []
+        def post(url, headers=None, timeout=None, data=None):
+            calls.append(1)
+            if len(calls) < 3:
+                raise gs.requests.exceptions.ChunkedEncodingError("Response ended prematurely")
+            return self._reply()
+        with mock.patch.object(gs.requests, "post", post), mock.patch.object(gs, "RETRY_PAUSE_S", 0):
+            self.assertEqual(gs.call_api("k", "sys", "user", "Consumer Discretionary"), '{"picks": []}')
+        self.assertEqual(len(calls), 3)
+
+    def test_connection_error_is_retried_then_gives_up(self):
+        calls = []
+        def post(url, headers=None, timeout=None, data=None):
+            calls.append(1)
+            raise gs.requests.exceptions.ConnectionError("reset by peer")
+        with mock.patch.object(gs.requests, "post", post), mock.patch.object(gs, "RETRY_PAUSE_S", 0):
+            with self.assertRaises(gs.RunFailed) as e:
+                gs.call_api("k", "sys", "user", "Energy")
+        self.assertEqual(len(calls), 3)                               # 1 + RETRY_ON_DROPPED_CONNECTION
+        self.assertIn("after 3 tries", str(e.exception))
+
+    def test_slow_reply_is_not_retried(self):
+        """A read timeout means the model took over 170s; trying again would triple the wait."""
+        calls = []
+        def post(url, headers=None, timeout=None, data=None):
+            calls.append(1)
+            raise gs.requests.exceptions.ReadTimeout("read timed out")
+        with mock.patch.object(gs.requests, "post", post), mock.patch.object(gs, "RETRY_PAUSE_S", 0):
+            with self.assertRaises(gs.RunFailed):
+                gs.call_api("k", "sys", "user", "Energy")
+        self.assertEqual(len(calls), 1)
+
     def test_ticker_outside_the_group_is_rejected(self):
         reply = json.dumps({"picks": [{"ticker": "BTC", "signal": "buy", "confidence": 1}] * 10})
         with self.assertRaises(ValueError):
