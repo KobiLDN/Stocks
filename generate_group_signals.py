@@ -45,6 +45,8 @@ MAX_TOKENS = 12288
 REQUEST_TIMEOUT_S = (15, 170)
 TOP_N = 10
 RETRY_ON_BAD_JSON = 2          # up to 3 tries: a bad reply is usually a one-off
+RETRY_ON_DROPPED_CONNECTION = 2    # up to 3 tries: the link can drop mid-reply ("Response ended prematurely", 18 Dec 2026)
+RETRY_PAUSE_S = 5                 # a slow reply (read timeout) is not retried: it would triple the wait
 RUN_GROUPS = [groups_config.slug(s) for s in universe.SECTORS] + ["ftse100"]
 DERIVED = ["sp500", "nasdaq100", "europe"]
 
@@ -194,12 +196,19 @@ def call_api(api_key, sys_prompt, user_prompt, label):
     }
     headers = {"Authorization": f"Bearer {api_key}", "Content-Type": "application/json",
                "HTTP-Referer": "https://stocks-4qw.pages.dev/", "X-Title": f"{label} - Signals"}
-    t0 = time.time()
-    try:
-        r = requests.post(ENDPOINT, headers=headers, timeout=REQUEST_TIMEOUT_S,
-                          data=json.dumps(body, ensure_ascii=False).encode("utf-8"))
-    except requests.exceptions.RequestException as e:
-        raise RunFailed(f"OpenRouter request failed: {e}")
+    payload = json.dumps(body, ensure_ascii=False).encode("utf-8")
+    for attempt in range(1 + RETRY_ON_DROPPED_CONNECTION):
+        t0 = time.time()
+        try:
+            r = requests.post(ENDPOINT, headers=headers, timeout=REQUEST_TIMEOUT_S, data=payload)
+            break
+        except (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError) as e:
+            if attempt == RETRY_ON_DROPPED_CONNECTION:
+                raise RunFailed(f"OpenRouter request failed after {attempt + 1} tries: {e}")
+            print(f"  [{label}] connection dropped ({e}); trying again in {RETRY_PAUSE_S}s")
+            time.sleep(RETRY_PAUSE_S)
+        except requests.exceptions.RequestException as e:
+            raise RunFailed(f"OpenRouter request failed: {e}")
     if r.status_code != 200:
         raise RunFailed(f"OpenRouter returned {r.status_code}: {r.text[:300]}")
     data = r.json()
