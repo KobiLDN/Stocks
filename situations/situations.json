@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 20:37",
+ "updated": "2026-12-21 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,1221 +15,200 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 38,
+ "count": 6,
  "situations": [
+  {
+   "ticker": "GILD",
+   "type": "regulatory",
+   "source": null,
+   "title": "FDA decision on anito-cel (CAR-T) for multiple myeloma",
+   "summary": "Gilead's $7.8B acquisition Arcellx's anito-cel faces FDA decision on Dec 23. Strong Phase 2 data (96% response) but two treatment-related deaths. Approval could challenge J&J's Carvykti; rejection or delay would be a major setback.",
+   "key_date": "2026-12-23",
+   "outcomes": [
+    {
+     "label": "FDA approval for anito-cel",
+     "probability": 0.65,
+     "move_pct": 15.0
+    },
+    {
+     "label": "FDA rejection or delay",
+     "probability": 0.35,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.65,
+   "expected_move": 4.5,
+   "lean": "up",
+   "id": "GILD:regulatory",
+   "first_flagged": "2026-12-16",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 155.27
+  },
+  {
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
+   "title": "Lumentum acquisition by Marvell pending regulatory approval",
+   "summary": "Lumentum is being acquired by Marvell in an all-stock deal. FTC expected to issue Second Request; deal spread at 12%. Regulatory outcome and deal closure are key.",
+   "key_date": "2026-12-21",
+   "outcomes": [
+    {
+     "label": "Deal closes successfully",
+     "probability": 0.7,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Deal delayed but still on track",
+     "probability": 0.2,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Deal blocked",
+     "probability": 0.1,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.9,
+   "expected_move": 6.2,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 691.19
+  },
   {
    "ticker": "IMB.L",
    "type": "takeover",
    "source": null,
-   "title": "Altria/Japan Tobacco bid for Imperial Brands",
-   "summary": "Imperial Brands rejected three bids from Altria and Japan Tobacco, but a deal is still possible. A top-100 shareholder demands £52/share, while analysts expect ~£40-41. The board has signaled willingness to consider other offers.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bid accepted at ~£40-41",
-     "probability": 0.5,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Bidders walk away",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Bid raised and accepted at ~£52",
-     "probability": 0.2,
-     "move_pct": 42.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 9.9,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 47.37
-  },
-  {
-   "ticker": "IREN",
-   "type": "financing",
-   "source": "BTIG’s $65 Target Says IREN’s 83% Selloff Went Too Far",
-   "title": "IREN's $6B funding gap and run-rate deadline",
-   "summary": "IREN needs to raise ~$6B of $15B planned capex by June 2027. A key milestone: reaching >$4B annualized run-rate revenue by end of January or February 2027. Failure to secure financing or meet the deadline could trigger further selloff.",
-   "key_date": "2027-01-31",
-   "outcomes": [
-    {
-     "label": "Partial funding, run-rate delayed but achieved",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Funding secured, run-rate met on time",
-     "probability": 0.3,
-     "move_pct": 40.0
-    },
-    {
-     "label": "Funding fails or run-rate missed significantly",
-     "probability": 0.3,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 7.0,
-   "lean": "up",
-   "id": "IREN:financing",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 11.54
-  },
-  {
-   "ticker": "NVDA",
-   "type": "leadership",
-   "source": null,
-   "title": "CEO resignation and export compliance probe",
-   "summary": "CEO Jensen Huang resigned amid personal conduct issues; interim CEO Colette Kress is in place. A material weakness in internal controls and potential material fines for export-control violations are unresolved, creating uncertainty about leadership stability and regulatory risk.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Prolonged CEO search, export fines materialize",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "New permanent CEO named quickly, export fines manageable",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Further leadership departures or criminal probe",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -7.0,
-   "lean": "down",
-   "id": "NVDA:leadership",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 119.89
-  },
-  {
-   "ticker": "OKLO",
-   "type": "regulatory",
-   "source": "Is Rothschild & Co Redburn Wrong About Oklo? Wall Street Still Sees $48",
-   "title": "Oklo nuclear regulatory and funding uncertainty",
-   "summary": "Oklo is down 75% YTD amid nuclear sector weakness. Rothschild initiated with a Sell rating. The company needs NRC approval and funding for its reactor designs; delays or denials could be severe.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Regulatory delays, no near-term catalysts",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "NRC approval or DOE funding award",
-     "probability": 0.25,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Major partnership termination or cash crunch",
-     "probability": 0.25,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.25,
-   "expected_move": -6.2,
-   "lean": "down",
-   "id": "OKLO:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 17.94
-  },
-  {
-   "ticker": "HOOD",
-   "type": "regulatory",
-   "source": "CFTC Sued by 24 States Over Prediction Markets: Is Robinhood at Risk?",
-   "title": "CFTC lawsuit over prediction markets",
-   "summary": "24 states sued the CFTC over prediction markets, potentially affecting Robinhood's crypto and prediction market operations. The unresolved event is the legal outcome and regulatory impact.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Unfavorable ruling, increased restrictions",
-     "probability": 0.6,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Favorable ruling, reduced regulatory risk",
-     "probability": 0.4,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -6.0,
-   "lean": "down",
-   "id": "HOOD:regulatory",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 71.48
-  },
-  {
-   "ticker": "NBIS",
-   "type": "financing",
-   "source": "Nebius Stock Faces Analyst Downgrade As Data Center Delays Raise Funding Risk",
-   "title": "Nebius faces funding risk from data center delays",
-   "summary": "Nebius stock was downgraded as data center delays raise funding concerns. The company's ability to secure financing for its AI cloud expansion is unresolved, threatening growth plans.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Funding secured",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Partial funding/delays",
-     "probability": 0.35,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Funding fails",
-     "probability": 0.25,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "NBIS:financing",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 93.4
-  },
-  {
-   "ticker": "HBAN",
-   "type": "activist",
-   "source": "Huntington Stock Jumps After Analyst Asks if the Bank Should Sell",
-   "title": "Huntington Bancshares activist pressure and potential sale",
-   "summary": "Huntington stock jumped after an analyst questioned whether the bank should sell itself. The bank is underperforming, with shares down 25% YTD and facing cybersecurity issues. Activist pressure or a sale process could unlock value.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No action, status quo continues",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Activist builds stake, pushes changes",
-     "probability": 0.35,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Bank announces strategic review or sale",
-     "probability": 0.25,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 4.5,
-   "lean": "up",
-   "id": "HBAN:activist",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 12.65
-  },
-  {
-   "ticker": "APO",
-   "type": "financing",
-   "source": "Apollo Soars 7% on $17 Billion Anthropic Chip Talks: Partner Sees “$1.8 Trillion of External Finance Needs”",
-   "title": "Apollo in $17B Anthropic chip financing talks",
-   "summary": "Apollo Global Management is negotiating a $17 billion financing deal for Anthropic's chip projects. The outcome is unresolved and could significantly impact Apollo's earnings and stock price.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal completed",
-     "probability": 0.5,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Deal fails",
-     "probability": 0.5,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 2.5,
-   "lean": "either way",
-   "id": "APO:financing",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 113.34
-  },
-  {
-   "ticker": "FLEX",
-   "type": "other",
-   "source": "Flex Targets 7% Margin as Axiom Spin-Off Reshapes $21 Billion Business",
-   "title": "Flex Axiom spin-off reshaping business",
-   "summary": "Flex targets 7% margin as it spins off Axiom, reshaping its $21B business. The spin-off details and margin trajectory are pending, with the stock up 31% in a week on the news.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Spin-off completed, margin improves",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Spin-off delayed or terms unfavorable",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Margin target missed",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -2.0,
-   "lean": "either way",
-   "id": "FLEX:other",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 73.98
-  },
-  {
-   "ticker": "MRNA",
-   "type": "regulatory",
-   "source": "MRNA & MRK's Intismeran Combo Shows Promise in Bladder Cancer Study",
-   "title": "Intismeran regulatory submission for melanoma pending",
-   "summary": "Moderna and Merck plan to submit intismeran + Keytruda for regulatory approval in high-risk melanoma by year-end 2026, based on Phase 3 data. Approval decision in 2027 is unresolved.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Submission on time, approval path clear",
-     "probability": 0.7,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Submission delayed or rejected",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "MRNA:regulatory",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 241.09
-  },
-  {
-   "ticker": "SMR",
-   "type": "regulatory",
-   "source": "What NNE's KRONOS Review Means for Its 2027 Reactor Plans",
-   "title": "NuScale's KRONOS reactor review",
-   "summary": "NuScale's KRONOS reactor design is under review by the NRC, with a decision pending. The stock is down 81% YTD, and the outcome could determine the company's future.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "NRC requests more info, delay",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "NRC approval granted",
-     "probability": 0.3,
-     "move_pct": 50.0
-    },
-    {
-     "label": "NRC denies or major issues",
-     "probability": 0.3,
-     "move_pct": -40.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "SMR:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 2.74
-  },
-  {
-   "ticker": "CRSP",
-   "type": "results",
-   "source": null,
-   "title": "Milvexian atrial fibrillation data due Q1 2027",
-   "summary": "After milvexian failed in stroke, AF data in Q1 2027 is the next key readout. Positive data could offset stroke miss; another failure would deepen losses. H.C. Wainwright sees 5-10% downside already priced for two misses.",
-   "key_date": "2027-03-01",
-   "outcomes": [
-    {
-     "label": "Milvexian fails in AF",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Milvexian succeeds in AF",
-     "probability": 0.3,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Data mixed/inconclusive",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.3,
-   "expected_move": 1.5,
-   "lean": "down",
-   "id": "CRSP:results",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 42.4
-  },
-  {
-   "ticker": "MU",
-   "type": "results",
-   "source": "Micron's disappointing guidance drags down Nvidia, Sandisk, and other chip stocks",
-   "title": "Micron guidance disappoints, outlook uncertain",
-   "summary": "Micron's revenue guidance fell short of expectations, dragging chip stocks. The unresolved event is whether demand recovery will materialize in coming quarters, with further guidance updates due.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Continued weakness, further cuts",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Demand recovery confirmed, guidance raised",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Stabilization, in-line outlook",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": -0.1,
-   "lean": "either way",
-   "id": "MU:results",
-   "first_flagged": "2026-12-07",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 676.23
-  },
-  {
-   "ticker": "NBIS",
-   "type": "results",
-   "source": null,
-   "title": "Nebius ARR target delay and Q4 report",
-   "summary": "Nebius pushed its $7-9B ARR target to Feb/Mar 2027 from Dec 2026. Q4 earnings due early 2027 will show if annualized revenue exceeds $7B and if NJ data center capacity is on track for Q2 2027. A second slip would threaten 2027 revenue estimates of $12.4B.",
-   "key_date": "2027-02-01",
-   "outcomes": [
-    {
-     "label": "ARR above $7B, NJ on track",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "ARR below $7B or NJ delayed again",
-     "probability": 0.35,
-     "move_pct": -20.0
-    },
-    {
-     "label": "In-line ARR, mixed NJ update",
-     "probability": 0.25,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.75,
-   "p_up": 0.4,
-   "expected_move": -2.2,
-   "lean": "down",
-   "id": "NBIS:results",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 86.91
-  },
-  {
-   "ticker": "SRPT",
-   "type": "regulatory",
-   "source": "Sarepta Therapeutics Targets 2027 for FSHD Pivotal Study as DM1 Results Raise Questions",
-   "title": "Sarepta FSHD pivotal study target for 2027",
-   "summary": "Sarepta targets 2027 for a pivotal study in FSHD, but DM1 results raise questions. The stock has fallen 40% YTD as investors await clarity on gene-silencing pipeline.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FSHD study design accepted by FDA",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "DM1 data disappoints, pipeline doubts",
-     "probability": 0.35,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Mixed updates, stock stays range-bound",
-     "probability": 0.25,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.75,
-   "p_up": 0.4,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "SRPT:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 12.97
-  },
-  {
-   "ticker": "UNH",
-   "type": "regulatory",
-   "source": "UnitedHealth Boosts Earnings Expectations for 2027. These Key Regulatory Tests Are Coming.",
-   "title": "UnitedHealth faces key regulatory tests in 2027",
-   "summary": "UnitedHealth set 2027 earnings floor above consensus, but faces key regulatory tests that could impact its Medicare Advantage business and overall profitability.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Regulatory outcomes favorable",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Regulatory outcomes unfavorable",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Mixed or delayed decisions",
-     "probability": 0.3,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": -1.1,
-   "lean": "down",
-   "id": "UNH:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 339.82
-  },
-  {
-   "ticker": "MRNA",
-   "type": "results",
-   "source": "Moderna Rockets on a Win Against Bladder Cancer",
-   "title": "Moderna bladder cancer vaccine interim data",
-   "summary": "Moderna and Merck's mRNA-4157 cancer vaccine met an interim efficacy target in bladder cancer, causing a 14% surge. The full data and regulatory path are pending, creating uncertainty on the magnitude of the opportunity.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Data leads to accelerated approval",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Data is promising but needs more trials",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Data disappoints on further analysis",
-     "probability": 0.2,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.8,
-   "expected_move": 5.0,
-   "lean": "up",
-   "id": "MRNA:results",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 245.84
-  },
-  {
-   "ticker": "NKE",
-   "type": "results",
-   "source": "Nike Earnings Prediction Market Preview: Traders Bet on Caitlin Clark, Kardashian Talk",
-   "title": "Nike earnings due this week",
-   "summary": "Nike reports earnings on Thursday, with traders betting on Caitlin Clark and Kardashian talk. The stock is down 45% YTD, and results could determine if a turnaround is underway.",
-   "key_date": "2026-12-19",
-   "outcomes": [
-    {
-     "label": "In-line earnings, cautious outlook",
-     "probability": 0.4,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Earnings beat, guidance raised",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Earnings miss, guidance cut",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -1.4,
-   "lean": "down",
-   "id": "NKE:results",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 34.52
-  },
-  {
-   "ticker": "AMAT",
-   "type": "policy",
-   "source": "ASML and Lam Research Stock Fall as Congress Moves to Curb Chip-Equipment Sales to China",
-   "title": "US Congress move to curb chip-equipment sales to China",
-   "summary": "Congress is moving to curb sales of chip-making equipment to China; final legislation pending could impact Applied Materials' revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate restrictions",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Strict restrictions enacted",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No restrictions",
-     "probability": 0.2,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.2,
-   "expected_move": -3.0,
-   "lean": "down",
-   "id": "AMAT:policy",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 292.95
-  },
-  {
-   "ticker": "NVO",
-   "type": "product",
-   "source": "Novo Wins Approval For Next-Gen Obesity Drug. But Lilly's Lead Looks Unassailable.",
-   "title": "Glemway FDA approval, market share vs Lilly",
-   "summary": "Novo Nordisk's Glemway received FDA approval for weight management, but faces strong competition from Lilly's drugs. The unresolved event is how quickly Glemway gains market share and impacts revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate uptake, competitive pressure",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Strong uptake, market share gains",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Poor launch, safety or access issues",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -2.5,
-   "lean": "down",
-   "id": "NVO:product",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 38.6
-  },
-  {
-   "ticker": "AAOI",
-   "type": "results",
-   "source": "Could Applied Optoelectronics Actually Climb 42%? Or Is Piper Sandler Totally Wrong?",
-   "title": "AAOI Q4 earnings report and capacity update",
-   "summary": "AAOI reports Q4 earnings early next year; key to see if revenue meets guidance and if capacity expansion is on track after power delays and chip shortages.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Revenue in line, meets expectations",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Revenue misses, capacity delays worsen",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Revenue above guidance, strong 1.6T sales",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": -0.5,
-   "lean": "up",
-   "id": "AAOI:results",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 33.25
-  },
-  {
-   "ticker": "NVDA",
-   "type": "regulatory",
-   "source": "Nvidia reportedly upping chip compliance controls amid smuggling scandal",
-   "title": "Chip smuggling scandal and compliance controls",
-   "summary": "Nvidia is reportedly tightening chip compliance amid a smuggling scandal. The unresolved event is potential penalties, export restrictions, or reputational damage from investigations.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Minor penalties, business as usual",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Major fines or export restrictions",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No significant impact, cleared",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": 0.0,
-   "lean": "up",
-   "id": "NVDA:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 123.62
-  },
-  {
-   "ticker": "PEP",
-   "type": "activist",
-   "source": "Elliott ramps up pressure on PepsiCo, weighs board nominations - WSJ",
-   "title": "Elliott Management pressures PepsiCo",
-   "summary": "Elliott Management is weighing board nominations at PepsiCo, pushing for changes. Activist campaign could lead to strategic shifts or spin-offs.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Elliott wins board seats, drives change",
-     "probability": 0.4,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Elliott settles with PepsiCo",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Elliott fails or withdraws",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.8,
-   "expected_move": 5.8,
-   "lean": "up",
-   "id": "PEP:activist",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 136.47
-  },
-  {
-   "ticker": "BAC",
-   "type": "legal",
-   "source": "What Is Bank Of America (BAC) Facing In The DOJ Probe And China Risk Shift?",
-   "title": "DOJ probe and China risk",
-   "summary": "Bank of America faces a DOJ probe and China risk shift. The unresolved event is the outcome of the investigation and potential financial or operational impact.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Settlement or dismissal, manageable cost",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Large penalty or operational restrictions",
-     "probability": 0.4,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.6,
-   "expected_move": -1.0,
-   "lean": "up",
-   "id": "BAC:legal",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 46.77
-  },
-  {
-   "ticker": "GILD",
-   "type": "regulatory",
-   "source": "What Gilead Sciences Stock FDA HIV Filing Means For Shareholders",
-   "title": "FDA HIV filing decision pending",
-   "summary": "Gilead filed for FDA approval of a new HIV treatment. The unresolved event is the FDA decision, which could expand its HIV portfolio and drive significant revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FDA approval granted",
-     "probability": 0.6,
-     "move_pct": 8.0
-    },
-    {
-     "label": "FDA rejection or delay",
-     "probability": 0.4,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.6,
-   "expected_move": -0.0,
-   "lean": "up",
-   "id": "GILD:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 155.27
-  },
-  {
-   "ticker": "285A",
-   "type": "results",
-   "source": "Kioxia Stocks Surge 10.72% as Memory Rally Revives Ahead of Micron Results",
-   "title": "Micron Earnings Impact on Memory Sector",
-   "summary": "Micron Technology reports earnings after close on Dec 18. Results and guidance could drive Kioxia stock significantly due to memory market correlation.",
-   "key_date": "2026-12-18",
-   "outcomes": [
-    {
-     "label": "Micron meets expectations",
-     "probability": 0.4,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Micron beats and raises guidance",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Micron misses and lowers guidance",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -2.4,
-   "lean": "down",
-   "id": "285A:results",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 59.92
-  },
-  {
-   "ticker": "BP",
-   "type": "other",
-   "source": "Wall Street Wonders if BP Will Move to Houston, List Its Stock in New York",
-   "title": "BP mulls moving HQ to Houston, NY listing",
-   "summary": "Wall Street is speculating BP may move its headquarters to Houston and list its stock in New York, a major strategic shift that could unlock value or face political backlash.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No move, status quo maintained",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Move confirmed, NY listing announced",
-     "probability": 0.3,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Partial move or delayed decision",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.5,
-   "expected_move": 1.5,
-   "lean": "either way",
-   "id": "BP:other",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 41.94
-  },
-  {
-   "ticker": "BP",
-   "type": "regulatory",
-   "source": "Six Weeks That Will Decide Namibia's Oil Future",
-   "title": "Namibia Oil Future Decision",
-   "summary": "A decision on Namibia's oil development, involving BP's exploration blocks, is expected within six weeks. Outcome could significantly impact BP's production outlook.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Positive regulatory decision",
-     "probability": 0.4,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Negative or delayed decision",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Neutral outcome / no clear catalyst",
-     "probability": 0.3,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.4,
-   "expected_move": -0.4,
-   "lean": "down",
-   "id": "BP:regulatory",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 41.33
-  },
-  {
-   "ticker": "ACN",
-   "type": "results",
-   "source": "Accenture Earnings Preview: Options Traders Brace for a 9% Swing in ACN Stock",
-   "title": "Accenture fiscal Q1 2027 earnings report",
-   "summary": "ACN reports earnings; options imply 9% swing. Key to see consulting and cybersecurity revenue growth, AI consulting demand.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "In-line results, steady guidance",
-     "probability": 0.5,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Beat earnings and raise guidance",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Miss earnings, cut guidance",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.8,
-   "expected_move": 1.4,
-   "lean": "up",
-   "id": "ACN:results",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 220.9
-  },
-  {
-   "ticker": "DG",
-   "type": "leadership",
-   "source": "Dollar General Is Set to Get a New CEO on Jan. 1. Here's What Investors Need to Know.",
-   "title": "New CEO takes over Dollar General on Jan 1",
-   "summary": "Dollar General's new CEO starts Jan 1, 2027. The market will watch for strategic shifts, especially on margin improvement and competition with Walmart. Early signals on priorities could move the stock.",
-   "key_date": "2027-01-01",
-   "outcomes": [
-    {
-     "label": "New CEO outlines aggressive growth plan",
-     "probability": 0.4,
-     "move_pct": 8.0
-    },
-    {
-     "label": "New CEO maintains current strategy",
-     "probability": 0.4,
-     "move_pct": 0.0
-    },
-    {
-     "label": "New CEO signals caution/downturn",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.4,
-   "expected_move": 1.2,
-   "lean": "down",
-   "id": "DG:leadership",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 140.01
-  },
-  {
-   "ticker": "SLB",
-   "type": "results",
-   "source": "SLB's Q4 Results Likely at Low End of Guidance on North America Weakness, UBS Says",
-   "title": "SLB Q4 results likely at low end of guidance",
-   "summary": "UBS says SLB's Q4 results likely at low end of guidance due to North America weakness. The stock is down ~17% in a month. The pending earnings report will confirm whether weakness is cyclical or structural, impacting valuation at 20x earnings.",
-   "key_date": "2027-01-20",
-   "outcomes": [
-    {
-     "label": "Results in line with low-end guidance",
-     "probability": 0.6,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Results beat low-end expectations",
-     "probability": 0.25,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Results miss guidance",
-     "probability": 0.15,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.15,
-   "p_up": 0.25,
-   "expected_move": -1.6,
-   "lean": "down",
-   "id": "SLB:results",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 42.68
-  },
-  {
-   "ticker": "REGN",
-   "type": "regulatory",
-   "source": "REGN's Pasatru Secures Positive CHMP Opinion for Rare Bone Disorder",
-   "title": "EU Commission decision on Regeneron's Pasatru for rare bone disorder",
-   "summary": "Positive CHMP opinion for Pasatru; final EU approval decision is pending and could drive share price movement.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "EU approval granted",
-     "probability": 0.9,
-     "move_pct": 5.0
-    },
-    {
-     "label": "EU rejection or additional questions",
-     "probability": 0.1,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.1,
-   "p_up": 0.9,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "REGN:regulatory",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 1038.31
-  },
-  {
-   "ticker": "LINK",
-   "type": "regulatory",
-   "source": "Aave Risk Adviser Moves to Close Borrowing on Four Volatile Tokens",
-   "title": "Aave Proposal to Disable LINK Borrowing",
-   "summary": "LlamaRisk proposed disabling new LINK borrowing on Aave V3 Ethereum Core due to liquidation risks. An onchain vote is pending; if approved, it could reduce LINK demand and selling pressure.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Proposal approved",
-     "probability": 0.7,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Proposal rejected",
-     "probability": 0.3,
-     "move_pct": 3.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.3,
-   "expected_move": -2.6,
-   "lean": "down",
-   "id": "LINK:regulatory",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 7.632653
-  },
-  {
-   "ticker": "MO",
-   "type": "takeover",
-   "source": "Altria's $37 Billion Bid: Dividend Covered, Stock At Risk",
-   "title": "Altria's bid for Imperial Brands outcome",
-   "summary": "Altria, with Japan Tobacco, made a £38/share bid for Imperial Brands. Deadline 24 Dec. Outcome may affect Altria's stock due to financing and strategic impact.",
+   "title": "Altria and Japan Tobacco bid for Imperial Brands",
+   "summary": "Board rejected £38/share offer; Altria must decide by Dec 24 whether to raise bid or walk. Outcome could move stock significantly.",
    "key_date": "2026-12-24",
    "outcomes": [
     {
-     "label": "Bid succeeds",
-     "probability": 0.6,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Bid fails",
+     "label": "Raised offer accepted",
      "probability": 0.4,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "MO:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-18",
-   "price_at_flag": 73.71
-  },
-  {
-   "ticker": "WDC",
-   "type": "results",
-   "source": "Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector",
-   "title": "Micron earnings preview; memory sector in focus",
-   "summary": "Micron reports earnings Dec 18, setting tone for memory stocks like WDC. WDC up 102% YTD. Market expects HDD/SSD demand update. China chip cooperation comments add uncertainty.",
-   "key_date": "2026-12-18",
-   "outcomes": [
-    {
-     "label": "In-line results, cautious capex",
-     "probability": 0.45,
-     "move_pct": -2.0
+     "move_pct": 11.0
     },
     {
-     "label": "Micron beats, strong demand outlook",
+     "label": "Offer withdrawn",
      "probability": 0.35,
-     "move_pct": 5.0
+     "move_pct": -17.0
     },
     {
-     "label": "Micron misses, weak guidance",
-     "probability": 0.2,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.35,
-   "expected_move": -0.8,
-   "lean": "down",
-   "id": "WDC:results",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 347.22
-  },
-  {
-   "ticker": "APP",
-   "type": "takeover",
-   "source": "AppLovin Makes Its Move: $1.5 Billion Takeover Offer For Parisian Ad Play Criteo",
-   "title": "AppLovin's $1.5B cash offer for Criteo",
-   "summary": "APP made a $1.5B all-cash offer for Criteo. Outcome uncertain: Criteo may accept, reject, or negotiate higher price. Regulatory approval also pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Acquisition agreed at current terms",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Criteo rejects, no counteroffer",
-     "probability": 0.3,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Higher bid required or competing bid",
-     "probability": 0.3,
+     "label": "Hostile bid or extension",
+     "probability": 0.25,
      "move_pct": 3.0
     }
    ],
-   "p_big": 0,
-   "p_up": 0.7,
-   "expected_move": 0.5,
+   "p_big": 0.75,
+   "p_up": 0.65,
+   "expected_move": -0.8,
    "lean": "up",
-   "id": "APP:takeover",
-   "first_flagged": "2026-12-17",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 448.21
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "PEP",
-   "type": "leadership",
-   "source": "PepsiCo CEO faces leadership threat as shares rally",
-   "title": "PepsiCo board weighs CEO change amid stock underperformance",
-   "summary": "PepsiCo's board is reportedly considering a new CEO after the stock fell 3.4% in 2026 vs Coca-Cola's 35% gain. The leadership decision is unresolved and could drive a significant strategic shift.",
+   "type": "activist",
+   "source": "Elliott reopens its PepsiCo 'underperformer' fight after truce",
+   "title": "Elliott Management reopens activist campaign at PepsiCo",
+   "summary": "Elliott is again pushing for changes, including potential refranchising of bottling operations, after a previous truce. Outcome could lead to strategic shifts.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "CEO replaced",
-     "probability": 0.4,
-     "move_pct": 5.0
+     "label": "PepsiCo reaches new truce with minor changes",
+     "probability": 0.55,
+     "move_pct": 3.0
     },
     {
-     "label": "CEO stays with changes",
-     "probability": 0.4,
-     "move_pct": -2.0
+     "label": "Elliott succeeds in pushing refranchising",
+     "probability": 0.25,
+     "move_pct": 12.0
     },
     {
-     "label": "Board reaffirms CEO",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.4,
-   "expected_move": 0.2,
-   "lean": "down",
-   "id": "PEP:leadership",
-   "first_flagged": "2026-12-14",
-   "last_seen": "2026-12-17",
-   "price_at_flag": 133.97
-  },
-  {
-   "ticker": "UNH",
-   "type": "results",
-   "source": "UnitedHealth lifts 2026 profit forecast, sets cautious revenue target",
-   "title": "UnitedHealth lifts 2026 profit forecast, sets cautious revenue target",
-   "summary": "UnitedHealth raised 2026 profit forecast but set a cautious revenue target. Stock fell 17% in a month. Investors await details on PBM restructuring and medical cost trends. Earnings due Jan 15.",
-   "key_date": "2027-01-15",
-   "outcomes": [
-    {
-     "label": "In-line results, steady outlook",
-     "probability": 0.5,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Strong Q4 with margin improvement",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Medical costs spike, guidance cut",
+     "label": "Elliott escalates to proxy fight",
      "probability": 0.2,
      "move_pct": -8.0
     }
    ],
-   "p_big": 0,
-   "p_up": 0.3,
-   "expected_move": -0.1,
+   "p_big": 0.25,
+   "p_up": 0.8,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "PEP:activist",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 136.47
+  },
+  {
+   "ticker": "MTX.DE",
+   "type": "takeover",
+   "source": "MTU Aero Engines weighs rival bid for Melrose Industries, Bloomberg reports",
+   "title": "MTU Aero Engines weighs rival bid for Melrose Industries",
+   "summary": "MTU is considering a counterbid for Melrose, a London-listed F-35 supplier. Decision on whether to bid and outcome of potential bidding war could impact MTU stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "MTU decides not to bid",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "MTU makes bid but loses",
+     "probability": 0.35,
+     "move_pct": -5.0
+    },
+    {
+     "label": "MTU makes successful bid",
+     "probability": 0.25,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.25,
+   "p_up": 0.4,
+   "expected_move": -1.5,
    "lean": "down",
-   "id": "UNH:results",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-16",
-   "price_at_flag": 339.56
+   "id": "MTX.DE:takeover",
+   "first_flagged": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 322.87
+  },
+  {
+   "ticker": "MRVL",
+   "type": "takeover",
+   "source": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
+   "title": "Marvell-Lumentum merger regulatory decision",
+   "summary": "FTC expected to issue Second Request for Marvell's acquisition of Lumentum; deal spread at 12%. Outcome of regulatory review could impact stock.",
+   "key_date": "2026-12-21",
+   "outcomes": [
+    {
+     "label": "FTC issues Second Request (expected)",
+     "probability": 0.75,
+     "move_pct": -1.0
+    },
+    {
+     "label": "FTC clears without Second Request",
+     "probability": 0.2,
+     "move_pct": 8.0
+    },
+    {
+     "label": "FTC blocks deal",
+     "probability": 0.05,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.05,
+   "p_up": 0.2,
+   "expected_move": 0.1,
+   "lean": "down",
+   "id": "MRVL:takeover",
+   "first_flagged": "2026-12-21",
+   "last_seen": "2026-12-21",
+   "price_at_flag": 175.2
   }
  ]
 }
