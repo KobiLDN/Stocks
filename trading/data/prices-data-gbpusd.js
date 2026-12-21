@@ -1,41 +1,27 @@
 window.PRICES_DATA_GBPUSD = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-21T17:02:32Z",
-  "date": "2026-12-21",
-  "price": 1.2775,
-  "atr": 0.00753,
-  "atr_pips": 75,
+  "generated": "2026-12-21T21:45:28Z",
+  "date": "2026-12-22",
+  "price": 1.27723,
+  "atr": 0.00708,
+  "atr_pips": 71,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.31004,
-  "ema200": 1.3292,
-  "rsi": 27.45,
-  "macd_line": -0.011078,
-  "macd_signal": -0.009792,
-  "macd_hist": -0.001286,
+  "ema50": 1.30877,
+  "ema200": 1.32869,
+  "rsi": 27.28,
+  "macd_line": -0.011031,
+  "macd_signal": -0.010032,
+  "macd_hist": -0.000999,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [
-    {
-      "date": "2026-12-21",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    }
-  ],
-  "score": 5,
-  "verdict": "WATCH",
+  "patterns": [],
+  "score": 3,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-08-04",
-      "open": 1.34334,
-      "high": 1.34566,
-      "low": 1.34198,
-      "close": 1.34542
-    },
     {
       "date": "2026-08-05",
       "open": 1.34536,
@@ -727,7 +713,14 @@ window.PRICES_DATA_GBPUSD = {
       "open": 1.2773,
       "high": 1.28038,
       "low": 1.27579,
-      "close": 1.2775
+      "close": 1.27809
+    },
+    {
+      "date": "2026-12-22",
+      "open": 1.27806,
+      "high": 1.27806,
+      "low": 1.2768,
+      "close": 1.27723
     }
   ],
   "history": [
@@ -2033,8 +2026,13 @@ window.PRICES_DATA_GBPUSD = {
     ],
     [
       "2026-12-21",
-      1.2775,
+      1.27809,
       0.00753
+    ],
+    [
+      "2026-12-22",
+      1.27723,
+      0.00708
     ]
   ]
 };

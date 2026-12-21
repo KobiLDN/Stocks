@@ -1,25 +1,32 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-21T17:03:40Z",
+  "generated": "2026-12-21T21:46:36Z",
   "date": "2026-12-21",
-  "price": 137.34,
+  "price": 137.96,
   "atr": 4.1,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 141.13,
+  "ema50": 141.16,
   "ema200": 129.83,
-  "rsi": 48.58,
-  "macd_line": -2.866718,
-  "macd_signal": -3.495463,
-  "macd_hist": 0.628745,
+  "rsi": 49.42,
+  "macd_line": -2.817179,
+  "macd_signal": -3.485555,
+  "macd_hist": 0.668376,
   "trend": "NEUTRAL",
   "divergence": "None",
-  "patterns": [],
-  "score": 0,
+  "patterns": [
+    {
+      "date": "2026-12-21",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
+    }
+  ],
+  "score": 2,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -717,10 +724,10 @@
     },
     {
       "date": "2026-12-21",
-      "open": 137.95,
-      "high": 138.38,
-      "low": 136.75,
-      "close": 137.34
+      "open": 137.97,
+      "high": 138.4,
+      "low": 136.64,
+      "close": 137.96
     }
   ],
   "history": [
@@ -1976,7 +1983,7 @@
     ],
     [
       "2026-12-21",
-      137.34,
+      137.96,
       4.1
     ]
   ]

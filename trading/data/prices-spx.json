@@ -1,25 +1,32 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-21T17:03:39Z",
+  "generated": "2026-12-21T21:46:35Z",
   "date": "2026-12-21",
-  "price": 729.2,
+  "price": 731.55,
   "atr": 13.11,
   "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.51,
-  "ema200": 731.84,
-  "rsi": 52.23,
-  "macd_line": -7.086613,
-  "macd_signal": -9.320856,
-  "macd_hist": 2.234242,
+  "ema50": 734.6,
+  "ema200": 731.86,
+  "rsi": 53.18,
+  "macd_line": -6.89915,
+  "macd_signal": -9.283363,
+  "macd_hist": 2.384213,
   "trend": "BEARISH BIAS",
   "divergence": "None",
-  "patterns": [],
-  "score": 0,
+  "patterns": [
+    {
+      "date": "2026-12-21",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
+    }
+  ],
+  "score": 2,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -717,10 +724,10 @@
     },
     {
       "date": "2026-12-21",
-      "open": 731.45,
-      "high": 733.41,
-      "low": 728.73,
-      "close": 729.2
+      "open": 731.34,
+      "high": 733.45,
+      "low": 728.35,
+      "close": 731.55
     }
   ],
   "history": [
@@ -1976,7 +1983,7 @@
     ],
     [
       "2026-12-21",
-      729.2,
+      731.55,
       13.11
     ]
   ]
