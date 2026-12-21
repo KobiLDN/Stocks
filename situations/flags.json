@@ -2858,5 +2858,49 @@
 "p_up": 0.6,
 "expected_move": 2.8,
 "lean": "up"
+},
+{
+"id": "BGEO.L:takeover",
+"date": "2026-12-21",
+"ticker": "BGEO.L",
+"type": "takeover",
+"price_usd": 176.91,
+"p_big": 0.3,
+"p_up": 0.7,
+"expected_move": -1.5,
+"lean": "up"
+},
+{
+"id": "GM:regulatory",
+"date": "2026-12-21",
+"ticker": "GM",
+"type": "regulatory",
+"price_usd": 91.09,
+"p_big": 0.65,
+"p_up": 0.65,
+"expected_move": 5.2,
+"lean": "up"
+},
+{
+"id": "APP:takeover",
+"date": "2026-12-21",
+"ticker": "APP",
+"type": "takeover",
+"price_usd": 497.93,
+"p_big": 0.6,
+"p_up": 0.6,
+"expected_move": 4.3,
+"lean": "up"
+},
+{
+"id": "AXTI:regulatory",
+"date": "2026-12-21",
+"ticker": "AXTI",
+"type": "regulatory",
+"price_usd": 39.9,
+"p_big": 0.3,
+"p_up": 0.7,
+"expected_move": -2.6,
+"lean": "up"
 }
 ]
