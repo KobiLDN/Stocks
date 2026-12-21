@@ -1,41 +1,27 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-19T00:49:57Z",
-  "date": "2026-12-18",
-  "price": 727.39,
-  "atr": 13.66,
-  "atr_pips": 14,
+  "generated": "2026-12-21T17:03:39Z",
+  "date": "2026-12-21",
+  "price": 729.2,
+  "atr": 13.11,
+  "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.73,
-  "ema200": 731.9,
-  "rsi": 51.47,
-  "macd_line": -8.920341,
-  "macd_signal": -9.879416,
-  "macd_hist": 0.959075,
+  "ema50": 734.51,
+  "ema200": 731.84,
+  "rsi": 52.23,
+  "macd_line": -7.086613,
+  "macd_signal": -9.320856,
+  "macd_hist": 2.234242,
   "trend": "BEARISH BIAS",
   "divergence": "None",
-  "patterns": [
-    {
-      "date": "2026-12-14",
-      "name": "Bearish Engulfing",
-      "signal": "STRONG BEARISH",
-      "strength": 4
-    }
-  ],
-  "score": 5,
-  "verdict": "WATCH",
+  "patterns": [],
+  "score": 0,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-07-30",
-      "open": 736.05,
-      "high": 742.45,
-      "low": 734.59,
-      "close": 741.69
-    },
     {
       "date": "2026-07-31",
       "open": 744.68,
@@ -726,26 +712,18 @@ window.PRICES_DATA_SPX = {
       "date": "2026-12-18",
       "open": 716.97,
       "high": 728.45,
-      "low": 714.7,
+      "low": 714.69,
       "close": 727.39
+    },
+    {
+      "date": "2026-12-21",
+      "open": 731.45,
+      "high": 733.41,
+      "low": 728.73,
+      "close": 729.2
     }
   ],
   "history": [
-    [
-      "2025-12-17",
-      671.4,
-      7.44
-    ],
-    [
-      "2025-12-18",
-      676.47,
-      7.58
-    ],
-    [
-      "2025-12-19",
-      680.59,
-      7.37
-    ],
     [
       "2025-12-22",
       684.83,
@@ -1995,6 +1973,11 @@ window.PRICES_DATA_SPX = {
       "2026-12-18",
       727.39,
       13.66
+    ],
+    [
+      "2026-12-21",
+      729.2,
+      13.11
     ]
   ]
 };
