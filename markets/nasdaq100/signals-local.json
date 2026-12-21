@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,289 @@
   "group_kind": "market",
   "note": "Picks from the 11 sector runs that are members of the Nasdaq-100; no separate AI run (too many stocks for one prompt).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "RBC named META its best idea for 2027 citing Muse AI adoption and strong ad growth; stock up +8.29% YTD with +15.68% 1M momentum, P/E 24.31 and strong_buy consensus.",
+      "drivers": [
+        "+8% YTD",
+        "+15.7% 1M",
+        "strong_buy consensus",
+        "RBC best idea 2027"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "PANW",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "PANW is up +164.6% YTD with a +43.4% 1-month surge, driven by BofA and Wells Fargo upgrades citing AI cybersecurity demand and a $560 target [schaeffersresearch.com](https://www.schaeffersresearch.com/content/news/2026/12/18/palo-alto-networks-stock-lifts-cybersecurity-sector-after-bull-notes).",
+      "drivers": [
+        "+164.6% YTD",
+        "+43.4% 1M",
+        "BofA/Wells Fargo upgrades",
+        "AI cybersecurity catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.657,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus, YTD +14.54%, 1W +4.75%, PE 21.37, dominant broadline retailer with pricing power.",
+      "drivers": [
+        "Strong buy consensus",
+        "YTD +14.54%",
+        "1W +4.75%",
+        "PE 21.37"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 2
+    },
+    {
+      "rank": 4,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "BTIG reiterated Buy with $705 PT, analyst consensus strong_buy; despite -27% YTD, recent momentum is explosive (+25.79% 1M, +9.63% 1W) with P/E 30.32.",
+      "drivers": [
+        "+25.8% 1M",
+        "+9.6% 1W",
+        "strong_buy consensus",
+        "$705 PT"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 2
+    },
+    {
+      "rank": 5,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "FTNT gained +139% YTD and +44% in 1M, with a +5.8% day on sector-wide cybersecurity strength from BofA coverage [schaeffersresearch.com](https://www.schaeffersresearch.com/content/news/2026/12/18/palo-alto-networks-stock-lifts-cybersecurity-sector-after-bull-notes).",
+      "drivers": [
+        "+139% YTD",
+        "+44% 1M",
+        "cybersecurity sector rally",
+        "BofA coverage"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.555,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 2
+    },
+    {
+      "rank": 6,
+      "ticker": "BKR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy (score 1.50) with a catalyst from UBS upgrade and record IET backlog ($39.4B); 1D +3.19% and P/E 15.73, while 1Y return is modest +8% creating upside.",
+      "drivers": [
+        "Analyst score 1.50 (strong_buy)",
+        "UBS upgrade catalyst",
+        "Record IET backlog $39.4B",
+        "1D +3.19%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 4
+    },
+    {
+      "rank": 7,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Constellation Energy surged +21.13% in the past week on AI power demand hopes, has a buy consensus (an_score 1.77), and a P/E of 22.0 with 20-year nuclear contracts with Amazon and Google.",
+      "drivers": [
+        "1W +21.13% surge",
+        "buy consensus",
+        "P/E 22.0",
+        "nuclear AI contracts"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 4
+    },
+    {
+      "rank": 8,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "CSCO is up +73% YTD with a +34.8% 1-month move, benefiting from networking demand and a +4.6% day as tech rotates into infrastructure plays [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
+      "drivers": [
+        "+73% YTD",
+        "+34.8% 1M",
+        "networking demand",
+        "low beta 1.01"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 3
+    },
+    {
+      "rank": 9,
+      "ticker": "PDD",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "PE 9.51, 1M +12.99%, upgraded to strong-buy by Arete Research, Goldman Sachs $134 target [marketbeat.com](https://www.marketbeat.com/instant-alerts/analyst-pdd-nasdaq-pdd-upgraded-to-strong-buy-at-arete-research-2026-12-16/).",
+      "drivers": [
+        "PE 9.51",
+        "Upgraded strong-buy",
+        "Goldman $134 target",
+        "1M +12.99%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 7
+    },
+    {
+      "rank": 10,
+      "ticker": "ALNY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Despite YTD -56.65%, 1M +15.37% shows turnaround; P/E 8.65 is cheap, analyst buy (1.83).",
+      "drivers": [
+        "1M +15.37%",
+        "P/E 8.65",
+        "analyst buy 1.83",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 6
+    },
+    {
+      "rank": 11,
+      "ticker": "PLTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "PLTR gained +14.9% YTD and +30.4% in 1M, with a +4.9% day, as AI software demand and government contracts drive sentiment [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
+      "drivers": [
+        "+30.4% 1M",
+        "+4.9% day",
+        "AI software demand",
+        "government contracts"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 7
+    },
+    {
+      "rank": 12,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Massive 1M +46.60% and 1W +11.86% rally despite Q3 miss; BofA maintains Buy with PT $630, P/E 133 high but software revenue grew 43% YoY. High risk/reward.",
+      "drivers": [
+        "1M rally +46.6%",
+        "Software revenue growth 43%",
+        "BofA Buy rating",
+        "High P/E 133 risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 7
+    },
+    {
+      "rank": 13,
+      "ticker": "WDC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "WDC is up +112.3% YTD and +26.8% in 1M, with a P/E of 13.4, riding the storage and HDD demand wave despite a -3.9% day pullback.",
+      "drivers": [
+        "+112.3% YTD",
+        "P/E 13.4",
+        "storage demand",
+        "HDD cycle"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 10
+    },
+    {
+      "rank": 14,
+      "ticker": "MRNA",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "Extreme YTD +716%, 1M +22.34%, cancer vaccine and flu vaccine catalysts, but analyst hold (3.0) and negative P/E.",
+      "drivers": [
+        "YTD +716%",
+        "1M +22.34%",
+        "cancer vaccine catalyst",
+        "high risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 10
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "META",
@@ -299,209 +582,6 @@
       "from_group": "technology",
       "from_group_name": "Technology",
       "group_rank": 8
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Strong momentum with +13.81% 1-month and +8.47% 1-week gains, P/E 24.01, and a strong_buy consensus (an_score 1.4). Recent analyst reiterations and a 21% upside target support the bullish view.",
-      "drivers": [
-        "+13.81% 1M momentum",
-        "strong_buy consensus",
-        "low P/E 24",
-        "analyst upside +21%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 1
-    },
-    {
-      "rank": 2,
-      "ticker": "WDC",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +120.95%, 1M +34.20%, P/E 13.37 \u2014 strong momentum with reasonable valuation; analyst consensus strong_buy.",
-      "drivers": [
-        "YTD +120.95%",
-        "P/E 13.37",
-        "1M +34.20%",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 1
-    },
-    {
-      "rank": 3,
-      "ticker": "STX",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +129.80%, 1W +25.01%, P/E 33.08 \u2014 exceptional short-term momentum driven by HDD demand; strong_buy consensus.",
-      "drivers": [
-        "YTD +129.80%",
-        "1W +25.01%",
-        "strong_buy consensus",
-        "HDD demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.518,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 2
-    },
-    {
-      "rank": 4,
-      "ticker": "CSCO",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +65.57%, 1M +31.66%, P/E 33.3 \u2014 networking demand and AI infrastructure tailwinds; buy consensus.",
-      "drivers": [
-        "YTD +65.57%",
-        "1M +31.66%",
-        "buy consensus",
-        "AI networking tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 4
-    },
-    {
-      "rank": 5,
-      "ticker": "PDD",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "1M +9.00%, P/E 9.64, Bernstein upgrade to Outperform citing 6.9x 2027 earnings per [investing.com](https://www.investing.com/news/stock-market-news/bernstein-gets-bullish-on-pdd-calls-it-a-vote-for-defensive-growth-5045945) \u2013 deep value with momentum.",
-      "drivers": [
-        "1M +9.00%",
-        "P/E 9.64",
-        "Bernstein upgrade",
-        "6.9x 2027 earnings"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 4
-    },
-    {
-      "rank": 6,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +126.02%, 1M +44.16%, P/E 58.65 \u2014 cybersecurity demand surge; hold consensus but strong price momentum.",
-      "drivers": [
-        "YTD +126.02%",
-        "1M +44.16%",
-        "cybersecurity demand",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.503,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 6
-    },
-    {
-      "rank": 7,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Down 39% from highs but +38.86% 1M bounce on TD Cowen's $650 target (66% upside); revenue grew 28% YoY, and analysts maintain buy (score 1.73) despite high trailing P/E 133, seeing the sell-off as overdone.",
-      "drivers": [
-        "+38.86% 1M bounce",
-        "TD Cowen $650 target (66% upside)",
-        "28% YoY revenue growth",
-        "buy consensus an_score 1.73"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 4
-    },
-    {
-      "rank": 8,
-      "ticker": "BKR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "BKR has a strong_buy consensus (an_score 1.5), a P/E of 15.56, and a 2.01% yield, with +2% YTD and a recent +3% one-day bounce suggesting momentum.",
-      "drivers": [
-        "strong_buy consensus",
-        "P/E 15.56",
-        "2.01% dividend yield",
-        "recent bounce"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 5
-    },
-    {
-      "rank": 9,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "1-month +12.82%, strong_buy consensus (an_score 1.5), with recent analyst upgrades and target raises. High beta 2.212 reflects growth risk but momentum is positive.",
-      "drivers": [
-        "+12.82% 1M",
-        "strong_buy consensus",
-        "analyst upgrades",
-        "high beta growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 6
-    },
-    {
-      "rank": 10,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +152.98%, 1M +50.66%, P/E 817.53 \u2014 cybersecurity leader with post-quantum catalyst; buy consensus but high valuation.",
-      "drivers": [
-        "YTD +152.98%",
-        "1M +50.66%",
-        "buy consensus",
-        "post-quantum catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.611,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 9
     }
   ]
 }

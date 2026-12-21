@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "c1991712633c",
+  "code_commit": "4a013bf35f5e",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "+71% 1-yr return, P/E 17.0, strong_buy consensus (1.47), and analyst Timna Tanners reiterated Buy raising PT to $313 [stockanalysis.com](https://stockanalysis.com/analysts/timna-tanners/).",
+      "drivers": [
+        "+71% 1-yr return",
+        "P/E 17.0",
+        "strong_buy consensus",
+        "analyst PT upgrade"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "ECL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "+16.3% YTD, +0.72% 1-month, strong_buy consensus (1.42), P/E 41.1 with steady momentum.",
+      "drivers": [
+        "+16.3% YTD",
+        "strong_buy consensus",
+        "P/E 41.1",
+        "stable short-term"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+50.2% YTD, +5.06% 1-month, buy consensus (1.71), despite high P/E 71.0 driven by strong earnings growth.",
+      "drivers": [
+        "+50.2% YTD",
+        "+5.06% 1-month",
+        "buy consensus",
+        "high growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "+44.9% YTD, +2.19% 1-month, buy consensus (2.13), P/E 55.5 supported by specialty chemicals demand.",
+      "drivers": [
+        "+44.9% YTD",
+        "+2.19% 1-month",
+        "buy consensus",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "STLD",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+27.3% YTD, +2.46% 1-week, +4.49% 1-day, P/E 15.9, buy consensus (2.0), positive steel cycle.",
+      "drivers": [
+        "+27.3% YTD",
+        "P/E 15.9",
+        "strong recent 1D",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EDV.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 13.3, dividend yield 4.0%, buy consensus (1.55), +3.99% 1-month, gold exposure as safe haven.",
+      "drivers": [
+        "P/E 13.3",
+        "4% dividend yield",
+        "buy consensus (1.55)",
+        "gold exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "RIO.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "P/E 10.8, dividend yield 5.9%, buy consensus (2.05), +4.04% 1-month, cheap valuation in diversified mining.",
+      "drivers": [
+        "P/E 10.8",
+        "5.9% dividend yield",
+        "+4.04% 1-month",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "GLEN.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 13.9, +2.34% 1-month, +2.43% 1-day, buy consensus (1.6), cheap metals & mining play.",
+      "drivers": [
+        "P/E 13.9",
+        "+2.34% 1-month",
+        "buy consensus (1.6)",
+        "low valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MLM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+5.32% 1-month, buy consensus (1.75), analyst Timna Tanners reiterated Buy [stockanalysis.com](https://stockanalysis.com/analysts/timna-tanners/), P/E 40.7 reflects infrastructure demand.",
+      "drivers": [
+        "+5.32% 1-month",
+        "buy consensus",
+        "analyst reiteration",
+        "infrastructure demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "NEM",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "P/E 12.3, +1.79% 1-month, +1.35% 1-day, buy consensus (1.6), gold as inflation hedge.",
+      "drivers": [
+        "P/E 12.3",
+        "+1.79% 1-month",
+        "buy consensus (1.6)",
+        "gold hedge"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -174,179 +347,6 @@
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+56.84% YTD, PE 16.18, strong_buy consensus, strong momentum across timeframes.",
-      "drivers": [
-        "+56.84% YTD",
-        "PE 16.18",
-        "strong_buy consensus",
-        "low short interest 2.64%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "SY1.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+45.19% YTD, PE 54.6, 1M +2.44%, analyst buy.",
-      "drivers": [
-        "+45.19% YTD",
-        "1M +2.44%",
-        "low beta 0.567",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+49.44% YTD, PE 72.59, 1M +5.34%, analyst buy.",
-      "drivers": [
-        "+49.44% YTD",
-        "1M +5.34%",
-        "buy consensus",
-        "low beta 0.91"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "GIVN.SW",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+37.06% YTD, PE 40.86, 1M +3.05%, analyst buy.",
-      "drivers": [
-        "+37.06% YTD",
-        "1M +3.05%",
-        "low beta 0.617",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "+15.06% YTD, PE 40.65, strong_buy consensus, stable short-term moves.",
-      "drivers": [
-        "strong_buy consensus",
-        "+15.06% YTD",
-        "low short interest 1.45%",
-        "stable 1M -0.98%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "+27.35% YTD, PE 32.63, strong_buy consensus, recent pullback offers entry.",
-      "drivers": [
-        "+27.35% YTD",
-        "strong_buy consensus",
-        "low beta 0.591",
-        "PE 32.63"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "MLM",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Record Q3 revenue $2.37B, raised 2026 guidance, Lhoist acquisition; 1M +6.69%, analyst buy.",
-      "drivers": [
-        "record Q3 revenue",
-        "raised 2026 guidance",
-        "1M +6.69%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "VMC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "-2.02% YTD, PE 32.82, 1M +0.81%, analyst buy, stable aggregates demand.",
-      "drivers": [
-        "1M +0.81%",
-        "PE 32.82",
-        "buy consensus",
-        "low beta 0.973"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong_buy consensus, PE 16.06, -30.63% YTD offers value, recent 1D +1.13%.",
-      "drivers": [
-        "strong_buy consensus",
-        "PE 16.06",
-        "low valuation",
-        "1D +1.13%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "PPG",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+14% YTD, PE 15.88, low PE, analyst buy, stable dividend 2.6%.",
-      "drivers": [
-        "PE 15.88",
-        "+14% YTD",
-        "buy consensus",
-        "dividend 2.6%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

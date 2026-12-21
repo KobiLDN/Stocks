@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "fd7d3bbc4061",
-  "code_commit": "c1991712633c",
+  "code_commit": "4a013bf35f5e",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ARGX.BR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Phase 3 EMPASSION trial met primary endpoint in MMN, stock surged 12% on Dec 2; YTD +47.81%, 1M +23.28%, P/E 42.64, analyst buy (1.53).",
+      "drivers": [
+        "Phase 3 win in MMN",
+        "YTD +47.81%",
+        "1M +23.28%",
+        "analyst buy 1.53"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BEAM",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Positive BEACON trial data in sickle cell disease achieved primary endpoint; 1M +30.25%, strong_buy analyst (1.33), but short interest 35.57%.",
+      "drivers": [
+        "BEACON trial success",
+        "1M +30.25%",
+        "strong_buy 1.33",
+        "high short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "HUM",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Strong momentum with YTD +70.18%, 1M +11.92%, P/E 42.12, analyst buy (1.62), beta 0.64.",
+      "drivers": [
+        "YTD +70.18%",
+        "1M +11.92%",
+        "analyst buy 1.62",
+        "low beta 0.64"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BIIB",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +69.75%, 1M +18.83%, analyst buy (1.78), but P/E 129.32 is elevated; strong uptrend.",
+      "drivers": [
+        "YTD +69.75%",
+        "1M +18.83%",
+        "analyst buy 1.78",
+        "low beta 0.076"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SAN.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +23.72%, 1M +12.37%, P/E 28.01, dividend 4.27%, analyst buy (1.95), steady large cap.",
+      "drivers": [
+        "YTD +23.72%",
+        "1M +12.37%",
+        "dividend 4.27%",
+        "analyst buy 1.95"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ALNY",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Despite YTD -56.65%, 1M +15.37% shows turnaround; P/E 8.65 is cheap, analyst buy (1.83).",
+      "drivers": [
+        "1M +15.37%",
+        "P/E 8.65",
+        "analyst buy 1.83",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "LEGN",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Strong short-term momentum: 1M +19.85%, 1W +15.99%, 1D +7.78%; analyst buy (2.13), small cap $3.8B.",
+      "drivers": [
+        "1M +19.85%",
+        "1W +15.99%",
+        "analyst buy 2.13",
+        "small cap"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RXRX",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Momentum improving: 1M +15.04%, 1W +16.49%, 1D +7.26%; analyst buy (2.11), but YTD -20.54%.",
+      "drivers": [
+        "1M +15.04%",
+        "1W +16.49%",
+        "analyst buy 2.11",
+        "recovery play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "COAG",
+      "signal": "strong_buy",
+      "confidence": 0.5,
+      "rationale": "Strong_buy analyst (1.12), 1M +25.67%, 1W +15.96%, but no YTD data and very small cap $2.3B.",
+      "drivers": [
+        "strong_buy 1.12",
+        "1M +25.67%",
+        "1W +15.96%",
+        "small cap"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MRNA",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "Extreme YTD +716%, 1M +22.34%, cancer vaccine and flu vaccine catalysts, but analyst hold (3.0) and negative P/E.",
+      "drivers": [
+        "YTD +716%",
+        "1M +22.34%",
+        "cancer vaccine catalyst",
+        "high risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "COAG",
@@ -169,178 +342,6 @@ window.SIGNALS_DATA = {
         "an_score 1.33",
         "1M +28.46%",
         "short interest 35.57%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NTRA",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+41.56% YTD, +12.81% 1M, strong_buy consensus (1.42), ASH data shows 100% 1-year EFS in PTCL with sustained MRD negativity.",
-      "drivers": [
-        "YTD +41.56%",
-        "1M +12.81%",
-        "Strong buy consensus",
-        "ASH MRD data catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BIIB",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+68.49% YTD, +18.23% 1M, buy consensus (1.78), JPMorgan raised target to $375 on pipeline catalysts.",
-      "drivers": [
-        "YTD +68.49%",
-        "1M +18.23%",
-        "Multiple analyst upgrades",
-        "Pipeline catalysts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "COAG",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "1M +27.29%, 1W +20.15%, strong_buy consensus (1.12), strong recent momentum with no YTD data.",
-      "drivers": [
-        "1M +27.29%",
-        "1W +20.15%",
-        "Strong buy consensus 1.12"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BEAM",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "1M +38.60%, 1D +6.28%, strong_buy consensus (1.33), exercised option for Cas9 license, high short interest 35.57%.",
-      "drivers": [
-        "1M +38.60%",
-        "Strong buy consensus 1.33",
-        "High short interest 35.57%",
-        "Cas9 license option"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "ARGX.BR",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+48.79% YTD, +21.52% 1M, buy consensus (1.53), P/E 42.82, negative beta -0.093.",
-      "drivers": [
-        "YTD +48.79%",
-        "1M +21.52%",
-        "P/E 42.82",
-        "Negative beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "+19.60% YTD, +15.03% 1M, strong_buy consensus (1.4), P/E 57.6, dividend yield 1.93%.",
-      "drivers": [
-        "YTD +19.60%",
-        "1M +15.03%",
-        "Strong buy consensus",
-        "Dividend yield 1.93%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ILMN",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+76.36% YTD, +14.17% 1M, +14.74% 1W, buy consensus (2.5), P/E 39.81.",
-      "drivers": [
-        "YTD +76.36%",
-        "1M +14.17%",
-        "1W +14.74%",
-        "P/E 39.81"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BMRN",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+9.94% YTD, +11.67% 1M, buy consensus (1.68), low beta 0.184.",
-      "drivers": [
-        "YTD +9.94%",
-        "1M +11.67%",
-        "Low beta 0.184",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "LEGN",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "-16.88% YTD but +12.17% 1M, +10.18% 1W, buy consensus (2.13), high short interest 16.29%.",
-      "drivers": [
-        "1M +12.17%",
-        "1W +10.18%",
-        "High short interest 16.29%",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "IQV",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "+19.29% YTD, +4.38% 1M, +5.45% 1W, strong_buy consensus (1.43), P/E 32.71.",
-      "drivers": [
-        "YTD +19.29%",
-        "1M +4.38%",
-        "Strong buy consensus 1.43",
-        "P/E 32.71"
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",

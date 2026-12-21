@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "c1991712633c",
+  "code_commit": "4a013bf35f5e",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CASY",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong momentum with +42% 1-year return and +11% 1-month gain, supported by a buy analyst consensus (score 1.74) and a P/E of 36.6 reflecting premium growth expectations.",
+      "drivers": [
+        "+42% 1-year return",
+        "+11% 1-month momentum",
+        "buy analyst consensus",
+        "strong YTD +40.8%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DLTR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Solid YTD return of +22.9% with recent 1-month gain of +6.1% and 1-week gain of +2.2%, while P/E of 17.9 remains reasonable for a discount retailer.",
+      "drivers": [
+        "+22.9% YTD",
+        "+6.1% 1-month gain",
+        "P/E 17.9",
+        "positive short-term momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DG",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD return of +8.4% with accelerating 1-month gain of +5.5% and 1-week gain of +2.1%, supported by a buy analyst consensus (score 2.25) and a low P/E of 18.3.",
+      "drivers": [
+        "+5.5% 1-month gain",
+        "buy analyst consensus",
+        "P/E 18.3",
+        "low beta 0.17"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CCH.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Strong YTD return of +18.4% with a 1-month gain of +5.7%, buy analyst consensus (score 2.12), and a reasonable P/E of 19.2 for a beverage bottler.",
+      "drivers": [
+        "+18.4% YTD",
+        "+5.7% 1-month gain",
+        "buy analyst consensus",
+        "P/E 19.2"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "YTD return of +14.8% with a massive 1-month surge of +25.6% driven by takeover speculation (Altria deadline Dec 24, joint bid reports), buy consensus (score 2.44), and a P/E of 15.0.",
+      "drivers": [
+        "+25.6% 1-month surge",
+        "takeover speculation",
+        "P/E 15.0",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "AD.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD return of +5.7% with a 1-month gain of +2.5%, buy analyst consensus (score 2.47), a low P/E of 13.7, and a dividend yield of 3.5% with low beta of 0.31.",
+      "drivers": [
+        "P/E 13.7",
+        "dividend yield 3.5%",
+        "buy analyst consensus",
+        "low beta 0.31"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ULVR.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD return of +3.2% with a 1-month gain of +2.5%, buy analyst consensus (score 2.4), a low P/E of 13.5, and a dividend yield of 3.1%; Wells Fargo initiated with Overweight rating and $80 price target.",
+      "drivers": [
+        "P/E 13.5",
+        "dividend yield 3.1%",
+        "Wells Fargo Overweight initiation",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PG",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD return of +25.1% with a 1-month gain of +2.3% and 1-week gain of +0.7%, buy analyst consensus (score 2.0), P/E of 25.9, and a dividend yield of 2.5%.",
+      "drivers": [
+        "+25.1% YTD",
+        "buy analyst consensus",
+        "P/E 25.9",
+        "dividend yield 2.5%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CCEP.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD return of +33.9% with a 1-month gain of +2.1%, P/E of 23.6, and a dividend yield of 2.1%; strong momentum despite hold consensus (score 3.4).",
+      "drivers": [
+        "+33.9% YTD",
+        "+2.1% 1-month gain",
+        "P/E 23.6",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "EL",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "YTD return of +4.2% with a 1-month gain of +3.8% and 1-day gain of +2.4%, buy analyst consensus (score 2.23), though P/E of 105.5 is elevated.",
+      "drivers": [
+        "+3.8% 1-month gain",
+        "buy analyst consensus",
+        "recent positive momentum",
+        "low beta 1.19"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "DG",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "0.81% 1M",
         "P/E 20.33",
         "buy rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DG",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Upgraded to Buy at Citigroup with $165 PT, +5.2% 1M, P/E 18.2, low beta 0.17.",
-      "drivers": [
-        "Citigroup upgrade",
-        "1M momentum +5.2%",
-        "P/E 18.2 below 5-yr median",
-        "low beta 0.17"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CASY",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Upgraded to Buy at Gordon Haskett, +36.7% YTD, +5.6% 1M, analyst score 1.74.",
-      "drivers": [
-        "Gordon Haskett upgrade",
-        "strong YTD +36.7%",
-        "analyst consensus buy",
-        "1M momentum +5.6%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CCH.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+6.1% 1M, +4.9% 1W, P/E 19.2, analyst buy 2.12, strong bottler momentum.",
-      "drivers": [
-        "1M momentum +6.1%",
-        "1W momentum +4.9%",
-        "P/E 19.2 reasonable",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "IMB.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+21% 1M, P/E 15.1, dividend 4.6%, analyst buy 2.44, strong tobacco cash flows.",
-      "drivers": [
-        "1M surge +21%",
-        "low P/E 15.1",
-        "high dividend 4.6%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "KO",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+36% YTD, strong brand, analyst buy 1.77, P/E 27.2, safe dividend 2.3%.",
-      "drivers": [
-        "YTD +36%",
-        "analyst consensus strong buy",
-        "brand strength",
-        "dividend safety"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "MO",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+37.8% YTD, P/E 15.6, dividend 5.9%, low beta 0.47, defensive.",
-      "drivers": [
-        "YTD +37.8%",
-        "low P/E 15.6",
-        "high dividend 5.9%",
-        "defensive beta"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BATS.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P/E 15.5, dividend 5.5%, analyst buy 1.57, steady performance.",
-      "drivers": [
-        "low P/E 15.5",
-        "high dividend 5.5%",
-        "analyst buy 1.57",
-        "stable cash flows"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ABI.BR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+31% YTD, P/E 16.2, analyst buy 1.69, strong beer portfolio.",
-      "drivers": [
-        "YTD +31%",
-        "P/E 16.2 attractive",
-        "analyst buy",
-        "global brand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "AD.AS",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "P/E 13.6, analyst buy 2.47, stable grocery, low beta 0.31, dividend 3.5%.",
-      "drivers": [
-        "low P/E 13.6",
-        "analyst buy",
-        "low beta 0.31",
-        "dividend 3.5%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CLX",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Upgraded to Neutral at Goldman Sachs, P/E 19.6, dividend 4.6%, YTD +13.3%.",
-      "drivers": [
-        "Goldman Sachs upgrade",
-        "dividend 4.6%",
-        "P/E 19.6 reasonable",
-        "YTD +13.3%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

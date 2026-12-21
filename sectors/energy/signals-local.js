@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,183 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "c1991712633c",
+  "code_commit": "4a013bf35f5e",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strongest analyst consensus (score 1.26), YTD +68.79%, 1M +5.34%, and 1W +5.10%, with Permian gas/NGL exposure benefiting from robust midstream demand.",
+      "drivers": [
+        "Analyst score 1.26 (strong_buy)",
+        "YTD return +68.79%",
+        "1M momentum +5.34%",
+        "Low short interest 3.76%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DVN",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (score 1.38) with attractive valuation (P/E 9.37) and solid yield (3.21%), while YTD is up +14.76% and 1D gained +2.63%.",
+      "drivers": [
+        "Analyst score 1.38 (strong_buy)",
+        "P/E 9.37",
+        "Div yield 3.21%",
+        "1D gain +2.63%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (score 1.40) with robust momentum: 1M +8.06%, 1W +5.06%, and YTD +23.51%. Midstream stability with 2.98% dividend yield.",
+      "drivers": [
+        "Analyst score 1.40 (strong_buy)",
+        "1M momentum +8.06%",
+        "YTD +23.51%",
+        "Div yield 2.98%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BKR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy (score 1.50) with a catalyst from UBS upgrade and record IET backlog ($39.4B); 1D +3.19% and P/E 15.73, while 1Y return is modest +8% creating upside.",
+      "drivers": [
+        "Analyst score 1.50 (strong_buy)",
+        "UBS upgrade catalyst",
+        "Record IET backlog $39.4B",
+        "1D +3.19%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SLB",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy consensus (score 1.50), YTD +19.41%, 1D +3.25%, and P/E 21.76; benefiting from global oilfield activity and recent positive price action.",
+      "drivers": [
+        "Analyst score 1.50 (strong_buy)",
+        "YTD +19.41%",
+        "1D +3.25%",
+        "Beta 0.814"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SHEL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Q3 adjusted earnings surged to $10.8B (beating Q2 $9.8B), P/E 8.13, negative beta (-0.209), and a $5B buyback announced; YTD +31.95% with 3.38% dividend.",
+      "drivers": [
+        "Q3 adj earnings $10.8B",
+        "P/E 8.13",
+        "Negative beta -0.209",
+        "$5B buyback announced",
+        "Div yield 3.38%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Record backlog ($14.4B), 1M +3.73%, 1W +4.83%, and 3.74% dividend yield; 2027 guidance may be slightly below but long-term contracts provide visibility.",
+      "drivers": [
+        "Record backlog $14.4B",
+        "1W +4.83%",
+        "Div yield 3.74%",
+        "YTD +22.79%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PSX",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Low P/E 7.74, YTD +96%, 1W +4.25%, and analyst buy consensus (score 1.95); strong refining margins and shareholder returns.",
+      "drivers": [
+        "P/E 7.74",
+        "YTD +96%",
+        "1W +4.25%",
+        "Analyst score 1.95"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "CVX",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 14.73, yield 3.62%, YTD +36.40%, and low beta (0.486); integrated major with strong capital discipline and stable cash flows.",
+      "drivers": [
+        "P/E 14.73",
+        "Div yield 3.62%",
+        "Beta 0.486",
+        "YTD +36.40%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "COP",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "P/E 13.68, YTD +42.66%, 1D +2.16%, and analyst buy rating (score 2.03); diversified E&P with solid production and low beta of 0.2.",
+      "drivers": [
+        "P/E 13.68",
+        "YTD +42.66%",
+        "Beta 0.2",
+        "Analyst score 2.03"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -175,179 +349,6 @@ window.SIGNALS_DATA = {
         "+9.00% 1-month momentum",
         "+6.85% 1-week gain",
         "uranium sector exposure"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "TRGP has a strong_buy consensus (an_score 1.26), +65% YTD, and recent news highlights a 20% dividend hike to $6.00 for 2027 and record Permian volumes driving Q3 adjusted EBITDA up 18% YoY to $1.5B.",
-      "drivers": [
-        "+65% YTD",
-        "strong_buy consensus",
-        "20% dividend increase",
-        "record Permian volumes"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "WMB earns a strong_buy (an_score 1.4) with +20.5% YTD, a 2.98% dividend yield, and recent analyst upgrade citing AI-driven gas demand and a $5.5B Momentum Midstream acquisition boosting EBITDA guidance.",
-      "drivers": [
-        "strong_buy consensus",
-        "+20.5% YTD",
-        "2.98% dividend yield",
-        "EBITDA guidance raised"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "OKE trades at a P/E of 13.77 with a 4.83% yield, +26.5% YTD, and recent analysis notes three 2026 guidance raises and 90% fee-based earnings, though the stock sold off with oil.",
-      "drivers": [
-        "4.83% dividend yield",
-        "P/E 13.77",
-        "three guidance raises",
-        "fee-based earnings"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "KMI offers a 3.74% dividend yield, +20% YTD, and a buy consensus (an_score 2.04) with stable midstream cash flows and a P/E of 19.62.",
-      "drivers": [
-        "3.74% dividend yield",
-        "+20% YTD",
-        "buy consensus",
-        "stable midstream cash flows"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BKR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "BKR has a strong_buy consensus (an_score 1.5), a P/E of 15.56, and a 2.01% yield, with +2% YTD and a recent +3% one-day bounce suggesting momentum.",
-      "drivers": [
-        "strong_buy consensus",
-        "P/E 15.56",
-        "2.01% dividend yield",
-        "recent bounce"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "VLO",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "VLO is up +117% YTD with a P/E of 7.9 and a buy consensus (an_score 2.45), benefiting from strong refining margins and a +4.2% one-day gain.",
-      "drivers": [
-        "+117% YTD",
-        "P/E 7.9",
-        "buy consensus",
-        "strong refining margins"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CCJ",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CCJ has a buy consensus (an_score 1.52) and is showing a strong short-term reversal with +8.3% one-week and +5.4% one-month gains, despite a -25.7% YTD.",
-      "drivers": [
-        "buy consensus",
-        "+8.3% one-week",
-        "+5.4% one-month",
-        "short-term reversal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "EXE",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "EXE trades at a low P/E of 7.02 with a 2.83% yield and a buy consensus (an_score 1.67), though YTD is -24.5%; recent +1.4% one-day move suggests stabilization.",
-      "drivers": [
-        "P/E 7.02",
-        "2.83% dividend yield",
-        "buy consensus",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TPL",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "TPL has a hold consensus (an_score 3.0) with -3.8% YTD, but a P/E of 32.27 and a +5.4% one-day gain; high short interest of 9.08% adds risk.",
-      "drivers": [
-        "hold consensus",
-        "P/E 32.27",
-        "high short interest",
-        "recent bounce"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "2222.SR",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Saudi Aramco has a buy consensus (an_score 2.22), a 5.21% dividend yield, and a low P/E of 14.08, with +14.4% YTD despite recent weakness.",
-      "drivers": [
-        "5.21% dividend yield",
-        "P/E 14.08",
-        "buy consensus",
-        "+14.4% YTD"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

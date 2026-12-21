@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20 22:18",
+  "updated": "2026-12-21 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "c1991712633c",
+  "code_commit": "4a013bf35f5e",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Rolls-Royce has strong momentum (+24% YTD, +12% 1M), analyst consensus is Strong Buy (score 1.45), and recent news of a \u00a31.5B accelerated buyback and record \u00a38.6B order backlog reinforce confidence. [investing.com](https://uk.investing.com/news/stock-market-news/why-is-rollsroyce-stock-rallying-today-93CH-4976305)",
+      "drivers": [
+        "+24% YTD",
+        "Strong Buy consensus",
+        "\u00a31.5B buyback",
+        "Record order backlog"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "MRO.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Melrose surged +47% in 1M on a takeover proposal at 705.4p/share from Advent/Bain, offering a 60%+ premium to the current price of 884p. [londonstockexchange.com](https://www.londonstockexchange.com/en/news/article/MRO/possible-offer-for-melrose-industries-plc/73e2-7b-e3-9d-b3-4fe5a5)",
+      "drivers": [
+        "+47% 1M",
+        "Takeover bid at 705p",
+        "+22% 1Y return",
+        "M&A catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Scottish Mortgage has delivered +36% 1Y and +34% YTD returns with strong momentum (+9.7% 1M, +4.7% 1W), supported by a low P/E of 3.6 and positive trend score. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+36% 1Y",
+        "+34% YTD",
+        "P/E 3.6",
+        "Strong 1M momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Imperial Brands rallied +25.6% in 1M, offers a 4.6% dividend yield, and trades at a reasonable P/E of 15 with low beta (0.056). [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+25.6% 1M",
+        "4.6% dividend yield",
+        "P/E 15",
+        "Low beta 0.056"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "LSEG has strong momentum (+10.5% 1M, +19% 1Y), analyst consensus is Buy (score 1.56), and the stock shows a slightly positive trend. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+10.5% 1M",
+        "+19% 1Y",
+        "Buy consensus",
+        "Positive trend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SMIN.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Smiths Group has gained +9.9% in 1M and +20% YTD, with a slightly positive trend score and analyst Buy rating. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+9.9% 1M",
+        "+20% YTD",
+        "Buy consensus",
+        "Positive trend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "REL.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "RELX has gained +9.7% in 1M, trades at a P/E of 26 with a 2.1% dividend yield, and has a Buy consensus (score 1.59). [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+9.7% 1M",
+        "P/E 26",
+        "2.1% dividend yield",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "BAE Systems has strong YTD performance (+19%) and a +11.6% 1M gain, with a Buy consensus and a slightly positive trend score. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+19% YTD",
+        "+11.6% 1M",
+        "Buy consensus",
+        "Positive trend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "EXPN.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Experian has rebounded +9.4% in 1M despite a -7% 1Y return, with a Buy consensus (score 1.67) and a slightly positive trend. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+9.4% 1M",
+        "Buy consensus",
+        "Slightly positive trend",
+        "P/E 24"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BAB.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Babcock International surged +21.3% in 1M, has a Buy consensus (score 2.08), and shows mixed trend but strong short-term momentum. [stockiq.tech](https://stockiq.tech/screener-ftse-100.html)",
+      "drivers": [
+        "+21.3% 1M",
+        "Buy consensus",
+        "Strong 1M momentum",
+        "P/E 30"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -175,179 +348,6 @@
         "+9.1% 1M",
         "Dividend yield 3.2%",
         "Citigroup downgrade risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "MRO.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "MRO.L surged +40.46% in the past month after a consortium of Advent and Bain Capital proposed a cash offer at 705.4p per share, valuing the company at ~\u00a38.8bn; the stock trades at 684.6p, offering ~3% upside to the offer price with a P/E of 52.66.",
-      "drivers": [
-        "+40.46% 1M",
-        "takeover proposal at 705.4p",
-        "P/E 52.66",
-        "buy analyst consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "IMB.L gained +21.01% in the past month after receiving a third takeover bid from Altria and Japan Tobacco at \u00a338.00 per share, a 40.1% premium to the 3-month VWAP; the stock trades at 46.1p with a P/E of 15.08 and a 4.61% dividend yield.",
-      "drivers": [
-        "+21.01% 1M",
-        "takeover bid at \u00a338.00",
-        "P/E 15.08",
-        "div yield 4.61%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "BAB.L rallied +18.87% in the past month, driven by strong momentum and a buy analyst consensus (score 2.08); the stock has a P/E of 29.7 and a beta of 0.867, offering moderate risk.",
-      "drivers": [
-        "+18.87% 1M",
-        "buy analyst consensus",
-        "P/E 29.7",
-        "beta 0.87"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CTEC.L",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "CTEC.L surged +15.03% in the past month, supported by a strong_buy analyst consensus (score 1.4); the stock has a P/E of 57.6 and a beta of 0.677, reflecting solid momentum in the health care sector.",
-      "drivers": [
-        "+15.03% 1M",
-        "strong_buy consensus",
-        "P/E 57.6",
-        "beta 0.68"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CPG.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "CPG.L delivered a +55.09% YTD return and +7.25% in the past month, with a buy analyst consensus (score 1.8); the stock has a P/E of 27.28 and a beta of 0.589, reflecting strong fundamental momentum.",
-      "drivers": [
-        "+55.09% YTD",
-        "+7.25% 1M",
-        "buy consensus",
-        "P/E 27.28"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "BBY.L posted a +33.64% YTD return and +6.98% in the past month, with a strong_buy analyst consensus (score 1.4); the stock has a P/E of 18.33 and a beta of 0.537, offering attractive value.",
-      "drivers": [
-        "+33.64% YTD",
-        "+6.98% 1M",
-        "strong_buy consensus",
-        "P/E 18.33"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "BA.L gained +18.63% YTD and +6.50% in the past month, with a buy analyst consensus (score 2.33); the stock has a P/E of 29.04 and a beta of -0.023, offering defensive characteristics.",
-      "drivers": [
-        "+18.63% YTD",
-        "+6.50% 1M",
-        "buy consensus",
-        "beta -0.02"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "LSEG.L rose +17.54% YTD and +6.39% in the past month, with a buy analyst consensus (score 1.56); the stock has a P/E of 37.32 and a beta of 0.327, reflecting steady growth in financials.",
-      "drivers": [
-        "+17.54% YTD",
-        "+6.39% 1M",
-        "buy consensus",
-        "P/E 37.32"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CCH.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CCH.L gained +20.13% YTD and +6.07% in the past month, with a buy analyst consensus (score 2.12); the stock has a P/E of 19.18 and a beta of 0.506, offering solid consumer staples exposure.",
-      "drivers": [
-        "+20.13% YTD",
-        "+6.07% 1M",
-        "buy consensus",
-        "P/E 19.18"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "EXPN.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "EXPN.L has a buy analyst consensus (score 1.67) and a P/E of 23.99, with a beta of 0.862; despite a -7.36% YTD return, the stock showed +5.74% momentum in the past month, suggesting a potential turnaround.",
-      "drivers": [
-        "+5.74% 1M",
-        "buy consensus",
-        "P/E 23.99",
-        "beta 0.86"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
