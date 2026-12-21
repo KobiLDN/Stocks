@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-21 15:35",
+ "updated": "2026-12-21 20:35",
  "fx": {
-  "USD": 1.278347373008728,
-  "EUR": 1.1933000087738037,
-  "JPY": 206.70899963378906,
+  "USD": 1.2773185968399048,
+  "EUR": 1.193600058555603,
+  "JPY": 206.51499938964844,
   "CHF": 1.1086699962615967,
-  "CAD": 1.8410999774932861,
-  "AUD": 1.9706499576568604,
-  "HKD": 10.008000373840332
+  "CAD": 1.836300015449524,
+  "AUD": 1.9683899879455566,
+  "HKD": 9.99899959564209
  },
  "groups": {
   "sp500": {
@@ -948,7 +948,7 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-21T15:39:33Z",
+  "checked_at": "2026-12-21T20:37:16Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
@@ -964,12 +964,6 @@
     "ticker": "TECH",
     "check": "behind",
     "detail": "price from 2026-12-02, NASDAQ has 2026-12-21"
-   },
-   {
-    "file": "sectors/utilities/prices-data.js",
-    "ticker": "DNNGY",
-    "check": "behind",
-    "detail": "price from 2026-12-18, NASDAQ has 2026-12-21"
    },
    {
     "file": "groups/status.json",
