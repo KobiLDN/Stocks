@@ -3144,5 +3144,27 @@
 "p_up": 0.5,
 "expected_move": -0.8,
 "lean": "either way"
+},
+{
+"id": "MRVL:regulatory",
+"date": "2026-12-22",
+"ticker": "MRVL",
+"type": "regulatory",
+"price_usd": 159.99,
+"p_big": 0.3,
+"p_up": 0.3,
+"expected_move": -2.1,
+"lean": "down"
+},
+{
+"id": "DELL:financing",
+"date": "2026-12-22",
+"ticker": "DELL",
+"type": "financing",
+"price_usd": 346.27,
+"p_big": 0.3,
+"p_up": 0.4,
+"expected_move": -2.2,
+"lean": "down"
 }
 ]
