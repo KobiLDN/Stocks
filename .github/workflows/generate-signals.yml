@@ -32,13 +32,13 @@ jobs:
     # Branch runs get `preview` (no secrets): history goes to a throwaway local file.
     environment: ${{ github.ref == 'refs/heads/main' && 'production' || 'preview' }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # Branch tip at job start, not the triggering commit: a run queued behind
           # another bot must build on that bot's push, or it conflicts (21 Sept, #54)
           ref: ${{ github.ref }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip

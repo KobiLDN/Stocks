@@ -47,12 +47,12 @@ jobs:
       D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
       D1_API_TOKEN: ${{ secrets.D1_API_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           # the signal import reads every past version of */signals-local.json
           fetch-depth: ${{ inputs.import_signals && '0' || '1' }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip
@@ -97,7 +97,7 @@ jobs:
             echo "Not Friday — no backup."
           fi
 
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         if: always() && hashFiles('backup/manifest.json') != ''
         with:
           name: history-backup-${{ github.run_id }}
@@ -122,11 +122,11 @@ jobs:
       D1_DATABASE_ID: ${{ secrets.D1_DATABASE_ID }}
       D1_API_TOKEN: ${{ secrets.D1_API_TOKEN }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         with:
           python-version: '3.12'
           cache: pip

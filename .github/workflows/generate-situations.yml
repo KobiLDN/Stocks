@@ -26,7 +26,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch' || (github.event.workflow_run.head_branch == 'main' && contains(fromJSON('["success","failure"]'), github.event.workflow_run.conclusion))
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
         with:
           ref: ${{ github.ref }}
           fetch-depth: 50
@@ -44,7 +44,7 @@ jobs:
             echo "yes=false" >> "$GITHUB_OUTPUT"
           fi
 
-      - uses: actions/setup-python@v5
+      - uses: actions/setup-python@v7
         if: steps.published.outputs.yes == 'true'
         with:
           python-version: '3.12'
