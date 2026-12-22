@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-22 15:14 UTC",
+  "generated": "2026-12-22 19:59 UTC",
   "cot_updated": "2026-12-16",
   "sessions_utc": {
     "asia": {
@@ -40,12 +40,12 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "13874A",
       "cftc_type": "tff",
-      "price": 7363.0,
+      "price": 7374.25,
       "prev_close": 7414.75,
-      "change_pts": -51.75,
-      "change_pct": -0.7,
-      "atr_14": 147.32,
-      "atr_usd": 7366.0,
+      "change_pts": -40.5,
+      "change_pct": -0.55,
+      "atr_14": 148.55,
+      "atr_usd": 7427.5,
       "pdh": 7434.5,
       "pdl": 7354.5,
       "sessions": {
@@ -64,9 +64,9 @@
         },
         "ny": {
           "high": 7390.25,
-          "low": 7360.75,
-          "range": 29.5,
-          "bars": 4
+          "low": 7344.25,
+          "range": 46.0,
+          "bars": 8
         }
       },
       "cot": {
@@ -102,12 +102,12 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "13874A",
       "cftc_type": "tff",
-      "price": 7363.0,
+      "price": 7374.25,
       "prev_close": 7414.75,
-      "change_pts": -51.75,
-      "change_pct": -0.7,
-      "atr_14": 147.32,
-      "atr_usd": 736.6,
+      "change_pts": -40.5,
+      "change_pct": -0.55,
+      "atr_14": 148.55,
+      "atr_usd": 742.75,
       "pdh": 7434.5,
       "pdl": 7354.5,
       "sessions": {
@@ -126,9 +126,9 @@
         },
         "ny": {
           "high": 7390.25,
-          "low": 7360.75,
-          "range": 29.5,
-          "bars": 4
+          "low": 7344.25,
+          "range": 46.0,
+          "bars": 8
         }
       },
       "cot": {
@@ -164,12 +164,12 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "209742",
       "cftc_type": "tff",
-      "price": 27713.5,
+      "price": 27756.5,
       "prev_close": 28177.5,
-      "change_pts": -464.0,
-      "change_pct": -1.65,
-      "atr_14": 779.86,
-      "atr_usd": 15597.2,
+      "change_pts": -421.0,
+      "change_pct": -1.49,
+      "atr_14": 787.99,
+      "atr_usd": 15759.8,
       "pdh": 28342.25,
       "pdl": 27972.5,
       "sessions": {
@@ -188,9 +188,9 @@
         },
         "ny": {
           "high": 27876.75,
-          "low": 27691.25,
-          "range": 185.5,
-          "bars": 4
+          "low": 27577.75,
+          "range": 299.0,
+          "bars": 8
         }
       },
       "cot": {
@@ -226,12 +226,12 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "209742",
       "cftc_type": "tff",
-      "price": 27713.5,
+      "price": 27756.5,
       "prev_close": 28177.5,
-      "change_pts": -464.0,
-      "change_pct": -1.65,
-      "atr_14": 779.86,
-      "atr_usd": 1559.72,
+      "change_pts": -421.0,
+      "change_pct": -1.49,
+      "atr_14": 787.99,
+      "atr_usd": 1575.98,
       "pdh": 28342.25,
       "pdl": 27972.5,
       "sessions": {
@@ -250,9 +250,9 @@
         },
         "ny": {
           "high": 27876.75,
-          "low": 27691.25,
-          "range": 185.5,
-          "bars": 4
+          "low": 27577.75,
+          "range": 299.0,
+          "bars": 8
         }
       },
       "cot": {
@@ -288,10 +288,10 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "088691",
       "cftc_type": "disagg",
-      "price": 3622.4,
+      "price": 3613.2,
       "prev_close": 3635.9,
-      "change_pts": -13.5,
-      "change_pct": -0.37,
+      "change_pts": -22.7,
+      "change_pct": -0.62,
       "atr_14": 103.29,
       "atr_usd": 10329.0,
       "pdh": 3708.0,
@@ -314,7 +314,7 @@
           "high": 3638.4,
           "low": 3583.9,
           "range": 54.5,
-          "bars": 4
+          "bars": 8
         }
       },
       "cot": {
@@ -350,10 +350,10 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "088691",
       "cftc_type": "disagg",
-      "price": 3622.4,
+      "price": 3613.2,
       "prev_close": 3635.9,
-      "change_pts": -13.5,
-      "change_pct": -0.37,
+      "change_pts": -22.7,
+      "change_pct": -0.62,
       "atr_14": 103.29,
       "atr_usd": 1032.9,
       "pdh": 3708.0,
@@ -376,7 +376,7 @@
           "high": 3638.4,
           "low": 3583.9,
           "range": 54.5,
-          "bars": 4
+          "bars": 8
         }
       },
       "cot": {
@@ -412,10 +412,10 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "067651",
       "cftc_type": "disagg",
-      "price": 84.1,
+      "price": 84.35,
       "prev_close": 81.94,
-      "change_pts": 2.16,
-      "change_pct": 2.64,
+      "change_pts": 2.41,
+      "change_pct": 2.94,
       "atr_14": 2.87,
       "atr_usd": 2870.0,
       "pdh": 82.73,
@@ -438,7 +438,7 @@
           "high": 85.08,
           "low": 83.64,
           "range": 1.44,
-          "bars": 4
+          "bars": 8
         }
       },
       "cot": {
@@ -474,10 +474,10 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "067651",
       "cftc_type": "disagg",
-      "price": 84.1,
+      "price": 84.35,
       "prev_close": 81.94,
-      "change_pts": 2.16,
-      "change_pct": 2.64,
+      "change_pts": 2.41,
+      "change_pct": 2.94,
       "atr_14": 2.87,
       "atr_usd": 287.0,
       "pdh": 82.73,
@@ -500,7 +500,7 @@
           "high": 85.08,
           "low": 83.64,
           "range": 1.44,
-          "bars": 4
+          "bars": 8
         }
       },
       "cot": {
@@ -559,10 +559,10 @@
           "bars": 6
         },
         "ny": {
-          "high": 1.0749,
+          "high": 1.07525,
           "low": 1.07255,
-          "range": 0.00235,
-          "bars": 4
+          "range": 0.0027,
+          "bars": 8
         }
       },
       "cot": {
@@ -598,10 +598,10 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "096742",
       "cftc_type": "tff",
-      "price": 1.2804,
+      "price": 1.2802,
       "prev_close": 1.2782,
-      "change_pts": 0.0022,
-      "change_pct": 0.17,
+      "change_pts": 0.002,
+      "change_pct": 0.16,
       "atr_14": 0.0072,
       "atr_usd": 450.0,
       "pdh": 1.2794,
@@ -622,9 +622,9 @@
         },
         "ny": {
           "high": 1.2821,
-          "low": 1.279,
-          "range": 0.0031,
-          "bars": 4
+          "low": 1.2786,
+          "range": 0.0035,
+          "bars": 8
         }
       },
       "cot": {

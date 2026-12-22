@@ -1,21 +1,21 @@
 window.PRICES_DATA_USDJPY = {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-22T15:12:56Z",
+  "generated": "2026-12-22T19:58:02Z",
   "date": "2026-12-22",
-  "price": 161.554,
+  "price": 161.677,
   "atr": 0.788,
   "atr_pips": 79,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.18988e-05,
+  "pip_value": 6.18517e-05,
   "decimals": 3,
-  "ema50": 159.911,
-  "ema200": 158.77,
-  "rsi": 60.57,
-  "macd_line": 0.688677,
-  "macd_signal": 0.708871,
-  "macd_hist": -0.020193,
+  "ema50": 159.916,
+  "ema200": 158.771,
+  "rsi": 61.88,
+  "macd_line": 0.698489,
+  "macd_signal": 0.710833,
+  "macd_hist": -0.012344,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -30,12 +30,6 @@ window.PRICES_DATA_USDJPY = {
       "name": "Hammer",
       "signal": "BULLISH REVERSAL",
       "strength": 3
-    },
-    {
-      "date": "2026-12-22",
-      "name": "Evening Star",
-      "signal": "STRONG BEARISH REVERSAL",
-      "strength": 5
     }
   ],
   "score": 5,
@@ -739,7 +733,7 @@ window.PRICES_DATA_USDJPY = {
       "open": 161.619,
       "high": 161.801,
       "low": 161.388,
-      "close": 161.554
+      "close": 161.677
     }
   ],
   "history": [
@@ -2050,7 +2044,7 @@ window.PRICES_DATA_USDJPY = {
     ],
     [
       "2026-12-22",
-      161.554,
+      161.677,
       0.788
     ]
   ]
