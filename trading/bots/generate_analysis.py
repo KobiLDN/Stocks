@@ -21,6 +21,7 @@ import os
 import sys
 import json
 import re
+import time
 import requests
 from datetime import datetime, timezone
 
@@ -50,6 +51,8 @@ ASSET_SLUGS = {
 API_KEY        = os.environ.get('OPENROUTER_API_KEY', '')
 MODEL          = 'deepseek/deepseek-v4-flash'
 OPENROUTER_URL = 'https://openrouter.ai/api/v1/chat/completions'
+RETRY_ON_DROPPED_CONNECTION = 2   # up to 3 tries: the link can drop mid-reply (Stocks #173, 18 Dec 2026)
+RETRY_PAUSE_S = 5                 # a slow reply (read timeout) is not retried: it would triple the wait
 
 SYMBOL = os.environ.get('ASSET', 'GBP/USD')
 SLUG   = ASSET_SLUGS.get(SYMBOL, SYMBOL.lower().replace('/', '').replace(' ', ''))
@@ -150,6 +153,19 @@ def build_sims_topic(prices, parsed):
 
 # ── Call OpenRouter ─────────────────────────────────────────────────────────────
 
+def post_openrouter(headers, body):
+    """POST to OpenRouter, trying again if the connection drops mid-reply. After the last try the
+    original error is raised, as before. A read timeout is not retried."""
+    for attempt in range(1 + RETRY_ON_DROPPED_CONNECTION):
+        try:
+            return requests.post(OPENROUTER_URL, headers=headers, json=body, timeout=120)
+        except (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError) as e:
+            if attempt == RETRY_ON_DROPPED_CONNECTION:
+                raise
+            print(f"  connection dropped ({e}); trying again in {RETRY_PAUSE_S}s")
+            time.sleep(RETRY_PAUSE_S)
+
+
 def call_openrouter(prompt):
     if not API_KEY:
         raise ValueError(
@@ -178,7 +194,7 @@ def call_openrouter(prompt):
     print(f"Calling OpenRouter ({MODEL}) for {SYMBOL} ...")
     data = None
     for attempt in (1, 2):
-        resp = requests.post(OPENROUTER_URL, headers=headers, json=body, timeout=120)
+        resp = post_openrouter(headers, body)
         if not resp.ok:
             print(f"  HTTP {resp.status_code}: {resp.text[:500]}")
             resp.raise_for_status()
