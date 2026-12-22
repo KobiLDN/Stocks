@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 15:40",
+ "updated": "2026-12-22 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 34,
+ "count": 37,
  "situations": [
   {
    "ticker": "CRWV",
@@ -328,37 +328,37 @@
    "price_at_flag": 13.5
   },
   {
-   "ticker": "INTC",
+   "ticker": "LEGN",
    "type": "regulatory",
-   "source": "Exclusive-Intel wins major China AI chip commitments as Nvidia falters",
-   "title": "Intel wins major China AI chip commitments amid US export curbs",
-   "summary": "Intel secured major AI chip commitments from Chinese customers as Nvidia falters under US export restrictions. The US Congress passed sweeping AI chip export curbs on Dec 21, sending to Trump. Intel's ability to continue supplying China under new rules is unresolved.",
+   "source": "Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy",
+   "title": "FDA approves rival therapy, threatening Carvykti sales",
+   "summary": "FDA approved Gilead's Arcellx-developed therapy, a direct competitor to Legend's Carvykti. The impact on Legend's market share and revenue is pending further data and uptake.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Intel gets license or exemption",
+     "label": "Rival therapy gains significant market share",
      "probability": 0.4,
-     "move_pct": 15.0
+     "move_pct": -15.0
     },
     {
-     "label": "New curbs block China sales",
+     "label": "Carvykti maintains dominance despite competition",
      "probability": 0.3,
-     "move_pct": -12.0
+     "move_pct": 10.0
     },
     {
-     "label": "Partial restrictions, limited impact",
+     "label": "Mixed early uptake, uncertainty persists",
      "probability": 0.3,
-     "move_pct": 3.0
+     "move_pct": -2.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 3.3,
-   "lean": "up",
-   "id": "INTC:regulatory",
+   "p_up": 0.3,
+   "expected_move": -3.6,
+   "lean": "down",
+   "id": "LEGN:regulatory",
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
-   "price_at_flag": 59.2
+   "price_at_flag": 16.89
   },
   {
    "ticker": "KLAC",
@@ -392,6 +392,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 147.04
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "UK tobacco firm Imperial Brands rejects new £29 bn takeover bid",
+   "title": "Altria/Japan Tobacco bid deadline Dec 24",
+   "summary": "Imperial Brands has rejected four takeover proposals from Altria and Japan Tobacco, the latest at £38.50/share. The bidder must announce a firm intention or walk away by Dec 24, 2026.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Bidder walks away, stock drops",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Improved offer accepted or negotiated",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bidder extends deadline or goes hostile",
+     "probability": 0.3,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.6,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-22",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "GM",
@@ -653,37 +686,32 @@
    "price_at_flag": 136.83
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "UK tobacco firm Imperial Brands rejects new £29 bn takeover bid",
-   "title": "Imperial Brands rejects £29bn bid; deadline Dec 24",
-   "summary": "Altria and Japan Tobacco made a fourth cash offer of £38.50/share, rejected by Imperial's board. The bidder must announce a firm intention or withdraw by Dec 24, 2026.",
-   "key_date": "2026-12-24",
+   "ticker": "INTC",
+   "type": "regulatory",
+   "source": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
+   "title": "China chip export curbs bill pending Trump's signature",
+   "summary": "Congress sent sweeping China chip export restrictions to President Trump. His decision could significantly impact Intel's access to the Chinese market and competitive position against Nvidia.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Firm offer at or above £38.50",
-     "probability": 0.55,
-     "move_pct": 5.0
+     "label": "Bill signed into law",
+     "probability": 0.6,
+     "move_pct": -8.0
     },
     {
-     "label": "No offer / bid withdrawn",
-     "probability": 0.35,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Extended deadline / higher bid",
-     "probability": 0.1,
-     "move_pct": 8.0
+     "label": "Bill vetoed or blocked",
+     "probability": 0.4,
+     "move_pct": 12.0
     }
    ],
-   "p_big": 0.35,
-   "p_up": 0.65,
-   "expected_move": 0.1,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "p_big": 0.4,
+   "p_up": 0.4,
+   "expected_move": 0.0,
+   "lean": "down",
+   "id": "INTC:regulatory",
+   "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
-   "price_at_flag": 47.37
+   "price_at_flag": 59.2
   },
   {
    "ticker": "DELL",
@@ -968,6 +996,39 @@
    "price_at_flag": 155.27
   },
   {
+   "ticker": "GILD",
+   "type": "product",
+   "source": "Gilead Sciences rises after FDA grants accelerated approval to Zenddmya",
+   "title": "Zenddmya approval priced in, confirmatory trial pending",
+   "summary": "FDA granted accelerated approval for Gilead's CAR-T therapy Zenddmya on Dec 22. The stock rose 4% on the news. Continued approval depends on a confirmatory trial, which is a future event.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Confirmatory trial positive, sales ramp",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Trial mixed or delayed, uncertainty",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Safety or efficacy issue, approval risk",
+     "probability": 0.1,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.6,
+   "expected_move": 0.0,
+   "lean": "up",
+   "id": "GILD:product",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_at_flag": 161.72
+  },
+  {
    "ticker": "MRVL",
    "type": "takeover",
    "source": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
@@ -1004,29 +1065,67 @@
    "ticker": "MTX.DE",
    "type": "takeover",
    "source": null,
-   "title": "MTU Aero Engines weighs rival bid for Melrose Industries",
-   "summary": "MTU Aero Engines is considering a rival bid for Melrose Industries, a London-listed F-35 supplier. A bid could significantly impact MTU's stock.",
+   "title": "MTU Aero Engines weighs bid for Melrose Industries",
+   "summary": "MTU has expressed a highly preliminary interest in acquiring Melrose. The outcome is unresolved and could create a combined entity worth over $30B, impacting MTU's stock significantly.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "MTU does not bid or loses",
-     "probability": 0.7,
+     "label": "MTU abandons the bid",
+     "probability": 0.5,
      "move_pct": 3.0
     },
     {
-     "label": "MTU makes a successful bid",
+     "label": "Bid proceeds and is accepted",
      "probability": 0.3,
      "move_pct": -5.0
+    },
+    {
+     "label": "Bid proceeds but is rejected or countered",
+     "probability": 0.2,
+     "move_pct": -8.0
     }
    ],
    "p_big": 0,
-   "p_up": 0.7,
-   "expected_move": 0.6,
-   "lean": "up",
+   "p_up": 0.5,
+   "expected_move": -1.6,
+   "lean": "either way",
    "id": "MTX.DE:takeover",
    "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
+   "last_seen": "2026-12-22",
    "price_at_flag": 322.87
+  },
+  {
+   "ticker": "NOVN.SW",
+   "type": "regulatory",
+   "source": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
+   "title": "Novartis' ianalumab misses primary endpoint in ITP trial",
+   "summary": "Novartis' ianalumab failed to meet its primary goal in a late-stage trial for immune thrombocytopenia (ITP). The future of the program and its impact on Novartis' pipeline is uncertain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Program discontinued, write-down",
+     "probability": 0.5,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Program continues with modified approach",
+     "probability": 0.3,
+     "move_pct": 1.0
+    },
+    {
+     "label": "Positive data from other indications offsets",
+     "probability": 0.2,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.5,
+   "expected_move": -0.8,
+   "lean": "either way",
+   "id": "NOVN.SW:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-22",
+   "price_at_flag": 149.84
   },
   {
    "ticker": "PAYX",
