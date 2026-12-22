@@ -1,25 +1,32 @@
 {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-22T02:48:20Z",
+  "generated": "2026-12-22T15:12:56Z",
   "date": "2026-12-22",
-  "price": 1.06903,
-  "atr": 0.00674,
-  "atr_pips": 67,
+  "price": 1.07124,
+  "atr": 0.00691,
+  "atr_pips": 69,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.09743,
-  "ema200": 1.13178,
-  "rsi": 33.18,
-  "macd_line": -0.00918,
-  "macd_signal": -0.008925,
-  "macd_hist": -0.000255,
+  "ema50": 1.09752,
+  "ema200": 1.1318,
+  "rsi": 35.2,
+  "macd_line": -0.009004,
+  "macd_signal": -0.00889,
+  "macd_hist": -0.000114,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [],
-  "score": 1,
+  "patterns": [
+    {
+      "date": "2026-12-22",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
+    }
+  ],
+  "score": 3,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -718,9 +725,9 @@
     {
       "date": "2026-12-22",
       "open": 1.07033,
-      "high": 1.07085,
-      "low": 1.06878,
-      "close": 1.06903
+      "high": 1.07191,
+      "low": 1.06741,
+      "close": 1.07124
     }
   ],
   "history": [
@@ -2031,8 +2038,8 @@
     ],
     [
       "2026-12-22",
-      1.06903,
-      0.00674
+      1.07124,
+      0.00691
     ]
   ]
 }

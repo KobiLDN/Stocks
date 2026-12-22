@@ -1,26 +1,33 @@
 window.PRICES_DATA = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2026-12-22T02:48:20Z",
+  "generated": "2026-12-22T15:12:55Z",
   "date": "2026-12-22",
-  "price": 1.27573,
-  "atr": 0.00717,
-  "atr_pips": 72,
+  "price": 1.28002,
+  "atr": 0.00752,
+  "atr_pips": 75,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.30871,
-  "ema200": 1.32867,
-  "rsi": 26.45,
-  "macd_line": -0.011151,
-  "macd_signal": -0.010056,
-  "macd_hist": -0.001095,
+  "ema50": 1.30888,
+  "ema200": 1.32871,
+  "rsi": 30.6,
+  "macd_line": -0.010809,
+  "macd_signal": -0.009988,
+  "macd_hist": -0.000821,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [],
-  "score": 3,
-  "verdict": "NO TRADE",
+  "patterns": [
+    {
+      "date": "2026-12-22",
+      "name": "Morning Star",
+      "signal": "STRONG BULLISH REVERSAL",
+      "strength": 5
+    }
+  ],
+  "score": 5,
+  "verdict": "WATCH",
   "candles": [
     {
       "date": "2026-08-05",
@@ -718,9 +725,9 @@ window.PRICES_DATA = {
     {
       "date": "2026-12-22",
       "open": 1.27806,
-      "high": 1.27806,
-      "low": 1.27553,
-      "close": 1.27573
+      "high": 1.28158,
+      "low": 1.27418,
+      "close": 1.28002
     }
   ],
   "history": [
@@ -2031,8 +2038,8 @@ window.PRICES_DATA = {
     ],
     [
       "2026-12-22",
-      1.27573,
-      0.00717
+      1.28002,
+      0.00752
     ]
   ]
 };

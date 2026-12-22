@@ -1,29 +1,35 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-22T02:48:21Z",
+  "generated": "2026-12-22T15:12:57Z",
   "date": "2026-12-22",
-  "price": 3616.71,
-  "atr": 94.5,
-  "atr_pips": 95,
+  "price": 3609.89,
+  "atr": 98.07,
+  "atr_pips": 98,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3830.75,
-  "ema200": 4121.9,
-  "rsi": 41.8,
-  "macd_line": -50.427415,
-  "macd_signal": -53.510343,
-  "macd_hist": 3.082928,
+  "ema50": 3830.48,
+  "ema200": 4124.17,
+  "rsi": 41.42,
+  "macd_line": -50.971286,
+  "macd_signal": -53.619117,
+  "macd_hist": 2.647832,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
     {
-      "date": "2026-12-17",
-      "name": "Bullish Engulfing",
-      "signal": "STRONG BULLISH",
+      "date": "2026-12-16",
+      "name": "Bearish Engulfing",
+      "signal": "STRONG BEARISH",
       "strength": 4
+    },
+    {
+      "date": "2026-12-22",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
   "score": 5,
@@ -696,8 +702,8 @@ window.PRICES_DATA_XAUUSD = {
     },
     {
       "date": "2026-12-16",
-      "open": 3695.24,
-      "high": 3704.24,
+      "open": 3714.53,
+      "high": 3723.29,
       "low": 3613.89,
       "close": 3645.39
     },
@@ -726,15 +732,15 @@ window.PRICES_DATA_XAUUSD = {
       "date": "2026-12-22",
       "open": 3619.96,
       "high": 3630.03,
-      "low": 3604.51,
-      "close": 3616.71
+      "low": 3567.61,
+      "close": 3609.89
     }
   ],
   "history": [
     [
       "2025-12-22",
       4445.95,
-      71.41
+      71.42
     ],
     [
       "2025-12-23",
@@ -764,7 +770,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2025-12-30",
       4346.51,
-      81.28
+      81.29
     ],
     [
       "2025-12-31",
@@ -779,7 +785,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-01-02",
       4330.5,
-      80.23
+      80.24
     ],
     [
       "2026-01-05",
@@ -819,7 +825,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-01-14",
       4620.83,
-      80.1
+      80.11
     ],
     [
       "2026-01-15",
@@ -864,7 +870,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-01-27",
       5189.62,
-      100.33
+      100.34
     ],
     [
       "2026-01-28",
@@ -914,7 +920,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-02-10",
       5023.47,
-      209.84
+      209.85
     ],
     [
       "2026-02-11",
@@ -924,7 +930,7 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-02-12",
       4920.32,
-      203.27
+      203.28
     ],
     [
       "2026-02-13",
@@ -2019,27 +2025,27 @@ window.PRICES_DATA_XAUUSD = {
     [
       "2026-12-16",
       3645.39,
-      104.85
+      106.09
     ],
     [
       "2026-12-17",
       3713.48,
-      102.86
+      104.02
     ],
     [
       "2026-12-18",
       3655.01,
-      101.79
+      102.87
     ],
     [
       "2026-12-21",
       3620.03,
-      99.81
+      100.81
     ],
     [
       "2026-12-22",
-      3616.71,
-      94.5
+      3609.89,
+      98.07
     ]
   ]
 };
