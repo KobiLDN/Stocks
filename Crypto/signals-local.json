@@ -1,13 +1,178 @@
 {
-  "updated": "2026-12-21 08:03",
+  "updated": "2026-12-22 20:42",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "6adaf3180793",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ALGO",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "ALGO posted +43.45% 1m and +6.34% 1w returns, YTD -2.74%, driven by Solidity compatibility launch and channel-down breakout [bsc.news](https://bsc.news/news/algorand-algo-price-up-34-month) [tlt.ng](https://tlt.ng/news/algorand-adds-solidity-compatibility-for-a-large-share-of-ethereum-con-1nwyn1/).",
+      "drivers": [
+        "+43.45% 1m return",
+        "+6.34% 1w return",
+        "Solidity compatibility catalyst",
+        "channel-down breakout"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PEPE",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "PEPE gained +17.33% 1m and +14.74% 1w, YTD -0.89%, narrowing the memecoin gap with DOGE [tlt.ng](https://tlt.ng/news/tag/altcoins/).",
+      "drivers": [
+        "+17.33% 1m return",
+        "+14.74% 1w return",
+        "memecoin momentum",
+        "narrowing gap with DOGE"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "WLD",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "WLD surged +23.71% in the past week with +0.72% 1m, supported by short liquidations and rising open interest [tlt.ng](https://tlt.ng/news/tag/altcoins/) [sharpe.ai](https://www.sharpe.ai/heatmap).",
+      "drivers": [
+        "+23.71% 1w return",
+        "short liquidations catalyst",
+        "rising open interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "NMR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "NMR returned +12.75% 1m and +15.12% 1w, YTD -11.17%, showing strong short-term momentum despite small market cap of $0.065B.",
+      "drivers": [
+        "+12.75% 1m return",
+        "+15.12% 1w return",
+        "small cap momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DOGE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "DOGE rose +10.00% 1w, with market cap $7.771B, benefiting from memecoin rally and weekly momentum [sharpe.ai](https://www.sharpe.ai/heatmap).",
+      "drivers": [
+        "+10.00% 1w return",
+        "large cap memecoin",
+        "weekly momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "TAO",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "TAO gained +14.34% 1w, YTD -23.51%, with AI narrative and channel-down breakout pattern [newsletter.altfins.com](https://newsletter.altfins.com/p/channel-down-breakouts-are-paying-algo-33-wld-18-and-13-coins-on-the-verge).",
+      "drivers": [
+        "+14.34% 1w return",
+        "AI narrative",
+        "channel-down breakout"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "LINK",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "LINK rose +7.99% 1w, with positive news sentiment 0.056 and market cap $5.987B, supported by altcoin breakout momentum.",
+      "drivers": [
+        "+7.99% 1w return",
+        "positive news sentiment 0.056",
+        "altcoin breakout"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ETH",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "ETH gained +6.47% 1w, with news sentiment 0.155 and market cap $183B, benefiting from broader altcoin recovery [newsletter.altfins.com](https://newsletter.altfins.com/p/channel-down-breakouts-are-paying-algo-33-wld-18-and-13-coins-on-the-verge).",
+      "drivers": [
+        "+6.47% 1w return",
+        "positive news sentiment 0.155",
+        "large cap recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ALT",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "ALT returned +10.55% 1w, YTD -67.04%, with very small market cap $0.03B, high risk but strong weekly momentum.",
+      "drivers": [
+        "+10.55% 1w return",
+        "high weekly momentum",
+        "micro-cap risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MINA",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "MINA gained +4.58% 1w and +3.72% 1d, YTD -51.84%, with small market cap $0.048B, showing tentative recovery.",
+      "drivers": [
+        "+4.58% 1w return",
+        "+3.72% 1d return",
+        "small cap recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "ALGO",
@@ -161,179 +326,6 @@
         "near breakout trigger",
         "RSI 44 oversold",
         "weak momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NMR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "NMR is up +7.03% 1D, +13.81% 1W, +12.18% 1M, and only -1% 1Y, with a $2M buyback announced (largest ever) that will see 2026 buybacks exceed tournament payouts for the first time, a strong catalyst for price support.",
-      "drivers": [
-        "+13.81% 1W momentum",
-        "$2M buyback catalyst",
-        "buybacks exceed payouts in 2026",
-        "only -1% 1Y drawdown"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "ALGO",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "ALGO surged +4.78% 1D and +29.47% 1M, with trading volume up 31.8% and a brief retest of $0.10; despite fading momentum on the 4H chart, the +29.47% monthly gain and only -4% 1Y loss make it a standout outlier.",
-      "drivers": [
-        "+29.47% 1M gain",
-        "+4.78% 1D surge",
-        "volume +31.8%",
-        "only -4% 1Y loss"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "WLD",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "WLD shows explosive short-term momentum with +13.33% 1D and +12.66% 1W, despite a -53% 1Y drawdown; the sharp reversal suggests a potential trend change, and the low market cap of $0.86B offers high beta upside.",
-      "drivers": [
-        "+13.33% 1D surge",
-        "+12.66% 1W momentum",
-        "low $0.86B market cap",
-        "sharp reversal signal"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DOT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "DOT is up +4.96% 1D and +9.09% 1W, the strongest weekly gain among large-cap infra, with a market cap of $0.99B; the +9.09% 1W move signals a potential bottom after a -67% 1Y decline.",
-      "drivers": [
-        "+9.09% 1W gain",
-        "+4.96% 1D momentum",
-        "low $0.99B market cap",
-        "potential bottom reversal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "LINK",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "LINK gained +2.72% 1D and +8.10% 1W, with a relatively mild -36% 1Y loss and a market cap of $5.83B; the strong weekly performance and infra category leadership support a buy.",
-      "drivers": [
-        "+8.10% 1W momentum",
-        "only -36% 1Y drawdown",
-        "$5.83B market cap",
-        "infra category leader"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AVAX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "AVAX is up +5.86% 1W and +0.52% 1D, with a market cap of $2.64B; the weekly gain is the second-best among L1s, and the -48% 1Y loss is in line with peers, suggesting a potential recovery.",
-      "drivers": [
-        "+5.86% 1W gain",
-        "$2.64B market cap",
-        "L1 recovery candidate",
-        "moderate -48% 1Y loss"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ADA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "ADA is up +2.47% 1D and +2.18% 1W, with a market cap of $4.70B; the positive news sentiment of 0.055 and the quantum-risk headline add narrative support, while the -64% 1Y loss offers a deep value entry.",
-      "drivers": [
-        "+2.47% 1D gain",
-        "+2.18% 1W momentum",
-        "$4.70B market cap",
-        "positive news sentiment 0.055"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TRX",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "TRX is up +4.01% 1W and +0.30% 1D, with a flat 1Y return of +0% and a market cap of $26.63B; the stable performance and positive news sentiment of 0.20 make it a defensive pick in the payments category.",
-      "drivers": [
-        "+4.01% 1W gain",
-        "flat 1Y return 0%",
-        "$26.63B market cap",
-        "positive news sentiment 0.20"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PEPE",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "PEPE is up +4.72% 1W and +0.58% 1D, with a 1Y return of +1% and a market cap of $1.56B; the weekly momentum and positive yearly performance make it a resilient meme play.",
-      "drivers": [
-        "+4.72% 1W gain",
-        "+1% 1Y return",
-        "$1.56B market cap",
-        "resilient meme asset"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "GRT",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "GRT is up +2.31% 1D and +0.16% 1W, with a market cap of $0.16B; the low valuation and slight positive momentum offer a speculative entry in the AI category, though the -60% 1Y loss requires caution.",
-      "drivers": [
-        "+2.31% 1D gain",
-        "low $0.16B market cap",
-        "AI category exposure",
-        "speculative value entry"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

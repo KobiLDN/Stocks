@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:03",
+  "updated": "2026-12-22 20:42",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b124980f0c34",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "IMB.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Imperial Brands surged +23.28% in the past month on takeover interest from Altria/Japan Tobacco, trades at a P/E of 13.49 with a 4.61% dividend yield, and Goldman Sachs reiterated Buy with a 3600p target citing FY26 EPS slightly above consensus.",
+      "drivers": [
+        "+23.28% 1M momentum",
+        "P/E 13.49",
+        "takeover bid interest",
+        "Goldman Sachs Buy rating"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "DG",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Dollar General was upgraded to Buy by Stifel with a $170 target (+21% upside), trades at a P/E of 17.46, and beat Q3 EPS estimates ($1.49 vs $1.42) with improving same-store sales trends.",
+      "drivers": [
+        "Stifel upgrade to Buy",
+        "P/E 17.46",
+        "EPS beat",
+        "+7.27% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CCH.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Coca-Cola HBC has strong YTD momentum (+18.31%), a P/E of 19.04, and a buy consensus rating; its 1M return of +6.92% signals continued positive momentum in the bottling sector.",
+      "drivers": [
+        "+18.31% YTD",
+        "+6.92% 1M",
+        "P/E 19.04",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CASY",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Casey's has surged +39.51% YTD with a +11.20% 1M gain, a buy analyst consensus, and a low beta of 0.585, though its P/E of 35.79 is elevated.",
+      "drivers": [
+        "+39.51% YTD",
+        "+11.20% 1M",
+        "buy consensus",
+        "low beta 0.585"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "AD.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Ahold Delhaize offers a defensive profile with a P/E of 13.84, a 3.51% dividend yield, a low beta of 0.312, and positive 1M momentum (+4.02%) with a buy analyst rating.",
+      "drivers": [
+        "P/E 13.84",
+        "div yield 3.51%",
+        "low beta 0.312",
+        "+4.02% 1M"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ULVR.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Unilever trades at an attractive P/E of 13.63 with a 3.13% dividend yield, a buy consensus, and positive 1M momentum (+3.67%), offering value in the personal care space.",
+      "drivers": [
+        "P/E 13.63",
+        "div yield 3.13%",
+        "buy consensus",
+        "+3.67% 1M"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "PG",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Procter & Gamble has strong YTD performance (+25.13%), a buy consensus, a low beta of 0.334, and a 2.53% dividend yield, with positive 1M (+2.89%) and 1W (+1.41%) momentum.",
+      "drivers": [
+        "+25.13% YTD",
+        "buy consensus",
+        "low beta 0.334",
+        "+2.89% 1M"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "DLTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Dollar Tree has gained +19.27% YTD with a +6.34% 1M return, a P/E of 16.96, and a hold consensus; the discount retail environment remains supportive.",
+      "drivers": [
+        "+19.27% YTD",
+        "+6.34% 1M",
+        "P/E 16.96",
+        "discount retail tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "OR.PA",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "L'Or\u00e9al has a +25.20% YTD return, a buy consensus, and a +3.48% 1M gain, though its P/E of 38.26 is high; brand strength and premium positioning support the rating.",
+      "drivers": [
+        "+25.20% YTD",
+        "buy consensus",
+        "+3.48% 1M",
+        "brand strength"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "EL",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Est\u00e9e Lauder has a +4.10% 1M gain, a buy consensus, and a beta of 1.192, but a very high P/E of 104.33; the recent momentum and analyst support justify a cautious buy.",
+      "drivers": [
+        "+4.10% 1M",
+        "buy consensus",
+        "beta 1.192",
+        "recovery potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CASY",
@@ -175,179 +348,6 @@
         "buy analyst consensus",
         "recent positive momentum",
         "low beta 1.19"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DG",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Upgraded to Buy by Citigroup with $165 target; +5.82% 1M, P/E 18.24, 1.68% yield, strong YTD +8.74%.",
-      "drivers": [
-        "Citigroup upgrade",
-        "5.82% 1M momentum",
-        "P/E 18.24",
-        "1.68% yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "ULVR.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Wells Fargo Overweight, Deutsche Bank upgrade; +2.42% 1M, P/E 13.37, div 3.13%, foods divestiture catalyst.",
-      "drivers": [
-        "Overweight from Wells Fargo",
-        "2.42% 1M",
-        "P/E 13.37",
-        "3.13% yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CCH.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+18.36% YTD, +5.67% 1M, P/E 19.18, analyst buy consensus, strong volume-driven growth.",
-      "drivers": [
-        "18.36% YTD",
-        "5.67% 1M",
-        "P/E 19.18",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "IMB.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Exceptional +25.64% 1M surge, +14.81% YTD, P/E 15.08, high dividend 4.61%, buy rating.",
-      "drivers": [
-        "25.64% 1M surge",
-        "14.81% YTD",
-        "P/E 15.08",
-        "4.61% yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CASY",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Best momentum: +41.37% YTD, +11.47% 1M, strong analyst buy score 1.74, despite elevated P/E 35.55.",
-      "drivers": [
-        "41.37% YTD",
-        "11.47% 1M",
-        "buy score 1.74",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AD.AS",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Stable performer: +5.68% YTD, +2.53% 1M, very low P/E 13.57, 3.51% yield, buy rating.",
-      "drivers": [
-        "5.68% YTD",
-        "2.53% 1M",
-        "P/E 13.57",
-        "3.51% yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "MKC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Deep value: P/E 8.5, 4.34% yield, Unilever foods deal catalyst, buy consensus; -28% YTD offers turnaround play.",
-      "drivers": [
-        "P/E 8.5",
-        "4.34% yield",
-        "Unilever deal catalyst",
-        "buy rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "PG",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +25.11% YTD, +2.32% 1M, P/E 25.89, 2.53% yield, consistent buy rating 2.0, brand strength.",
-      "drivers": [
-        "25.11% YTD",
-        "2.32% 1M",
-        "P/E 25.89",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "KR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Attractive value: +12.34% YTD, P/E 13.67, 2.32% yield, strong analyst buy score 1.96.",
-      "drivers": [
-        "12.34% YTD",
-        "P/E 13.67",
-        "buy score 1.96",
-        "2.32% yield"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SYY",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Steady growth: +9.68% YTD, +0.81% 1M, P/E 20.33, 2.90% yield, buy rating 2.29, resilient foodservice demand.",
-      "drivers": [
-        "9.68% YTD",
-        "0.81% 1M",
-        "P/E 20.33",
-        "buy rating"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

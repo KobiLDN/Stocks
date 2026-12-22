@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:03",
+  "updated": "2026-12-22 20:42",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "5252af68367b",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (score 1.4), +45.63% YTD, +12.65% 1M, P/E 9.59, and robust momentum driven by Georgia's economic growth and banking sector expansion.",
+      "drivers": [
+        "strong_buy consensus",
+        "45.63% YTD return",
+        "P/E 9.59",
+        "12.65% 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "V",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "Strong buy consensus (score 1.48), +25.92% YTD, +9.04% 1M, P/E 35.12, with recent dividend hike and $20.5B buyback signaling strong capital returns.",
+      "drivers": [
+        "strong_buy consensus",
+        "25.92% YTD",
+        "9.04% 1M momentum",
+        "dividend hike and buybacks"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "IBKR",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Buy consensus (score 1.71), +28.15% YTD, +15.42% 1M, P/E 31.21, benefiting from rising trading volumes and interest income in a high-rate environment.",
+      "drivers": [
+        "buy consensus",
+        "28.15% YTD",
+        "15.42% 1M momentum",
+        "high-rate beneficiary"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "No analyst rating but +34.32% YTD, +15.02% 1M, P/E 3.63, with strong momentum from tech-focused holdings and growth stock recovery.",
+      "drivers": [
+        "34.32% YTD",
+        "15.02% 1M momentum",
+        "P/E 3.63",
+        "tech recovery play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy consensus (score 1.56), +21.17% YTD, +12.24% 1M, P/E 37.91, driven by strong data and analytics demand and post-Brexit exchange leadership.",
+      "drivers": [
+        "buy consensus",
+        "21.17% YTD",
+        "12.24% 1M momentum",
+        "data & analytics growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.73,
+      "rationale": "Buy consensus (score 1.75), +2.90% YTD, +11.66% 1M, P/E 8.51, with turnaround momentum from cost cuts and improved trading income.",
+      "drivers": [
+        "buy consensus",
+        "11.66% 1M momentum",
+        "P/E 8.51",
+        "turnaround story"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "PCT.L",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "No analyst rating but +23.38% YTD, +11.17% 1M, P/E 5.5, with strong tech exposure and momentum from AI and semiconductor themes.",
+      "drivers": [
+        "23.38% YTD",
+        "11.17% 1M momentum",
+        "P/E 5.5",
+        "tech & AI exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "NDAQ",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy consensus (score 1.78), +18.24% YTD, +10.46% 1M, P/E 30.67, benefiting from increased market volatility and exchange volumes.",
+      "drivers": [
+        "buy consensus",
+        "18.24% YTD",
+        "10.46% 1M momentum",
+        "exchange volume growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HOOD",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy consensus (score 1.65), -33.91% YTD but +20.23% 1M, P/E 34.59, with recent analyst price target cuts but strong net deposits and options volumes as catalysts.",
+      "drivers": [
+        "buy consensus",
+        "20.23% 1M momentum",
+        "strong net deposits",
+        "options volume growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ZURN.SW",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Hold consensus (score 2.69), +20.11% YTD, +8.11% 1M, P/E 17.44, with solid insurance underwriting and dividend yield of 4.46%.",
+      "drivers": [
+        "20.11% YTD",
+        "8.11% 1M momentum",
+        "P/E 17.44",
+        "4.46% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "LSEG.L",
@@ -178,179 +351,6 @@
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "LSEG.L shows strong momentum (+18.6% YTD, +10.5% 1M) with a buy analyst consensus (score 1.56) and UBS recently raised its price target to 12,800p, reaffirming the stock as a preferred European financial-market company [ad-hoc-news.de](https://www.ad-hoc-news.de/boerse/news/corporate-news/lse-group-stock-ubs-raises-price-target-to-12-800-pence/70683177).",
-      "drivers": [
-        "+18.6% YTD",
-        "+10.5% 1M",
-        "analyst buy consensus 1.56",
-        "UBS target raise to 12,800p"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IBKR",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Interactive Brokers delivers strong momentum (+27.1% YTD, +6.6% 1M, +5.5% 1W) with a buy analyst score of 1.71, reflecting robust trading and fee income amid rising market volumes.",
-      "drivers": [
-        "+27.1% YTD",
-        "+6.6% 1M",
-        "+5.5% 1W",
-        "analyst buy 1.71"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NDAQ",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Nasdaq shows solid momentum (+17.5% YTD, +6.9% 1M) with a buy analyst score of 1.78, benefiting from increased trading volumes and data demand in the exchange sector.",
-      "drivers": [
-        "+17.5% YTD",
-        "+6.9% 1M",
-        "analyst buy 1.78",
-        "exchange volume growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ADM.L",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Admiral Group has strong momentum (+29.8% YTD, +5.1% 1M, +3.2% 1W) with a buy analyst score of 2.29 and a low beta of 0.20, offering defensive growth in property & casualty insurance.",
-      "drivers": [
-        "+29.8% YTD",
-        "+5.1% 1M",
-        "low beta 0.20",
-        "analyst buy 2.29"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HSX.L",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "Hiscox has exceptional momentum (+46.6% YTD, +7.4% 1M, +4.9% 1W) with a buy analyst score of 1.92 and a low beta of 0.35, reflecting strong underwriting performance in specialty insurance.",
-      "drivers": [
-        "+46.6% YTD",
-        "+7.4% 1M",
-        "+4.9% 1W",
-        "analyst buy 1.92"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "SMT.L",
-      "signal": "buy",
-      "confidence": 0.74,
-      "rationale": "Scottish Mortgage Investment Trust shows strong momentum (+34.1% YTD, +9.7% 1M, +4.7% 1W) with a very low P/E of 3.57, benefiting from a rebound in growth stocks and private equity holdings.",
-      "drivers": [
-        "+34.1% YTD",
-        "+9.7% 1M",
-        "P/E 3.57",
-        "growth stock rebound"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "GLE.PA",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Soci\u00e9t\u00e9 G\u00e9n\u00e9rale has positive momentum (+0.6% YTD, +5.1% 1M, +2.3% 1D) with a buy analyst score of 1.75 and a low P/E of 8.35, benefiting from improving net interest income and cost-cutting measures.",
-      "drivers": [
-        "+5.1% 1M",
-        "P/E 8.35",
-        "analyst buy 1.75",
-        "cost-cutting"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "HOOD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Robinhood shows strong short-term momentum (+6.4% 1M, +9.7% 1W) with a buy analyst score of 1.61, driven by rising crypto trading volumes and retail investor activity, though high beta (2.57) adds risk.",
-      "drivers": [
-        "+9.7% 1W",
-        "+6.4% 1M",
-        "analyst buy 1.61",
-        "crypto trading volumes"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PCT.L",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Polar Capital Technology Trust has strong momentum (+26.2% YTD, +6.3% 1M, +6.2% 1W) with a very low P/E of 1.76, benefiting from a rally in technology holdings and a discounted valuation.",
-      "drivers": [
-        "+26.2% YTD",
-        "+6.3% 1M",
-        "P/E 1.76",
-        "tech rally"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "IGG.L",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "IG Group has a strong_buy analyst consensus (score 1.50) with improving momentum (+5.0% 1M, +2.8% 1D) and a low P/E of 9.27, offering value in leveraged trading despite a -26.8% YTD decline.",
-      "drivers": [
-        "strong_buy consensus 1.50",
-        "P/E 9.27",
-        "+5.0% 1M",
-        "value in leveraged trading"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

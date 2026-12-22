@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-21 08:03",
+  "updated": "2026-12-22 20:42",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record $2.0B funded backlog (+80% YoY), guidance raise, JPMorgan PT $185, +61.94% 1M.",
+      "drivers": [
+        "Record $2B backlog",
+        "EPS guidance raised",
+        "Analyst upgrades",
+        "LOCUST contract wins"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BA",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy consensus, P/E 16.63, YTD -25.75% offers upside, +7.35% 1W.",
+      "drivers": [
+        "Strong_buy consensus",
+        "Low P/E 16.63",
+        "Defense recovery",
+        "Recent 1W momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong_buy consensus, +28.46% YTD, +16.08% 1M, P/E 41.02 on aerospace recovery.",
+      "drivers": [
+        "Strong_buy consensus",
+        "+28% 1Y return",
+        "Aerospace demand",
+        "16% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "HWM",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong_buy (score 1.27), +19.39% YTD, +16.77% 1M, P/E 48.05.",
+      "drivers": [
+        "Strong_buy consensus",
+        "16.77% 1M",
+        "Aerospace components",
+        "19% YTD"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DAL",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Strong_buy consensus, P/E 16.09, +19.78% YTD, dividend 1.07%.",
+      "drivers": [
+        "Strong_buy consensus",
+        "Low P/E 16",
+        "Travel recovery",
+        "Dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "PWR",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Strong_buy, +55.65% YTD, +17.42% 1M, infrastructure spending tailwind.",
+      "drivers": [
+        "Strong_buy consensus",
+        "55.65% YTD",
+        "Infrastructure",
+        "17.42% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Strong_buy consensus, +34.41% YTD, P/E 18.26, dividend 1.52%, UK construction.",
+      "drivers": [
+        "Strong_buy consensus",
+        "34.41% YTD",
+        "UK construction",
+        "Reasonable P/E"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "GE",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Strong_buy, +13.23% YTD, +12.18% 1M, P/E 39.91, aerospace leader.",
+      "drivers": [
+        "Strong_buy consensus",
+        "Aerospace leader",
+        "12.18% 1M",
+        "Defense budget"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "KTOS",
+      "signal": "strong_buy",
+      "confidence": 0.5,
+      "rationale": "Strong_buy, 2.2 book-to-bill, +28.26% 1M, drone/space exposure, high P/E 289.",
+      "drivers": [
+        "Strong_buy consensus",
+        "2.2 book-to-bill",
+        "Drone demand",
+        "28% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Buy consensus, +24.18% YTD, +26.02% 1M, low beta 0.103, European defense.",
+      "drivers": [
+        "Buy consensus",
+        "26.02% 1M",
+        "European defense",
+        "Low volatility"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "BE",
+      "signal": "buy",
+      "confidence": 0.543,
+      "ytd": 136.07,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 136.07 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 136.07 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -175,179 +360,6 @@
         "YTD +19%",
         "Low beta 0.10",
         "Defense/cyber focus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Record funded backlog $2.0B (+80% YoY), raised FY27 EPS guidance to $3.50-$3.82, 1-month +35.63%, analyst buy (score 1.64).",
-      "drivers": [
-        "Record backlog $2.0B",
-        "Raised FY27 guidance",
-        "1-month +35.63%",
-        "Analyst buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1-month +45.64%, 1-week +11.12%, software revenue +43% YoY to $437M, analyst buy (score 1.73), federal deal delays temporary.",
-      "drivers": [
-        "1-month +45.64%",
-        "Software revenue +43% YoY",
-        "Analyst buy",
-        "Federal deal delays temporary"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "HWM",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Strong_buy consensus (score 1.27), YTD +17.29%, 1-month +8.50%, aerospace components supplier, P/E 47.24.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +17.29%",
-        "Aerospace components",
-        "1-month +8.50%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "GE",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy (score 1.5), YTD +10.61%, P/E 37.93, aerospace and defense leader, 1-month +3.40%.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +10.61%",
-        "Aerospace leader",
-        "P/E 37.93"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "VRT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy (score 1.44), 1-week +11.28%, YTD +18.49%, data center power infrastructure, P/E 35.58.",
-      "drivers": [
-        "Strong_buy consensus",
-        "1-week +11.28%",
-        "Data center demand",
-        "YTD +18.49%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy (score 1.45), YTD +23.99%, 1-month +7.19%, defense aerospace engine maker, P/E 39.32.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +23.99%",
-        "Defense aerospace",
-        "1-month +7.19%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "LMT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Buy (score 2.12), YTD +27.19%, P/E 20.69, dividend 2.47%, defense prime contractor, 1-month +4.50%.",
-      "drivers": [
-        "YTD +27.19%",
-        "P/E 20.69",
-        "Dividend 2.47%",
-        "Defense prime"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "PWR",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy (score 1.44), YTD +56.09%, 1-month +9.24%, infrastructure and energy transition, P/E 59.05.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +56.09%",
-        "Infrastructure spending",
-        "1-month +9.24%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "GNRC",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +70.76%, 1-month +13.35%, analyst buy (score 1.64), P/E 44.89, backup power demand catalyst.",
-      "drivers": [
-        "YTD +70.76%",
-        "1-month +13.35%",
-        "Analyst buy",
-        "Backup power demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BWXT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1-month +15.40%, analyst score 1.53 (buy), P/E 32.7, defense nuclear exposure, YTD -20.92% offers entry.",
-      "drivers": [
-        "1-month +15.40%",
-        "Analyst score 1.53",
-        "Defense nuclear",
-        "YTD decline entry point"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

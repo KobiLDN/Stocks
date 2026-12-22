@@ -47,6 +47,8 @@ REQUEST_TIMEOUT_S = (15, 170) # (connect_s, read_s) — 15s to connect, 170s to 
 MAX_HEADLINES     = 1
 TOP_N             = 10
 RETRY_ON_BAD_JSON = 1
+RETRY_ON_DROPPED_CONNECTION = 2   # up to 3 tries: the link can drop mid-reply (Stocks #173, 18 Dec 2026)
+RETRY_PAUSE_S = 5                # a slow reply (read timeout) is not retried: it would triple the wait
 
 
 # ---- Key loading ----------------------------------------------------------
@@ -220,19 +222,20 @@ def call_api(api_key, system_prompt, user_prompt):
         "plugins":         [{"id": "web", "max_results": 5}],
     }
 
-    print(f"  POST {ENDPOINT}  ({MODEL})")
-    t0 = time.time()
-    try:
-        r = requests.post(
-            ENDPOINT,
-            headers=headers,
-            data=json.dumps(body, ensure_ascii=False).encode("utf-8"),
-            timeout=REQUEST_TIMEOUT_S,
-        )
-    except requests.exceptions.ConnectionError:
-        fail("Could not connect to OpenRouter. Check internet connection.")
-    except requests.exceptions.Timeout:
-        fail(f"Request timed out after {REQUEST_TIMEOUT_S[1]}s read / {REQUEST_TIMEOUT_S[0]}s connect.")
+    payload = json.dumps(body, ensure_ascii=False).encode("utf-8")
+    for attempt in range(1 + RETRY_ON_DROPPED_CONNECTION):
+        print(f"  POST {ENDPOINT}  ({MODEL})")
+        t0 = time.time()
+        try:
+            r = requests.post(ENDPOINT, headers=headers, data=payload, timeout=REQUEST_TIMEOUT_S)
+            break
+        except (requests.exceptions.ConnectionError, requests.exceptions.ChunkedEncodingError) as e:
+            if attempt == RETRY_ON_DROPPED_CONNECTION:
+                fail(f"Could not reach OpenRouter after {attempt + 1} tries: {e}")
+            print(f"  connection dropped ({e}); trying again in {RETRY_PAUSE_S}s")
+            time.sleep(RETRY_PAUSE_S)
+        except requests.exceptions.Timeout:
+            fail(f"Request timed out after {REQUEST_TIMEOUT_S[1]}s read / {REQUEST_TIMEOUT_S[0]}s connect.")
 
     dt = time.time() - t0
     print(f"  HTTP {r.status_code}  ({dt:.1f}s)")
