@@ -1,9 +1,9 @@
 window.ANALYSIS_DATA_XAGUSD = {
-  "generated": "2026-12-16T09:36:45Z",
+  "generated": "2026-12-22T20:40:40Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "SLV",
   "slug": "xagusd",
-  "date": "2026-12-15",
+  "date": "2026-12-22",
   "decision": "WAIT",
   "confidence": "LOW",
   "entry": "N/A",
@@ -11,17 +11,17 @@ window.ANALYSIS_DATA_XAGUSD = {
   "target_1": "N/A",
   "target_2": "N/A",
   "risk_reward": "N/A",
-  "score": "3/10 confirmed",
-  "analysis": "The trend is unequivocally bearish, with price at $38.58 trading far below both the EMA 50 ($44.77) and EMA 200 ($53.33). The EMA structure is in a textbook death cross alignment, confirming a strong downtrend. However, price action over the last five candles shows a Doji and an Inverted Hammer near the $38.50 area, which are potential reversal candlestick patterns. This suggests the downtrend may be pausing or attempting to form a short-term bottom, but there is no confirmation of a trend reversal yet \u2014 price remains below all key moving averages.\n\nThe MACD is bullish with the line above the signal line and a positive histogram (+0.244), indicating short-term upward momentum. This is a divergence from the strong downtrend and suggests a potential counter-trend bounce. However, the RSI at 39.88 is neutral and not oversold, meaning there is still room for further downside before a meaningful reversal. The lack of RSI divergence weakens the case for a trend change. The signal score of 3/10 reflects the conflicting signals: bearish trend vs. nascent bullish momentum and candlestick hints.\n\nKey support near current price is the $36.87 level (prior swing low from late November 2026). Below that, $35.16 and $33.44 are major support zones. Resistance is immediate at $40.29 (recent minor high), then the EMA 50 at $44.77, and further out at $48.50. The best trade setup here is no trade \u2014 the risk of entering long against a strong downtrend with only a MACD bullish crossover and a Doji/Inverted Hammer is too high. A short entry is also unattractive because price is already near support and showing potential exhaustion.",
-  "invalidation": "A decisive break below $36.87 with a daily close would invalidate any bullish reversal thesis and confirm continuation of the downtrend; a daily close above $40.29 would shift the bias to neutral and warrant a re-evaluation for a potential long entry.",
+  "score": "5/10 confirmed",
+  "analysis": "The trend is unequivocally bearish, with price at 37.31 trading far below both the EMA 50 (43.58) and EMA 200 (52.61). The price action confirms this downtrend, as there has been no sustained break above any key moving average. However, the recent candlestick patterns\u2014a Hammer followed by a Morning Star\u2014suggest a potential short-term reversal or at least a pause in selling pressure. This creates a conflict between the dominant downtrend and the nascent bullish candlestick evidence, warranting caution rather than immediate action.\n\nNo clear additional chart patterns like triangles, flags, or double tops/bottoms are evident on the daily timeframe near current price. The price is in a free-fall structure, making pattern identification unreliable. Key support is the recent swing low near 36.50, with further support at the psychological 35.00 level and the 33.80 area. Resistance is immediate at the 38.50 zone, followed by the 40.00 round number and the EMA 50 at 43.58, which is a major overhead barrier.\n\nThe RSI at 37.57 is neutral but leans bearish, not yet oversold. The MACD, however, shows a bullish crossover with a positive histogram, diverging from the bearish price trend. This MACD signal is a potential early warning of momentum shifting, but it is not yet confirmed by price breaking above any resistance. The lack of RSI divergence further weakens the bullish case. The confluence is poor: the trend says sell, the MACD says buy, and the RSI is indecisive. The signal score of 5/10 accurately reflects this mixed picture.\n\nGiven the strong downtrend and the price still below all key EMAs, the risk of buying into a bear market rally is high. The best trade setup is to wait for either a confirmed break above the 38.50 resistance (to consider a long) or a failure at that level and a breakdown below 36.50 (to consider a short). Currently, no single setup offers a favorable risk/reward with high confidence.",
+  "invalidation": "A decisive daily close above the EMA 50 at 43.58 would invalidate the bearish bias and shift the outlook to neutral/uptrend.",
   "support_levels": [
-    36.87,
-    35.16,
-    33.44
+    36.5,
+    35.0,
+    33.8
   ],
   "resistance_levels": [
-    40.29,
-    44.77,
-    48.5
+    38.5,
+    40.0,
+    43.58
   ]
 };

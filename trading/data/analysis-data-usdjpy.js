@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_USDJPY = {
-  "generated": "2026-12-16T09:36:33Z",
+  "generated": "2026-12-22T20:40:19Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "date": "2026-12-16",
-  "decision": "BUY",
-  "confidence": "MEDIUM",
-  "entry": "162.111",
-  "stop_loss": "161.314",
-  "target_1": "162.908",
-  "target_2": "163.700",
-  "risk_reward": "1:1.5",
-  "score": "7/10 confirmed",
-  "analysis": "The trend is clearly confirmed as a strong uptrend. Price at 162.111 is well above both the EMA 50 (159.617) and EMA 200 (158.661), with the EMAs sloping upward. The recent Bullish Engulfing candlestick pattern adds near-term bullish momentum, aligning with the prevailing trend direction. No clear flag or triangle patterns are visible on the daily chart, but the price is making higher highs and higher lows, consistent with a trending structure rather than a consolidation pattern.\n\nRSI at 69.81 is neutral but nearing overbought territory, while the bearish RSI divergence warns of potential slowing momentum. However, the MACD remains bullish with the line above the signal and a positive histogram, indicating continued upward momentum. This creates a mixed signal: the MACD supports the trend, but the RSI divergence suggests caution. The divergence is not yet confirmed by price breaking down, so the trend remains intact for now.\n\nKey support is at the recent swing low of 161.314, which also aligns with the 10-period EMA. Resistance is clustered near 162.500 (psychological round number) and 163.000 (prior high zone). The best trade setup is a buy on a pullback or a break above 162.500 with volume, but given the current price is at the top of the recent range, a direct entry at market carries higher risk. A safer approach is to wait for a minor dip toward 161.800\u2013162.000 for a better entry.\n\nRisk assessment: The primary risk is the bearish RSI divergence, which could precede a reversal or consolidation. A stop loss below 161.314 protects against a failed breakout. The ATR of 80 pips suggests normal daily volatility, so a stop of ~80 pips is appropriate. The reward-to-risk ratio of 1:1.5 is acceptable for a swing trade in a strong trend.",
-  "invalidation": "A daily close below 161.314 (the recent swing low) would invalidate the bullish setup and signal a potential trend reversal.",
+  "date": "2026-12-22",
+  "decision": "WAIT",
+  "confidence": "LOW",
+  "entry": "N/A",
+  "stop_loss": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "risk_reward": "N/A",
+  "score": "5/10 confirmed",
+  "analysis": "The EMA structure (50 above 200) and price well above both EMAs confirm a strong uptrend on the daily chart. However, the recent candlestick pattern \u2014 a Bearish Engulfing followed by a Hammer \u2014 suggests indecision and potential exhaustion near current levels. The price at 161.677 is testing a psychological round number (162.00) and prior resistance, which increases the risk of a pullback before further upside.  \n\nThe RSI at 61.88 is neutral and does not show divergence, offering no clear directional edge. The MACD, however, is bearish with the line below the signal line and a negative histogram, indicating fading upward momentum. This divergence between the strong trend (EMAs) and weakening momentum (MACD) creates a conflicting signal. No clear chart patterns like flags or triangles are visible; the recent price action appears to be consolidating in a narrow range after a sharp rally.  \n\nGiven the mixed signals \u2014 strong trend vs. bearish MACD, and a Bearish Engulfing pattern \u2014 the risk of entering a long position near resistance is elevated. A short trade would counter the dominant uptrend and lacks confirmation from RSI or a clear reversal pattern. The best course is to wait for either a bullish breakout above 162.00 with renewed MACD bullish crossover, or a deeper pullback to the EMA 50 (159.916) for a higher-probability long entry.",
+  "invalidation": "A daily close above 162.00 with a bullish MACD crossover would invalidate the wait stance and turn the bias to a buy.",
   "support_levels": [
-    161.314,
-    160.5,
-    159.617
+    161.2,
+    160.8,
+    159.916
   ],
   "resistance_levels": [
+    162.0,
     162.5,
-    163.0,
-    163.7
+    163.0
   ]
 };

@@ -1,7 +1,42 @@
 window.NEWS_DATA = {
-  "generated": "2026-12-16T09:36:49Z",
+  "generated": "2026-12-22T20:40:43Z",
   "assets": {
     "gbpusd": [
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064624942.html?.tsrc=rss",
+        "time_published": "2026-12-22 06:46",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds 106.11 with 85% January hike odds, EUR/USD guards a 1.0663 double bottom and GBP/USD tests 1.2748 before US PCE."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 106.25 as ECB Spars, EUR/USD and GBP/USD Stall",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065900310.html?.tsrc=rss",
+        "time_published": "2026-12-21 06:59",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 106.25 pivot as the ECB debates its inflation forecasts, while EUR/USD stays under 1.0690 and GBP/USD sits on 1.2780."
+      },
+      {
+        "title": "US Dollar Price Forecast: BoJ Hikes to 1.5%, DXY Holds 105.72 as EUR/USD, GBP/USD Rise",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-boj-034635668.html?.tsrc=rss",
+        "time_published": "2026-12-18 03:46",
+        "source": "Finance",
+        "summary": "US dollar price forecast: the BoJ hikes to 1.5% as DXY holds the 105.72 pivot, EUR/USD tests 1.0735 and GBP/USD presses its falling trendline."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 106.38 as EUR/USD, GBP/USD Wait on ECB and BoE",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html?.tsrc=rss",
+        "time_published": "2026-12-17 06:59",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 106.38 pivot near a 21-month high as EUR/USD tests 1.0658 and GBP/USD eyes 1.2780 before the BoE and ECB."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 105.70 as EUR/USD Slips, GBP/USD Tests 1.2811",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-072751918.html?.tsrc=rss",
+        "time_published": "2026-12-16 07:27",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds 105.70 near a 21-month high as EUR/USD stays below 1.0754 and GBP/USD tests 1.2811 after UK CPI held at 3.6%."
+      },
       {
         "title": "US Dollar Price Forecast: DXY Holds 105.84 at 1-Year High as EUR/USD, GBP/USD Slide",
         "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500434.html?.tsrc=rss",
@@ -22,215 +57,180 @@ window.NEWS_DATA = {
         "time_published": "2026-12-11 06:45",
         "source": "Finance",
         "summary": "US dollar price forecast: DXY holds above the 105.43 pivot on track for a seventh weekly gain, while EUR/USD and GBP/USD slip below 1.0788 and 1.2950."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Rests on 104.56 as EUR/USD Tests 1.0891, GBP/USD Breaks Out",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000890.html?.tsrc=rss",
-        "time_published": "2026-12-10 06:50",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY rests on the 104.56 pivot after a hawkish Fed hike, while EUR/USD tests 1.0891 and GBP/USD holds above 1.3022 before CPI."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070401327.html?.tsrc=rss",
-        "time_published": "2026-12-09 07:04",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.64 pivot before the Fed\u2019s dot plot, with EUR/USD capped below 1.0876 and GBP/USD testing the 1.3022 pivot."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.56 Before the Fed as EUR/USD, GBP/USD Stall",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500110.html?.tsrc=rss",
-        "time_published": "2026-12-08 06:45",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.56 pivot before a fully priced Fed hike as EUR/USD stalls at 1.0876 and GBP/USD stays below 1.3009."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.81 as EUR/USD, GBP/USD Stall Near 20-Month Lows",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000352.html?.tsrc=rss",
-        "time_published": "2026-12-07 06:50",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.81 pivot before an expected Fed hike, while EUR/USD and GBP/USD stay below their 1.0825 and 1.2992 pivots."
-      },
-      {
-        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500313.html?.tsrc=rss",
-        "time_published": "2026-12-04 06:45",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.81 pivot before US payrolls, while EUR/USD stays below 1.0825 and GBP/USD below 1.2992 near 20-month lows."
       }
     ],
     "eurusd": [
       {
+        "title": "US Dollar Price Forecast: DXY Holds 106.11, EUR/USD Guards 1.0663, GBP/USD Tests 1.2748",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064624942.html?.tsrc=rss",
+        "time_published": "2026-12-22 06:46",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds 106.11 with 85% January hike odds, EUR/USD guards a 1.0663 double bottom and GBP/USD tests 1.2748 before US PCE."
+      },
+      {
+        "title": "EUR/USD Weekly Forecast: ECB Hike Left on Read as 1.0614 Comes Into Focus",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/eur-usd-weekly-forecast-ecb-065900333.html?.tsrc=rss",
+        "time_published": "2026-12-21 06:59",
+        "source": "Finance",
+        "summary": "EUR/USD weekly forecast: the pair trades near 1.0679 and stays bearish below the 1.0759 pivot, with 1.0614 next, as the Fed signals more hikes than the ECB."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 106.25 as ECB Spars, EUR/USD and GBP/USD Stall",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065900310.html?.tsrc=rss",
+        "time_published": "2026-12-21 06:59",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 106.25 pivot as the ECB debates its inflation forecasts, while EUR/USD stays under 1.0690 and GBP/USD sits on 1.2780."
+      },
+      {
+        "title": "US Dollar Price Forecast: BoJ Hikes to 1.5%, DXY Holds 105.72 as EUR/USD, GBP/USD Rise",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-boj-034635668.html?.tsrc=rss",
+        "time_published": "2026-12-18 03:46",
+        "source": "Finance",
+        "summary": "US dollar price forecast: the BoJ hikes to 1.5% as DXY holds the 105.72 pivot, EUR/USD tests 1.0735 and GBP/USD presses its falling trendline."
+      },
+      {
+        "title": "The ECB to Hike Again Today and Keep a Hawkish Bias",
+        "url": "https://finance.yahoo.com/economy/policy/articles/ecb-hike-again-today-keep-123441211.html?.tsrc=rss",
+        "time_published": "2026-12-17 12:34",
+        "source": "Finance",
+        "summary": "The Governing Council looks set to deliver today a 25bp increase with a strong consensus among policymakers, while keeping its options open for 2027 as inflation risks remain tilted to the upside."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 106.38 as EUR/USD, GBP/USD Wait on ECB and BoE",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065909463.html?.tsrc=rss",
+        "time_published": "2026-12-17 06:59",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds the 106.38 pivot near a 21-month high as EUR/USD tests 1.0658 and GBP/USD eyes 1.2780 before the BoE and ECB."
+      },
+      {
+        "title": "US Dollar Price Forecast: DXY Holds 105.70 as EUR/USD Slips, GBP/USD Tests 1.2811",
+        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-072751918.html?.tsrc=rss",
+        "time_published": "2026-12-16 07:27",
+        "source": "Finance",
+        "summary": "US dollar price forecast: DXY holds 105.70 near a 21-month high as EUR/USD stays below 1.0754 and GBP/USD tests 1.2811 after UK CPI held at 3.6%."
+      },
+      {
         "title": "US Dollar Price Forecast: DXY Holds 105.84 at 1-Year High as EUR/USD, GBP/USD Slide",
         "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500434.html?.tsrc=rss",
         "time_published": "2026-12-15 06:45",
         "source": "Finance",
         "summary": "US dollar price forecast: DXY holds 105.84 at a one-year high before PPI, EUR/USD slips below 1.0754, and GBP/USD eyes 1.2770 before UK jobs data."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 105.45 as EUR/USD Waits on ECB, GBP/USD Tests 1.2896",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070125542.html?.tsrc=rss",
-        "time_published": "2026-12-14 07:01",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 105.45 pivot before ECB and BoE decisions, while EUR/USD stays below 1.0792 and GBP/USD tests 1.2896 support."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Clears 105.43 as EUR/USD, GBP/USD Sit Near One-Year Lows",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500317.html?.tsrc=rss",
-        "time_published": "2026-12-11 06:45",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds above the 105.43 pivot on track for a seventh weekly gain, while EUR/USD and GBP/USD slip below 1.0788 and 1.2950."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Rests on 104.56 as EUR/USD Tests 1.0891, GBP/USD Breaks Out",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000890.html?.tsrc=rss",
-        "time_published": "2026-12-10 06:50",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY rests on the 104.56 pivot after a hawkish Fed hike, while EUR/USD tests 1.0891 and GBP/USD holds above 1.3022 before CPI."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.64 as EUR/USD Stays Capped, GBP/USD Tests 1.3022",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-070401327.html?.tsrc=rss",
-        "time_published": "2026-12-09 07:04",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.64 pivot before the Fed\u2019s dot plot, with EUR/USD capped below 1.0876 and GBP/USD testing the 1.3022 pivot."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.56 Before the Fed as EUR/USD, GBP/USD Stall",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500110.html?.tsrc=rss",
-        "time_published": "2026-12-08 06:45",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.56 pivot before a fully priced Fed hike as EUR/USD stalls at 1.0876 and GBP/USD stays below 1.3009."
-      },
-      {
-        "title": "US Dollar Price Forecast: DXY Holds 104.81 as EUR/USD, GBP/USD Stall Near 20-Month Lows",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-065000352.html?.tsrc=rss",
-        "time_published": "2026-12-07 06:50",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.81 pivot before an expected Fed hike, while EUR/USD and GBP/USD stay below their 1.0825 and 1.2992 pivots."
-      },
-      {
-        "title": "US Dollar Price Forecast: Can DXY Hold 104.81 Before NFP as EUR/USD, GBP/USD Slide?",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/us-dollar-price-forecast-dxy-064500313.html?.tsrc=rss",
-        "time_published": "2026-12-04 06:45",
-        "source": "Finance",
-        "summary": "US dollar price forecast: DXY holds the 104.81 pivot before US payrolls, while EUR/USD stays below 1.0825 and GBP/USD below 1.2992 near 20-month lows."
       }
     ],
     "usdjpy": [
       {
-        "title": "Japan's imports soar as energy costs rise, resulting in a bigger trade deficit",
-        "url": "https://finance.yahoo.com/economy/articles/japans-imports-soar-energy-costs-040730297.html?.tsrc=rss",
-        "time_published": "2026-12-16 04:07",
-        "source": "Finance",
-        "summary": "TOKYO (AP) \u2014 Japan said Wednesday it recorded its seventh straight month of trade deficits, logging a 1.5 billion) negative balance in November as costs of energy imports surged."
+        "title": "Japan Inc's $160bn overseas borrowing binge runs into a sliding yen",
+        "url": "http://www.intellinews.com/japan-incs-160bn-overseas-borrowing-binge-runs-into-a-sliding-yen/?.tsrc=rss",
+        "time_published": "2026-12-22 01:51",
+        "source": "Intellinews",
+        "summary": "IntelliNews summary: SoftBank Group was the biggest issuer at about $11bn; Mizuho Bank sold $7. 5bn, its first dollar bonds in 11 years."
       },
       {
         "title": "BC-Nikkei 225 Futures",
-        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233013581.html?.tsrc=rss",
-        "time_published": "2026-12-15 23:30",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/bc-nikkei-225-futures-233014935.html?.tsrc=rss",
+        "time_published": "2026-12-21 23:30",
         "source": "Finance",
-        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Tuesday, December 15.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
+        "summary": "NEW YORK (AP) \u2014 Prices as of 7:30:00 PM Monday, December 21.Nikkei 225 (Yen) (CME)500 yen x Nikkei 225 YEN futures price."
       },
       {
-        "title": "Dollar halts relentless rally after mixed U.S. producer inflation report",
-        "url": "https://finance.yahoo.com/markets/currencies/articles/asia-fx-weakens-yuan-falls-051023880.html?.tsrc=rss",
-        "time_published": "2026-12-15 05:10",
+        "title": "Fading AI Anxiety Lifts Asian Stock Markets",
+        "url": "https://finance.yahoo.com/markets/world-indices/articles/fading-ai-anxiety-lifts-asian-103332812.html?.tsrc=rss",
+        "time_published": "2026-12-21 10:33",
         "source": "Finance",
-        "summary": "Investing.com -- The U.S. dollar slipped on Tuesday as traders parsed a mixed U.S. producer inflation report, with headline figures coming in favorable but core numbers showing an acceleration."
+        "summary": "Asian stock markets tracked north Monday, on easing AI-anxiety after tech-sector gains late last wee"
       },
       {
-        "title": "Euro falls against major currencies as debt troubles spread across the EU",
-        "url": "https://www.euronews.com/2026/12/14/euro-falls-against-major-currencies-as-debt-troubles-spread-across-the-eu?.tsrc=rss",
-        "time_published": "2026-12-14 12:25",
-        "source": "Euronews",
-        "summary": "The euro has fallen to around $1.076, roughly 11% below its peak against the US dollar this year. It has also lost ground against the British pound and the Japanese yen as budget crises in France and Belgium are adding to the pressure on the single currency.View on euronews"
+        "title": "British sports carmaker Caterham blames Japanese yen for sales slump",
+        "url": "https://uk.finance.yahoo.com/news/british-sports-carmaker-caterham-blames-130000791.html?.tsrc=rss",
+        "time_published": "2026-12-20 13:00",
+        "source": "Uk",
+        "summary": "British sports carmaker Caterham has suffered a severe sales slump, blaming the weakening Japanese yen for making its vehicles \u201coverpriced\u201d."
       },
       {
-        "title": "3 Things To Watch This Week: Oracle's $1.61, Micron's 57% And The Yen At 160",
-        "url": "https://www.trefis.com/stock/orcl/articles/634442/3-things-to-watch-this-week-oracle-s-1-61-micron-s-57-and-the-yen-at-160/2026-12-14?.tsrc=rss",
-        "time_published": "2026-12-14 11:43",
+        "title": "3 Japanese Bank Stocks for Higher Rates and Domestic Demand",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/3-japanese-bank-stocks-higher-221120550.html?.tsrc=rss",
+        "time_published": "2026-12-18 22:11",
+        "source": "Finance",
+        "summary": "The Bank of Japan\u2019s latest rate hike to about 1.5% has shaken up the usual playbook for Japanese equities, lifting borrowing costs while the yen remains weak. This mix can reward investors who pick stocks exposed to domestic demand and AI-driven spending and avoid those that are misaligned. In this"
+      },
+      {
+        "title": "BOJ Unlikely to Deliver Back-to-Back Hikes, Evercore's Guha Says",
+        "url": "https://finance.yahoo.com/video/boj-unlikely-deliver-back-back-134352174.html?.tsrc=rss",
+        "time_published": "2026-12-18 13:43",
+        "source": "Finance",
+        "summary": "Krishna Guha, vice chair and head of central bank strategy at Evercore ISI, says it will be \"very challenging\" for the Bank of Japan to spark a yen rally as the central bank raised interest rates to the highest level in nearly three decades. He speaks on \"Bloomberg Surveillance.\""
+      },
+      {
+        "title": "BNDX Fell 16.2% And Took 5.2 Years To Recover",
+        "url": "https://www.trefis.com/stock/bndx/articles/636994/bndx-fell-16-2-and-took-5-2-years-to-recover-unhedged-bonds-fell-33/2026-12-21?.tsrc=rss",
+        "time_published": "2026-12-21 15:00",
         "source": "Trefis",
-        "summary": "For questions about this article or underlying research, email help@trefis.com."
+        "summary": "BNDX, the currency-hedged fund of bonds issued outside the US, fell 16.2% from December 2020 to October 2022 as rates abroad rose, and took 5.2 years from its old high to get back. On the same dates BND, the US bond fund, fell 17.95%, and a similar fund without the currency shield fell 33.12."
       },
       {
-        "title": "South Korea\u2019s K Bank Taps Japan\u2019s SBI for Yen Stablecoin Transfer Tests",
-        "url": "https://unchainedcrypto.com/south-koreas-k-bank-taps-japans-sbi-for-yen-stablecoin-transfer-tests/?.tsrc=rss",
-        "time_published": "2026-12-14 11:30",
-        "source": "Unchainedcrypto",
-        "summary": "The internet-only bank agreed with Japan's SBI Holdings to trial Korea-Japan remittances using the JPYSC stablecoin, with any launch tied to Korean stablecoin legislation."
-      },
-      {
-        "title": "Could Japan\u2019s Next Interest Rate Hike Derail Bitcoin\u2019s Recovery?",
-        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/13/could-japans-next-interest-rate-hike-derail-bitcoins-recovery/?.tsrc=rss",
-        "time_published": "2026-12-13 18:57",
+        "title": "XRP, Stellar and Chainlink Have New Financial-Market Catalysts. Which Could Gain the Most in 2027?",
+        "url": "https://247wallst.com/investing/cryptocurrency/2026/12/20/xrp-stellar-and-chainlink-have-new-financial-market-catalysts-which-could-gain-the-most-in-2027/?.tsrc=rss",
+        "time_published": "2026-12-20 18:23",
         "source": "247wallst",
-        "summary": "Seventy economists agree the Bank of Japan will raise rates this week, yet the last hike like it sent Bitcoin tumbling within days. The real danger may hide in places traders aren't watching."
-      },
-      {
-        "title": "Japan\u2019s Crude Oil Import Prices Soar 82% to Record High",
-        "url": "https://finance.yahoo.com/energy/articles/japan-crude-oil-import-prices-073000583.html?.tsrc=rss",
-        "time_published": "2026-12-16 07:30",
-        "source": "Finance",
-        "summary": "Japan\u2019s yen-denominated crude oil import prices surged 82.1% year-over-year to a record high in November as a weakening currency and Middle East supply disruptions drove up costs."
+        "summary": "Dubai rules, Japanese yen loans and Wall Street clearing deals all promise a big 2027, yet each coin is down sharply this year. The real question is which headline actually forces anyone to buy the token."
       }
     ],
     "xauusd": [
       {
-        "title": "Year in review: Alkane Resources targets gold expansion in 2027",
-        "url": "https://finance.yahoo.com/video/review-alkane-resources-targets-gold-071529162.html?.tsrc=rss",
-        "time_published": "2026-12-16 07:15",
+        "title": "ZetaPeak Plans Market Insights, Alerts and Portfolio Risk Tools",
+        "url": "https://finance.yahoo.com/markets/options/articles/zetapeak-plans-market-insights-alerts-201600580.html?.tsrc=rss",
+        "time_published": "2026-12-22 20:16",
         "source": "Finance",
-        "summary": "Alkane Resources Ltd (ASX:ALK) managing director Nic Earner joins Proactive\u2019s 2026 Company Wrapped series to reflect on a transformational year for the gold and antimony producer and outline its strategic priorities for 2027. Alkane achieved a steady-state annual production rate of approximately 170"
+        "summary": "ZetaPeak Plans Market Insights, Alerts and Portfolio Risk Tools ZetaPeak Plans Market Insights, Alerts and Portfolio Risk Tools ENGLEWOOD, CO, Dec. 22, 2026 (GLOBE NEWSWIRE) -- ZetaPeak\u2019s plans focus on helping traders who follow multiple markets interpret price moves, set their own alerts and revie"
       },
       {
-        "title": "Can You Get a Gold Loan Against Hallmarked and Non-Hallmarked Gold Jewellery?",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-loan-against-hallmarked-non-063500167.html?.tsrc=rss",
-        "time_published": "2026-12-16 06:35",
+        "title": "BC-Gold-Silver",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-silver-200014951.html?.tsrc=rss",
+        "time_published": "2026-12-22 20:00",
         "source": "Finance",
-        "summary": "The company is not FINRA/FinCEN registered and information contained in this press release is not a recommendation to invest, work with or make a determination, each party should do their diligence accordingly.DELHI, IN / ACCESS Newswire / December 16, 2026 / Open a family locker anywhere in India a"
+        "summary": "NEW YORK (AP) \u2014 Futures trading on the NY Merc Tuesday:Open High Low Settle Chg.'s open int 367,868 up 731  SILVER  5,000 troy oz."
       },
       {
-        "title": "Gold prices slip as dollar strengthens on Fed hike expectations",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/gold-prices-slip-dollar-strengthens-042947979.html?.tsrc=rss",
-        "time_published": "2026-12-16 04:29",
-        "source": "Finance",
-        "summary": "Spot gold fell 0.7% to $3,678.31 per ounce by 02:21 ET (07:21 GMT), while U.S. Gold Futures slipped 1% to $3,699.67."
+        "title": "The Hidden Tax Trap of Precious Metals Investing You Need To Know",
+        "url": "https://moneylion.com/trending/money/hidden-tax-trap-precious-metals-investing-you-must-know?.tsrc=rss",
+        "time_published": "2026-12-22 17:00",
+        "source": "Moneylion",
+        "summary": "If you invested in gold and silver earlier this decade, you\u2019re probably sitting on a decent profit right now \u2014 even after both metals saw prices tank in 2026."
       },
       {
-        "title": "At 61, She Put $200,000 Into Gold. Five Years Later, the 66-Year-Old Retiree Has About $409,000, About $89,000 More Than an S&P 500 Fund Made",
-        "url": "https://247wallst.com/personal-finance/2026/12/15/at-61-she-put-200000-into-gold-five-years-later-the-66-year-old-retiree-has-about-409000-about-89000-more-than-an-sp-500-fund-made/?.tsrc=rss",
-        "time_published": "2026-12-16 04:23",
+        "title": "Arya Resources Reports 4.37% Copper, 0.83 g/t Gold and 12.4 g/t Silver in Surface Sampling at Main Zone, Wedge Lake Project, Saskatchewan",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/arya-resources-reports-4-37-165200844.html?.tsrc=rss",
+        "time_published": "2026-12-22 16:52",
+        "source": "Finance",
+        "summary": "Vancouver, British Columbia--(Newsfile Corp. - December 22, 2026) - Arya Resources Ltd. (TSXV: RBZ) (\"Arya\" or the \"Company\") is pleased to announce analytical results from its fall 2026 surface sampling program at the historic Main Zone copper-gold showing on its Wedge Lake Property, 17 km northwes"
+      },
+      {
+        "title": "Roscan Gold Provides Project Funding Update for the Kandiol\u00e9 Gold Project in Mali",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/roscan-gold-provides-project-funding-153400523.html?.tsrc=rss",
+        "time_published": "2026-12-22 15:34",
+        "source": "Finance",
+        "summary": "Toronto, Ontario--(Newsfile Corp. - December 22, 2026) - Roscan Gold Corporation (TSXV: ROS) (FSE: 2OJ) (OTCQB: RCGCF) (\"Roscan\" or the \"Company\") provides an update on the funding alternatives it is evaluating for the development of its Kandiol\u00e9 Gold Project (\"Kandiol\u00e9\" or the \"Project\") in western"
+      },
+      {
+        "title": "Gold ETF or Gold IRA? A $100,000 Side-by-Side for a 63-Year-Old",
+        "url": "https://247wallst.com/personal-finance/2026/12/22/gold-etf-or-gold-ira-a-100000-side-by-side-for-a-63-year-old/?.tsrc=rss",
+        "time_published": "2026-12-22 15:00",
         "source": "247wallst",
-        "summary": "A 66-year-old who put $200,000 into gold five years ago has about $409,000. Here's how gold fits a retirement portfolio and three ways retirees own it."
+        "summary": "Same $100,000, same gold, same price risk, yet two IRA routes lead to very different bills, withdrawal headaches, and a few rules that can turn a purchase into a taxable event. Which one fits a 63-year-old saver?"
       },
       {
-        "title": "Year in review: Carnavale strikes new gold zones as Kookynie advances in 2027",
-        "url": "https://finance.yahoo.com/video/review-carnavale-strikes-gold-zones-012527731.html?.tsrc=rss",
-        "time_published": "2026-12-16 01:25",
+        "title": "BC-Gold Futures",
+        "url": "https://finance.yahoo.com/markets/commodities/articles/bc-gold-futures-150021012.html?.tsrc=rss",
+        "time_published": "2026-12-22 15:00",
         "source": "Finance",
-        "summary": "Carnavale Resources Ltd (ASX:CAV) managing director Humphrey Hale joins Proactive to discuss the discovery of two new gold zones at the Kookynie Gold Project in Western Australia, the company's development milestones in 2026 and its priorities for 2027. Recent aircore drilling identified two signifi"
+        "summary": "NEW YORK (AP) \u2014 Prices as of 10:00:00 AM Tuesday, December 22.Contract Open High Low Last Change Today's Volume Monday's Volume  Dec 26 3591."
       },
       {
-        "title": "Michael Burry Said Gold \u2018Will Serve Its Purpose. It Always Has.\u2019 $100,000 in Gold the Day of His 2021 Post Grew to $210,976 by Dec. 11, Beating the S&P 500",
-        "url": "https://247wallst.com/personal-finance/2026/12/15/michael-burry-said-gold-will-serve-its-purpose-it-always-has-100000-in-gold-the-day-of-his-2021-post-grew-to-210976-by-dec-11-beating-the-sp-500/?.tsrc=rss",
-        "time_published": "2026-12-15 23:53",
-        "source": "247wallst",
-        "summary": "Michael Burry wrote on March 1, 2021 that gold \"will serve its purpose. It always has.\" $100,000 in the biggest gold fund that day grew to about $210,976 through the Dec. 11, 2026 close, ahead of the S&P 500 and inflation."
-      },
-      {
-        "title": "Wesdome Extends Modelled Mishi Gold System by 70% to 3.4 Kilometres, Signalling District-Scale Growth Potential at Eagle River",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/wesdome-extends-modelled-mishi-gold-232100228.html?.tsrc=rss",
-        "time_published": "2026-12-15 23:21",
-        "source": "Finance",
-        "summary": "Drilling extends gold mineralization beyond the pit shell that constrains Mishi's 523,000-ounce inferred mineral resource near the Eagle River millHIGHLIGHTSMishi grows along strike and at depth. The 2026 geological model, which is not a mineral resource estimate, extends the system from 2.0 to 3.4"
-      },
-      {
-        "title": "Osisko Gold Provides Update on the Cariboo Gold Project",
-        "url": "https://finance.yahoo.com/markets/commodities/articles/osisko-gold-provides-cariboo-gold-231500212.html?.tsrc=rss",
-        "time_published": "2026-12-15 23:15",
-        "source": "Finance",
-        "summary": "- Temporary pause on certain activities - Project continues on track to achieve milestones TORONTO, Dec. 15, 2026 (GLOBE NEWSWIRE) -- Osisko Gold Group Inc. (NYSE: OGG, TSXV: OGG) (\"Osisko Gold\" or the \"Company\") announces that certain limited construction activities at the Mine Services Complex (th"
+        "title": "Does gold go up during a recession? Here's what history shows",
+        "url": "https://www.usatoday.com/story/money/money-management/investing/2026/12/22/gold-during-recessions/93300743007/?.tsrc=rss",
+        "time_published": "2026-12-22 14:49",
+        "source": "Usatoday",
+        "summary": "Gold has performed well during most recessions, but not all. Here's what past downturns reveal about gold prices and if that signals future returns."
       }
     ],
     "xagusd": [
@@ -242,11 +242,18 @@ window.NEWS_DATA = {
         "summary": "Silver's been rising recently, and there could be a catalyst around the corner that sends it even higher."
       },
       {
-        "title": "The iShares Silver Trust Is Down 65% From Its High. Has It Become a Bargain Buy?",
-        "url": "https://www.fool.com/investing/2026/11/24/the-ishares-silver-trust-is-down-65-from-its-high-has-it-become-a-bargain-buy/?.tsrc=rss",
-        "time_published": "2026-11-24 16:59",
-        "source": "Fool",
-        "summary": "The price of silver has tanked for much of the year, and that's weighed down the iShares Silver Trust."
+        "title": "Silver Is Gold\u2019s Wilder Sibling. What That Means for a Retiree Holding Both",
+        "url": "https://247wallst.com/personal-finance/2026/12/19/silver-is-golds-wilder-sibling-what-that-means-for-a-retiree-holding-both/?.tsrc=rss",
+        "time_published": "2026-12-19 15:00",
+        "source": "247wallst",
+        "summary": "Silver and gold both sank this year, but one fell far harder than the other. For retirees holding both metals, a simple stress test reveals whether the riskier one is quietly putting next year's withdrawals in danger."
+      },
+      {
+        "title": "Hecla Mining Stock Swings Harder Than Silver, Both Ways",
+        "url": "https://www.trefis.com/stock/hl/articles/636727/is-hecla-mining-stock-a-buy-if-silver-slips/2026-12-18?.tsrc=rss",
+        "time_published": "2026-12-18 15:26",
+        "source": "Trefis",
+        "summary": "Today's big story: Congress Just Voted To Ban Chinese Cars. Tesla Has $21 Billion Riding On China's Answer."
       },
       {
         "title": "What Role Should SLV Play After Its 39% Drop?",
@@ -282,87 +289,87 @@ window.NEWS_DATA = {
         "time_published": "2026-12-01 13:38",
         "source": "Trefis",
         "summary": "Hecla Mining stock closed at $12.28 on Monday, November 30, up 1.3%. Gold and silver slipped the same day: the SPDR Gold Shares fund (GLD) lost 0.7% and the iShares Silver Trust (SLV) lost 1.5%. That calm day came after a rough month. Hecla is still 20.3% below its November 9 close, even after climb"
-      },
-      {
-        "title": "Is It Time To Buy Silver? This Put Strategy In Options Trading Counts On A Limited Decline",
-        "url": "https://finance.yahoo.com/m/c5c70838-878f-3f77-9d1c-fd3bba9e4da7/is-it-time-to-buy-silver%3F.html?.tsrc=rss",
-        "time_published": "2026-11-23 18:34",
-        "source": "Finance",
-        "summary": "Selling a put to buy silver at a discount may seem like a no-brainer, but it comes with trade-offs."
       }
     ],
     "spx": [
       {
-        "title": "WSJ Says Retirees Are 60% in Stocks. It\u2019s Really a Handful of Tech Giants, and 4 of Them Are in Bear Markets",
-        "url": "https://247wallst.com/investing/2026/12/15/wsj-says-retirees-are-60-in-stocks-its-really-a-handful-of-tech-giants-and-4-of-them-are-in-bear-markets/?.tsrc=rss",
-        "time_published": "2026-12-15 18:41",
-        "source": "247wallst",
-        "summary": "Your retirement account may say 60% stocks, but your S&P 500 fund tells a more concentrated story. A handful of tech giants now drive the risk just as withdrawals begin, and the math on a $600,000 balance gets uncomfortable fast."
+        "title": "Exchange-Traded Funds Down, Equity Futures Mixed Pre-Bell Tuesday as Chip Stocks Slide Amid Export Curbs",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/exchange-traded-funds-down-equity-141329887.html?.tsrc=rss",
+        "time_published": "2026-12-22 14:13",
+        "source": "Finance",
+        "summary": "The broad market exchange-traded fund SPDR S&P 500 ETF Trust (SPY) was down 0.6% and the actively tr"
       },
       {
-        "title": "This ETF Is Crushing the S&P 500 by Nearly 5X in 2026. Dividend Investors Have Wall Street\u2019s AI Obsession to Thank.",
-        "url": "https://247wallst.com/investing/etf/2026/12/15/this-etf-is-crushing-the-sp-500-by-nearly-5x-in-2026-dividend-investors-have-wall-streets-ai-obsession-to-thank/?.tsrc=rss",
-        "time_published": "2026-12-15 16:48",
-        "source": "247wallst",
-        "summary": "A dividend fund with no growth stocks just embarrassed the market while Wall Street chased AI. Before you pile in, check what the payout, the decade-long record, and a quiet yearly shake-up say about how long this run can last."
+        "title": "JEPI's Lean Year: $20,000 Of Income Took About $270,000",
+        "url": "https://www.trefis.com/stock/jepi/articles/636992/want-20-000-a-year-from-jepi-plan-on-272-000-not-178-000/2026-12-21?.tsrc=rss",
+        "time_published": "2026-12-21 20:10",
+        "source": "Trefis",
+        "summary": "JEPI's monthly payout moves with how scared the market is: per share it paid $4.16 in 2021 and $6.36 in 2022, or 7.4% to 11.3% of Friday's $56.24 close. At the lean 2021 rate, $20,000 a year took about $270,000 in the fund. Since May 2020, $1 in JEPI grew to $1.97 with payouts against $2.70 in SPY,"
       },
       {
-        "title": "The S&P 500 Fell 1.1% Monday. Here\u2019s What That Cost a Retiree With $500,000 in an Index Fund",
-        "url": "https://247wallst.com/investing/etf/2026/12/15/the-sp-500-fell-1-1-monday-heres-what-that-cost-a-retiree-with-500000-in-an-index-fund/?.tsrc=rss",
-        "time_published": "2026-12-15 16:43",
+        "title": "When Santa Skips Wall Street, What History Says About the January That Follows",
+        "url": "https://247wallst.com/investing/2026/12/22/when-santa-skips-wall-street-what-history-says-about-the-january-that-follows/?.tsrc=rss",
+        "time_published": "2026-12-22 13:04",
         "source": "247wallst",
-        "summary": "Your index fund looks diversified across 505 stocks, but one chipmaker's bad day can drag the whole thing down. Check how many times you may own the same company across your IRA, 401(k), and brokerage account."
+        "summary": "For decades, a failed seven-day stretch at year's end foreshadowed a rough January every single time. Then the pattern cracked. Before this year's rally gets too comfortable, see which signal investors should track and why it may be weaker than it looks."
       },
       {
-        "title": "Coinbase Launches U.S. Stock Perps, Taking On Traditional Exchange Operators",
-        "url": "https://www.cryptoprowl.com/releases/coinbase-launches-us-stock-perps-taking-on-traditional-exchange-operators-8400?.tsrc=rss",
-        "time_published": "2026-12-15 16:13",
-        "source": "Cryptoprowl",
-        "summary": "Coinbase (NASDAQ: $COIN) on Tuesday began listing perpetual futures on 57 of the largest U.S.-listed stocks and exc..."
+        "title": "5 Dividend ETFs That Beat the S&P 500 in 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/5-dividend-etfs-beat-p-120000455.html?.tsrc=rss",
+        "time_published": "2026-12-22 12:00",
+        "source": "Finance",
+        "summary": "Market volatility has boosted the appeal of dividend ETFs. Check out five high-yield dividend funds that have outperformed the S&P 500 in 2026."
       },
       {
-        "title": "The $3 Million Retiree and Nvidia\u2019s 48% Plunge: The Exact Nightmare the Wall Street Journal Was Warning About",
-        "url": "https://247wallst.com/investing/2026/12/15/the-3-million-retiree-and-nvidias-48-plunge-the-exact-nightmare-the-wall-street-journal-was-warning-about/?.tsrc=rss",
-        "time_published": "2026-12-15 16:07",
-        "source": "247wallst",
-        "summary": "You never bought a single share of Nvidia, yet your S&P 500 fund quietly did. For a retiree drawing $10,000 a month, one stock's collapse inside a diversified fund can carry a surprisingly steep price in lost income."
+        "title": "SDY Rose 4.3% As Stocks Fell. Crashes Were Different",
+        "url": "https://www.trefis.com/stock/sdy/articles/637342/sdy-rose-4-3-while-the-s-p-500-fell-11-6-in-2008-it-fell-as-far/2026-12-22?.tsrc=rss",
+        "time_published": "2026-12-22 11:10",
+        "source": "Trefis",
+        "summary": "From the S&P 500's Oct 6 high to its Dec 15 low, SDY rose 4.3% with dividends while SPY fell 11.6%. But in the two crashes since SDY began, it fell about as far as the market: 54.8% from June 2007 to March 2009, and 36.7% in early 2020. VIG, another dividend fund, fell less in both."
       },
       {
-        "title": "This Mortgage Bond ETF Yields Over 4% and Pays Monthly but Income Isn\u2019t the Whole Story",
-        "url": "https://247wallst.com/investing/2026/12/15/this-mortgage-bond-etf-yields-over-4-and-pays-monthly-but-income-isnt-the-whole-story/?.tsrc=rss",
-        "time_published": "2026-12-15 15:47",
-        "source": "247wallst",
-        "summary": "A monthly check from government-backed mortgages sounds safe, yet the payout swings, the share price slides when rates climb, and the IRS may tax it harder than stock dividends. Before you chase the yield, check where you plan to hold it."
+        "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
+        "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+        "time_published": "2026-12-22 00:17",
+        "source": "Stocktwits",
+        "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday."
       },
       {
-        "title": "S&P 500 Today: What Investors Need to Know as the Stock Market Opens",
-        "url": "https://247wallst.com/investing/2026/12/15/sp-500-today-what-investors-need-to-know-as-the-stock-market-opens/?.tsrc=rss",
-        "time_published": "2026-12-15 14:36",
-        "source": "247wallst",
-        "summary": "Oracle beat revenue estimates and futures jumped, yet one number buried in its report has analysts worried about the AI trade. Before you trust the rally, find out what the market is really watching."
+        "title": "Morgan Stanley\u2019s Wilson Is \u2018Very\u2019 Bullish On S&P 500, Thinks Bull Market \u2018Has Resumed In Earnest\u2019",
+        "url": "https://stocktwits.com/news-articles/markets/equity/morgan-stanley-s-wilson-is-very-bullish-on-s-and-p-500-thinks-bull-market-has-resumed-in-earnest/cNdQVrVRaEj?.tsrc=rss",
+        "time_published": "2026-12-21 22:17",
+        "source": "Stocktwits",
+        "summary": "Morgan Stanley\u2019s Mike Wilson argues that a sharp rebound from recent lows signals the end of a months-long pullback and sets up an 8,700 S&P 500 target for 2027."
       },
       {
-        "title": "Stock Market Today: Oracle Dampens Stocks\u2019 Inflation Fears Before the Opening Bell",
-        "url": "https://247wallst.com/investing/2026/12/15/stock-market-today-oracle-dampens-stocks-inflation-fears-before-the-opening-bell/?.tsrc=rss",
-        "time_published": "2026-12-15 14:15",
-        "source": "247wallst",
-        "summary": "A blowout cloud report has AI stocks bouncing back after Monday's rout, but a hotter-than-expected inflation print landed the same morning. Which force wins the tug-of-war, and what does a looming share unlock add to the pressure?"
+        "title": "Move Over, QQQ: Why Nasdaq-100 Investors Are Pouring More Money Into QQQM in 2026",
+        "url": "https://finance.yahoo.com/markets/stocks/articles/move-over-qqq-why-nasdaq-190006139.html?.tsrc=rss",
+        "time_published": "2026-12-22 19:00",
+        "source": "Finance",
+        "summary": "Quick Read Investors are increasingly choosing Invesco\u2019s QQQM over its larger sibling QQQ, with QQQM attracting $35.6 billion in inflows in 2026 compared with more than $26 billion for QQQ. The appeal is largely lower fees: QQQM charges a 0.15%..."
       }
     ],
     "oil": [
       {
-        "title": "Sector Update: Energy Stocks Advance Pre-Bell Wednesday",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142230479.html?.tsrc=rss",
-        "time_published": "2026-12-02 14:22",
+        "title": "Sector Update: Energy Stocks Advance Premarket Monday",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-premarket-142538969.html?.tsrc=rss",
+        "time_published": "2026-12-21 14:25",
         "source": "Finance",
-        "summary": "Energy stocks were advancing pre-bell Wednesday, with the State Street Energy Select Sector SPDR ETF"
+        "summary": "Energy stocks were advancing premarket Monday, with the State Street Energy Select Sector SPDR ETF ("
       },
       {
-        "title": "Sector Update: Energy Stocks Advance Pre-Bell Tuesday",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-advance-pre-142322980.html?.tsrc=rss",
-        "time_published": "2026-12-01 14:23",
+        "title": "Sector Update: Energy Stocks Rise Premarket Friday",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-premarket-142603592.html?.tsrc=rss",
+        "time_published": "2026-12-18 14:26",
         "source": "Finance",
-        "summary": "Energy stocks were advancing pre-bell Tuesday, with the State Street Energy Select Sector SPDR ETF ("
+        "summary": "Energy stocks were rising premarket Friday, with the State Street Energy Select Sector SPDR ETF (XLE"
+      },
+      {
+        "title": "Crude Oil Prices Today: What\u2019s Driving WTI and What Investors Should Watch Next",
+        "url": "https://247wallst.com/investing/2026/12/16/crude-oil-prices-today-whats-driving-wti-and-what-investors-should-watch-next-3/?.tsrc=rss",
+        "time_published": "2026-12-16 14:20",
+        "source": "247wallst",
+        "summary": "Oil is bouncing, but a market that once feared shortage now bets on a flood of barrels. Attacks on Gulf shipping keep sparking rallies that fade, and producers like ConocoPhillips may feel the squeeze before anyone else."
       },
       {
         "title": "Sector Update: Energy Stocks Mostly Higher Pre-Bell Monday",
@@ -379,36 +386,39 @@ window.NEWS_DATA = {
         "summary": "Brent crude futures for February 2027 deliveries and West Texas Intermediate crude contracts expiring in January 2027 fell more than 5% each on Friday."
       },
       {
-        "title": "Sector Update: Energy Stocks Edge Higher Pre-Bell Friday",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-edge-higher-142624558.html?.tsrc=rss",
-        "time_published": "2026-12-04 14:26",
+        "title": "Sector Update: Energy Stocks Rise Early Tuesday",
+        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-rise-early-143341445.html?.tsrc=rss",
+        "time_published": "2026-12-22 14:33",
         "source": "Finance",
-        "summary": "Energy stocks were edging higher premarket Friday, with the State Street Energy Select Sector SPDR E"
+        "summary": "Energy stocks were rising in early trading Tuesday, with the State Street Energy Select Sector SPDR"
       },
       {
-        "title": "USO Doesn\u2019t Hold Oil. Here\u2019s What Investors Actually Own and Whether the ETF Fits Your Portfolio",
-        "url": "https://247wallst.com/investing/etf/2026/12/04/uso-doesnt-hold-oil-heres-what-investors-actually-own-and-whether-the-etf-fits-your-portfolio/?.tsrc=rss",
-        "time_published": "2026-12-04 14:05",
-        "source": "247wallst",
-        "summary": "USO has crushed spot oil over the past year, yet the reason has little to do with crude itself. A monthly mechanical quirk drives the gap, and one number in the fund's holdings tells you when it flips against you."
-      },
-      {
-        "title": "Own Occidental? Watch Whether Oil Keeps Its Jump",
-        "url": "https://www.trefis.com/stock/oxy/articles/630419/own-occidental-watch-whether-oil-keeps-its-jump/2026-12-02?.tsrc=rss",
-        "time_published": "2026-12-02 13:40",
+        "title": "Carnival Rose 6.5% On Bookings; Fuel Is The Risk",
+        "url": "https://www.trefis.com/stock/ccl/articles/636826/carnival-paid-57-more-for-fuel-and-its-stock-still-jumped-7-its-last-3-december-jumps-all/2026-12-21?.tsrc=rss",
+        "time_published": "2026-12-22 12:10",
         "source": "Trefis",
-        "summary": "If you own Occidental Petroleum, Tuesday's jump in oil probably looked like good news. The United States Oil Fund, which tracks oil prices, rose about 4.4% on Tuesday, Dec 1, and Occidental rose about 1.3%. What owners really want to know is whether a gain like that sticks. Since 2006, the answer ha"
+        "summary": "Carnival paid $668 million for fuel in September to November, up from $425 million, and its adjusted profit fell from $454 million to $320 million, even as bookings hit records and the stock rose 6.5% to $31.25 on Friday. Its 2027 outlook of about $2.50 a share assumes fuel 16% cheaper than last qua"
       },
       {
-        "title": "Sector Update: Energy Stocks Mostly Lower Pre-Bell Tuesday",
-        "url": "https://finance.yahoo.com/energy/articles/sector-energy-stocks-mostly-lower-142739882.html?.tsrc=rss",
-        "time_published": "2026-12-15 14:27",
-        "source": "Finance",
-        "summary": "Energy stocks were mostly lower premarket Tuesday, with the State Street Energy Select Sector SPDR E"
+        "title": "4 Big ETF Takeaways as 2026 Comes to a Close",
+        "url": "http://www.etf.com/sections/podcasts/4-big-etf-takeaways-2026-comes-close?utm_source=yahoo-finance&utm_medium=rss&utm_campaign=yahoo-finance-rss&.tsrc=rss",
+        "time_published": "2026-12-22 01:27",
+        "source": "Etf",
+        "summary": "A fund called DOOM really sets the mood for 2026 markets, but it isn't all gloom on this last episode of the year for ETF Zoo. From bitcoin down by half and diamond hand investors to the ongoing, outsized growth of active ETF strategies this year, this is an episode you don't want to miss."
       }
     ]
   },
   "trump": [
+    {
+      "title": "S&P 500 Jumps For Fourth Session Amid A Resurgence In AI Rally \u2014 NVDA, ANT, DKNG, AMZN, UBER In Focus",
+      "url": "https://stocktwits.com/news-articles/markets/equity/s-and-p-500-jumps-for-fourth-session-amid-a-resurgence-in-ai-rally-nvda-ant-dkng-amzn-uber-in-focus/cNdWDooRaEV?.tsrc=rss",
+      "time_published": "2026-12-22 00:17",
+      "source": "Stocktwits",
+      "summary": "U.S. Senators approved and sent a bipartisan package of artificial intelligence export restrictions to President Donald Trump on Monday.",
+      "feeds": [
+        "spx"
+      ]
+    },
     {
       "title": "Soybeans Falls on Tuesday Despite Strong NOPA Crush, as Traders Await Trump/Xi Meeting",
       "url": "https://www.barchart.com/story/news/9300475/soybeans-falls-on-tuesday-despite-strong-nopa-crush-as-traders-await-trump-xi-meeting?.tsrc=rss",
@@ -506,66 +516,6 @@ window.NEWS_DATA = {
       "time_published": "2026-12-09 03:06",
       "source": "Finance",
       "summary": "President Donald Trump pressed Federal Reserve board members to lower interest rates ahead of a Wednesday decision that markets widely expect to bring another rate hike Message to Fed Board Members In the post addressed to the Fed on Tuesday, Trump said, \u201cThese Numbers are not sustainable for the Un",
-      "feeds": [
-        "spx"
-      ]
-    },
-    {
-      "title": "President Trump's stocks are up in 2026, but crypto and Truth Social cost him $3 billion",
-      "url": "https://finance.yahoo.com/markets/article/president-trumps-stocks-are-up-in-2026-but-crypto-and-truth-social-cost-him-3-billion-200051457.html?.tsrc=rss",
-      "time_published": "2026-12-08 20:00",
-      "source": "Finance",
-      "summary": "Apple lifted Trump's index-like stock portfolio in 2026, but his crypto and Truth Social bets sank.",
-      "feeds": [
-        "^GSPC"
-      ]
-    },
-    {
-      "title": "Trump Says Warsh Has 'Never Seen an Economy Like This.' So Why Is a Rate Hike Expected?",
-      "url": "https://finance.yahoo.com/economy/policy/articles/trump-says-warsh-never-seen-193009513.html?.tsrc=rss",
-      "time_published": "2026-12-07 19:30",
-      "source": "Finance",
-      "summary": "Quick Read President Donald Trump says Federal Reserve Chair Kevin Warsh called to praise the strength of the U.S. economy, but Trump worries that strong economic data could give the Fed another reason to raise interest rates. With November\u2019s jobs...",
-      "feeds": [
-        "spx"
-      ]
-    },
-    {
-      "title": "Trump Says Economy Roaring at \u2018Red-Hot\u2019 Pace: \u2018Too Bad the Numbers Weren\u2019t Announced Before the Election\u2019",
-      "url": "https://finance.yahoo.com/economy/articles/trump-says-economy-roaring-red-013005409.html?.tsrc=rss",
-      "time_published": "2026-12-04 01:30",
-      "source": "Finance",
-      "summary": "Quick Read President Trump touted the U.S. economy\u2019s 4.3% annualized GDP growth in the third quarter, following an upward revision from the initial 3.4% estimate. Trump also highlighted falling oil and gasoline prices, while questioning why the stronger growth figures...",
-      "feeds": [
-        "spx"
-      ]
-    },
-    {
-      "title": "Trump\u2019s Team Is Weighing an Investor Tax Break That Could Cost $1 Trillion",
-      "url": "https://247wallst.com/investing/2026/12/03/trumps-team-is-weighing-an-investor-tax-break-that-could-cost-1-trillion/?.tsrc=rss",
-      "time_published": "2026-12-03 12:12",
-      "source": "247wallst",
-      "summary": "You pay tax on gains that were never real, and the White House wants to change that. The catch: a 1992 legal opinion stands in the way, and one version of the fix would mostly reward the richest households.",
-      "feeds": [
-        "spx"
-      ]
-    },
-    {
-      "title": "Exxon called Venezuela 'uninvestable' \u2014 now it's touring a heavy crude project there, partly owned by Russia",
-      "url": "https://finance.yahoo.com/energy/articles/exxon-called-venezuela-uninvestable-now-001500286.html?.tsrc=rss",
-      "time_published": "2026-12-03 00:15",
-      "source": "Finance",
-      "summary": "President Trump's administration is promoting a $100 billion reconstruction plan for Venezuela's dilapidated energy sector, following the capture of Nicolas Maduro.",
-      "feeds": [
-        "CL=F"
-      ]
-    },
-    {
-      "title": "Elon Musk Is Putting SpaceX Shares Into Kids\u2019 Trump Accounts, and Parents Are Rushing to Claim Them. Here\u2019s What a Trump Account Could Be Worth When Today\u2019s Newborn Turns 65",
-      "url": "https://247wallst.com/investing/2026/12/02/musk-is-putting-spacex-shares-into-kids-trump-accounts-and-parents-are-rushing-to-claim-them-heres-what-a-trump-account-could-be-worth-when-todays-newborn-turns-65/?.tsrc=rss",
-      "time_published": "2026-12-02 16:24",
-      "source": "247wallst",
-      "summary": "Free money is waiting for every newborn, but no child gets a SpaceX share automatically. One missed step in a four-part process could leave a parent's claim, and decades of compounding, sitting untouched when December arrives.",
       "feeds": [
         "spx"
       ]

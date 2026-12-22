@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_XAUUSD = {
-  "generated": "2026-12-16T09:36:36Z",
+  "generated": "2026-12-22T20:40:23Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "date": "2026-12-16",
-  "decision": "WAIT",
-  "confidence": "LOW",
-  "entry": "N/A",
-  "stop_loss": "N/A",
-  "target_1": "N/A",
-  "target_2": "N/A",
-  "risk_reward": "N/A",
-  "score": "5/10",
-  "analysis": "The trend is unequivocally bearish, with price at 3660.12 trading well below both the EMA 50 (3862.95) and EMA 200 (4142.01). The EMA structure is in a clean bearish alignment (price < EMA50 < EMA200), confirming a strong downtrend. However, price action over the last five candles shows a Hammer followed by a Bearish Engulfing pattern, indicating a failed bounce and renewed selling pressure. This mixed candlestick sequence suggests indecision near a potential short-term support zone, not a clear continuation or reversal signal.\n\nThe RSI at 42.34 is neutral, not oversold, leaving room for further downside. The MACD shows a bullish crossover (line above signal) with a positive histogram, which is a short-term counter-trend signal. This creates a divergence between the bearish EMA trend and the bullish MACD momentum. Without a clear RSI divergence or a strong candlestick confirmation, this MACD signal alone is unreliable for a swing trade. The signal score of 5/10 reflects this ambiguity.\n\nNo clear chart patterns (triangles, flags, double tops/bottoms) are evident from the given data. The nearest support is likely around 3560 (prior swing low), with further support at 3500 and 3400. Resistance is at 3700 (recent high), then the EMA 50 at 3863, and finally the EMA 200 at 4142. The current price is sandwiched between support and resistance, with no clean breakout or retest setup.\n\nGiven the strong downtrend, the neutral RSI, and the conflicting MACD signal, the prudent action is to wait. A short entry would require a confirmed breakdown below 3560 or a bearish rejection from 3700. A long entry is not justified against the dominant trend. The risk of a false signal from the MACD bullish crossover is high, especially with the Bearish Engulfing pattern negating the Hammer\u2019s bullish implication.",
-  "invalidation": "This WAIT call is invalidated if price breaks and closes below 3560 (triggering a short setup) or reclaims the EMA 50 at 3863 (shifting the trend bias to neutral/bullish).",
+  "date": "2026-12-22",
+  "decision": "SELL",
+  "confidence": "MEDIUM",
+  "entry": "3595.4",
+  "stop_loss": "3693.5",
+  "target_1": "3497.3",
+  "target_2": "3399.2",
+  "risk_reward": "1:1 (approx. 1:1 for T1, 1:2 for T2)",
+  "score": "6/10",
+  "analysis": "The daily chart confirms a strong downtrend, with price trading well below both the EMA 50 (3829.92) and EMA 200 (4124.03). The price action aligns with this bearish EMA structure, as the recent rally from the low near 3497 has been met with a Bearish Engulfing candlestick pattern at 3595.4, suggesting sellers are reasserting control after a short-term bounce. No clear chart patterns like triangles or flags are evident; the structure appears to be a series of lower highs and lower lows, with the current move resembling a retracement within the broader downtrend.\n\nThe RSI at 40.64 is neutral but leans bearish, as it remains below the 50 midline, indicating momentum is still to the downside. The MACD shows a bullish crossover (line above signal) with a positive histogram, which introduces a short-term counter-trend signal. However, this bullish MACD divergence is weak and likely represents a corrective bounce within the downtrend rather than a reversal. The Bearish Engulfing pattern provides a stronger immediate bearish trigger, overriding the MACD\u2019s short-term bullish bias.\n\nKey support levels are derived from recent swing lows: 3497.3 (the low of the prior bounce), followed by 3399.2 and 3301.1 (psychological and prior structural levels). Resistance levels are at 3693.5 (the high of the recent bounce), 3791.6 (interim resistance), and the EMA 50 at 3829.9. The best trade setup is a sell at current price, targeting a retest of the 3497.3 support, with a stop loss above the recent swing high at 3693.5 to allow for minor volatility.\n\nRisk assessment: The ATR of 98 points indicates high daily volatility, so the stop loss of 98 points (1x ATR) is appropriate. The primary risk is that the MACD bullish crossover gains traction, leading to a deeper retracement toward the EMA 50. The trade offers a near 1:1 risk-reward for the first target, but the overall trend alignment and bearish candlestick pattern support a medium-confidence sell.",
+  "invalidation": "A daily close above 3693.5 (the recent swing high) would invalidate this bearish setup, as it would signal a failed breakdown and potential trend reversal.",
   "support_levels": [
-    3560.0,
-    3500.0,
-    3400.0
+    3497.3,
+    3399.2,
+    3301.1
   ],
   "resistance_levels": [
-    3700.0,
-    3863.0,
-    4142.0
+    3693.5,
+    3791.6,
+    3829.9
   ]
 };

@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_GBPUSD = {
-  "generated": "2026-12-16T09:36:24Z",
+  "generated": "2026-12-22T20:40:05Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "date": "2026-12-16",
-  "decision": "SELL",
+  "date": "2026-12-22",
+  "decision": "BUY",
   "confidence": "MEDIUM",
-  "entry": "1.27735",
-  "stop_loss": "1.28510",
-  "target_1": "1.26970",
-  "target_2": "1.26200",
-  "risk_reward": "1:1.5",
-  "score": "6/10 confirmed",
-  "analysis": "The trend is unequivocally bearish. Price at 1.27735 is well below both the EMA 50 (1.31416) and EMA 200 (1.33051), confirming a strong downtrend. The two consecutive Bearish Engulfing candlestick patterns in the last five candles reinforce persistent selling pressure with no reversal signal. The MACD remains bearish with the line below the signal line and a negative histogram, aligning with the trend.  \n\nRSI at 23.05 is deeply oversold, which typically warns of a potential bounce. However, in a strong downtrend, oversold conditions can persist and are not reliable reversal signals without divergence. Since no RSI divergence is present, the oversold reading does not invalidate the bearish bias\u2014it merely suggests the move is extended. The lack of any bullish candlestick reversal pattern further supports continuation.  \n\nNo clear chart patterns like triangles or flags are evident on the daily timeframe, but the price is making lower lows and lower highs, consistent with a trending channel. Key support is the recent swing low near 1.26970, with further support at 1.26200. Resistance is the prior breakdown level around 1.28510, which also aligns with a potential retest zone.  \n\nThe single best trade is a continuation sell, targeting the next support zone. The 6/10 score reflects strong trend alignment and pattern confirmation, but is tempered by the oversold RSI and the risk of a short-term mean reversion. A tight stop above the nearest resistance (1.28510) limits downside risk.",
-  "invalidation": "A daily close above 1.28510 would break the immediate downtrend structure and invalidate this sell setup.",
+  "entry": "1.27943",
+  "stop_loss": "1.27191",
+  "target_1": "1.29500",
+  "target_2": "1.30886",
+  "risk_reward": "2.06",
+  "score": "7/10 confirmed",
+  "analysis": "The price action does NOT confirm the EMA trend. While the EMA 50 (1.30886) and EMA 200 (1.32871) are both well above current price, confirming a strong downtrend, the recent candlestick pattern (Morning Star) suggests a potential reversal. The price has broken below both EMAs decisively, but the Morning Star pattern indicates bullish momentum may be building from oversold conditions. This creates a divergence between the trend-following EMAs and the reversal signal from price action.\n\nNo additional chart patterns like triangles, flags, or double tops/bottoms are immediately evident from the given data. However, the Morning Star pattern itself is a significant reversal formation, especially when combined with the RSI reading of 29.76 (oversold). Key support near current price is the psychological 1.27500 level, with further support at 1.27000. Resistance is at 1.29000 (recent swing low turned resistance) and 1.29500 (prior support), with the EMA 50 at 1.30886 acting as major resistance.\n\nThe RSI and MACD show a bearish confluence in terms of trend direction, but the RSI oversold condition (29.76) contradicts the bearish MACD (line below signal, negative histogram). This is a classic divergence between momentum and price extremes. The MACD histogram is still negative but flattening, which could precede a bullish crossover. The absence of RSI divergence reduces the conviction for a major reversal, but the oversold reading alone supports a counter-trend bounce.\n\nThe single best trade setup is a contrarian BUY based on the Morning Star pattern and oversold RSI, targeting a mean reversion toward the EMA 50. The risk-reward is favorable at 2.06, with a stop loss placed below the recent swing low (1.27191, which is 75 pips below entry, matching ATR). Target 1 is the 1.29500 resistance, and Target 2 is the EMA 50 at 1.30886. The signal score remains 7/10 due to the strong reversal pattern and oversold condition, offset by the dominant downtrend.",
+  "invalidation": "A daily close below 1.27191 (the recent swing low) would invalidate this bullish reversal setup and confirm continued downtrend.",
   "support_levels": [
-    1.2697,
-    1.262,
-    1.255
+    1.275,
+    1.27,
+    1.265
   ],
   "resistance_levels": [
-    1.2851,
-    1.293,
-    1.3
+    1.29,
+    1.295,
+    1.30886
   ]
 };

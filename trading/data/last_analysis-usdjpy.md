@@ -1,7 +1,7 @@
 # Last AI Analysis — USD/JPY
 
-**Date:** 2026-12-16
-**Generated:** 2026-12-16T09:36:33Z
+**Date:** 2026-12-22
+**Generated:** 2026-12-22T20:40:19Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | BUY |
-| **Confidence** | MEDIUM |
-| **Entry** | 162.111 |
-| **Stop Loss** | 161.314 |
-| **Target 1** | 162.908 |
-| **Target 2** | 163.700 |
-| **Risk/Reward** | 1:1.5 |
-| **Score** | 7/10 confirmed |
-| **Support** | 161.314, 160.5, 159.617 |
-| **Resistance** | 162.5, 163.0, 163.7 |
+| **Decision** | WAIT |
+| **Confidence** | LOW |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 5/10 confirmed |
+| **Support** | 161.2, 160.8, 159.916 |
+| **Resistance** | 162.0, 162.5, 163.0 |
 
 ---
 
 ## Analysis
 
-The trend is clearly confirmed as a strong uptrend. Price at 162.111 is well above both the EMA 50 (159.617) and EMA 200 (158.661), with the EMAs sloping upward. The recent Bullish Engulfing candlestick pattern adds near-term bullish momentum, aligning with the prevailing trend direction. No clear flag or triangle patterns are visible on the daily chart, but the price is making higher highs and higher lows, consistent with a trending structure rather than a consolidation pattern.
+The EMA structure (50 above 200) and price well above both EMAs confirm a strong uptrend on the daily chart. However, the recent candlestick pattern — a Bearish Engulfing followed by a Hammer — suggests indecision and potential exhaustion near current levels. The price at 161.677 is testing a psychological round number (162.00) and prior resistance, which increases the risk of a pullback before further upside.  
 
-RSI at 69.81 is neutral but nearing overbought territory, while the bearish RSI divergence warns of potential slowing momentum. However, the MACD remains bullish with the line above the signal and a positive histogram, indicating continued upward momentum. This creates a mixed signal: the MACD supports the trend, but the RSI divergence suggests caution. The divergence is not yet confirmed by price breaking down, so the trend remains intact for now.
+The RSI at 61.88 is neutral and does not show divergence, offering no clear directional edge. The MACD, however, is bearish with the line below the signal line and a negative histogram, indicating fading upward momentum. This divergence between the strong trend (EMAs) and weakening momentum (MACD) creates a conflicting signal. No clear chart patterns like flags or triangles are visible; the recent price action appears to be consolidating in a narrow range after a sharp rally.  
 
-Key support is at the recent swing low of 161.314, which also aligns with the 10-period EMA. Resistance is clustered near 162.500 (psychological round number) and 163.000 (prior high zone). The best trade setup is a buy on a pullback or a break above 162.500 with volume, but given the current price is at the top of the recent range, a direct entry at market carries higher risk. A safer approach is to wait for a minor dip toward 161.800–162.000 for a better entry.
-
-Risk assessment: The primary risk is the bearish RSI divergence, which could precede a reversal or consolidation. A stop loss below 161.314 protects against a failed breakout. The ATR of 80 pips suggests normal daily volatility, so a stop of ~80 pips is appropriate. The reward-to-risk ratio of 1:1.5 is acceptable for a swing trade in a strong trend.
+Given the mixed signals — strong trend vs. bearish MACD, and a Bearish Engulfing pattern — the risk of entering a long position near resistance is elevated. A short trade would counter the dominant uptrend and lacks confirmation from RSI or a clear reversal pattern. The best course is to wait for either a bullish breakout above 162.00 with renewed MACD bullish crossover, or a deeper pullback to the EMA 50 (159.916) for a higher-probability long entry.
 
 ---
 
 ## Invalidation
 
-A daily close below 161.314 (the recent swing low) would invalidate the bullish setup and signal a potential trend reversal.
+A daily close above 162.00 with a bullish MACD crossover would invalidate the wait stance and turn the bias to a buy.
 
 ---
 

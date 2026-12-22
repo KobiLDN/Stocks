@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_OIL = {
-  "generated": "2026-12-16T09:36:49Z",
+  "generated": "2026-12-22T20:40:43Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "USO",
   "slug": "oil",
-  "date": "2026-12-15",
-  "decision": "SELL",
-  "confidence": "MEDIUM",
-  "entry": "127.39",
-  "stop_loss": "131.78",
-  "target_1": "123.00",
-  "target_2": "119.50",
-  "risk_reward": "1:1.5",
-  "score": "5/10",
-  "analysis": "The trend is clearly bearish-biased, with price trading well below the EMA 50 (142.08) and only marginally above the EMA 200 (129.59). The fact that price is hugging the EMA 200 at 129.59 and has already broken below it intraday (current price 127.39) confirms a bearish EMA alignment. The Evening Star candlestick pattern that formed just below the EMA 50 signals a rejection of higher prices, and the subsequent Hammer at 127.39 suggests a brief pause, not a reversal. The price action confirms the EMA trend: lower highs and lower lows are intact, and the recent bounce from 125.00 area is failing to reclaim the EMA 200.\n\nNo clear triangle, flag, or double top/bottom patterns are visible on the daily chart based on the given data. However, the price structure suggests a potential descending channel or a measured move lower from the breakdown below the EMA 200. The 125.00 level acts as a key support zone from prior price action, and a break below that would likely accelerate selling. The Evening Star pattern near resistance (EMA 50) is a bearish reversal signal, and the subsequent Hammer does not invalidate the bearish bias\u2014it only indicates temporary buying interest near support.\n\nRSI at 33.69 is neutral but leaning bearish, not yet oversold, leaving room for further downside. MACD is bearish with the line below the signal line and a negative histogram, confirming downward momentum. There is no RSI divergence to suggest a reversal. The confluence between RSI and MACD agrees with the bearish trend, supporting a sell bias. The signal score of 4/10 reflects mixed signals (bearish trend and MACD vs. a Hammer pattern), but the overall weight of evidence favors a short position.\n\nThe best trade setup is a short entry at current price (127.39) with a stop loss above the recent swing high near 131.78 (just above the Hammer\u2019s high and the EMA 200). Targets are set at 123.00 (prior support) and 119.50 (next major support). The risk-reward ratio is approximately 1:1.5, which is acceptable for a swing trade. The score is revised to 5/10 due to the bearish confluence and clear trend, despite the Hammer pattern causing some uncertainty.",
-  "invalidation": "A daily close above 131.78 (the recent swing high and above the EMA 200) would invalidate this bearish setup and suggest a trend reversal.",
+  "date": "2026-12-22",
+  "decision": "WAIT",
+  "confidence": "LOW",
+  "entry": "N/A",
+  "stop_loss": "N/A",
+  "target_1": "N/A",
+  "target_2": "N/A",
+  "risk_reward": "N/A",
+  "score": "2/10",
+  "analysis": "The trend structure remains strongly bullish, with price at 142.45 trading well above both the EMA 50 (141.21) and EMA 200 (129.94). The EMA 50 is significantly above the EMA 200, confirming a healthy uptrend in the moving average alignment. However, the price action itself shows a Doji candlestick on the daily chart, indicating indecision and a potential pause after the recent rally. The signal score of 2/10 reflects this lack of clear momentum confirmation at the current level.\n\nThe RSI at 55.11 is neutral and does not provide any bullish or bearish divergence, while the MACD remains bullish with the line above the signal line and a positive histogram. This creates a mixed picture: the MACD supports the trend, but the neutral RSI and the Doji pattern suggest the market is not aggressively pushing higher. No additional chart patterns like flags or triangles are evident; the price is simply consolidating near recent highs without a clear breakout or breakdown structure.\n\nKey support is the EMA 50 at 141.21, followed by the recent swing low near 138.50 and the EMA 200 at 129.94. Resistance is less defined but the round number 144.00 and prior highs near 146.50 and 150.00 are logical targets if the uptrend resumes. Given the low signal score, neutral RSI, and indecisive candlestick, the risk of entering long here is elevated\u2014there is no clear entry trigger, and a pullback to support is a realistic scenario.",
+  "invalidation": "A close below the EMA 50 at 141.21 would invalidate the immediate bullish structure and suggest a deeper correction.",
   "support_levels": [
-    125.0,
-    120.0,
-    115.0
+    141.21,
+    138.5,
+    129.94
   ],
   "resistance_levels": [
-    129.59,
-    135.0,
-    142.08
+    144.0,
+    146.5,
+    150.0
   ]
 };
