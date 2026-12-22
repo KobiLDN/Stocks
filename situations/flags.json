@@ -2902,5 +2902,104 @@
 "p_up": 0.7,
 "expected_move": -2.6,
 "lean": "up"
+},
+{
+"id": "PEP:leadership",
+"date": "2026-12-22",
+"ticker": "PEP",
+"type": "leadership",
+"price_usd": 136.83,
+"p_big": 0.4,
+"p_up": 0.4,
+"expected_move": 1.6,
+"lean": "down"
+},
+{
+"id": "HUT:financing",
+"date": "2026-12-22",
+"ticker": "HUT",
+"type": "financing",
+"price_usd": 60.82,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -5.5,
+"lean": "down"
+},
+{
+"id": "KLAC:regulatory",
+"date": "2026-12-22",
+"ticker": "KLAC",
+"type": "regulatory",
+"price_usd": 147.04,
+"p_big": 0.7,
+"p_up": 0.6,
+"expected_move": -2.4,
+"lean": "up"
+},
+{
+"id": "CRWV:financing",
+"date": "2026-12-22",
+"ticker": "CRWV",
+"type": "financing",
+"price_usd": 54.86,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -13.0,
+"lean": "down"
+},
+{
+"id": "HAS:regulatory",
+"date": "2026-12-22",
+"ticker": "HAS",
+"type": "regulatory",
+"price_usd": 105.07,
+"p_big": 0.3,
+"p_up": 0.6,
+"expected_move": -2.1,
+"lean": "up"
+},
+{
+"id": "INTC:regulatory",
+"date": "2026-12-22",
+"ticker": "INTC",
+"type": "regulatory",
+"price_usd": 59.2,
+"p_big": 0.7,
+"p_up": 0.7,
+"expected_move": 3.3,
+"lean": "up"
+},
+{
+"id": "ASTS:regulatory",
+"date": "2026-12-22",
+"ticker": "ASTS",
+"type": "regulatory",
+"price_usd": 32.83,
+"p_big": 0.8,
+"p_up": 0.7,
+"expected_move": 8.0,
+"lean": "up"
+},
+{
+"id": "PAYX:results",
+"date": "2026-12-22",
+"ticker": "PAYX",
+"type": "results",
+"price_usd": 107.46,
+"p_big": 0,
+"p_up": 0.3,
+"expected_move": -1.1,
+"lean": "down"
+},
+{
+"id": "IREN:regulatory",
+"date": "2026-12-22",
+"ticker": "IREN",
+"type": "regulatory",
+"price_usd": 13.5,
+"p_big": 0.7,
+"p_up": 0.3,
+"expected_move": -5.0,
+"lean": "down"
 }
 ]
