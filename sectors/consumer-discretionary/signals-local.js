@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-21 08:03",
+  "updated": "2026-12-22 20:42",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "08a53ee8abd4",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CCL",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record FY2026 revenue of $27.7B and record bookings for 2027/2028, with +15.21% 1M momentum and a P/E of 12.85, supported by a strong analyst consensus (an_score 1.60) and recent earnings beat.",
+      "drivers": [
+        "Record revenue $27.7B",
+        "+15.21% 1M momentum",
+        "P/E 12.85",
+        "Strong analyst consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BMW.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Upgraded two notches by Barclays to Overweight with \u20ac65.50 PT, +14.67% 1M momentum, P/E of 6.09 and a 7.55% dividend yield; a new \u20ac500M buyback programme adds a catalyst.",
+      "drivers": [
+        "Barclays double-notch upgrade",
+        "+14.67% 1M momentum",
+        "P/E 6.09",
+        "7.55% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "GM",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Strong +13.65% 1M and +10.35% 1W momentum, P/E 19.62, an_score 1.52 (buy), and positive sector sentiment from EU tariff relief hopes.",
+      "drivers": [
+        "+13.65% 1M momentum",
+        "P/E 19.62",
+        "Analyst score 1.52",
+        "EU tariff relief hopes"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DASH",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy consensus (an_score 1.48), +14.66% 1M momentum, and a large addressable market in food delivery; P/E of 72.85 is elevated but justified by growth expectations.",
+      "drivers": [
+        "Strong_buy consensus",
+        "+14.66% 1M momentum",
+        "Large addressable market",
+        "Analyst score 1.48"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "F",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "Strong +12.32% 1M and +10.34% 1W momentum, 5.17% dividend yield, and a P/E that is not applicable (negative earnings) but supported by a buy rating (an_score 2.24).",
+      "drivers": [
+        "+12.32% 1M momentum",
+        "5.17% dividend yield",
+        "Buy rating",
+        "Strong 1W momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CVNA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Exceptional +26.69% 1M momentum, an_score 1.96 (buy), but high beta (3.607) and short interest (13.38%) add risk; P/E 37.87 reflects growth expectations.",
+      "drivers": [
+        "+26.69% 1M momentum",
+        "Buy rating",
+        "High short interest 13.38%",
+        "P/E 37.87"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "NCLH",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Strong +14.67% 1M momentum, P/E 10.63, and a buy rating (an_score 2.31); cruise demand tailwinds from record industry bookings, though short interest is high at 18.05%.",
+      "drivers": [
+        "+14.67% 1M momentum",
+        "P/E 10.63",
+        "Buy rating",
+        "Cruise demand tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PRX.AS",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Strong +12.16% 1M momentum, P/E 8.4, an_score 1.58 (buy), and a rally linked to Tencent gains; still 39.4% below its January high, offering value.",
+      "drivers": [
+        "+12.16% 1M momentum",
+        "P/E 8.4",
+        "Analyst score 1.58",
+        "Tencent-linked rally"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "TSLA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Strong +13.29% 1M and +6.99% 1W momentum, but P/E of 435.04 is extremely high; a California driverless testing permit application adds a catalyst, though regulatory risk remains.",
+      "drivers": [
+        "+13.29% 1M momentum",
+        "Driverless testing catalyst",
+        "High P/E 435.04",
+        "Regulatory risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.62,
+      "rationale": "Solid +11.53% 1M momentum, +19.14% YTD, P/E 19.57, an_score 1.69 (buy), and a 3.6% dividend yield; benefits from auto sector recovery and EU tariff relief.",
+      "drivers": [
+        "+11.53% 1M momentum",
+        "+19.14% YTD",
+        "P/E 19.57",
+        "3.6% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CCL",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "PE 19.92",
         "Analyst buy",
         "Dividend 2.2%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CCL",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Record $7.7B customer deposits and 2/3 of 2027 booked at high prices drove +7.98% 1D and +9.35% 1M; P/E 12.93 with analyst buy consensus.",
-      "drivers": [
-        "+7.98% 1D surge",
-        "record deposits $7.7B",
-        "P/E 12.93",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CPG.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Exceptional +56.17% YTD and +53% 1Y returns, P/E 27.28, with consistent analyst buy rating and strong momentum.",
-      "drivers": [
-        "+56.17% YTD",
-        "+53% 1Y return",
-        "analyst buy",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DRI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong +38.99% YTD and +7.08% 1D, P/E 22.48, dividend 2.8%, with analyst buy consensus and positive short-term momentum.",
-      "drivers": [
-        "+38.99% YTD",
-        "+7.08% 1D",
-        "P/E 22.48",
-        "dividend 2.8%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "HAS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Impressive +42.28% YTD, P/E 17.16, dividend 2.43%, and strong_buy analyst rating\u2014best combination of value and momentum.",
-      "drivers": [
-        "+42.28% YTD",
-        "P/E 17.16",
-        "strong_buy analyst",
-        "dividend 2.43%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Mega-cap leader with +14.79% YTD, P/E 20.64, strong_buy consensus, and positive 1W +4.98% momentum.",
-      "drivers": [
-        "+14.79% YTD",
-        "P/E 20.64",
-        "strong_buy analyst",
-        "mega-cap stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "RCL",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Cruise sector tailwind from CCL results, +19.67% YTD, +6.93% 1D, P/E 18.17, with analyst buy rating.",
-      "drivers": [
-        "+19.67% YTD",
-        "+6.93% 1D",
-        "P/E 18.17",
-        "cruise sector catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "YUM",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Solid +12.51% YTD, attractive P/E 13.2, dividend 1.83%, and analyst buy consensus with reasonable valuation.",
-      "drivers": [
-        "+12.51% YTD",
-        "P/E 13.2",
-        "dividend 1.83%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "GM",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Positive +6.18% YTD, P/E 18.24, analyst buy rating, and recent 1M +4.44% momentum in auto sector.",
-      "drivers": [
-        "+6.18% YTD",
-        "P/E 18.24",
-        "analyst buy",
-        "+4.44% 1M"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CON.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Strong +16.28% YTD, P/E 18.97, dividend 3.58%, and analyst buy rating with steady performance.",
-      "drivers": [
-        "+16.28% YTD",
-        "P/E 18.97",
-        "dividend 3.58%",
-        "analyst buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "DPZ",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Recent turnaround with +5.53% 1M, P/E 19.91, dividend 2.2%, and analyst buy rating despite negative YTD.",
-      "drivers": [
-        "+5.53% 1M",
-        "P/E 19.91",
-        "dividend 2.2%",
-        "analyst buy"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

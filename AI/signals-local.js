@@ -1,13 +1,231 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-21 08:01",
+  "updated": "2026-12-22 20:40",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "a6e04ed12f02",
-  "code_commit": "4a013bf35f5e",
+  "code_commit": "b2c73619164c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "P",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "P surged +46.99% in 1M and +24.95% in 1W, with YTD +101.92%, positive news sentiment 0.156, and a recent partnership with Arcfra providing a live catalyst. The stock has a beta of 1.498 and a P/E of 150.74, reflecting high growth expectations.",
+      "drivers": [
+        "+46.99% 1M momentum",
+        "+24.95% 1W momentum",
+        "positive news sentiment 0.156",
+        "Arcfra partnership catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "LITE",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "LITE gained +36.28% in 1M and +7.23% in 1W, with YTD +70.27%, news sentiment 0.114, and a live catalyst from China's willingness to export more chips, boosting optical stocks. The stock trades at a discount to Marvell's offer value, with analysts expecting normalized EPS to nearly triple.",
+      "drivers": [
+        "+36.28% 1M momentum",
+        "China chip export catalyst",
+        "discount to deal value",
+        "strong EPS growth expectations"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "SMTC",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "SMTC rallied +34.16% in 1M and +9.71% in 1W, with YTD +59.54%, a strong analyst score of 1.22 (strong_buy), and news sentiment 0.015. The stock has a P/E of 46.85 and beta of 2.548, indicating high growth potential in AI DSP semiconductors.",
+      "drivers": [
+        "+34.16% 1M momentum",
+        "strong_buy analyst consensus",
+        "P/E 46.85",
+        "AI DSP semi growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "WDC",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "WDC surged +33.50% in 1M and +11.25% in 1W, with YTD +102.56%, a P/E of 12.89, and positive news sentiment 0.031. The memory rally is supported by CoreWeave results lifting AI sentiment, and WDC benefits from strong HDD demand.",
+      "drivers": [
+        "+33.50% 1M momentum",
+        "P/E 12.89",
+        "positive news sentiment 0.031",
+        "memory rally catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "COHR",
+      "signal": "strong_buy",
+      "confidence": 0.76,
+      "rationale": "COHR gained +32.00% in 1M, with YTD +33.90%, a strong_buy analyst consensus, and a recent upgrade from BofA with a $325 target. Despite a -13.15% 1D dip on chip sell-offs, the stock has strong fundamentals with revenue up 50% and a forward P/E below its 5-year average.",
+      "drivers": [
+        "+32.00% 1M momentum",
+        "BofA upgrade to Buy",
+        "strong_buy consensus",
+        "revenue growth 50%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "MRVL",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "MRVL rallied +30.83% in 1M and +7.26% in 1W, with YTD +88.58%, a strong_buy analyst score of 1.40, and news sentiment 0.114. The stock surged on China chip export optimism and has a high analyst target of $254.86, though P/E of 110 reflects premium valuation.",
+      "drivers": [
+        "+30.83% 1M momentum",
+        "strong_buy consensus",
+        "China chip export catalyst",
+        "high analyst target"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.74,
+      "rationale": "META gained +30.49% in 1M and +11.18% in 1W, with YTD +11.15%, a P/E of 24.65, and strong_buy analyst consensus. The stock benefits from AI spending growth and has a beta of 1.258, offering balanced momentum and fundamentals.",
+      "drivers": [
+        "+30.49% 1M momentum",
+        "P/E 24.65",
+        "strong_buy consensus",
+        "AI spending growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MTSI",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "MTSI surged +30.39% in 1M and +9.84% in 1W, with YTD +48.38%, positive news sentiment 0.152, and a buy analyst consensus. The stock is an AI chip alternative amid export controls, with a P/E of 61.65 reflecting growth in DSP semiconductors.",
+      "drivers": [
+        "+30.39% 1M momentum",
+        "positive news sentiment 0.152",
+        "AI chip alternative",
+        "DSP semi growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MU",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "MU gained +29.62% in 1M, with YTD +170.20%, a strong_buy analyst score of 1.46, and a P/E of 7.22, making it attractively valued. Despite a -3.67% 1D dip on chip export bill news, the stock benefits from memory rally and CoreWeave results, with record quarterly revenue.",
+      "drivers": [
+        "+29.62% 1M momentum",
+        "P/E 7.22",
+        "strong_buy consensus",
+        "record quarterly revenue"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.68
+    },
+    {
+      "rank": 10,
+      "ticker": "STX",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "STX rallied +28.77% in 1M and +15.23% in 1W, with YTD +114.38%, positive news sentiment 0.048, and a P/E of 32.08. The stock is priced at 11x forward earnings vs. a 5-year average of 26x, offering value, and benefits from AI hardware rebound and memory demand.",
+      "drivers": [
+        "+28.77% 1M momentum",
+        "P/E 32.08",
+        "low forward P/E vs historical",
+        "AI hardware rebound"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "buy",
+      "confidence": 0.756,
+      "ytd": 189.36,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 189.36 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 189.36 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.711,
+      "ytd": 177.98,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 177.98 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 177.98 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.705,
+      "ytd": 176.48,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 176.48 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 176.48 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.67,
+      "ytd": 167.71,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 167.71 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 167.71 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "COHR",
@@ -177,235 +395,6 @@ window.SIGNALS_DATA = {
       "post_momentum_label": "buy",
       "momentum_label": "buy",
       "momentum_score": 0.67
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.843,
-      "ytd": 211.13,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 211.13 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 211.13 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.823,
-      "ytd": 206.02,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 206.02 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 206.02 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.736,
-      "ytd": 184.39,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 184.39 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 184.39 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.73,
-      "ytd": 182.74,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 182.74 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 182.74 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "AXTI",
-      "signal": "buy",
-      "confidence": 0.607,
-      "ytd": 152.11,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 152.11 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 152.11 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "COHR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Up 10.96% 1D and 36.28% 1M, YTD +55.70%; BofA upgraded to Buy with $325 target citing ~85% of new revenue from 800G+ products, forward P/E ~22x below 5-year average of 24x.",
-      "drivers": [
-        "1D +10.96%",
-        "1M +36.28%",
-        "BofA upgrade",
-        "Forward P/E ~22x"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WDC",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Rallied 9.27% 1D and 28.07% 1W, P/E 13.37, strong_buy consensus; JPMorgan's bullish memory call and gross margin expansion to 57.8% support a forward P/E of 11x (half the 5-year average of 22x).",
-      "drivers": [
-        "1W +28.07%",
-        "P/E 13.37",
-        "Strong_buy consensus",
-        "Gross margin 57.8%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "STX",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Soared 11.14% 1D and 25.01% 1W, forward P/E 11x (5-year average 26x); analysts expect normalized EPS to more than quadruple from FY2026 to FY2028, and the memory/storage rebound is extending.",
-      "drivers": [
-        "1D +11.14%",
-        "Forward P/E 11x",
-        "EPS growth >4x",
-        "Storage rebound"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.518
-    },
-    {
-      "rank": 4,
-      "ticker": "MU",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "Up 7.24% 1D and 21.14% 1W, P/E 7.76 very low, strong_buy consensus; AI-driven HBM demand tailwind from $25B packaging investment and upcoming earnings catalyst.",
-      "drivers": [
-        "P/E 7.76",
-        "Strong_buy consensus",
-        "1W +21.14%",
-        "HBM AI catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.804
-    },
-    {
-      "rank": 5,
-      "ticker": "MTSI",
-      "signal": "buy",
-      "confidence": 0.73,
-      "rationale": "Gained 9.40% 1D and 24.70% 1W, YTD +58.28%, news sentiment +0.373 (strongly positive); MACOM is levered to DSP content in optical networking, a key AI data center theme.",
-      "drivers": [
-        "1W +24.70%",
-        "YTD +58.28%",
-        "News sentiment +0.373",
-        "DSP/optical demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LITE",
-      "signal": "buy",
-      "confidence": 0.71,
-      "rationale": "Up 10.94% 1D and 26.57% 1W, YTD +89.76%, buy rating; optical sector rally on easing China trade fears, with Lumentum benefiting from the same 800G+ datacenter upgrade cycle as Coherent.",
-      "drivers": [
-        "1W +26.57%",
-        "YTD +89.76%",
-        "Easing China trade",
-        "800G+ datacenter upgrade"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "FN",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Rose 8.75% 1D and 20.63% 1W, P/E 29.66, news sentiment +0.216; Fabrinet's optical manufacturing exposure and strong five-year track record reinforce momentum.",
-      "drivers": [
-        "1W +20.63%",
-        "P/E 29.66",
-        "News sentiment +0.216",
-        "Optical manufacturing"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "VIAV",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Jumped 11.03% 1D and 24.08% 1M, strong_buy consensus, news sentiment +0.273; Viavi's test equipment benefits directly from data center buildout and 800G/1.6T network transitions.",
-      "drivers": [
-        "1M +24.08%",
-        "Strong_buy consensus",
-        "News sentiment +0.273",
-        "Data center test demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.64,
-      "rationale": "Up 9.98% 1W and 19.91% 1M, YTD +177.12%, P/E 12.9, buy rating, news sentiment +0.333; Kioxia rides the memory rally ahead of Micron results, with strong price momentum.",
-      "drivers": [
-        "YTD +177.12%",
-        "P/E 12.9",
-        "1M +19.91%",
-        "Memory rally"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.707
-    },
-    {
-      "rank": 10,
-      "ticker": "SMCI",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "Soared 10.42% 1D and 13.72% 1W, P/E 5.37 extremely low, news sentiment +0.272; potential value play in AI compute as demand remains robust following Micron's strong HBM print.",
-      "drivers": [
-        "P/E 5.37",
-        "1D +10.42%",
-        "News sentiment +0.272",
-        "AI compute value"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
     }
   ]
 };
