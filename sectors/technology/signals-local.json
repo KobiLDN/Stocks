@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 20:42",
+  "updated": "2026-12-23 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,249 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2f5e42253ac1",
-  "code_commit": "b2c73619164c",
+  "code_commit": "bd7f7c26191b",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "MU",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Micron has +180.50% YTD, a P/E of just 6.98, and a strong_buy consensus (an_score 1.46), offering exceptional value and momentum in semiconductors.",
+      "drivers": [
+        "+180.50% YTD",
+        "P/E 6.98",
+        "strong_buy consensus",
+        "low short interest 2.16%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.721
+    },
+    {
+      "rank": 2,
+      "ticker": "SNDK",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "SanDisk leads with +209.55% YTD, a P/E of 5.52, and a strong_buy rating (an_score 1.48), combining explosive growth with deep value.",
+      "drivers": [
+        "+209.55% YTD",
+        "P/E 5.52",
+        "strong_buy consensus",
+        "low short interest 5.12%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.837
+    },
+    {
+      "rank": 3,
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Dell has surged +179.95% YTD with a P/E of 14.52 and a buy rating (an_score 1.83), reflecting strong demand for AI infrastructure.",
+      "drivers": [
+        "+179.95% YTD",
+        "P/E 14.52",
+        "buy consensus",
+        "low short interest 4.22%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.719
+    },
+    {
+      "rank": 4,
+      "ticker": "HPE",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Hewlett Packard Enterprise is up +105.19% YTD, trades at a P/E of 15.81, and carries a buy rating (an_score 1.96), benefiting from enterprise AI adoption.",
+      "drivers": [
+        "+105.19% YTD",
+        "P/E 15.81",
+        "buy consensus",
+        "low short interest 4.36%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "WDC",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Western Digital gained +113.06% YTD, has a P/E of 12.89, and a buy rating (an_score 1.54), driven by storage demand in AI data centers.",
+      "drivers": [
+        "+113.06% YTD",
+        "P/E 12.89",
+        "buy consensus",
+        "low short interest 3.24%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "STX",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Seagate Technology is up +122.84% YTD with a P/E of 30.88 and a buy rating (an_score 1.54), capitalizing on HDD demand for cloud and AI.",
+      "drivers": [
+        "+122.84% YTD",
+        "P/E 30.88",
+        "buy consensus",
+        "low short interest 3.42%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ANET",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Arista Networks has rallied +72.71% YTD, P/E 58.93, and a strong_buy consensus (an_score 1.30), riding the networking upgrade cycle for AI clusters.",
+      "drivers": [
+        "+72.71% YTD",
+        "strong_buy consensus (1.30)",
+        "low short interest 1.34%",
+        "high 1M return +35.01%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MRVL",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Marvell Technology is up +106.16% YTD, P/E 101.59, with a strong_buy rating (an_score 1.40), benefiting from custom AI silicon and data center growth.",
+      "drivers": [
+        "+106.16% YTD",
+        "strong_buy consensus (1.40)",
+        "high 1M return +43.03%",
+        "low short interest 4.79%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Palo Alto Networks soared +167.79% YTD (P/E 864.7) and maintains a buy rating (an_score 1.65); recent earnings beat and raised guidance [investing.com](https://www.investing.com/news/stock-market-news/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-5038632) reinforce its AI security leadership.",
+      "drivers": [
+        "+167.79% YTD",
+        "buy consensus (1.65)",
+        "earnings beat & raised guidance",
+        "low short interest 2.9%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.67
+    },
+    {
+      "rank": 10,
+      "ticker": "SMTC",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Semtech has gained +66.56% YTD, P/E 44.75, and boasts the strongest analyst score (strong_buy, an_score 1.22), driven by connectivity solutions for AI and 5G.",
+      "drivers": [
+        "+66.56% YTD",
+        "strong_buy consensus (1.22)",
+        "high 1M return +40.07%",
+        "low short interest 10.06%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.811,
+      "ytd": 203.16,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 203.16 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 203.16 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.657,
+      "ytd": 164.65,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 164.65 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 164.65 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "OKTA",
+      "signal": "buy",
+      "confidence": 0.636,
+      "ytd": 159.32,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 159.32 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 159.32 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "buy",
+      "confidence": 0.595,
+      "ytd": 148.93,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 148.93 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 148.93 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.582,
+      "ytd": 145.72,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 145.72 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 145.72 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "AMD",
+      "signal": "buy",
+      "confidence": 0.542,
+      "ytd": 135.78,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 135.78 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 135.78 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NET",
@@ -175,246 +415,6 @@
         "strong YTD return",
         "strong 1M momentum",
         "high beta 1.498"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.756,
-      "ytd": 189.36,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 189.36 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 189.36 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.711,
-      "ytd": 177.98,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 177.98 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 177.98 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.705,
-      "ytd": 176.48,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 176.48 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 176.48 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.68,
-      "ytd": 170.2,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 170.2 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 170.2 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.67,
-      "ytd": 167.71,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 167.71 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 167.71 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "OKTA",
-      "signal": "buy",
-      "confidence": 0.636,
-      "ytd": 159.33,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 159.33 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 159.33 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "PANW",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "PANW is up +164.6% YTD with a +43.4% 1-month surge, driven by BofA and Wells Fargo upgrades citing AI cybersecurity demand and a $560 target [schaeffersresearch.com](https://www.schaeffersresearch.com/content/news/2026/12/18/palo-alto-networks-stock-lifts-cybersecurity-sector-after-bull-notes).",
-      "drivers": [
-        "+164.6% YTD",
-        "+43.4% 1M",
-        "BofA/Wells Fargo upgrades",
-        "AI cybersecurity catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.657
-    },
-    {
-      "rank": 2,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "FTNT gained +139% YTD and +44% in 1M, with a +5.8% day on sector-wide cybersecurity strength from BofA coverage [schaeffersresearch.com](https://www.schaeffersresearch.com/content/news/2026/12/18/palo-alto-networks-stock-lifts-cybersecurity-sector-after-bull-notes).",
-      "drivers": [
-        "+139% YTD",
-        "+44% 1M",
-        "cybersecurity sector rally",
-        "BofA coverage"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.555
-    },
-    {
-      "rank": 3,
-      "ticker": "CSCO",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CSCO is up +73% YTD with a +34.8% 1-month move, benefiting from networking demand and a +4.6% day as tech rotates into infrastructure plays [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+73% YTD",
-        "+34.8% 1M",
-        "networking demand",
-        "low beta 1.01"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "FFIV",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "FFIV surged +77.8% YTD and +41.4% in 1M, with a +2.7% day, as cybersecurity tailwinds lift application delivery and security [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+77.8% YTD",
-        "+41.4% 1M",
-        "cybersecurity tailwind",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "COHR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "COHR is up +58.9% YTD and +37.8% in 1M, with a +2.1% day, driven by photonics demand and analyst upgrades [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+58.9% YTD",
-        "+37.8% 1M",
-        "photonics demand",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "P",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P is up +99.5% YTD and +32.7% in 1M, with a +5.2% day, as hardware/peripherals play benefits from AI infrastructure buildout [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+99.5% YTD",
-        "+32.7% 1M",
-        "AI infrastructure",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "PLTR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "PLTR gained +14.9% YTD and +30.4% in 1M, with a +4.9% day, as AI software demand and government contracts drive sentiment [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+30.4% 1M",
-        "+4.9% day",
-        "AI software demand",
-        "government contracts"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AKAM",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "AKAM is up +36.6% YTD and +30% in 1M, with a +6% day, after BofA resumed coverage with a Buy rating on cybersecurity and edge computing [quantisnow.com](https://www.quantisnow.com/sector-performance/technology).",
-      "drivers": [
-        "+36.6% YTD",
-        "+30% 1M",
-        "BofA Buy rating",
-        "cybersecurity/edge"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "285A is up +167.7% YTD and +27.2% in 1M, with a low P/E of 12.5, benefiting from NAND flash demand and memory cycle recovery.",
-      "drivers": [
-        "+167.7% YTD",
-        "P/E 12.5",
-        "NAND flash demand",
-        "memory cycle"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.67
-    },
-    {
-      "rank": 10,
-      "ticker": "WDC",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "WDC is up +112.3% YTD and +26.8% in 1M, with a P/E of 13.4, riding the storage and HDD demand wave despite a -3.9% day pullback.",
-      "drivers": [
-        "+112.3% YTD",
-        "P/E 13.4",
-        "storage demand",
-        "HDD cycle"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 20:42",
+  "updated": "2026-12-23 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "b2c73619164c",
+  "code_commit": "bd7f7c26191b",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong momentum (+42.5% 1M, +14.9% 1W) driven by a binding offer for Criteo and multiple analyst upgrades; consensus Strong Buy with an average price target of $507.45, and P/E of 33.4 is reasonable given 55.5% revenue growth.",
+      "drivers": [
+        "+42.5% 1-month momentum",
+        "Criteo acquisition catalyst",
+        "Strong Buy consensus",
+        "55.5% revenue growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong momentum (+28.9% 1M, +9.6% 1W) with a strong_buy consensus and a reasonable P/E of 25.0; benefits from robust digital advertising spend and AI-driven engagement.",
+      "drivers": [
+        "+28.9% 1-month momentum",
+        "Strong Buy consensus",
+        "P/E 25.0",
+        "Digital ad tailwinds"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "RDDT",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Sharp recovery (+33.9% 1M, +18.9% 1W) from a 51% 1-year decline; P/E of 23.3 is attractive for a high-growth platform, and user growth catalysts support a buy.",
+      "drivers": [
+        "+33.9% 1-month recovery",
+        "P/E 23.3",
+        "User growth catalyst",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong momentum (+26.4% 1M) with a strong_buy consensus; live events and media rights deals drive revenue, though P/E of 59.6 is elevated.",
+      "drivers": [
+        "+26.4% 1-month momentum",
+        "Strong Buy consensus",
+        "Live events catalyst",
+        "Media rights growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Massive 1-month rebound (+35.9%) and low P/E of 15.6, with a BofA Buy rating and $220 price target; short interest of 40.8% could fuel further upside.",
+      "drivers": [
+        "+35.9% 1-month rebound",
+        "P/E 15.6",
+        "BofA Buy rating",
+        "40.8% short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ECHO",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong momentum (+21.2% 1M, +9.0% 1W) with a strong_buy consensus and a very low P/E of 3.6; potential catalyst from spectrum and satellite assets.",
+      "drivers": [
+        "+21.2% 1-month momentum",
+        "Strong Buy consensus",
+        "P/E 3.6",
+        "Spectrum asset catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "FOX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Solid 1-month gain (+14.2%) and low P/E of 13.9; benefits from sports and news broadcasting, with a 4.9% 1D move indicating buying interest.",
+      "drivers": [
+        "+14.2% 1-month gain",
+        "P/E 13.9",
+        "Sports broadcasting catalyst",
+        "4.9% 1D move"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "NBIS",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Strong momentum (+22.2% 1M, +17.7% 1W) driven by AI infrastructure demand; high beta of 1.66 and no P/E reflect growth stage, but buy consensus supports the pick.",
+      "drivers": [
+        "+22.2% 1-month momentum",
+        "AI infrastructure catalyst",
+        "Buy consensus",
+        "High beta 1.66"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SKYD",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Sharp 1-month rally (+39.4%) from a depressed base; no P/E but a 2.4% dividend yield provides some support; hold consensus limits conviction.",
+      "drivers": [
+        "+39.4% 1-month rally",
+        "2.4% dividend yield",
+        "Content pipeline catalyst",
+        "Hold consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "VOD.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Strong YTD (+27.3%) and 1-month (+16.2%) performance with a low beta of 0.36; 3.2% dividend yield adds income appeal, though hold consensus tempers conviction.",
+      "drivers": [
+        "+27.3% YTD",
+        "+16.2% 1-month",
+        "3.2% dividend yield",
+        "Low beta 0.36"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "META",
@@ -175,179 +348,6 @@
         "+27.3% YTD",
         "dividend yield 3.22%",
         "telecom stability"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "RBC named META its best idea for 2027 citing Muse AI adoption and strong ad growth; stock up +8.29% YTD with +15.68% 1M momentum, P/E 24.31 and strong_buy consensus.",
-      "drivers": [
-        "+8% YTD",
-        "+15.7% 1M",
-        "strong_buy consensus",
-        "RBC best idea 2027"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "BTIG reiterated Buy with $705 PT, analyst consensus strong_buy; despite -27% YTD, recent momentum is explosive (+25.79% 1M, +9.63% 1W) with P/E 30.32.",
-      "drivers": [
-        "+25.8% 1M",
-        "+9.6% 1W",
-        "strong_buy consensus",
-        "$705 PT"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VZ",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Verizon offers strong value with +31.22% YTD, P/E 12.72, a 5.84% dividend yield, low beta 0.238, and buy analyst consensus.",
-      "drivers": [
-        "+31.2% YTD",
-        "P/E 12.7",
-        "5.8% div yield",
-        "low beta 0.24"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Orange has +24.35% YTD, extremely low P/E 4.12, a 4.49% dividend yield, minimal beta 0.248, and buy consensus \u2013 a compelling value play with strong momentum.",
-      "drivers": [
-        "+24.4% YTD",
-        "P/E 4.1",
-        "4.5% div yield",
-        "low beta 0.25"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "BTIG reiterated Buy with $235 PT, strong_buy consensus; stock up +3.46% YTD with +12.38% 1M momentum despite high P/E 56.92.",
-      "drivers": [
-        "+12.4% 1M",
-        "strong_buy consensus",
-        "$235 PT",
-        "analyst support"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DIS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Disney has steady +15.25% YTD, +6.34% 1M, P/E 22.46, and a buy consensus; benefits from strong content and parks recovery.",
-      "drivers": [
-        "+15.3% YTD",
-        "+6.3% 1M",
-        "buy consensus",
-        "P/E 22.5"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "BofA raised PT to $220 on Cox broadband gains; +32.13% 1M surge, P/E 17.28, but high short interest 40.76% and hold consensus adds risk.",
-      "drivers": [
-        "+32.1% 1M",
-        "BofA $220 PT",
-        "P/E 17.3",
-        "high short 40.8%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "T",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "AT&T is stable with +7.61% 1M, P/E 12.18, 4.88% dividend yield, low beta 0.461, and a buy consensus.",
-      "drivers": [
-        "+7.6% 1M",
-        "P/E 12.2",
-        "4.9% div yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VOD.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Vodafone has strong momentum (+25.91% YTD, +9.14% 1M) with a 3.22% dividend yield, but no P/E and hold consensus keeps confidence moderate.",
-      "drivers": [
-        "+25.9% YTD",
-        "+9.1% 1M",
-        "3.2% div yield",
-        "low beta 0.36"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RDDT",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Reddit is off -53.09% YTD but shows strong recovery (+14.61% 1M, +13.78% 1W) with P/E 22.01 and buy consensus; risk remains high with short interest 15.47%.",
-      "drivers": [
-        "+14.6% 1M",
-        "+13.8% 1W",
-        "P/E 22.0",
-        "buy consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

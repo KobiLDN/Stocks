@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22 20:42",
+  "updated": "2026-12-23 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,180 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "b2c73619164c",
+  "code_commit": "bd7f7c26191b",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Nucor: +66.55% YTD, P/E 17.34, strong_buy consensus, 1M +12.44%.",
+      "drivers": [
+        "+66.55% YTD",
+        "P/E 17.34",
+        "strong_buy rating",
+        "strong 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GLEN.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Glencore: +18.39% YTD, P/E 14.15, Berenberg Buy target GBX 780, merger catalyst.",
+      "drivers": [
+        "+18.39% YTD",
+        "P/E 14.15",
+        "Berenberg Buy",
+        "merger potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NEM",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Newmont: +7.64% YTD, P/E 12.36, Q3 beat estimates, lower cost guidance.",
+      "drivers": [
+        "P/E 12.36",
+        "Q3 earnings beat",
+        "cost guidance lowered",
+        "gold price support"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "ArcelorMittal: +45.04% YTD, 1M +8.76%, P/E 47.63, buy consensus.",
+      "drivers": [
+        "+45% YTD",
+        "strong 1M momentum",
+        "buy rating",
+        "steel demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "FCX",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Freeport-McMoRan: +10.46% 1M, P/E 21.62, copper demand catalyst.",
+      "drivers": [
+        "+10.46% 1M",
+        "P/E 21.62",
+        "copper exposure",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "EDV.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Endeavour Mining: +12.10% 1M, P/E 13.28, div 4.01%, gold value.",
+      "drivers": [
+        "+12.1% 1M",
+        "P/E 13.28",
+        "4.01% dividend",
+        "gold miner"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CRH",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "CRH: P/E 16.26, strong_buy consensus, cheap after -29.73% YTD.",
+      "drivers": [
+        "P/E 16.26",
+        "strong_buy rating",
+        "contrarian value",
+        "construction materials"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SW",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Smurfit Westrock: strong_buy score 1.29, div 4.81%, P/E 44.34.",
+      "drivers": [
+        "top analyst rating",
+        "4.81% dividend yield",
+        "packaging sector"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ECL",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Ecolab: +16.59% YTD, strong_buy, P/E 41.19, steady growth.",
+      "drivers": [
+        "+16.59% YTD",
+        "strong_buy rating",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RIO.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Rio Tinto: P/E 10.95, div 5.75%, +6.76% 1M, value play.",
+      "drivers": [
+        "P/E 10.95",
+        "5.75% dividend",
+        "diversified mining",
+        "value"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -175,179 +346,6 @@
         "1W +4.2%",
         "hold consensus",
         "P/E 21.1"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "+71% 1-yr return, P/E 17.0, strong_buy consensus (1.47), and analyst Timna Tanners reiterated Buy raising PT to $313 [stockanalysis.com](https://stockanalysis.com/analysts/timna-tanners/).",
-      "drivers": [
-        "+71% 1-yr return",
-        "P/E 17.0",
-        "strong_buy consensus",
-        "analyst PT upgrade"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+16.3% YTD, +0.72% 1-month, strong_buy consensus (1.42), P/E 41.1 with steady momentum.",
-      "drivers": [
-        "+16.3% YTD",
-        "strong_buy consensus",
-        "P/E 41.1",
-        "stable short-term"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+50.2% YTD, +5.06% 1-month, buy consensus (1.71), despite high P/E 71.0 driven by strong earnings growth.",
-      "drivers": [
-        "+50.2% YTD",
-        "+5.06% 1-month",
-        "buy consensus",
-        "high growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SY1.DE",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+44.9% YTD, +2.19% 1-month, buy consensus (2.13), P/E 55.5 supported by specialty chemicals demand.",
-      "drivers": [
-        "+44.9% YTD",
-        "+2.19% 1-month",
-        "buy consensus",
-        "specialty chemicals"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "STLD",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+27.3% YTD, +2.46% 1-week, +4.49% 1-day, P/E 15.9, buy consensus (2.0), positive steel cycle.",
-      "drivers": [
-        "+27.3% YTD",
-        "P/E 15.9",
-        "strong recent 1D",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "EDV.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "P/E 13.3, dividend yield 4.0%, buy consensus (1.55), +3.99% 1-month, gold exposure as safe haven.",
-      "drivers": [
-        "P/E 13.3",
-        "4% dividend yield",
-        "buy consensus (1.55)",
-        "gold exposure"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "RIO.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "P/E 10.8, dividend yield 5.9%, buy consensus (2.05), +4.04% 1-month, cheap valuation in diversified mining.",
-      "drivers": [
-        "P/E 10.8",
-        "5.9% dividend yield",
-        "+4.04% 1-month",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "GLEN.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "P/E 13.9, +2.34% 1-month, +2.43% 1-day, buy consensus (1.6), cheap metals & mining play.",
-      "drivers": [
-        "P/E 13.9",
-        "+2.34% 1-month",
-        "buy consensus (1.6)",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MLM",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+5.32% 1-month, buy consensus (1.75), analyst Timna Tanners reiterated Buy [stockanalysis.com](https://stockanalysis.com/analysts/timna-tanners/), P/E 40.7 reflects infrastructure demand.",
-      "drivers": [
-        "+5.32% 1-month",
-        "buy consensus",
-        "analyst reiteration",
-        "infrastructure demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "NEM",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "P/E 12.3, +1.79% 1-month, +1.35% 1-day, buy consensus (1.6), gold as inflation hedge.",
-      "drivers": [
-        "P/E 12.3",
-        "+1.79% 1-month",
-        "buy consensus (1.6)",
-        "gold hedge"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

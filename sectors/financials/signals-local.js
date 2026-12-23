@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-22 20:42",
+  "updated": "2026-12-23 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "5252af68367b",
-  "code_commit": "b2c73619164c",
+  "code_commit": "bd7f7c26191b",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (an_score 1.40), +45.63% YTD, +12.65% 1M, P/E 8.63 \u2014 compelling value and momentum in a high-growth Georgian banking franchise.",
+      "drivers": [
+        "strong_buy consensus",
+        "+45.63% YTD",
+        "P/E 8.63",
+        "+12.65% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "V",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "Strong buy consensus (an_score 1.48), +26.08% YTD, +9.17% 1M, P/E 35.61 \u2014 KBW raised target to $500 on Dec 3, 2026 [gurufocus.com], supported by 7 consecutive EPS beats.",
+      "drivers": [
+        "strong_buy consensus",
+        "+26.08% YTD",
+        "KBW $500 target",
+        "7 EPS beats streak"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "IBKR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy consensus (an_score 1.71), +29.74% YTD, +16.85% 1M, P/E 30.83 \u2014 strong net interest income growth (+19% YoY) and dividend hike of 71.4% [finance.yahoo.com].",
+      "drivers": [
+        "+29.74% YTD",
+        "+16.85% 1M",
+        "dividend +71.4%",
+        "NII +19% YoY"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Buy consensus (an_score 1.56), +21.17% YTD, +11.48% 1M, P/E 39.01 \u2014 London Stock Exchange Group benefits from data & analytics demand and resilient fee income.",
+      "drivers": [
+        "buy consensus",
+        "+21.17% YTD",
+        "+11.48% 1M",
+        "data & analytics growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "NDAQ",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Buy consensus (an_score 1.78), +17.09% YTD, +9.39% 1M, P/E 31.09 \u2014 Nasdaq's market services and anti-financial crime solutions drive recurring revenue.",
+      "drivers": [
+        "buy consensus",
+        "+17.09% YTD",
+        "+9.39% 1M",
+        "recurring revenue growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.74,
+      "rationale": "Buy consensus (an_score 1.75), +2.01% YTD, +10.69% 1M, P/E 8.46 \u2014 Societe Generale offers deep value with improving net interest income and cost discipline.",
+      "drivers": [
+        "buy consensus",
+        "P/E 8.46",
+        "+10.69% 1M",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ZURN.SW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Hold consensus (an_score 2.69), +20.11% YTD, +8.11% 1M, P/E 17.64, div 4.38% \u2014 Zurich Insurance offers steady capital returns and low beta (0.25) in a rising rate environment.",
+      "drivers": [
+        "+20.11% YTD",
+        "+8.11% 1M",
+        "div 4.38%",
+        "low beta 0.25"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "No analyst consensus, +34.32% YTD, +15.02% 1M, P/E 3.61 \u2014 Scottish Mortgage Investment Trust benefits from strong private equity exposure and tech rebound.",
+      "drivers": [
+        "+34.32% YTD",
+        "+15.02% 1M",
+        "P/E 3.61",
+        "private equity exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PCT.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "No analyst consensus, +23.38% YTD, +11.17% 1M, P/E 5.35 \u2014 Polar Capital Technology Trust rides tech momentum with a low P/E and strong YTD gains.",
+      "drivers": [
+        "+23.38% YTD",
+        "+11.17% 1M",
+        "P/E 5.35",
+        "tech momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "HOOD",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy consensus (an_score 1.65), -33.64% YTD but +20.72% 1M, P/E 34.55 \u2014 Goldman Sachs cut target to $97 but maintained Buy; net deposits robust at $9B (28% annualized) [investing.com].",
+      "drivers": [
+        "buy consensus",
+        "+20.72% 1M",
+        "net deposits $9B",
+        "Goldman Buy rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "BGEO.L",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "8.11% 1M momentum",
         "P/E 17.44",
         "4.46% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "LSEG.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "YTD +18.6%, 1M +10.5%, analyst rating buy (1.56); raised 2026 guidance to at least 8% organic growth, multiple PT upgrades from UBS and Deutsche Bank [ad-hoc-news.de].",
-      "drivers": [
-        "YTD +18.6%",
-        "1M +10.5%",
-        "analyst buy 1.56",
-        "guidance upgrade"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IBKR",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "YTD +27.15%, 1M +6.64%, analyst buy (1.71); Q3 EPS beat, customer accounts +35%, dividend raised, AI trading platform launch [stocktitan.net].",
-      "drivers": [
-        "YTD +27.15%",
-        "1M +6.64%",
-        "analyst buy 1.71",
-        "customer growth 35%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "ADM.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +29.78%, 1M +5.10%, analyst buy (2.29); low beta 0.199, P/E 18.56, strong insurance underwriting performance.",
-      "drivers": [
-        "YTD +29.78%",
-        "1M +5.10%",
-        "beta 0.199",
-        "analyst buy 2.29"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SMT.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +34.11%, 1M +9.69%, P/E 3.61 extremely low; strong momentum driven by tech/growth holdings.",
-      "drivers": [
-        "YTD +34.11%",
-        "1M +9.69%",
-        "P/E 3.61",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "HSX.L",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "YTD +46.63%, 1M +7.42%, analyst buy (1.92); low beta 0.354, P/E 14.39, excellent specialty insurance performance.",
-      "drivers": [
-        "YTD +46.63%",
-        "1M +7.42%",
-        "analyst buy 1.92",
-        "beta 0.354"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "NDAQ",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +17.08%, 1M +6.48%, analyst buy (1.78); benefits from extended trading hours and record volumes.",
-      "drivers": [
-        "YTD +17.08%",
-        "1M +6.48%",
-        "analyst buy 1.78",
-        "extended trading catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "PCT.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +26.19%, 1M +6.26%, P/E 1.77 extremely cheap; technology trust with strong AI/tech exposure.",
-      "drivers": [
-        "YTD +26.19%",
-        "1M +6.26%",
-        "P/E 1.77",
-        "tech momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "IGG.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Analyst strong_buy (1.50), P/E 9.16, div yield 4.55%; YTD -26.82% but 1M +5.04% turnaround potential.",
-      "drivers": [
-        "analyst strong_buy 1.50",
-        "P/E 9.16",
-        "div yield 4.55%",
-        "1M +5.04%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "GLE.PA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Analyst buy (1.75), P/E 8.08, YTD +0.56%, 1M +5.12%; French bank with improving net interest income.",
-      "drivers": [
-        "P/E 8.08",
-        "analyst buy 1.75",
-        "1M +5.12%",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "HOOD",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Analyst buy (1.65), 1W +8.95%, 1M +5.74%; YTD -35.33% but recent catalyst from 24-hour trading and record options contracts [stocktitan.net].",
-      "drivers": [
-        "1W +8.95%",
-        "1M +5.74%",
-        "analyst buy 1.65",
-        "24-hour trading catalyst"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

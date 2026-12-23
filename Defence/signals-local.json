@@ -1,13 +1,186 @@
 {
-  "updated": "2026-12-22 20:41",
+  "updated": "2026-12-23 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "b2c73619164c",
+  "code_commit": "bd7f7c26191b",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Up 65% in 1M and 10% in 1W on a 20% post-earnings surge; raised FY27 EPS guidance to $3.50-$3.82 vs $3.28 consensus, funded backlog hit a record $2.0B (+80% YoY), and CEO called LOCUST a 'multi-billion dollar global market opportunity'.",
+      "drivers": [
+        "+65% 1M momentum",
+        "record $2.0B backlog",
+        "raised EPS guidance",
+        "LOCUST laser catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "PLTR",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Up 44% in 1M and 17.7% in 1W, nearing record highs; FAA singled out Palantir for a software purchasing agreement, US govt revenue surged 96% YoY to $953M in Q3, and GuruFocus assigns a GF Value of $236 (modestly undervalued).",
+      "drivers": [
+        "+44% 1M momentum",
+        "FAA software deal catalyst",
+        "96% US govt revenue growth",
+        "GF Value upside"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ASTS",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Up 41% in 1M and 40% in 1W, with a 12.8% surge after AT&T satellite connectivity test success; production reached BlueBird 53, manufacturing delays appear resolved, and analyst price targets imply up to 112% upside.",
+      "drivers": [
+        "+40% 1W momentum",
+        "AT&T test success",
+        "production ramp to BB53",
+        "high upside potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Up 53% in 1M and 13.7% in 1W, rebounding on bullish analyst commentary; Q3 revenue hit a record $909M (+28% YoY), ARR reached $1.8B, and product momentum in drones and Body 5 camera supports reacceleration.",
+      "drivers": [
+        "+53% 1M momentum",
+        "record Q3 revenue $909M",
+        "ARR $1.8B",
+        "bullish analyst note"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "RKLB",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Up 34.6% in 1M and 7.4% in 1W; completed $8B Iridium acquisition ahead of schedule, won a $591M contract to build 160 satellite platforms for Equatys, and achieved a record 23rd Electron launch in 2026 with perfect success.",
+      "drivers": [
+        "+34.6% 1M momentum",
+        "Iridium acquisition closed",
+        "$591M satellite contract",
+        "record launch year"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "Up 33% in 1M and 3.7% in 1W; P/E of 16.7 is attractive for a cyber-intel play, dividend yield 2.31%, and the stock benefits from rising national security spending tailwinds.",
+      "drivers": [
+        "+33% 1M momentum",
+        "low P/E 16.7",
+        "2.31% dividend yield",
+        "cyber-intel tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "RCAT",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Up 39.3% in 1M and 29.5% in 1W, with a $2.3B Blue Ops pipeline; analyst consensus is strong_buy (score 1.43), though short interest is high at 25%, indicating potential squeeze.",
+      "drivers": [
+        "+29.5% 1W momentum",
+        "strong_buy consensus",
+        "$2.3B pipeline",
+        "high short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "KTOS",
+      "signal": "strong_buy",
+      "confidence": 0.68,
+      "rationale": "Up 29.3% in 1M and 6.7% in 1W; analyst consensus is strong_buy (score 1.32), and the company posted a 2.2 book-to-bill in its latest quarter, reflecting strong demand in hypersonics and space.",
+      "drivers": [
+        "+29.3% 1M momentum",
+        "strong_buy consensus",
+        "2.2 book-to-bill",
+        "hypersonics demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PL",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Up 23.8% in 1M and 10.2% in 1W; won a seven-figure U.S. Navy contract for ship tracking in the Pacific, and a \u20ac450M European defense contract is expected to push backlog above $1B by fiscal year-end.",
+      "drivers": [
+        "+10.2% 1W momentum",
+        "Navy contract win",
+        "\u20ac450M European deal",
+        "backlog growth catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.62,
+      "rationale": "Up 28.7% in 1M and 6.4% in 1D; YTD return of +27.2% and beta near 1.0, though concerns remain on cash flow and margin recovery, the momentum is strong and news sentiment is positive at 0.187.",
+      "drivers": [
+        "+28.7% 1M momentum",
+        "+27.2% YTD",
+        "low beta 0.97",
+        "positive news sentiment"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CACI",
@@ -172,179 +345,6 @@
         "1M +10.93%",
         "P/E 21.58",
         "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "PLTR",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "PLTR has +30% 1-month momentum, YTD +15%, analyst consensus buy (1.73), and web search confirms FAA direct award and $300M Poland Maven AI contract [tipranks.com](https://www.tipranks.com/news/palantir-stock-pltr-jumps-nearly-5-after-poland-signs-300-million-maven-ai-defense-contract), driving strong defense AI growth.",
-      "drivers": [
-        "Momentum: +30% 1M",
-        "Analyst consensus buy (1.73)",
-        "FAA direct award catalyst",
-        "Poland $300M defense contract"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "AXON's 1-month return surged 46.6% on bullish analyst commentary and record Q3 revenue of $909M (+28% YoY) with recurring revenue growth [quiverquant.com](https://www.quiverquant.com/news/Axon+Enterprise+gains+as+bullish+analyst+commentary+extends+rebound); P/E of 133 reflects premium but momentum and software/drone catalysts justify.",
-      "drivers": [
-        "Momentum: +46.6% 1M",
-        "Record revenue $909M (+28% YoY)",
-        "Analyst buy ratings",
-        "Software/drone growth narrative"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "RR.L has +12% 1-month momentum, YTD +24%, analyst strong_buy (1.45), and headline confirms \u00a3600M submarine reactor contract with the Royal Navy, reinforcing defense revenue growth; P/E 39.6 reasonable for defense tech.",
-      "drivers": [
-        "Momentum: +12% 1M, +24% YTD",
-        "Strong_buy consensus (1.45)",
-        "\u00a3600M submarine reactor contract win",
-        "Defense revenue catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DRS",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "DRS shows strong_buy consensus (1.45), +13.9% 1-month momentum, reasonable P/E 27.9, and low beta 0.24; news sentiment positive (0.179) with defense spending tailwinds.",
-      "drivers": [
-        "Strong_buy consensus (1.45)",
-        "Momentum: +13.9% 1M",
-        "P/E 27.9 reasonable",
-        "Low beta 0.24"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "CACI",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "CACI has +18.3% 1-month momentum, YTD +35%, strong_buy consensus (1.47), P/E 28.9, and positive news sentiment (0.259); Zacks industry outlook highlights strength.",
-      "drivers": [
-        "Momentum: +18.3% 1M, +35% YTD",
-        "Strong_buy consensus (1.47)",
-        "P/E 28.9 attractive",
-        "Positive industry outlook"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AVAV",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "AVAV surged 35.8% in 1M on record $2B funded backlog (+80%) and raised FY27 revenue guidance to $2.175-2.275B [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge); high risk with negative earnings and 14.9% short interest but strong catalysts.",
-      "drivers": [
-        "Momentum: +35.8% 1M",
-        "Record backlog $2B (+80%)",
-        "Raised FY27 guidance",
-        "High short interest risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "BAH gained 27.4% in 1M, YTD +30.8%, P/E 16.6 low, and benefited from peer SAIC's guidance raise [kalkine.com](https://kalkine.com/news/industrials/top-3-defense-and-security-weekly-winners-why-did-aerovironment-nasdaqavav-axon-enterprise-nasdaqaxon-and-booz-allen-hamilton-nysebah-surge); analyst hold (2.56) tempers view but momentum and low valuation support buy.",
-      "drivers": [
-        "Momentum: +27.4% 1M",
-        "P/E 16.6 low",
-        "YTD +30.8%",
-        "Peer guidance catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RKLB",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "RKLB has +12.9% 1-month momentum, +7.3% 1-week, analyst buy consensus (1.77); high beta 3.16 but space defense demand growing; no earnings yet but revenue growth expected.",
-      "drivers": [
-        "Momentum: +12.9% 1M",
-        "Analyst buy consensus (1.77)",
-        "Space defense tailwinds",
-        "High beta but growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "BA.L has +11.6% 1-month momentum, YTD +19%, P/E 29.1, analyst buy (2.33); stable defense contractor with positive YTD and low beta -0.023.",
-      "drivers": [
-        "Momentum: +11.6% 1M, +19% YTD",
-        "Analyst buy consensus (2.33)",
-        "P/E 29.1 reasonable",
-        "Low beta -0.023"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SAIC",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "SAIC has +53.5% YTD, analyst hold (3.0) but high short interest 6.49%; momentum moderate (3.7% 1M) and P/E 16.7 low; cash flow potential mentioned in headline.",
-      "drivers": [
-        "YTD +53.5% strong",
-        "P/E 16.7 low",
-        "Cash flow upside",
-        "High short interest"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
