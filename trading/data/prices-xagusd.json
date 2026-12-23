@@ -1,47 +1,27 @@
 {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-23T01:34:47Z",
-  "date": "2026-12-22",
-  "price": 37.42,
-  "atr": 1.5,
-  "atr_pips": 2,
+  "generated": "2026-12-23T15:03:42Z",
+  "date": "2026-12-23",
+  "price": 37.04,
+  "atr": 1.44,
+  "atr_pips": 1,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 43.59,
-  "ema200": 52.61,
-  "rsi": 37.86,
-  "macd_line": -1.57354,
-  "macd_signal": -1.694461,
-  "macd_hist": 0.120921,
+  "ema50": 43.33,
+  "ema200": 52.45,
+  "rsi": 36.79,
+  "macd_line": -1.603708,
+  "macd_signal": -1.67631,
+  "macd_hist": 0.072602,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [
-    {
-      "date": "2026-12-16",
-      "name": "Hammer",
-      "signal": "BULLISH REVERSAL",
-      "strength": 3
-    },
-    {
-      "date": "2026-12-16",
-      "name": "Morning Star",
-      "signal": "STRONG BULLISH REVERSAL",
-      "strength": 5
-    }
-  ],
-  "score": 5,
-  "verdict": "WATCH",
+  "patterns": [],
+  "score": 1,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-08-03",
-      "open": 51.25,
-      "high": 52.62,
-      "low": 51.12,
-      "close": 52.46
-    },
     {
       "date": "2026-08-04",
       "open": 53.97,
@@ -734,6 +714,13 @@
       "high": 37.64,
       "low": 37.01,
       "close": 37.42
+    },
+    {
+      "date": "2026-12-23",
+      "open": 36.74,
+      "high": 37.14,
+      "low": 36.74,
+      "close": 37.04
     }
   ],
   "history": [
@@ -1996,6 +1983,11 @@
       "2026-12-22",
       37.42,
       1.5
+    ],
+    [
+      "2026-12-23",
+      37.04,
+      1.44
     ]
   ]
 }

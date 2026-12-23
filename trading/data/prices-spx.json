@@ -1,21 +1,21 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-23T01:34:46Z",
-  "date": "2026-12-22",
-  "price": 728.7,
-  "atr": 12.67,
-  "atr_pips": 13,
+  "generated": "2026-12-23T15:03:41Z",
+  "date": "2026-12-23",
+  "price": 730.87,
+  "atr": 12.1,
+  "atr_pips": 12,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.37,
-  "ema200": 731.65,
-  "rsi": 51.84,
-  "macd_line": -5.468634,
-  "macd_signal": -8.521311,
-  "macd_hist": 3.052677,
+  "ema50": 734.23,
+  "ema200": 731.64,
+  "rsi": 52.82,
+  "macd_line": -4.108058,
+  "macd_signal": -7.63866,
+  "macd_hist": 3.530602,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
@@ -30,18 +30,17 @@
       "name": "Doji",
       "signal": "INDECISION",
       "strength": 2
+    },
+    {
+      "date": "2026-12-23",
+      "name": "Bullish Engulfing",
+      "signal": "STRONG BULLISH",
+      "strength": 4
     }
   ],
-  "score": 2,
+  "score": 4,
   "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-08-03",
-      "open": 749.44,
-      "high": 758.58,
-      "low": 748.8,
-      "close": 757.67
-    },
     {
       "date": "2026-08-04",
       "open": 760.63,
@@ -734,6 +733,13 @@
       "high": 729.05,
       "low": 724.55,
       "close": 728.7
+    },
+    {
+      "date": "2026-12-23",
+      "open": 728.48,
+      "high": 731.55,
+      "low": 726.94,
+      "close": 730.87
     }
   ],
   "history": [
@@ -1996,6 +2002,11 @@
       "2026-12-22",
       728.7,
       12.67
+    ],
+    [
+      "2026-12-23",
+      730.87,
+      12.1
     ]
   ]
 }

@@ -1,32 +1,32 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-23T01:33:40Z",
+  "generated": "2026-12-23T15:02:35Z",
   "date": "2026-12-23",
-  "price": 1.06981,
-  "atr": 0.00675,
-  "atr_pips": 68,
+  "price": 1.06652,
+  "atr": 0.00696,
+  "atr_pips": 70,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.0964,
-  "ema200": 1.1313,
-  "rsi": 33.79,
-  "macd_line": -0.008855,
-  "macd_signal": -0.008891,
-  "macd_hist": 3.7e-05,
+  "ema50": 1.09627,
+  "ema200": 1.13127,
+  "rsi": 31.62,
+  "macd_line": -0.009117,
+  "macd_signal": -0.008944,
+  "macd_hist": -0.000173,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
     {
       "date": "2026-12-23",
-      "name": "Shooting Star",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
+      "name": "Evening Star",
+      "signal": "STRONG BEARISH REVERSAL",
+      "strength": 5
     }
   ],
-  "score": 3,
+  "score": 4,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -726,8 +726,8 @@ window.PRICES_DATA_EURUSD = {
       "date": "2026-12-23",
       "open": 1.07055,
       "high": 1.07386,
-      "low": 1.06924,
-      "close": 1.06981
+      "low": 1.06632,
+      "close": 1.06652
     }
   ],
   "history": [
@@ -2043,8 +2043,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2026-12-23",
-      1.06981,
-      0.00675
+      1.06652,
+      0.00696
     ]
   ]
 };
