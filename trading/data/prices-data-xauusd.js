@@ -1,41 +1,27 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-22T19:58:03Z",
-  "date": "2026-12-22",
-  "price": 3595.4,
-  "atr": 98.07,
-  "atr_pips": 98,
+  "generated": "2026-12-23T01:33:41Z",
+  "date": "2026-12-23",
+  "price": 3598.04,
+  "atr": 92.51,
+  "atr_pips": 93,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3829.92,
-  "ema200": 4124.03,
-  "rsi": 40.64,
-  "macd_line": -52.127027,
-  "macd_signal": -53.850266,
-  "macd_hist": 1.723239,
+  "ema50": 3820.86,
+  "ema200": 4117.88,
+  "rsi": 40.83,
+  "macd_line": -54.156139,
+  "macd_signal": -53.900667,
+  "macd_hist": -0.255472,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [
-    {
-      "date": "2026-12-16",
-      "name": "Bearish Engulfing",
-      "signal": "STRONG BEARISH",
-      "strength": 4
-    }
-  ],
-  "score": 5,
-  "verdict": "WATCH",
+  "patterns": [],
+  "score": 1,
+  "verdict": "NO TRADE",
   "candles": [
-    {
-      "date": "2026-08-05",
-      "open": 4077.13,
-      "high": 4267.97,
-      "low": 4065.45,
-      "close": 4247.02
-    },
     {
       "date": "2026-08-06",
       "open": 4249.54,
@@ -727,7 +713,14 @@ window.PRICES_DATA_XAUUSD = {
       "open": 3619.96,
       "high": 3630.03,
       "low": 3567.61,
-      "close": 3595.4
+      "close": 3596.25
+    },
+    {
+      "date": "2026-12-23",
+      "open": 3595.88,
+      "high": 3609.46,
+      "low": 3589.12,
+      "close": 3598.04
     }
   ],
   "history": [
@@ -2038,8 +2031,13 @@ window.PRICES_DATA_XAUUSD = {
     ],
     [
       "2026-12-22",
-      3595.4,
+      3596.25,
       98.07
+    ],
+    [
+      "2026-12-23",
+      3598.04,
+      92.51
     ]
   ]
 };

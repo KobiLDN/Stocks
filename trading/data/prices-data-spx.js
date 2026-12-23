@@ -1,26 +1,32 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-22T19:59:08Z",
+  "generated": "2026-12-23T01:34:46Z",
   "date": "2026-12-22",
-  "price": 727.3,
+  "price": 728.7,
   "atr": 12.67,
   "atr_pips": 13,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.31,
-  "ema200": 731.63,
-  "rsi": 51.2,
-  "macd_line": -5.580315,
-  "macd_signal": -8.543647,
-  "macd_hist": 2.963332,
+  "ema50": 734.37,
+  "ema200": 731.65,
+  "rsi": 51.84,
+  "macd_line": -5.468634,
+  "macd_signal": -8.521311,
+  "macd_hist": 3.052677,
   "trend": "BEARISH BIAS",
   "divergence": "None",
   "patterns": [
     {
       "date": "2026-12-21",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
+    },
+    {
+      "date": "2026-12-22",
       "name": "Doji",
       "signal": "INDECISION",
       "strength": 2
@@ -724,10 +730,10 @@ window.PRICES_DATA_SPX = {
     },
     {
       "date": "2026-12-22",
-      "open": 728.88,
-      "high": 728.91,
-      "low": 724.58,
-      "close": 727.3
+      "open": 728.9,
+      "high": 729.05,
+      "low": 724.55,
+      "close": 728.7
     }
   ],
   "history": [
@@ -1988,7 +1994,7 @@ window.PRICES_DATA_SPX = {
     ],
     [
       "2026-12-22",
-      727.3,
+      728.7,
       12.67
     ]
   ]

@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-22T19:59:10Z",
+  "generated": "2026-12-23T01:34:48Z",
   "events": [
     {
       "date": "2026-12-23",
@@ -10,7 +10,7 @@ window.CALENDAR_DATA = {
       "forecast": "0.2%",
       "previous": "0.3%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
@@ -22,7 +22,7 @@ window.CALENDAR_DATA = {
       "forecast": "4.3%",
       "previous": "4.3%",
       "actual": "",
-      "today": false,
+      "today": true,
       "past": false
     },
     {
