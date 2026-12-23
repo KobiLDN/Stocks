@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-22 20:55",
+ "updated": "2026-12-23 07:53",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 39,
+ "count": 42,
  "situations": [
   {
    "ticker": "CRWV",
@@ -77,6 +77,34 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 32.83
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Japan Tobacco and Altria run out of time to win Britain's Imperial Brands",
+   "title": "Imperial Brands takeover bid deadline Dec 24",
+   "summary": "Altria and Japan Tobacco have until Dec 24 to make a firm offer or walk away after four rejected bids. Stock trades below bid price, indicating doubt.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Bidders walk away",
+     "probability": 0.75,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Higher offer succeeds",
+     "probability": 0.25,
+     "move_pct": 12.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.25,
+   "expected_move": -6.0,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "HUT",
@@ -168,6 +196,34 @@
    "price_at_flag": 73.72
   },
   {
+   "ticker": "LITE",
+   "type": "regulatory",
+   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+   "title": "Chip export legislation awaits Trump's decision",
+   "summary": "Congress passed tighter chip-export rules; Trump has indicated skepticism. His decision to sign or veto could significantly impact Lumentum and other chip stocks.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Trump signs bill into law",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Trump vetoes or blocks bill",
+     "probability": 0.5,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 2.5,
+   "lean": "either way",
+   "id": "LITE:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 688.78
+  },
+  {
    "ticker": "MU",
    "type": "regulatory",
    "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
@@ -194,62 +250,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 767.74
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "UK tobacco firm Imperial Brands rejects new £29 bn takeover bid",
-   "title": "Imperial Brands takeover bid pending",
-   "summary": "Imperial Brands rejected a fourth £38.50/share bid from Altria/Japan Tobacco; deadline 24 Dec for firm offer or withdrawal.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "Improved offer accepted",
-     "probability": 0.55,
-     "move_pct": 10.0
-    },
-    {
-     "label": "No deal, stock falls",
-     "probability": 0.45,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.55,
-   "expected_move": -1.2,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 47.37
-  },
-  {
-   "ticker": "KLAC",
-   "type": "regulatory",
-   "source": null,
-   "title": "Trump decision on China chip export bill",
-   "summary": "Congress passed Export Controls Modernization Act targeting chipmaking tools. Trump has 10 days to sign or veto, impacting KLAC's China revenue.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Trump signs bill",
-     "probability": 0.6,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.4,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "KLAC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 147.04
   },
   {
    "ticker": "CBK.DE",
@@ -417,6 +417,39 @@
    "price_at_flag": 91.09
   },
   {
+   "ticker": "MRNA",
+   "type": "results",
+   "source": null,
+   "title": "Moderna's 745% YTD surge ahead of key catalysts",
+   "summary": "Moderna is up 745% YTD, driven by pipeline and revenue hopes. With no major pending binary event, the stock is extremely extended. Any earnings miss or pipeline setback could trigger a sharp reversal.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed news, stock consolidates",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Positive pipeline or earnings beat",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Negative catalyst triggers selloff",
+     "probability": 0.3,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": -6.5,
+   "lean": "down",
+   "id": "MRNA:results",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 245.66
+  },
+  {
    "ticker": "APP",
    "type": "takeover",
    "source": "AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm",
@@ -544,6 +577,39 @@
    "price_at_flag": 8.86
   },
   {
+   "ticker": "KLAC",
+   "type": "regulatory",
+   "source": null,
+   "title": "New China export limits impact on KLA",
+   "summary": "Congress passed 2026 Act with new China chip export restrictions. KLA gets 98% of recent revenue growth from China. The final scope and enforcement are pending, and Trump's decision on the Chip Bill is also unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate restrictions, limited impact",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strict enforcement, major China revenue loss",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Waivers or delays soften the blow",
+     "probability": 0.2,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.2,
+   "expected_move": -6.5,
+   "lean": "down",
+   "id": "KLAC:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 147.04
+  },
+  {
    "ticker": "MRNA",
    "type": "regulatory",
    "source": null,
@@ -608,6 +674,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 25.52
+  },
+  {
+   "ticker": "INTC",
+   "type": "product",
+   "source": null,
+   "title": "Potential $22B Intel AI chip deal with Tencent/Alibaba",
+   "summary": "Reports of a potential $22 billion deal for Intel to supply AI chips to Tencent and Alibaba are unresolved. If confirmed, it would be a massive revenue win; if denied or delayed, it could disappoint.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No confirmation, speculation fades",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Deal denied or falls through",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Deal confirmed and announced",
+     "probability": 0.2,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.2,
+   "expected_move": -3.0,
+   "lean": "down",
+   "id": "INTC:product",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 59.2
   },
   {
    "ticker": "PEP",
@@ -1141,6 +1240,39 @@
    "price_at_flag": 264.51
   },
   {
+   "ticker": "PEP",
+   "type": "activist",
+   "source": "A 67-Year-Old Bought 1,000 PepsiCo Shares the Day Elliott Disclosed a $4 Billion Stake. Now the Hedge Fund Is Reportedly Approaching Board Candidates, the CEO’s Job Is Reportedly in Question, and He Is Still Under Water",
+   "title": "Elliott pushes for changes at PepsiCo",
+   "summary": "Elliott Management disclosed a $4B stake and is reportedly approaching board candidates, with CEO job in question. Activist pressure could lead to strategic shifts.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Activist gains board seats, incremental changes",
+     "probability": 0.4,
+     "move_pct": 3.0
+    },
+    {
+     "label": "CEO replaced, strategic changes",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Status quo, no major changes",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.7,
+   "expected_move": 2.1,
+   "lean": "up",
+   "id": "PEP:activist",
+   "first_flagged": "2026-12-18",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 136.47
+  },
+  {
    "ticker": "NOVN.SW",
    "type": "regulatory",
    "source": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
@@ -1205,34 +1337,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 107.46
-  },
-  {
-   "ticker": "PEP",
-   "type": "activist",
-   "source": null,
-   "title": "Elliott reopens PepsiCo underperformer fight",
-   "summary": "Elliott Management has reopened its activist campaign against PepsiCo after a truce, pushing for changes. This could lead to strategic shifts or management changes.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "PepsiCo resists, no major change",
-     "probability": 0.6,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Elliott pushes through changes",
-     "probability": 0.4,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.4,
-   "expected_move": 0.2,
-   "lean": "down",
-   "id": "PEP:activist",
-   "first_flagged": "2026-12-18",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 136.47
   }
  ]
 }

@@ -3166,5 +3166,38 @@
 "p_up": 0.4,
 "expected_move": -2.2,
 "lean": "down"
+},
+{
+"id": "LITE:regulatory",
+"date": "2026-12-23",
+"ticker": "LITE",
+"type": "regulatory",
+"price_usd": 688.78,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": 2.5,
+"lean": "either way"
+},
+{
+"id": "INTC:product",
+"date": "2026-12-23",
+"ticker": "INTC",
+"type": "product",
+"price_usd": 59.2,
+"p_big": 0.5,
+"p_up": 0.2,
+"expected_move": -3.0,
+"lean": "down"
+},
+{
+"id": "MRNA:results",
+"date": "2026-12-23",
+"ticker": "MRNA",
+"type": "results",
+"price_usd": 245.66,
+"p_big": 0.6,
+"p_up": 0.3,
+"expected_move": -6.5,
+"lean": "down"
 }
 ]
