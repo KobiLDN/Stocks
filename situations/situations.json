@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 07:53",
+ "updated": "2026-12-23 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 42,
+ "count": 49,
  "situations": [
   {
    "ticker": "CRWV",
@@ -51,6 +51,118 @@
    "price_at_flag": 54.86
   },
   {
+   "ticker": "AMRZ.SW",
+   "type": "activist",
+   "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
+   "title": "Elliott Management pushes for changes at Amrize",
+   "summary": "Elliott has taken a significant stake and argues the stock undervalues the cement business. Pending activist campaign could lead to spin-off or sale.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Elliott succeeds in spin-off/sale",
+     "probability": 0.5,
+     "move_pct": 25.0
+    },
+    {
+     "label": "Elliott fails or limited changes",
+     "probability": 0.5,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 7.5,
+   "lean": "either way",
+   "id": "AMRZ.SW:activist",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 45.69
+  },
+  {
+   "ticker": "AAOI",
+   "type": "regulatory",
+   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+   "title": "Trump Decision on Chip Export Curbs Looms",
+   "summary": "Congress passed comprehensive chip export restrictions and sent the bill to Trump. His decision to sign or veto could dramatically affect photonics stocks like AAOI.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Bill signed into law",
+     "probability": 0.85,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Trump vetoes bill",
+     "probability": 0.15,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.15,
+   "expected_move": -7.2,
+   "lean": "down",
+   "id": "AAOI:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 30.66
+  },
+  {
+   "ticker": "COHR",
+   "type": "regulatory",
+   "source": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+   "title": "Chip export bill poses risk to Coherent's optical supply chain",
+   "summary": "Coherent is flagged as most exposed to optical supply curbs in the pending export control legislation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill becomes law",
+     "probability": 0.7,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Bill fails or is vetoed",
+     "probability": 0.3,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -6.5,
+   "lean": "down",
+   "id": "COHR:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 249.8
+  },
+  {
+   "ticker": "KLAC",
+   "type": "regulatory",
+   "source": "KLA (KLAC) Is Facing New China Export Limits After Congress Passed 2026 Act",
+   "title": "KLA at Risk from New China Export Limits",
+   "summary": "KLA is directly exposed to China sales; the newly passed chip export bill awaits Trump's decision. A signature could cut revenue, a veto would bring relief.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Bill signed into law",
+     "probability": 0.85,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Trump vetoes bill",
+     "probability": 0.15,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.15,
+   "expected_move": -6.2,
+   "lean": "down",
+   "id": "KLAC:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 147.04
+  },
+  {
    "ticker": "ASTS",
    "type": "regulatory",
    "source": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
@@ -77,34 +189,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 32.83
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco and Altria run out of time to win Britain's Imperial Brands",
-   "title": "Imperial Brands takeover bid deadline Dec 24",
-   "summary": "Altria and Japan Tobacco have until Dec 24 to make a firm offer or walk away after four rejected bids. Stock trades below bid price, indicating doubt.",
-   "key_date": "2026-12-24",
-   "outcomes": [
-    {
-     "label": "Bidders walk away",
-     "probability": 0.75,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Higher offer succeeds",
-     "probability": 0.25,
-     "move_pct": 12.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.25,
-   "expected_move": -6.0,
-   "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 47.37
   },
   {
    "ticker": "HUT",
@@ -140,6 +224,34 @@
    "price_at_flag": 60.82
   },
   {
+   "ticker": "AMAT",
+   "type": "regulatory",
+   "source": "What Could New Export Rules Mean For Applied Materials (AMAT)?",
+   "title": "Chip export bill threatens Applied Materials' China sales",
+   "summary": "The pending export control legislation could severely limit AMAT's equipment sales to China, a key market.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill becomes law",
+     "probability": 0.7,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Bill fails or is vetoed",
+     "probability": 0.3,
+     "move_pct": 18.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -5.1,
+   "lean": "down",
+   "id": "AMAT:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 291.82
+  },
+  {
    "ticker": "WDC",
    "type": "regulatory",
    "source": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
@@ -166,6 +278,118 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 345.52
+  },
+  {
+   "ticker": "CRDO",
+   "type": "regulatory",
+   "source": "Credo Sinks 8% as House Sends Chip Export Curbs to Trump",
+   "title": "Chip export control bill pending Senate and Trump",
+   "summary": "The House passed sweeping chip export curbs; the bill now goes to the Senate and then to President Trump. Credo, with significant China exposure, could be heavily impacted.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill becomes law",
+     "probability": 0.7,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Bill fails or is vetoed",
+     "probability": 0.3,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -4.5,
+   "lean": "down",
+   "id": "CRDO:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 92.37
+  },
+  {
+   "ticker": "MRNA",
+   "type": "regulatory",
+   "source": "Moderna (MRNA) Gets FDA Priority Review For Personalized Melanoma Vaccine",
+   "title": "FDA priority review for Moderna melanoma vaccine",
+   "summary": "Moderna and Merck received FDA priority review for their personalized mRNA melanoma vaccine (mRNA-4157). The regulatory decision on approval will determine market access for a key pipeline product; success could unlock major revenue, while a rejection would crater expectations.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "FDA rejects or requires additional trial",
+     "probability": 0.6,
+     "move_pct": -20.0
+    },
+    {
+     "label": "FDA approves vaccine",
+     "probability": 0.4,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -4.0,
+   "lean": "down",
+   "id": "MRNA:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 246.15
+  },
+  {
+   "ticker": "ARM",
+   "type": "regulatory",
+   "source": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
+   "title": "Chip export bill threatens ARM's China revenue",
+   "summary": "The pending chip export control legislation could further restrict ARM's business in China, which already declined 15%.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill becomes law",
+     "probability": 0.7,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Bill fails or is vetoed",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -3.9,
+   "lean": "down",
+   "id": "ARM:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 183.73
+  },
+  {
+   "ticker": "LITE",
+   "type": "regulatory",
+   "source": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+   "title": "Chinese antitrust decision on Marvell-Lumentum deal",
+   "summary": "The pending acquisition of Lumentum by Marvell requires Chinese regulatory approval. Risk of denial or long delay hangs over the stock, as flagged by Rosenblatt. A clear decision could move shares sharply toward deal terms or pre-bid levels.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Chinese regulator approves deal",
+     "probability": 0.7,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Deal blocked or materially delayed",
+     "probability": 0.3,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "LITE:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 688.78
   },
   {
    "ticker": "HOOD",
@@ -196,34 +420,6 @@
    "price_at_flag": 73.72
   },
   {
-   "ticker": "LITE",
-   "type": "regulatory",
-   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
-   "title": "Chip export legislation awaits Trump's decision",
-   "summary": "Congress passed tighter chip-export rules; Trump has indicated skepticism. His decision to sign or veto could significantly impact Lumentum and other chip stocks.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trump signs bill into law",
-     "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Trump vetoes or blocks bill",
-     "probability": 0.5,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 2.5,
-   "lean": "either way",
-   "id": "LITE:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 688.78
-  },
-  {
    "ticker": "MU",
    "type": "regulatory",
    "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
@@ -250,6 +446,34 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 767.74
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+   "title": "Imperial Brands board decision on final bid by Dec 24",
+   "summary": "Altria and Japan Tobacco made a 'best and final' £40/share offer (plus dividends) for Imperial Brands, with a deadline for a firm offer or walk-away on Dec 24. The board has rejected four prior bids. Accepting would deliver immediate premium; rejection may collapse the deal.",
+   "key_date": "2026-12-24",
+   "outcomes": [
+    {
+     "label": "Board recommends offer, deal proceeds",
+     "probability": 0.55,
+     "move_pct": 13.8
+    },
+    {
+     "label": "Board rejects offer, suitors walk away",
+     "probability": 0.45,
+     "move_pct": -17.3
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.55,
+   "expected_move": -0.2,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "CBK.DE",
@@ -577,72 +801,6 @@
    "price_at_flag": 8.86
   },
   {
-   "ticker": "KLAC",
-   "type": "regulatory",
-   "source": null,
-   "title": "New China export limits impact on KLA",
-   "summary": "Congress passed 2026 Act with new China chip export restrictions. KLA gets 98% of recent revenue growth from China. The final scope and enforcement are pending, and Trump's decision on the Chip Bill is also unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate restrictions, limited impact",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Strict enforcement, major China revenue loss",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Waivers or delays soften the blow",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.2,
-   "expected_move": -6.5,
-   "lean": "down",
-   "id": "KLAC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 147.04
-  },
-  {
-   "ticker": "MRNA",
-   "type": "regulatory",
-   "source": null,
-   "title": "Merck/Moderna cancer vaccine FDA decision timeline",
-   "summary": "Scott Gottlieb said the Merck/Moderna cancer vaccine could be approved in 2027, a year before Keytruda's patent cliff. The FDA decision date is not set, but the timeline is a key unresolved catalyst.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Standard timeline, no acceleration",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Fast-track approval path confirmed",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Regulatory setback or delay",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.8,
-   "expected_move": 5.5,
-   "lean": "up",
-   "id": "MRNA:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 246.15
-  },
-  {
    "ticker": "SMCI",
    "type": "product",
    "source": null,
@@ -940,34 +1098,6 @@
    "price_at_flag": 105.07
   },
   {
-   "ticker": "MRVL",
-   "type": "regulatory",
-   "source": "Global chip stocks tumble after U.S. House passes sweeping export-control bill",
-   "title": "US export control bill pending Trump's signature",
-   "summary": "Congress passed sweeping export controls on chips to China; bill awaits Trump's decision, could impact Marvell's revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trump signs bill",
-     "probability": 0.7,
-     "move_pct": -9.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.3,
-     "move_pct": 14.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -2.1,
-   "lean": "down",
-   "id": "MRVL:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 159.99
-  },
-  {
    "ticker": "AMD",
    "type": "regulatory",
    "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
@@ -1078,6 +1208,67 @@
    "first_flagged": "2026-12-21",
    "last_seen": "2026-12-21",
    "price_at_flag": 77.06
+  },
+  {
+   "ticker": "LRCX",
+   "type": "regulatory",
+   "source": "Mizuho Cuts Lam Research Stock Target to $275 as U.S. Chip Tool Bill Awaits Signature",
+   "title": "U.S. Chip Tool Bill Awaits Signature",
+   "summary": "A bill affecting semiconductor equipment exports and funding is awaiting presidential signature, which could impact Lam Research's sales and outlook.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill signed with restrictive export controls",
+     "probability": 0.6,
+     "move_pct": -8.0
+    },
+    {
+     "label": "Bill signed with favorable provisions",
+     "probability": 0.2,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bill vetoed or delayed",
+     "probability": 0.2,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.4,
+   "expected_move": -1.8,
+   "lean": "down",
+   "id": "LRCX:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 175.75
+  },
+  {
+   "ticker": "MRVL",
+   "type": "regulatory",
+   "source": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
+   "title": "Marvell Faces Uncertainty from Chip Export Bill",
+   "summary": "Congress passed new chip export curbs, with Marvell's LITE deal and optical supply chain specifically at risk. Trump's signature or veto will determine the impact.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Bill signed into law",
+     "probability": 0.85,
+     "move_pct": -8.0
+    },
+    {
+     "label": "Trump vetoes bill",
+     "probability": 0.15,
+     "move_pct": 12.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.15,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "MRVL:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 159.99
   },
   {
    "ticker": "REGN",

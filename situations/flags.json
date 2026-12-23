@@ -3199,5 +3199,82 @@
 "p_up": 0.3,
 "expected_move": -6.5,
 "lean": "down"
+},
+{
+"id": "AAOI:regulatory",
+"date": "2026-12-23",
+"ticker": "AAOI",
+"type": "regulatory",
+"price_usd": 30.66,
+"p_big": 1.0,
+"p_up": 0.15,
+"expected_move": -7.2,
+"lean": "down"
+},
+{
+"id": "CRDO:regulatory",
+"date": "2026-12-23",
+"ticker": "CRDO",
+"type": "regulatory",
+"price_usd": 92.37,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "ARM:regulatory",
+"date": "2026-12-23",
+"ticker": "ARM",
+"type": "regulatory",
+"price_usd": 183.73,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -3.9,
+"lean": "down"
+},
+{
+"id": "AMAT:regulatory",
+"date": "2026-12-23",
+"ticker": "AMAT",
+"type": "regulatory",
+"price_usd": 291.82,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -5.1,
+"lean": "down"
+},
+{
+"id": "COHR:regulatory",
+"date": "2026-12-23",
+"ticker": "COHR",
+"type": "regulatory",
+"price_usd": 249.8,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -6.5,
+"lean": "down"
+},
+{
+"id": "AMRZ.SW:activist",
+"date": "2026-12-23",
+"ticker": "AMRZ.SW",
+"type": "activist",
+"price_usd": 45.69,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": 7.5,
+"lean": "either way"
+},
+{
+"id": "LRCX:regulatory",
+"date": "2026-12-23",
+"ticker": "LRCX",
+"type": "regulatory",
+"price_usd": 175.75,
+"p_big": 0.2,
+"p_up": 0.4,
+"expected_move": -1.8,
+"lean": "down"
 }
 ]
