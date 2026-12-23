@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 15:40",
+ "updated": "2026-12-23 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 49,
+ "count": 52,
  "situations": [
   {
    "ticker": "CRWV",
@@ -49,62 +49,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 54.86
-  },
-  {
-   "ticker": "AMRZ.SW",
-   "type": "activist",
-   "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
-   "title": "Elliott Management pushes for changes at Amrize",
-   "summary": "Elliott has taken a significant stake and argues the stock undervalues the cement business. Pending activist campaign could lead to spin-off or sale.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Elliott succeeds in spin-off/sale",
-     "probability": 0.5,
-     "move_pct": 25.0
-    },
-    {
-     "label": "Elliott fails or limited changes",
-     "probability": 0.5,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 7.5,
-   "lean": "either way",
-   "id": "AMRZ.SW:activist",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 45.69
-  },
-  {
-   "ticker": "AAOI",
-   "type": "regulatory",
-   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
-   "title": "Trump Decision on Chip Export Curbs Looms",
-   "summary": "Congress passed comprehensive chip export restrictions and sent the bill to Trump. His decision to sign or veto could dramatically affect photonics stocks like AAOI.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Bill signed into law",
-     "probability": 0.85,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.15,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.15,
-   "expected_move": -7.2,
-   "lean": "down",
-   "id": "AAOI:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 30.66
   },
   {
    "ticker": "COHR",
@@ -448,32 +392,32 @@
    "price_at_flag": 767.74
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
-   "title": "Imperial Brands board decision on final bid by Dec 24",
-   "summary": "Altria and Japan Tobacco made a 'best and final' £40/share offer (plus dividends) for Imperial Brands, with a deadline for a firm offer or walk-away on Dec 24. The board has rejected four prior bids. Accepting would deliver immediate premium; rejection may collapse the deal.",
-   "key_date": "2026-12-24",
+   "ticker": "AAOI",
+   "type": "regulatory",
+   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+   "title": "US chip export bill signing decision",
+   "summary": "President Trump must decide whether to sign or veto the newly passed chip export control legislation; his decision will impact AAOI's China-dependent business.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Board recommends offer, deal proceeds",
-     "probability": 0.55,
-     "move_pct": 13.8
+     "label": "Bill signed into law",
+     "probability": 0.6,
+     "move_pct": -15.0
     },
     {
-     "label": "Board rejects offer, suitors walk away",
-     "probability": 0.45,
-     "move_pct": -17.3
+     "label": "Bill vetoed or not signed",
+     "probability": 0.4,
+     "move_pct": 20.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.55,
-   "expected_move": -0.2,
-   "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "AAOI:regulatory",
+   "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
-   "price_at_flag": 47.37
+   "price_at_flag": 30.66
   },
   {
    "ticker": "CBK.DE",
@@ -575,6 +519,39 @@
    "price_at_flag": 13.5
   },
   {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": "Congress Sends the Match Act to Trump by a Veto-Proof Margin. That’s Bad News for ASML’s China Sales",
+   "title": "MATCH Act threatens ASML's China sales",
+   "summary": "The MATCH Act, sent to Trump with veto-proof margin, could restrict ASML's chip equipment sales to China, a key growth driver. Trump's skepticism adds uncertainty.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Act signed into law, strict curbs",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Act vetoed or watered down",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Uncertainty drags on, no decision",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.3,
+   "expected_move": -4.5,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 1359.56
+  },
+  {
    "ticker": "LEGN",
    "type": "regulatory",
    "source": "Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy",
@@ -639,6 +616,39 @@
    "first_flagged": "2026-12-21",
    "last_seen": "2026-12-21",
    "price_at_flag": 91.09
+  },
+  {
+   "ticker": "AMRZ.SW",
+   "type": "activist",
+   "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
+   "title": "Elliott Management takes stake in Amrize",
+   "summary": "Elliott Management has disclosed a significant stake and believes the cement business is undervalued; potential activist push for spin-off or sale.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Successful activism (spin-off/sale)",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Partial success or prolonged engagement",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Activism fails, stock reverts",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.8,
+   "expected_move": 8.0,
+   "lean": "up",
+   "id": "AMRZ.SW:activist",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 45.69
   },
   {
    "ticker": "MRNA",
@@ -733,6 +743,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 59.2
+  },
+  {
+   "ticker": "EBAY",
+   "type": "takeover",
+   "source": "eBay’s Board Saw GameStop’s Offer as “Neither Credible Nor Attractive,” Says Its CEO. Now eBay Must Prove It Alone",
+   "title": "GameStop's offer for eBay rejected as not credible",
+   "summary": "eBay's CEO stated the board saw GameStop's offer as 'neither credible nor attractive,' but the rejection leaves eBay to prove standalone value amid pressure from activist investors.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Activist pressure leads to strategic shift",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "eBay executes turnaround successfully",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Continued underperformance, no bid",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 2.0,
+   "lean": "up",
+   "id": "EBAY:takeover",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 98.79
   },
   {
    "ticker": "TRX",
@@ -865,6 +908,72 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
    "price_at_flag": 59.2
+  },
+  {
+   "ticker": "SRPT",
+   "type": "leadership",
+   "source": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
+   "title": "Sarepta eliminates president and COO role",
+   "summary": "The departure of Ian Estepan and elimination of the COO role streamlines leadership under CEO Severino, but raises questions about execution risk and strategic direction amid a 36% YTD decline.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Execution concerns persist",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Leadership change boosts efficiency",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Further departures or disruption",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -2.5,
+   "lean": "down",
+   "id": "SRPT:leadership",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 13.56
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
+   "title": "Altria/Japan Tobacco final bid for Imperial Brands",
+   "summary": "Altria and Japan Tobacco have submitted a final £31bn bid for Imperial Brands; the board's decision and potential competing bids are unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal accepted at current offer",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal fails (rejected or blocked)",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.2,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-23",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "PEP",

@@ -3276,5 +3276,38 @@
 "p_up": 0.4,
 "expected_move": -1.8,
 "lean": "down"
+},
+{
+"id": "SRPT:leadership",
+"date": "2026-12-23",
+"ticker": "SRPT",
+"type": "leadership",
+"price_usd": 13.56,
+"p_big": 0.5,
+"p_up": 0.3,
+"expected_move": -2.5,
+"lean": "down"
+},
+{
+"id": "ASML:regulatory",
+"date": "2026-12-23",
+"ticker": "ASML",
+"type": "regulatory",
+"price_usd": 1359.56,
+"p_big": 0.7,
+"p_up": 0.3,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "EBAY:takeover",
+"date": "2026-12-23",
+"ticker": "EBAY",
+"type": "takeover",
+"price_usd": 98.79,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": 2.0,
+"lean": "up"
 }
 ]
