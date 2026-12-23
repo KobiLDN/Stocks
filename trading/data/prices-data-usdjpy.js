@@ -1,21 +1,21 @@
 window.PRICES_DATA_USDJPY = {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-23T15:02:35Z",
+  "generated": "2026-12-23T19:39:18Z",
   "date": "2026-12-23",
-  "price": 161.928,
-  "atr": 0.761,
+  "price": 161.842,
+  "atr": 0.762,
   "atr_pips": 76,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.17558e-05,
+  "pip_value": 6.17885e-05,
   "decimals": 3,
-  "ema50": 159.994,
-  "ema200": 158.806,
-  "rsi": 63.97,
-  "macd_line": 0.689326,
-  "macd_signal": 0.70642,
-  "macd_hist": -0.017094,
+  "ema50": 159.991,
+  "ema200": 158.805,
+  "rsi": 63.29,
+  "macd_line": 0.682504,
+  "macd_signal": 0.705055,
+  "macd_hist": -0.022551,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -737,9 +737,9 @@ window.PRICES_DATA_USDJPY = {
     {
       "date": "2026-12-23",
       "open": 161.671,
-      "high": 161.931,
+      "high": 161.953,
       "low": 161.519,
-      "close": 161.928
+      "close": 161.842
     }
   ],
   "history": [
@@ -2055,8 +2055,8 @@ window.PRICES_DATA_USDJPY = {
     ],
     [
       "2026-12-23",
-      161.928,
-      0.761
+      161.842,
+      0.762
     ]
   ]
 };

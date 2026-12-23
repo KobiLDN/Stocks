@@ -1,25 +1,32 @@
 {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-23T15:02:36Z",
+  "generated": "2026-12-23T19:39:18Z",
   "date": "2026-12-23",
-  "price": 3582.83,
-  "atr": 93.73,
+  "price": 3607.27,
+  "atr": 94.19,
   "atr_pips": 94,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3820.26,
-  "ema200": 4117.73,
-  "rsi": 39.93,
-  "macd_line": -55.369792,
-  "macd_signal": -54.143397,
-  "macd_hist": -1.226395,
+  "ema50": 3821.22,
+  "ema200": 4117.97,
+  "rsi": 41.59,
+  "macd_line": -53.419713,
+  "macd_signal": -53.753382,
+  "macd_hist": 0.333668,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [],
-  "score": 1,
+  "patterns": [
+    {
+      "date": "2026-12-23",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
+    }
+  ],
+  "score": 3,
   "verdict": "NO TRADE",
   "candles": [
     {
@@ -719,8 +726,8 @@
       "date": "2026-12-23",
       "open": 3595.88,
       "high": 3612.59,
-      "low": 3575.26,
-      "close": 3582.83
+      "low": 3568.75,
+      "close": 3607.27
     }
   ],
   "history": [
@@ -2036,8 +2043,8 @@
     ],
     [
       "2026-12-23",
-      3582.83,
-      93.73
+      3607.27,
+      94.19
     ]
   ]
 }
