@@ -1,5 +1,5 @@
 window.CALENDAR_DATA = {
-  "generated": "2026-12-24T01:41:32Z",
+  "generated": "2026-12-24T15:00:52Z",
   "events": [
     {
       "date": "2026-12-23",
@@ -27,7 +27,7 @@ window.CALENDAR_DATA = {
     },
     {
       "date": "2026-12-24",
-      "time": "01:05",
+      "time": "03:44",
       "currency": "JPY",
       "event": "BOJ Gov Ueda Speaks",
       "impact": "high",
