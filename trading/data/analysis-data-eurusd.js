@@ -1,27 +1,27 @@
 window.ANALYSIS_DATA_EURUSD = {
-  "generated": "2026-12-22T20:40:09Z",
+  "generated": "2026-12-24T00:08:31Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "date": "2026-12-22",
-  "decision": "WAIT",
-  "confidence": "LOW",
-  "entry": "N/A",
-  "stop_loss": "N/A",
-  "target_1": "N/A",
-  "target_2": "N/A",
-  "risk_reward": "N/A",
-  "score": "3/10 confirmed",
-  "analysis": "The pre-calculated indicators clearly define a **strong downtrend**, with price at 1.07054 trading well below both the EMA 50 (1.09749) and EMA 200 (1.13179). The EMA alignment (50 below 200) confirms a bearish structure, and price action has consistently respected lower highs and lower lows over recent weeks. The Doji candlestick on the last day suggests indecision, but it does not yet signal a reversal \u2014 it could simply be a pause within the downtrend. No clear chart patterns like flags or double tops/bottoms are evident; the structure remains a steady decline with no consolidation breakout.\n\nRSI at 34.3 is neutral but leans bearish, approaching oversold territory without a divergence. MACD remains bearish with the line below the signal and a negative histogram, confirming downside momentum. There is no bullish divergence to suggest exhaustion. The confluence of RSI and MACD agrees with the downtrend, but the RSI is not yet oversold enough to warrant a contrarian buy, and the Doji alone is insufficient for a short entry given the already extended move.\n\nKey support near current price is the recent swing low around 1.0636, with further support at 1.0550 and 1.0450. Resistance levels are 1.0770 (recent minor high), 1.0850 (prior support turned resistance), and 1.0975 (EMA 50). The risk of a short entry here is high because the price is already near support and RSI is low, increasing the chance of a mean-reversion bounce. A buy is not justified due to the strong downtrend and lack of reversal confirmation.\n\nThe single best trade setup is **no trade** at this moment. The signal score of 3/10 reflects weak setup quality: the trend is clear but the entry timing is poor due to proximity to support and a neutral RSI. Waiting for either a retrace to resistance (e.g., 1.0770) for a short, or a bullish reversal pattern near 1.0636 with RSI divergence, would provide a higher-probability opportunity.",
-  "invalidation": "If price breaks and closes above 1.0770 resistance, the immediate downtrend pause would invalidate a bearish bias, but a full trend reversal would require a close above the EMA 50 at 1.0975.",
+  "date": "2026-12-23",
+  "decision": "SELL",
+  "confidence": "MEDIUM",
+  "entry": "1.06725",
+  "stop_loss": "1.07425",
+  "target_1": "1.06000",
+  "target_2": "1.05300",
+  "risk_reward": "1:1.48",
+  "score": "5/10",
+  "analysis": "The daily chart confirms a strong downtrend, with price at 1.06725 trading well below both the EMA 50 (1.0963) and EMA 200 (1.13128). The bearish EMA alignment (50 below 200) and price action consistently making lower lows and lower highs validate the trend direction. The Evening Star candlestick pattern over the last five sessions adds a short-term bearish reversal signal, suggesting the recent minor bounce may have exhausted.\n\nRSI at 32.08 is neutral but approaching oversold territory, which slightly tempers bearish conviction. However, there is no bullish divergence to suggest a reversal. MACD remains bearish with the line below the signal and a negative histogram, confirming downside momentum. The confluence of EMA trend, MACD, and the Evening Star pattern supports a continuation sell setup, though the neutral RSI and proximity to support keep confidence at medium.\n\nKey support nearest to price is the 1.0600 round number, followed by 1.0530 (prior swing low). Resistance sits at 1.0740 (recent minor high), then 1.0830 (previous consolidation zone), and the EMA 50 at 1.0963. The ATR of 70 pips suggests a reasonable stop-loss placement of 70 pips above entry (1.07425), targeting a 1:1.48 risk-reward ratio to 1.0600 and then 1.0530.",
+  "invalidation": "A daily close above 1.0740 would invalidate this sell setup, as it would break the immediate resistance and suggest the downtrend is pausing or reversing.",
   "support_levels": [
-    1.0636,
-    1.055,
+    1.06,
+    1.053,
     1.045
   ],
   "resistance_levels": [
-    1.077,
-    1.085,
-    1.0975
+    1.074,
+    1.083,
+    1.0963
   ]
 };

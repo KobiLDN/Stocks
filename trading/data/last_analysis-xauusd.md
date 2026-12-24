@@ -1,7 +1,7 @@
 # Last AI Analysis — XAU/USD
 
-**Date:** 2026-12-22
-**Generated:** 2026-12-22T20:40:23Z
+**Date:** 2026-12-23
+**Generated:** 2026-12-24T00:08:37Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | SELL |
-| **Confidence** | MEDIUM |
-| **Entry** | 3595.4 |
-| **Stop Loss** | 3693.5 |
-| **Target 1** | 3497.3 |
-| **Target 2** | 3399.2 |
-| **Risk/Reward** | 1:1 (approx. 1:1 for T1, 1:2 for T2) |
-| **Score** | 6/10 |
-| **Support** | 3497.3, 3399.2, 3301.1 |
-| **Resistance** | 3693.5, 3791.6, 3829.9 |
+| **Decision** | WAIT |
+| **Confidence** | LOW |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 3/10 confirmed |
+| **Support** | 3513.08, 3420.0, 3300.0 |
+| **Resistance** | 3821.22, 4117.97, 4200.0 |
 
 ---
 
 ## Analysis
 
-The daily chart confirms a strong downtrend, with price trading well below both the EMA 50 (3829.92) and EMA 200 (4124.03). The price action aligns with this bearish EMA structure, as the recent rally from the low near 3497 has been met with a Bearish Engulfing candlestick pattern at 3595.4, suggesting sellers are reasserting control after a short-term bounce. No clear chart patterns like triangles or flags are evident; the structure appears to be a series of lower highs and lower lows, with the current move resembling a retracement within the broader downtrend.
+The trend remains strongly bearish, confirmed by price trading well below both the EMA 50 (3821.22) and EMA 200 (4117.97). Price action does confirm the EMA trend, as the current price of 3607.27 is approximately 214 points below the 50 EMA and 511 points below the 200 EMA. The daily chart shows no clear reversal pattern such as a double bottom or bullish flag; the most recent candlestick is a Hammer, which can signal a potential bounce but is not yet confirmed by follow-through buying. The overall structure remains a series of lower highs and lower lows, consistent with a downtrend.
 
-The RSI at 40.64 is neutral but leans bearish, as it remains below the 50 midline, indicating momentum is still to the downside. The MACD shows a bullish crossover (line above signal) with a positive histogram, which introduces a short-term counter-trend signal. However, this bullish MACD divergence is weak and likely represents a corrective bounce within the downtrend rather than a reversal. The Bearish Engulfing pattern provides a stronger immediate bearish trigger, overriding the MACD’s short-term bullish bias.
+No additional chart patterns like triangles, flags, or double tops/bottoms are evident near current price. The nearest major support is the prior swing low around 3513.08, with further support at 3420.00 and the psychological 3300.00 level. Resistance is heavy at the EMA 50 (3821.22) and the EMA 200 (4117.97), with minor resistance near 3700.00 (recent consolidation zone). The price is currently in a no-man’s land between support and resistance, making a clear directional bias difficult.
 
-Key support levels are derived from recent swing lows: 3497.3 (the low of the prior bounce), followed by 3399.2 and 3301.1 (psychological and prior structural levels). Resistance levels are at 3693.5 (the high of the recent bounce), 3791.6 (interim resistance), and the EMA 50 at 3829.9. The best trade setup is a sell at current price, targeting a retest of the 3497.3 support, with a stop loss above the recent swing high at 3693.5 to allow for minor volatility.
-
-Risk assessment: The ATR of 98 points indicates high daily volatility, so the stop loss of 98 points (1x ATR) is appropriate. The primary risk is that the MACD bullish crossover gains traction, leading to a deeper retracement toward the EMA 50. The trade offers a near 1:1 risk-reward for the first target, but the overall trend alignment and bearish candlestick pattern support a medium-confidence sell.
+RSI at 41.59 is neutral, not oversold, and shows no divergence, offering no strong reversal signal. MACD is mildly bullish (line above signal) with a positive histogram, suggesting short-term momentum is improving. However, this is a weak divergence from the dominant downtrend — the MACD bullishness is not yet strong enough to override the bearish EMA alignment. The candlestick Hammer adds a tentative bullish note, but the signal score of 3/10 reflects the overall lack of confluence. The best trade setup here is to wait for either a confirmed bounce off support (3513) with a bullish reversal candle, or a breakdown below that level to short with a better risk/reward.
 
 ---
 
 ## Invalidation
 
-A daily close above 3693.5 (the recent swing high) would invalidate this bearish setup, as it would signal a failed breakdown and potential trend reversal.
+N/A
 
 ---
 

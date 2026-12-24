@@ -1,9 +1,9 @@
 window.ANALYSIS_DATA_SPX = {
-  "generated": "2026-12-22T20:40:32Z",
+  "generated": "2026-12-24T00:08:44Z",
   "model": "deepseek/deepseek-v4-flash",
   "symbol": "SPY",
   "slug": "spx",
-  "date": "2026-12-22",
+  "date": "2026-12-23",
   "decision": "WAIT",
   "confidence": "LOW",
   "entry": "N/A",
@@ -11,17 +11,17 @@ window.ANALYSIS_DATA_SPX = {
   "target_1": "N/A",
   "target_2": "N/A",
   "risk_reward": "N/A",
-  "score": "2/10 confirmed",
-  "analysis": "The EMA structure shows a clear bearish bias with price (727.30) trading below both the 50-day EMA (734.31) and the 200-day EMA (731.63). This is a textbook death-cross configuration, indicating the intermediate and long-term trends are bearish. However, price action does not confirm this bearish bias with momentum \u2014 the RSI is neutral at 51.2, and the MACD is bullish with the line above the signal line and a positive histogram (+2.96). This divergence between price structure and momentum suggests a potential consolidation or bear flag rather than an aggressive downtrend continuation.\n\nNo clear chart patterns like triangles, flags, or double tops/bottoms are immediately inferable from the data provided. The presence of a Doji candlestick within the last five candles indicates indecision and a potential pause in the recent move. The price is hovering in no-man\u2019s-land between the 200-day EMA above and the nearest support near 714.63 (likely a prior swing low). The lack of a clear pattern and the Doji reinforce the need for patience.\n\nThe RSI and MACD are not in confluence with the bearish EMA trend. RSI is neutral, not oversold, so there is no extreme reading to support a reversal. The MACD bullish crossover is a short-term counter-trend signal that conflicts with the longer-term bearish EMA alignment. This mixed message reduces confidence in any directional trade. The signal score of 2/10 accurately reflects the poor risk/reward setup: low momentum, conflicting indicators, and price trapped between key EMAs.\n\nGiven the conflicting signals \u2014 bearish trend structure vs. bullish short-term momentum \u2014 the prudent action is to wait. A trade here would require fighting either the trend or the momentum, both of which carry elevated risk. The best setup would be a confirmed break above the 200-day EMA (731.63) for a long, or a breakdown below the 714.63 support for a short, but neither is present now.",
-  "invalidation": "This wait setup is invalidated if price closes decisively above the 200-day EMA (731.63) or below the 714.63 support, as that would provide a clear directional bias.",
+  "score": "4/10 confirmed",
+  "analysis": "The EMA structure shows price (732.78) sitting between the 50 EMA (734.31) and 200 EMA (731.66), creating a neutral zone. The trend is labeled NEUTRAL, and price action confirms this \u2014 no clear break above or below either moving average. The recent candlestick patterns (Doji, Doji, Bullish Engulfing) suggest indecision followed by a modest bullish reversal attempt, but the Bullish Engulfing lacks follow-through given the price is still below the 50 EMA.  \n\nNo clear chart patterns like triangles, flags, or double tops/bottoms are evident. The price is compressing between the two EMAs, which could be a consolidation before a breakout, but no definitive pattern has formed yet. Key support is the 200 EMA at 731.66, with a psychological round number at 730.00 below that. Resistance is the 50 EMA at 734.31, then 740.00.  \n\nRSI at 53.64 is neutral and shows no divergence, offering no edge. MACD is bullish (line above signal, positive histogram), but this is a lagging indicator and the bullish signal is weak given the price is still below the 50 EMA. The MACD and RSI do not strongly agree \u2014 MACD leans bullish while RSI is flat \u2014 and neither confirms a decisive trend. The signal score of 4/10 reflects this low conviction.  \n\nGiven the conflicting signals (neutral price action, weak bullish MACD, no RSI divergence, and price trapped between EMAs), the best trade is to wait for a clear breakout or breakdown. A buy would require a close above 734.31 with volume, while a sell would need a close below 731.66. The current setup lacks a high-probability entry with a favorable risk/reward.",
+  "invalidation": "A decisive close above 734.31 (50 EMA) would turn this into a bullish setup, while a close below 731.66 (200 EMA) would invalidate any neutral stance and favor a short.",
   "support_levels": [
-    714.63,
-    700.0,
-    680.5
+    731.66,
+    730.0,
+    720.57
   ],
   "resistance_levels": [
     734.31,
     740.0,
-    750.0
+    746.5
   ]
 };

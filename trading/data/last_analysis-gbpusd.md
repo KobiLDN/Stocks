@@ -1,7 +1,7 @@
 # Last AI Analysis — GBP/USD
 
-**Date:** 2026-12-22
-**Generated:** 2026-12-22T20:40:05Z
+**Date:** 2026-12-23
+**Generated:** 2026-12-24T00:08:28Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -10,34 +10,32 @@
 
 | Field | Value |
 |-------|-------|
-| **Decision** | BUY |
+| **Decision** | WAIT |
 | **Confidence** | MEDIUM |
-| **Entry** | 1.27943 |
-| **Stop Loss** | 1.27191 |
-| **Target 1** | 1.29500 |
-| **Target 2** | 1.30886 |
-| **Risk/Reward** | 2.06 |
-| **Score** | 7/10 confirmed |
-| **Support** | 1.275, 1.27, 1.265 |
-| **Resistance** | 1.29, 1.295, 1.30886 |
+| **Entry** | N/A |
+| **Stop Loss** | N/A |
+| **Target 1** | N/A |
+| **Target 2** | N/A |
+| **Risk/Reward** | N/A |
+| **Score** | 5/10 |
+| **Support** | 1.27, 1.265, 1.26 |
+| **Resistance** | 1.285, 1.3075, 1.3281 |
 
 ---
 
 ## Analysis
 
-The price action does NOT confirm the EMA trend. While the EMA 50 (1.30886) and EMA 200 (1.32871) are both well above current price, confirming a strong downtrend, the recent candlestick pattern (Morning Star) suggests a potential reversal. The price has broken below both EMAs decisively, but the Morning Star pattern indicates bullish momentum may be building from oversold conditions. This creates a divergence between the trend-following EMAs and the reversal signal from price action.
+The trend is unequivocally bearish, with price trading well below both the EMA 50 (1.30754) and EMA 200 (1.3281). The EMA 50 is below the EMA 200, confirming a death cross and a strong downtrend. Price action aligns with this: the recent low at 1.27499 is a fresh swing low, and the bearish MACD crossover (line below signal) with a negative histogram reinforces the downward momentum. However, the RSI at 27.19 is in oversold territory, which typically warns of a potential bounce or consolidation, not an immediate continuation of the sell-off. The presence of both a Morning Star and Evening Star in the last five candles suggests recent indecision and a possible short-term reversal attempt, conflicting with the dominant trend.
 
-No additional chart patterns like triangles, flags, or double tops/bottoms are immediately evident from the given data. However, the Morning Star pattern itself is a significant reversal formation, especially when combined with the RSI reading of 29.76 (oversold). Key support near current price is the psychological 1.27500 level, with further support at 1.27000. Resistance is at 1.29000 (recent swing low turned resistance) and 1.29500 (prior support), with the EMA 50 at 1.30886 acting as major resistance.
+No clear chart patterns like triangles, flags, or double tops/bottoms are evident on the daily timeframe near current price. The nearest support is the psychological 1.2700 level, followed by 1.2650 and 1.2600. Resistance lies at 1.2850 (a prior minor swing low), then the EMA 50 at 1.3075, and the EMA 200 at 1.3281. The RSI and MACD do not fully agree: the MACD is bearish, supporting the trend, but the oversold RSI suggests the trend may be exhausted in the short term. This divergence between momentum (MACD) and oscillator (RSI) creates a mixed signal, reducing the reliability of a pure trend-following entry.
 
-The RSI and MACD show a bearish confluence in terms of trend direction, but the RSI oversold condition (29.76) contradicts the bearish MACD (line below signal, negative histogram). This is a classic divergence between momentum and price extremes. The MACD histogram is still negative but flattening, which could precede a bullish crossover. The absence of RSI divergence reduces the conviction for a major reversal, but the oversold reading alone supports a counter-trend bounce.
-
-The single best trade setup is a contrarian BUY based on the Morning Star pattern and oversold RSI, targeting a mean reversion toward the EMA 50. The risk-reward is favorable at 2.06, with a stop loss placed below the recent swing low (1.27191, which is 75 pips below entry, matching ATR). Target 1 is the 1.29500 resistance, and Target 2 is the EMA 50 at 1.30886. The signal score remains 7/10 due to the strong reversal pattern and oversold condition, offset by the dominant downtrend.
+The single best trade setup is not a clear entry right now. A sell entry would be risky because the RSI is oversold and a bounce could stop out a short position prematurely. A buy entry would be counter-trend and unsupported by the MACD and EMA structure. The signal score of 7/10 appears inflated given the conflicting indicators; I revise it to 5/10. The prudent action is to wait for either a confirmed breakdown below 1.2700 with continued bearish momentum (MACD accelerating lower, RSI staying below 30) or a bullish reversal pattern (e.g., a double bottom or bullish engulfing) with RSI exiting oversold and MACD turning up.
 
 ---
 
 ## Invalidation
 
-A daily close below 1.27191 (the recent swing low) would invalidate this bullish reversal setup and confirm continued downtrend.
+This setup is invalidated if price breaks and closes below 1.2700 with increasing bearish volume, or if price rallies above 1.2850 and holds, confirming a short-term reversal.
 
 ---
 

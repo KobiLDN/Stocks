@@ -1,7 +1,7 @@
 # Last AI Analysis — USD/JPY
 
-**Date:** 2026-12-22
-**Generated:** 2026-12-22T20:40:19Z
+**Date:** 2026-12-23
+**Generated:** 2026-12-24T00:08:33Z
 **Model:** deepseek/deepseek-v4-flash
 
 ---
@@ -17,25 +17,25 @@
 | **Target 1** | N/A |
 | **Target 2** | N/A |
 | **Risk/Reward** | N/A |
-| **Score** | 5/10 confirmed |
-| **Support** | 161.2, 160.8, 159.916 |
-| **Resistance** | 162.0, 162.5, 163.0 |
+| **Score** | 4/10 |
+| **Support** | 161.08, 159.991, 158.805 |
+| **Resistance** | 162.5, 163.0, 164.0 |
 
 ---
 
 ## Analysis
 
-The EMA structure (50 above 200) and price well above both EMAs confirm a strong uptrend on the daily chart. However, the recent candlestick pattern — a Bearish Engulfing followed by a Hammer — suggests indecision and potential exhaustion near current levels. The price at 161.677 is testing a psychological round number (162.00) and prior resistance, which increases the risk of a pullback before further upside.  
+The trend is undeniably strong, with price at 161.842 well above both the EMA 50 (159.991) and EMA 200 (158.805), confirming a bullish structure. However, the price action over the last five candles shows a conflicting mix: a Bearish Engulfing pattern suggests selling pressure, followed by a Hammer (potential reversal) and then a Morning Star (bullish reversal). This sequence indicates indecision and a tug-of-war between bulls and bears near the current level, rather than a clean continuation pattern. No clear flags, triangles, or double tops/bottoms are evident on the daily chart from the given data, but the recent candlestick volatility hints at a possible consolidation zone forming.
 
-The RSI at 61.88 is neutral and does not show divergence, offering no clear directional edge. The MACD, however, is bearish with the line below the signal line and a negative histogram, indicating fading upward momentum. This divergence between the strong trend (EMAs) and weakening momentum (MACD) creates a conflicting signal. No clear chart patterns like flags or triangles are visible; the recent price action appears to be consolidating in a narrow range after a sharp rally.  
+The RSI at 63.29 is neutral and not overbought, leaving room for further upside, but it lacks bullish momentum confirmation. The MACD is bearish, with the line below the signal line and a negative histogram (-0.022551), which directly contradicts the strong uptrend. This bearish MACD divergence from price (price making higher highs while MACD lags) is a warning sign of potential trend exhaustion or a pullback. The signal score of 4/10 already reflects this mixed picture, and I see no reason to revise it upward.
 
-Given the mixed signals — strong trend vs. bearish MACD, and a Bearish Engulfing pattern — the risk of entering a long position near resistance is elevated. A short trade would counter the dominant uptrend and lacks confirmation from RSI or a clear reversal pattern. The best course is to wait for either a bullish breakout above 162.00 with renewed MACD bullish crossover, or a deeper pullback to the EMA 50 (159.916) for a higher-probability long entry.
+Given the conflicting signals—strong EMA trend vs. bearish MACD, mixed candlestick patterns, and neutral RSI—the prudent action is to wait. A long entry would risk buying into a potential top, while a short entry would fight the dominant uptrend. The best trade setup would be to wait for either a clear bullish continuation (e.g., price breaking above recent highs with MACD turning positive) or a confirmed bearish reversal (e.g., price closing below the EMA 50 with MACD accelerating lower). Until then, the risk/reward is unfavorable.
 
 ---
 
 ## Invalidation
 
-A daily close above 162.00 with a bullish MACD crossover would invalidate the wait stance and turn the bias to a buy.
+A decisive daily close above 162.500 with MACD crossing above the signal line would invalidate the wait stance and trigger a bullish setup; conversely, a close below 159.991 (EMA 50) would confirm bearish momentum and open a short opportunity.
 
 ---
 
