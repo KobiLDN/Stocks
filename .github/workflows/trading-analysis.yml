@@ -8,7 +8,8 @@ on:
   workflow_dispatch:
 
 concurrency:
-  group: trading-analysis
+  # main keeps one shared queue; a branch run (it commits to its own branch) must not hold it up
+  group: ${{ github.ref == 'refs/heads/main' && 'trading-analysis' || format('trading-analysis-{0}', github.ref) }}
   cancel-in-progress: false
 
 jobs:
@@ -115,10 +116,20 @@ jobs:
 
       - name: Commit trading analysis output
         working-directory: .
+        env:
+          TARGET: ${{ github.ref_name }}
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add trading/data/analysis-data*.js trading/data/last_analysis*.md trading/data/sims/topic*.txt trading/data/news-data.js trading/data/forecast-data.js
           git diff --cached --quiet || git commit -m "Trading: update AI analysis — $(date -u '+%Y-%m-%d %H:%M UTC')"
-          git pull --rebase origin main
-          git push origin main
+          # main pushes to main; a branch run commits its output to its own branch (docs/WORKFLOW.md
+          # "Bot-code changes"). It used to push every run to main, whatever the branch (stock-desk I22).
+          pushed=false
+          for i in 1 2 3; do
+            git pull --rebase origin "$TARGET"
+            if git push origin "HEAD:$TARGET"; then pushed=true; break; fi
+            echo "Push attempt $i failed, retrying..."
+            sleep 10
+          done
+          $pushed || { echo "::error::Could not push to $TARGET"; exit 1; }
