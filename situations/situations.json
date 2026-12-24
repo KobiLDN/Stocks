@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 20:37",
+ "updated": "2026-12-24 07:48",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 52,
+ "count": 45,
  "situations": [
   {
    "ticker": "CRWV",
@@ -49,62 +49,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 54.86
-  },
-  {
-   "ticker": "COHR",
-   "type": "regulatory",
-   "source": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
-   "title": "Chip export bill poses risk to Coherent's optical supply chain",
-   "summary": "Coherent is flagged as most exposed to optical supply curbs in the pending export control legislation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bill becomes law",
-     "probability": 0.7,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Bill fails or is vetoed",
-     "probability": 0.3,
-     "move_pct": 25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -6.5,
-   "lean": "down",
-   "id": "COHR:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 249.8
-  },
-  {
-   "ticker": "KLAC",
-   "type": "regulatory",
-   "source": "KLA (KLAC) Is Facing New China Export Limits After Congress Passed 2026 Act",
-   "title": "KLA at Risk from New China Export Limits",
-   "summary": "KLA is directly exposed to China sales; the newly passed chip export bill awaits Trump's decision. A signature could cut revenue, a veto would bring relief.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Bill signed into law",
-     "probability": 0.85,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.15,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.15,
-   "expected_move": -6.2,
-   "lean": "down",
-   "id": "KLAC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 147.04
   },
   {
    "ticker": "ASTS",
@@ -252,34 +196,6 @@
    "price_at_flag": 92.37
   },
   {
-   "ticker": "MRNA",
-   "type": "regulatory",
-   "source": "Moderna (MRNA) Gets FDA Priority Review For Personalized Melanoma Vaccine",
-   "title": "FDA priority review for Moderna melanoma vaccine",
-   "summary": "Moderna and Merck received FDA priority review for their personalized mRNA melanoma vaccine (mRNA-4157). The regulatory decision on approval will determine market access for a key pipeline product; success could unlock major revenue, while a rejection would crater expectations.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FDA rejects or requires additional trial",
-     "probability": 0.6,
-     "move_pct": -20.0
-    },
-    {
-     "label": "FDA approves vaccine",
-     "probability": 0.4,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -4.0,
-   "lean": "down",
-   "id": "MRNA:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 246.15
-  },
-  {
    "ticker": "ARM",
    "type": "regulatory",
    "source": "AMD Sinks 8% as Chip Export Bill Clears House 331-0: “Most Sweeping Export Control Legislation in History”",
@@ -336,34 +252,6 @@
    "price_at_flag": 688.78
   },
   {
-   "ticker": "HOOD",
-   "type": "regulatory",
-   "source": null,
-   "title": "Robinhood faces Supreme Court test over event contracts",
-   "summary": "Kalshi's Supreme Court case could impact Robinhood's $173M event-contract line. A ruling against event contracts could force Robinhood to shut down that business.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Favorable ruling for event contracts",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Unfavorable ruling, contracts restricted",
-     "probability": 0.5,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -2.5,
-   "lean": "either way",
-   "id": "HOOD:regulatory",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 73.72
-  },
-  {
    "ticker": "MU",
    "type": "regulatory",
    "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
@@ -392,6 +280,39 @@
    "price_at_flag": 767.74
   },
   {
+   "ticker": "MRNA",
+   "type": "results",
+   "source": null,
+   "title": "Kidney Cancer Data Readout Expected Soon",
+   "summary": "Moderna and Merck are expected to release Phase 2 data for intismeran in kidney cancer around the turn of the year. A result close to melanoma's 42% risk reduction would help justify the high valuation; weak data could trigger a selloff.",
+   "key_date": "2027-01-15",
+   "outcomes": [
+    {
+     "label": "Strong efficacy data",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Moderate or mixed data",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Weak or negative data",
+     "probability": 0.2,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -2.0,
+   "lean": "down",
+   "id": "MRNA:results",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 245.66
+  },
+  {
    "ticker": "AAOI",
    "type": "regulatory",
    "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
@@ -418,6 +339,34 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
    "price_at_flag": 30.66
+  },
+  {
+   "ticker": "MRNA",
+   "type": "regulatory",
+   "source": null,
+   "title": "FDA Priority Review for Personalized Cancer Vaccine",
+   "summary": "FDA accepted Moderna's melanoma vaccine filing with priority review; decision due June 28, 2027. Approval would open a major new revenue stream, but the stock already surged 745% YTD on this and other data, making the valuation stretched.",
+   "key_date": "2027-06-28",
+   "outcomes": [
+    {
+     "label": "FDA approval",
+     "probability": 0.7,
+     "move_pct": 10.0
+    },
+    {
+     "label": "FDA rejection or delay",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "MRNA:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 246.15
   },
   {
    "ticker": "CBK.DE",
@@ -453,37 +402,70 @@
    "price_at_flag": 35.4
   },
   {
-   "ticker": "LITE",
-   "type": "takeover",
-   "source": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
-   "title": "Lumentum acquisition by Marvell pending regulatory approval",
-   "summary": "Lumentum is being acquired by Marvell in an all-stock deal. FTC expected to issue Second Request; deal spread at 12%. Regulatory outcome and deal closure are key.",
-   "key_date": "2026-12-21",
+   "ticker": "KLAC",
+   "type": "regulatory",
+   "source": null,
+   "title": "Trump decision on chip export bill weighs on KLA",
+   "summary": "The chip export control bill passed Congress and awaits Trump's signature. KLA gets 98% of recent revenue growth from China, making it highly vulnerable to new restrictions.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Deal closes successfully",
-     "probability": 0.7,
+     "label": "Trump signs bill",
+     "probability": 0.4,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Trump vetoes or blocks bill",
+     "probability": 0.4,
      "move_pct": 10.0
     },
     {
-     "label": "Deal delayed but still on track",
+     "label": "Trump delays or modifies",
      "probability": 0.2,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.1,
-     "move_pct": -12.0
+     "move_pct": -3.0
     }
    ],
    "p_big": 0.8,
-   "p_up": 0.9,
-   "expected_move": 6.2,
-   "lean": "up",
-   "id": "LITE:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 691.19
+   "p_up": 0.4,
+   "expected_move": -1.4,
+   "lean": "down",
+   "id": "KLAC:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 147.04
+  },
+  {
+   "ticker": "COHR",
+   "type": "regulatory",
+   "source": null,
+   "title": "Trump decision on chip export bill impacts Coherent",
+   "summary": "The U.S. House passed a bill tightening advanced chip export oversight; President Trump has not decided whether to sign. Coherent is most exposed to potential Chinese retaliation and supply curbs.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Trump signs bill",
+     "probability": 0.4,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Trump vetoes or blocks bill",
+     "probability": 0.4,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Trump delays or modifies",
+     "probability": 0.2,
+     "move_pct": 0.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.4,
+   "expected_move": 0.0,
+   "lean": "down",
+   "id": "COHR:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 249.8
   },
   {
    "ticker": "IREN",
@@ -585,37 +567,37 @@
    "price_at_flag": 16.89
   },
   {
-   "ticker": "GM",
-   "type": "regulatory",
+   "ticker": "MRVL",
+   "type": "takeover",
    "source": null,
-   "title": "Chinese car ban bill awaits Trump's signature or veto",
-   "summary": "The Connected Vehicle Security Act, which would block Chinese-linked vehicles from the US market until 2042, has been sent to President Trump. His decision will directly impact GM's competitive position against Chinese automakers.",
-   "key_date": "2027-01-01",
+   "title": "China regulatory review of Marvell-Lumentum deal",
+   "summary": "Marvell's pending acquisition of Lumentum (LITE) is under Chinese regulatory review. Approval or denial could significantly impact Marvell's stock amid trade tensions.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Trump signs bill into law",
-     "probability": 0.65,
+     "label": "China approves deal",
+     "probability": 0.4,
      "move_pct": 10.0
     },
     {
-     "label": "Trump vetoes bill",
-     "probability": 0.2,
-     "move_pct": -5.0
+     "label": "China denies deal",
+     "probability": 0.3,
+     "move_pct": -12.0
     },
     {
-     "label": "Bill modified or delayed",
-     "probability": 0.15,
-     "move_pct": -2.0
+     "label": "Conditions or prolonged review",
+     "probability": 0.3,
+     "move_pct": -3.0
     }
    ],
-   "p_big": 0.65,
-   "p_up": 0.65,
-   "expected_move": 5.2,
-   "lean": "up",
-   "id": "GM:regulatory",
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -0.5,
+   "lean": "down",
+   "id": "MRVL:takeover",
    "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 91.09
+   "last_seen": "2026-12-24",
+   "price_at_flag": 175.2
   },
   {
    "ticker": "AMRZ.SW",
@@ -649,72 +631,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
    "price_at_flag": 45.69
-  },
-  {
-   "ticker": "MRNA",
-   "type": "results",
-   "source": null,
-   "title": "Moderna's 745% YTD surge ahead of key catalysts",
-   "summary": "Moderna is up 745% YTD, driven by pipeline and revenue hopes. With no major pending binary event, the stock is extremely extended. Any earnings miss or pipeline setback could trigger a sharp reversal.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mixed news, stock consolidates",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Positive pipeline or earnings beat",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Negative catalyst triggers selloff",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -6.5,
-   "lean": "down",
-   "id": "MRNA:results",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 245.66
-  },
-  {
-   "ticker": "APP",
-   "type": "takeover",
-   "source": "AppLovin (APP) Makes $1.5 Billion All Cash Offer For An Ad Tech Firm",
-   "title": "AppLovin makes $1.5B all-cash bid for ad tech firm",
-   "summary": "AppLovin has offered $1.5 billion in cash to acquire an ad technology company. The target's board has not yet decided; acceptance or rejection will affect AppLovin's growth strategy and stock price.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Target accepts bid",
-     "probability": 0.6,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Target rejects or higher bid appears",
-     "probability": 0.3,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Regulatory hurdles / deal delayed",
-     "probability": 0.1,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.6,
-   "expected_move": 4.3,
-   "lean": "up",
-   "id": "APP:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 497.93
   },
   {
    "ticker": "INTC",
@@ -976,6 +892,39 @@
    "price_at_flag": 47.37
   },
   {
+   "ticker": "ASML.AS",
+   "type": "regulatory",
+   "source": null,
+   "title": "US Export Control Bill Vote in House",
+   "summary": "The US Senate passed the Export Controls Modernization Act, including the MATCH Act, which could restrict ASML's ability to service and sell advanced chip equipment to China. The bill now goes to the House for a fast-track vote requiring a two-thirds majority. China accounts for ~20% of ASML's 2026 ",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Bill passes House, strict limits enacted",
+     "probability": 0.4,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Bill fails or is significantly watered down",
+     "probability": 0.35,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Bill passes but with delays or exemptions",
+     "probability": 0.25,
+     "move_pct": -3.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.35,
+   "expected_move": -2.8,
+   "lean": "down",
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 1340.76
+  },
+  {
    "ticker": "PEP",
    "type": "leadership",
    "source": "PepsiCo (PEP) Stock Could Trade At A Discount On Its 7% Slide",
@@ -1073,72 +1022,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 340.21
-  },
-  {
-   "ticker": "AXTI",
-   "type": "regulatory",
-   "source": null,
-   "title": "China gallium export ban suspension expiry on Jan 27, 2027",
-   "summary": "China's suspension of gallium export ban to US expires Jan 27, 2027. Decision to extend or reimpose could significantly impact AXTI's gallium supply for substrates. Stock already rallied on resumption.",
-   "key_date": "2027-01-27",
-   "outcomes": [
-    {
-     "label": "Suspension extended beyond Jan 27",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Ban reimposed on gallium exports",
-     "probability": 0.2,
-     "move_pct": -18.0
-    },
-    {
-     "label": "New restrictions on indium phosphide",
-     "probability": 0.1,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -2.6,
-   "lean": "up",
-   "id": "AXTI:regulatory",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 39.9
-  },
-  {
-   "ticker": "LITE",
-   "type": "legal",
-   "source": null,
-   "title": "Lumentum faces legal investigations over merger fairness",
-   "summary": "Lumentum is under legal investigation regarding the fairness of its proposed merger. The outcome could affect deal terms or completion.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Merger proceeds as planned",
-     "probability": 0.7,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Merger delayed or renegotiated",
-     "probability": 0.2,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Merger blocked",
-     "probability": 0.1,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -2.6,
-   "lean": "up",
-   "id": "LITE:legal",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 682.63
   },
   {
    "ticker": "DELL",
@@ -1261,62 +1144,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 381.41
-  },
-  {
-   "ticker": "BGEO.L",
-   "type": "takeover",
-   "source": "Lion Finance Group Targets Baltic Growth With €580 Million Citadele Bank Deal",
-   "title": "Lion Finance targets Citadele Bank acquisition",
-   "summary": "Lion Finance Group announced a €580 million bid for Citadele Bank to expand in the Baltics; the deal is pending regulatory and shareholder approvals.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal closes successfully",
-     "probability": 0.7,
-     "move_pct": 3.0
-    },
-    {
-     "label": "Deal fails or blocked",
-     "probability": 0.3,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -1.5,
-   "lean": "up",
-   "id": "BGEO.L:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 176.91
-  },
-  {
-   "ticker": "RIO.L",
-   "type": "legal",
-   "source": "Can Rio Tinto Group (LSE:RIO) Justify Its Price On Settlement Relief And India JV News?",
-   "title": "Rio Tinto class action settlement approval pending",
-   "summary": "Court decision on a class action settlement could remove legal uncertainty and affect financial provisions; approval would be positive, rejection could renew litigation risk.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Settlement approved",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Settlement rejected",
-     "probability": 0.3,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "RIO.L:legal",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 77.06
   },
   {
    "ticker": "LRCX",
@@ -1477,39 +1304,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 161.72
-  },
-  {
-   "ticker": "MRVL",
-   "type": "takeover",
-   "source": "Lumentum Soars 20% in a Week, Marvell Up 18%, as China Says Trump Is “Willing to Export More Chips”",
-   "title": "Marvell-Lumentum merger regulatory decision",
-   "summary": "FTC expected to issue Second Request for Marvell's acquisition of Lumentum; deal spread at 12%. Outcome of regulatory review could impact stock.",
-   "key_date": "2026-12-21",
-   "outcomes": [
-    {
-     "label": "FTC issues Second Request (expected)",
-     "probability": 0.75,
-     "move_pct": -1.0
-    },
-    {
-     "label": "FTC clears without Second Request",
-     "probability": 0.2,
-     "move_pct": 8.0
-    },
-    {
-     "label": "FTC blocks deal",
-     "probability": 0.05,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.05,
-   "p_up": 0.2,
-   "expected_move": 0.1,
-   "lean": "down",
-   "id": "MRVL:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-21",
-   "price_at_flag": 175.2
   },
   {
    "ticker": "NUE",

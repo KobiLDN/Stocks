@@ -3309,5 +3309,16 @@
 "p_up": 0.7,
 "expected_move": 2.0,
 "lean": "up"
+},
+{
+"id": "ASML.AS:regulatory",
+"date": "2026-12-24",
+"ticker": "ASML.AS",
+"type": "regulatory",
+"price_usd": 1340.76,
+"p_big": 0.4,
+"p_up": 0.35,
+"expected_move": -2.8,
+"lean": "down"
 }
 ]
