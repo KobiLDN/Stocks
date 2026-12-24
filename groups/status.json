@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-24 07:35",
+ "updated": "2026-12-24 15:35",
  "fx": {
-  "USD": 1.2771391868591309,
-  "EUR": 1.1944999694824219,
-  "JPY": 206.71400451660156,
-  "CHF": 1.1038299798965454,
-  "CAD": 1.8335000276565552,
-  "AUD": 1.9599800109863281,
-  "HKD": 10.005000114440918
+  "USD": 1.281164288520813,
+  "EUR": 1.1956000328063965,
+  "JPY": 207.42799377441406,
+  "CHF": 1.1043299436569214,
+  "CAD": 1.8351199626922607,
+  "AUD": 1.9617600440979004,
+  "HKD": 10.038999557495117
  },
  "groups": {
   "sp500": {
@@ -948,28 +948,28 @@
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-24T07:47:49Z",
+  "checked_at": "2026-12-24T15:39:43Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
   "soft": [
    {
-    "file": "markets/ftse100/prices-data.js",
-    "ticker": "PSH.L",
-    "check": "wild_move",
-    "detail": "1-day move -34.96%"
+    "file": "AI/prices-data.js",
+    "ticker": "BEPC",
+    "check": "behind",
+    "detail": "price from 2026-12-23, NYSE has 2026-12-24"
    },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "AES",
     "check": "behind",
-    "detail": "price from 2026-12-01, NYSE has 2026-12-23"
+    "detail": "price from 2026-12-01, NYSE has 2026-12-24"
    },
    {
     "file": "markets/sp500/prices-data.js",
     "ticker": "TECH",
     "check": "behind",
-    "detail": "price from 2026-12-02, NASDAQ has 2026-12-23"
+    "detail": "price from 2026-12-02, NASDAQ has 2026-12-24"
    },
    {
     "file": "groups/status.json",
