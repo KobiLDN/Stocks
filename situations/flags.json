@@ -3364,5 +3364,60 @@
 "p_up": 0.3,
 "expected_move": -5.0,
 "lean": "down"
+},
+{
+"id": "EBAY:activist",
+"date": "2026-12-24",
+"ticker": "EBAY",
+"type": "activist",
+"price_usd": 98.54,
+"p_big": 0.6,
+"p_up": 0.4,
+"expected_move": 2.0,
+"lean": "down"
+},
+{
+"id": "LITE:takeover",
+"date": "2026-12-24",
+"ticker": "LITE",
+"type": "takeover",
+"price_usd": 632.33,
+"p_big": 0.9,
+"p_up": 0.6,
+"expected_move": 0.4,
+"lean": "up"
+},
+{
+"id": "HOOD:leadership",
+"date": "2026-12-24",
+"ticker": "HOOD",
+"type": "leadership",
+"price_usd": 76.64,
+"p_big": 0.4,
+"p_up": 0.4,
+"expected_move": 1.0,
+"lean": "down"
+},
+{
+"id": "APP:takeover",
+"date": "2026-12-24",
+"ticker": "APP",
+"type": "takeover",
+"price_usd": 505.65,
+"p_big": 0.3,
+"p_up": 0.7,
+"expected_move": 0.5,
+"lean": "up"
+},
+{
+"id": "KTOS:regulatory",
+"date": "2026-12-24",
+"ticker": "KTOS",
+"type": "regulatory",
+"price_usd": 33.6,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": 5.0,
+"lean": "up"
 }
 ]

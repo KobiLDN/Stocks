@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 15:40",
+ "updated": "2026-12-24 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 49,
+ "count": 54,
  "situations": [
   {
    "ticker": "CRWV",
@@ -84,6 +84,34 @@
    "price_at_flag": 16.89
   },
   {
+   "ticker": "KLAC",
+   "type": "regulatory",
+   "source": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?",
+   "title": "Chip bill veto decision pending for KLA",
+   "summary": "KLA faces new China export limits if the bill is signed; 34% of Q1 FY27 sales came from China. Trump's decision by Jan 1 will determine the severity of restrictions.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Trump signs bill into law",
+     "probability": 0.85,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Trump vetoes the bill",
+     "probability": 0.15,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.15,
+   "expected_move": -6.2,
+   "lean": "down",
+   "id": "KLAC:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 147.04
+  },
+  {
    "ticker": "ASTS",
    "type": "regulatory",
    "source": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
@@ -145,32 +173,32 @@
    "price_at_flag": 60.82
   },
   {
-   "ticker": "AMAT",
+   "ticker": "KTOS",
    "type": "regulatory",
-   "source": "What Could New Export Rules Mean For Applied Materials (AMAT)?",
-   "title": "Chip export bill threatens Applied Materials' China sales",
-   "summary": "The pending export control legislation could severely limit AMAT's equipment sales to China, a key market.",
+   "source": "Can Kratos Defense's $200M Funding Expand Its Hypersonic Programs?",
+   "title": "Kratos Defense $200M funding for hypersonic programs",
+   "summary": "Kratos is seeking $200M in funding to expand its hypersonic programs. The outcome of this funding effort is unresolved and could significantly impact the company's growth trajectory.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bill becomes law",
-     "probability": 0.7,
-     "move_pct": -15.0
+     "label": "Funding secured",
+     "probability": 0.6,
+     "move_pct": 15.0
     },
     {
-     "label": "Bill fails or is vetoed",
-     "probability": 0.3,
-     "move_pct": 18.0
+     "label": "Funding delayed or denied",
+     "probability": 0.4,
+     "move_pct": -10.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -5.1,
-   "lean": "down",
-   "id": "AMAT:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 291.82
+   "p_up": 0.6,
+   "expected_move": 5.0,
+   "lean": "up",
+   "id": "KTOS:regulatory",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 33.6
   },
   {
    "ticker": "WDC",
@@ -290,6 +318,34 @@
    "price_at_flag": 688.78
   },
   {
+   "ticker": "LRCX",
+   "type": "regulatory",
+   "source": "Mizuho Cuts Lam Research Stock Target to $275 as U.S. Chip Tool Bill Awaits Signature",
+   "title": "U.S. Chip Tool Bill Awaits Presidential Signature",
+   "summary": "A bill to fund U.S. chip tool manufacturing has passed Congress and awaits the President's signature. Lam Research, as a key chip equipment maker, could see significant moves depending on the outcome.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill signed into law",
+     "probability": 0.7,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bill vetoed or not signed",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 2.5,
+   "lean": "up",
+   "id": "LRCX:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 175.75
+  },
+  {
    "ticker": "MU",
    "type": "regulatory",
    "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
@@ -349,34 +405,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-24",
    "price_at_flag": 245.66
-  },
-  {
-   "ticker": "AAOI",
-   "type": "regulatory",
-   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
-   "title": "US chip export bill signing decision",
-   "summary": "President Trump must decide whether to sign or veto the newly passed chip export control legislation; his decision will impact AAOI's China-dependent business.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bill signed into law",
-     "probability": 0.6,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Bill vetoed or not signed",
-     "probability": 0.4,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "AAOI:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 30.66
   },
   {
    "ticker": "MRNA",
@@ -440,70 +468,37 @@
    "price_at_flag": 35.4
   },
   {
-   "ticker": "KLAC",
-   "type": "regulatory",
-   "source": null,
-   "title": "Trump decision on chip export bill weighs on KLA",
-   "summary": "The chip export control bill passed Congress and awaits Trump's signature. KLA gets 98% of recent revenue growth from China, making it highly vulnerable to new restrictions.",
+   "ticker": "LITE",
+   "type": "takeover",
+   "source": "Lumentum Is Up 71% This Year, but a China Review Clouds Its Pending Takeover. What Will It Take to Get LITE Stock to $700?",
+   "title": "Marvell's acquisition of Lumentum pending China clearance",
+   "summary": "The MRVL-LITE deal requires Chinese regulatory approval. Risk of rejection or delay, which would hurt LITE stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Trump signs bill",
-     "probability": 0.4,
-     "move_pct": -12.0
+     "label": "Deal approved",
+     "probability": 0.6,
+     "move_pct": 10.7
     },
     {
-     "label": "Trump vetoes or blocks bill",
-     "probability": 0.4,
-     "move_pct": 10.0
+     "label": "Deal blocked",
+     "probability": 0.3,
+     "move_pct": -20.0
     },
     {
-     "label": "Trump delays or modifies",
-     "probability": 0.2,
-     "move_pct": -3.0
+     "label": "Extended delay, no change",
+     "probability": 0.1,
+     "move_pct": 0.0
     }
    ],
-   "p_big": 0.8,
-   "p_up": 0.4,
-   "expected_move": -1.4,
-   "lean": "down",
-   "id": "KLAC:regulatory",
-   "first_flagged": "2026-12-22",
+   "p_big": 0.9,
+   "p_up": 0.6,
+   "expected_move": 0.4,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-24",
    "last_seen": "2026-12-24",
-   "price_at_flag": 147.04
-  },
-  {
-   "ticker": "LRCX",
-   "type": "regulatory",
-   "source": null,
-   "title": "U.S. chip tool bill awaiting signature",
-   "summary": "Mizuho cut Lam Research's target citing a U.S. chip tool bill that awaits the President's signature. The bill's enactment and its impact on export controls and Lam's revenue are unresolved, with potential for significant moves.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bill signed, favorable terms",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Bill signed, restrictive terms",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Bill not signed or delayed",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "LRCX:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 175.75
+   "price_at_flag": 632.33
   },
   {
    "ticker": "COHR",
@@ -640,30 +635,30 @@
   {
    "ticker": "AMRZ.SW",
    "type": "activist",
-   "source": null,
+   "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
    "title": "Elliott Management pushes for change at Amrize",
-   "summary": "Elliott Management has taken a significant stake in Amrize, arguing the stock undervalues its cement business. The activist investor is likely to push for a breakup or strategic shift, but no specific demands or timeline have been announced. The outcome depends on management engagement and sharehold",
+   "summary": "Elliott reveals stake, argues cement business is undervalued. Activist pressure could lead to spin-off, sale, or strategic shift.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Elliott pushes for breakup/spin-off",
+     "label": "Activist success (spin-off/sale)",
      "probability": 0.4,
      "move_pct": 15.0
     },
     {
-     "label": "Elliott engages management, moderate changes",
-     "probability": 0.35,
-     "move_pct": 5.0
+     "label": "No major change",
+     "probability": 0.4,
+     "move_pct": -5.0
     },
     {
-     "label": "Elliott exits or fails to effect change",
-     "probability": 0.25,
-     "move_pct": -10.0
+     "label": "Takeover bid emerges",
+     "probability": 0.2,
+     "move_pct": 30.0
     }
    ],
-   "p_big": 0.65,
-   "p_up": 0.75,
-   "expected_move": 5.2,
+   "p_big": 0.6,
+   "p_up": 0.6,
+   "expected_move": 10.0,
    "lean": "up",
    "id": "AMRZ.SW:activist",
    "first_flagged": "2026-12-23",
@@ -697,6 +692,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 59.2
+  },
+  {
+   "ticker": "EBAY",
+   "type": "activist",
+   "source": "Erste Downgrades eBay Stock as GameStop's 9.9% Stake Adds Risk",
+   "title": "GameStop's 9.9% stake in eBay",
+   "summary": "GameStop disclosed a 9.9% stake in eBay, raising activist pressure risks. eBay's strategic direction and valuation could be influenced.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "GameStop pushes for changes",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "GameStop remains passive",
+     "probability": 0.4,
+     "move_pct": 0.0
+    },
+    {
+     "label": "GameStop exits stake",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.4,
+   "expected_move": 2.0,
+   "lean": "down",
+   "id": "EBAY:activist",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 98.54
   },
   {
    "ticker": "EBAY",
@@ -798,6 +826,39 @@
    "price_at_flag": 8.86
   },
   {
+   "ticker": "AAOI",
+   "type": "regulatory",
+   "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
+   "title": "US-China chip export rules could tighten",
+   "summary": "Pending US legislation or regulatory action on chip exports to China threatens photonics stocks like AAOI. Outcome of policy debate is unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate restrictions",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strict restrictions imposed",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Relaxed or no new curbs",
+     "probability": 0.2,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.2,
+   "expected_move": -5.5,
+   "lean": "down",
+   "id": "AAOI:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 30.66
+  },
+  {
    "ticker": "INTC",
    "type": "product",
    "source": null,
@@ -864,6 +925,39 @@
    "price_at_flag": 25.52
   },
   {
+   "ticker": "ASML.AS",
+   "type": "regulatory",
+   "source": "US-China Trade Truce Faces Chip Export Control Pushback",
+   "title": "US chip export controls threaten ASML sales",
+   "summary": "Potential new US laws or stricter export rules for chip equipment to China could hit ASML, which derives 23% of sales from China.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Current stance maintained",
+     "probability": 0.5,
+     "move_pct": 0.0
+    },
+    {
+     "label": "Strict controls enacted",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Controls relaxed",
+     "probability": 0.2,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.2,
+   "expected_move": -2.5,
+   "lean": "down",
+   "id": "ASML.AS:regulatory",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 1340.76
+  },
+  {
    "ticker": "SRPT",
    "type": "leadership",
    "source": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
@@ -895,39 +989,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
    "price_at_flag": 13.56
-  },
-  {
-   "ticker": "ASML.AS",
-   "type": "regulatory",
-   "source": null,
-   "title": "US Export Control Bill Vote in House",
-   "summary": "The US Senate passed the Export Controls Modernization Act, including the MATCH Act, which could restrict ASML's ability to service and sell advanced chip equipment to China. The bill now goes to the House for a fast-track vote requiring a two-thirds majority. China accounts for ~20% of ASML's 2026 ",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Bill passes House, strict limits enacted",
-     "probability": 0.4,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Bill fails or is significantly watered down",
-     "probability": 0.35,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Bill passes but with delays or exemptions",
-     "probability": 0.25,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.35,
-   "expected_move": -2.8,
-   "lean": "down",
-   "id": "ASML.AS:regulatory",
-   "first_flagged": "2026-12-24",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 1340.76
   },
   {
    "ticker": "PEP",
@@ -963,37 +1024,32 @@
    "price_at_flag": 136.83
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": null,
-   "title": "Imperial Brands board conditionally backs £30.2bn offer",
-   "summary": "Altria and Japan Tobacco's final £40/share offer has been conditionally recommended by Imperial Brands' board, but final terms on regulatory commitments and employee treatment are still being negotiated. The PUSU deadline is Jan 15, 2027, and there is no certainty a firm offer will be made.",
-   "key_date": "2027-01-15",
+   "ticker": "HOOD",
+   "type": "leadership",
+   "source": "Robinhood chief executive lands potential $17 billion pay package",
+   "title": "Robinhood CEO's $17 billion pay package vote",
+   "summary": "Shareholders will vote on a massive performance-based pay package for CEO Vlad Tenev requiring HOOD stock to reach $834. The outcome is unresolved and could significantly impact investor sentiment.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Firm offer accepted at £40",
-     "probability": 0.65,
-     "move_pct": 5.0
+     "label": "Pay package approved",
+     "probability": 0.6,
+     "move_pct": -5.0
     },
     {
-     "label": "Offer revised lower or delayed",
-     "probability": 0.2,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Bid fails / no firm offer",
-     "probability": 0.15,
-     "move_pct": -20.0
+     "label": "Pay package rejected",
+     "probability": 0.4,
+     "move_pct": 10.0
     }
    ],
-   "p_big": 0.35,
-   "p_up": 0.65,
-   "expected_move": -1.8,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "p_big": 0.4,
+   "p_up": 0.4,
+   "expected_move": 1.0,
+   "lean": "down",
+   "id": "HOOD:leadership",
+   "first_flagged": "2026-12-24",
    "last_seen": "2026-12-24",
-   "price_at_flag": 47.37
+   "price_at_flag": 76.64
   },
   {
    "ticker": "MTX.DE",
@@ -1184,6 +1240,34 @@
    "price_at_flag": 381.41
   },
   {
+   "ticker": "APP",
+   "type": "takeover",
+   "source": "AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal",
+   "title": "AppLovin's Criteo acquisition pending",
+   "summary": "AppLovin made a $1.5B all-cash offer for Criteo on Dec 16. The deal is not yet closed and faces integration risk. Shareholder vote and regulatory approvals are pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal completed successfully",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal blocked or fails",
+     "probability": 0.3,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": 0.5,
+   "lean": "up",
+   "id": "APP:takeover",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 505.65
+  },
+  {
    "ticker": "CBK.DE",
    "type": "takeover",
    "source": null,
@@ -1250,37 +1334,60 @@
    "price_at_flag": 87.62
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
+   "ticker": "IMB.L",
+   "type": "takeover",
    "source": null,
-   "title": "US MATCH Act China export curbs pending Trump signature",
-   "summary": "Congress passed the MATCH Act restricting ASML's less advanced chip tool sales and servicing in China. President Trump has not yet signed or vetoed it, and ASML plans to lobby for changes during the 150-day implementation window.",
-   "key_date": "2026-12-31",
+   "title": "Altria/Japan Tobacco £40 offer for Imperial Brands",
+   "summary": "Board conditionally backs final £40/share bid from Altria and Japan Tobacco, but firm offer and regulatory hurdles remain. Deadline extended to Jan 15.",
+   "key_date": "2027-01-15",
    "outcomes": [
     {
-     "label": "Trump signs, no major changes",
-     "probability": 0.5,
-     "move_pct": -5.0
+     "label": "Deal completed at £40",
+     "probability": 0.8,
+     "move_pct": 4.3
     },
     {
-     "label": "Trump vetoes or delays signing",
-     "probability": 0.25,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Signed but ASML wins servicing exemption",
-     "probability": 0.25,
-     "move_pct": 8.0
+     "label": "Deal fails or blocked",
+     "probability": 0.2,
+     "move_pct": -20.0
     }
    ],
-   "p_big": 0.25,
-   "p_up": 0.5,
-   "expected_move": 2.0,
-   "lean": "either way",
-   "id": "ASML:regulatory",
+   "p_big": 0.2,
+   "p_up": 0.8,
+   "expected_move": -0.6,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 47.37
+  },
+  {
+   "ticker": "AMAT",
+   "type": "regulatory",
+   "source": null,
+   "title": "Trump veto decision on chip export bill due Jan 1",
+   "summary": "President Trump has until Jan 1 to sign or veto the Export Controls Modernization Act, which tightens AI chip exports to China. AMAT gets 27% of sales from China, so the outcome could significantly impact its outlook.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Trump signs bill into law",
+     "probability": 0.85,
+     "move_pct": -8.0
+    },
+    {
+     "label": "Trump vetoes the bill",
+     "probability": 0.15,
+     "move_pct": 12.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.15,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "AMAT:regulatory",
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-24",
-   "price_at_flag": 1359.56
+   "price_at_flag": 291.82
   },
   {
    "ticker": "MRVL",
@@ -1309,6 +1416,34 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-23",
    "price_at_flag": 159.99
+  },
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "Trump to decide on chip export bill by Jan 1",
+   "summary": "The Export Controls Modernization Act, passed unanimously, awaits Trump's signature or veto. ASML has ~20% China sales and the bill could restrict equipment exports, making the decision critical.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Trump signs bill into law",
+     "probability": 0.85,
+     "move_pct": -7.0
+    },
+    {
+     "label": "Trump vetoes the bill",
+     "probability": 0.15,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.15,
+   "p_up": 0.15,
+   "expected_move": -4.5,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 1359.56
   },
   {
    "ticker": "REGN",
