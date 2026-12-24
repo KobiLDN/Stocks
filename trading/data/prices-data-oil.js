@@ -1,9 +1,9 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-24T15:00:52Z",
+  "generated": "2026-12-24T19:38:00Z",
   "date": "2026-12-24",
-  "price": 136.09,
+  "price": 136.04,
   "atr": 4.15,
   "atr_pips": 4,
   "pip_label": "pts",
@@ -12,10 +12,10 @@ window.PRICES_DATA_OIL = {
   "decimals": 2,
   "ema50": 140.87,
   "ema200": 130.08,
-  "rsi": 46.93,
-  "macd_line": -1.711311,
-  "macd_signal": -2.675627,
-  "macd_hist": 0.964316,
+  "rsi": 46.87,
+  "macd_line": -1.715915,
+  "macd_signal": -2.676675,
+  "macd_hist": 0.960761,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -30,6 +30,12 @@ window.PRICES_DATA_OIL = {
       "name": "Doji",
       "signal": "INDECISION",
       "strength": 2
+    },
+    {
+      "date": "2026-12-24",
+      "name": "Inverted Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
   "score": 3,
@@ -726,14 +732,14 @@ window.PRICES_DATA_OIL = {
       "open": 137.45,
       "high": 138.03,
       "low": 136.19,
-      "close": 137.47
+      "close": 137.46
     },
     {
       "date": "2026-12-24",
-      "open": 135.73,
-      "high": 136.33,
-      "low": 135.71,
-      "close": 136.09
+      "open": 135.77,
+      "high": 137.22,
+      "low": 135.69,
+      "close": 136.04
     }
   ],
   "history": [
@@ -1994,12 +2000,12 @@ window.PRICES_DATA_OIL = {
     ],
     [
       "2026-12-23",
-      137.47,
+      137.46,
       4.33
     ],
     [
       "2026-12-24",
-      136.09,
+      136.04,
       4.15
     ]
   ]
