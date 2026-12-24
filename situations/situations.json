@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 07:48",
+ "updated": "2026-12-24 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 45,
+ "count": 49,
  "situations": [
   {
    "ticker": "CRWV",
@@ -49,6 +49,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 54.86
+  },
+  {
+   "ticker": "LEGN",
+   "type": "regulatory",
+   "source": "LEGN Stock Eyes Worst Day In Over A Month As Carvykti Faces New Competitor From Gilead: Analyst Terms It ‘Worst-Case Scenario’",
+   "title": "Gilead's Zenddmya approved, threat to Carvykti",
+   "summary": "FDA approved Gilead's multiple myeloma cell therapy Zenddmya, a direct competitor to Legend's Carvykti. The unresolved event is how quickly Zenddmya gains market share and whether Legend's sales guidance is cut.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Zenddmya takes moderate share",
+     "probability": 0.5,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Zenddmya fails to gain traction",
+     "probability": 0.25,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Zenddmya rapidly dominates",
+     "probability": 0.25,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.25,
+   "expected_move": -7.5,
+   "lean": "down",
+   "id": "LEGN:regulatory",
+   "first_flagged": "2026-12-22",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 16.89
   },
   {
    "ticker": "ASTS",
@@ -226,29 +259,34 @@
   {
    "ticker": "LITE",
    "type": "regulatory",
-   "source": "China Risk Hangs Over MRVL-LITE Deal, Says Rosenblatt — Flags COHR As Most Exposed To Optical Supply Curbs",
-   "title": "Chinese antitrust decision on Marvell-Lumentum deal",
-   "summary": "The pending acquisition of Lumentum by Marvell requires Chinese regulatory approval. Risk of denial or long delay hangs over the stock, as flagged by Rosenblatt. A clear decision could move shares sharply toward deal terms or pre-bid levels.",
+   "source": null,
+   "title": "China review clouds Lumentum's pending takeover",
+   "summary": "Lumentum's pending takeover (likely of Coherent or another optical firm) faces a China regulatory review that could block or delay the deal. The outcome is uncertain and could significantly impact LITE stock, which has already fallen on the news.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Chinese regulator approves deal",
-     "probability": 0.7,
-     "move_pct": 15.0
+     "label": "China approves deal without conditions",
+     "probability": 0.5,
+     "move_pct": 10.0
     },
     {
-     "label": "Deal blocked or materially delayed",
+     "label": "China imposes conditions or delays",
      "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "China blocks deal",
+     "probability": 0.2,
      "move_pct": -25.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 3.0,
-   "lean": "up",
+   "p_up": 0.5,
+   "expected_move": -3.0,
+   "lean": "either way",
    "id": "LITE:regulatory",
    "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "price_at_flag": 688.78
   },
   {
@@ -435,6 +473,39 @@
    "price_at_flag": 147.04
   },
   {
+   "ticker": "LRCX",
+   "type": "regulatory",
+   "source": null,
+   "title": "U.S. chip tool bill awaiting signature",
+   "summary": "Mizuho cut Lam Research's target citing a U.S. chip tool bill that awaits the President's signature. The bill's enactment and its impact on export controls and Lam's revenue are unresolved, with potential for significant moves.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bill signed, favorable terms",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bill signed, restrictive terms",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Bill not signed or delayed",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "LRCX:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 175.75
+  },
+  {
    "ticker": "COHR",
    "type": "regulatory",
    "source": null,
@@ -468,6 +539,39 @@
    "price_at_flag": 249.8
   },
   {
+   "ticker": "BMY",
+   "type": "results",
+   "source": "Bristol-Myers Squibb Stock Plunged on Stroke Drug Results. A High Dividend Yield Means You Should Look at BMY Anyways.",
+   "title": "Milvexian atrial fibrillation results due Q1 2027",
+   "summary": "Phase 3 results for milvexian in atrial fibrillation are expected in Q1 2027. After a disappointing stroke trial, this readout is critical for the drug's future and could significantly impact BMY's stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Negative or safety issues",
+     "probability": 0.4,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Positive efficacy and safety",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Mixed or inconclusive",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.3,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "BMY:results",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 56.1
+  },
+  {
    "ticker": "IREN",
    "type": "regulatory",
    "source": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
@@ -499,72 +603,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 13.5
-  },
-  {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "Congress Sends the Match Act to Trump by a Veto-Proof Margin. That’s Bad News for ASML’s China Sales",
-   "title": "MATCH Act threatens ASML's China sales",
-   "summary": "The MATCH Act, sent to Trump with veto-proof margin, could restrict ASML's chip equipment sales to China, a key growth driver. Trump's skepticism adds uncertainty.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Act signed into law, strict curbs",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Act vetoed or watered down",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Uncertainty drags on, no decision",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -4.5,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 1359.56
-  },
-  {
-   "ticker": "LEGN",
-   "type": "regulatory",
-   "source": "Legend Biotech plunges after FDA approves rival Gilead’s Arcellx-developed therapy",
-   "title": "FDA approves rival therapy, threatening Carvykti sales",
-   "summary": "FDA approved Gilead's Arcellx-developed therapy, a direct competitor to Legend's Carvykti. The impact on Legend's market share and revenue is pending further data and uptake.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Rival therapy gains significant market share",
-     "probability": 0.4,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Carvykti maintains dominance despite competition",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Mixed early uptake, uncertainty persists",
-     "probability": 0.3,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -3.6,
-   "lean": "down",
-   "id": "LEGN:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 16.89
   },
   {
    "ticker": "MRVL",
@@ -602,34 +640,34 @@
   {
    "ticker": "AMRZ.SW",
    "type": "activist",
-   "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
-   "title": "Elliott Management takes stake in Amrize",
-   "summary": "Elliott Management has disclosed a significant stake and believes the cement business is undervalued; potential activist push for spin-off or sale.",
+   "source": null,
+   "title": "Elliott Management pushes for change at Amrize",
+   "summary": "Elliott Management has taken a significant stake in Amrize, arguing the stock undervalues its cement business. The activist investor is likely to push for a breakup or strategic shift, but no specific demands or timeline have been announced. The outcome depends on management engagement and sharehold",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Successful activism (spin-off/sale)",
+     "label": "Elliott pushes for breakup/spin-off",
      "probability": 0.4,
-     "move_pct": 20.0
+     "move_pct": 15.0
     },
     {
-     "label": "Partial success or prolonged engagement",
-     "probability": 0.4,
+     "label": "Elliott engages management, moderate changes",
+     "probability": 0.35,
      "move_pct": 5.0
     },
     {
-     "label": "Activism fails, stock reverts",
-     "probability": 0.2,
+     "label": "Elliott exits or fails to effect change",
+     "probability": 0.25,
      "move_pct": -10.0
     }
    ],
-   "p_big": 0.6,
-   "p_up": 0.8,
-   "expected_move": 8.0,
+   "p_big": 0.65,
+   "p_up": 0.75,
+   "expected_move": 5.2,
    "lean": "up",
    "id": "AMRZ.SW:activist",
    "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
+   "last_seen": "2026-12-24",
    "price_at_flag": 45.69
   },
   {
@@ -760,6 +798,39 @@
    "price_at_flag": 8.86
   },
   {
+   "ticker": "INTC",
+   "type": "product",
+   "source": null,
+   "title": "Intel D270 GPU and Chinese chip orders",
+   "summary": "Intel's upcoming D270 GPU for AI inference and reports of Chinese tech giants committing to buy over 2 million of Intel's new chips are pending. The D270's success and the Chinese orders' finalization are unresolved, with significant revenue implications.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed reception, partial orders",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "D270 succeeds, Chinese orders confirmed",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "D270 fails, Chinese orders fall through",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 5.5,
+   "lean": "up",
+   "id": "INTC:product",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 59.2
+  },
+  {
    "ticker": "SMCI",
    "type": "product",
    "source": null,
@@ -793,39 +864,6 @@
    "price_at_flag": 25.52
   },
   {
-   "ticker": "INTC",
-   "type": "product",
-   "source": null,
-   "title": "Potential $22B Intel AI chip deal with Tencent/Alibaba",
-   "summary": "Reports of a potential $22 billion deal for Intel to supply AI chips to Tencent and Alibaba are unresolved. If confirmed, it would be a massive revenue win; if denied or delayed, it could disappoint.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No confirmation, speculation fades",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Deal denied or falls through",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Deal confirmed and announced",
-     "probability": 0.2,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.2,
-   "expected_move": -3.0,
-   "lean": "down",
-   "id": "INTC:product",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 59.2
-  },
-  {
    "ticker": "SRPT",
    "type": "leadership",
    "source": "FDA unveils new way to speed drug trials; Sarepta streamlines leadership team",
@@ -857,39 +895,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-23",
    "price_at_flag": 13.56
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands stock surges as Altria, Japan Tobacco raise bid to $40 billion",
-   "title": "Altria/Japan Tobacco final bid for Imperial Brands",
-   "summary": "Altria and Japan Tobacco have submitted a final £31bn bid for Imperial Brands; the board's decision and potential competing bids are unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal accepted at current offer",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Deal fails (rejected or blocked)",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Higher bid emerges",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.7,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 47.37
   },
   {
    "ticker": "ASML.AS",
@@ -956,6 +961,39 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-22",
    "price_at_flag": 136.83
+  },
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Imperial Brands board conditionally backs £30.2bn offer",
+   "summary": "Altria and Japan Tobacco's final £40/share offer has been conditionally recommended by Imperial Brands' board, but final terms on regulatory commitments and employee treatment are still being negotiated. The PUSU deadline is Jan 15, 2027, and there is no certainty a firm offer will be made.",
+   "key_date": "2027-01-15",
+   "outcomes": [
+    {
+     "label": "Firm offer accepted at £40",
+     "probability": 0.65,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Offer revised lower or delayed",
+     "probability": 0.2,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Bid fails / no firm offer",
+     "probability": 0.15,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.35,
+   "p_up": 0.65,
+   "expected_move": -1.8,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "MTX.DE",
@@ -1146,37 +1184,103 @@
    "price_at_flag": 381.41
   },
   {
-   "ticker": "LRCX",
-   "type": "regulatory",
-   "source": "Mizuho Cuts Lam Research Stock Target to $275 as U.S. Chip Tool Bill Awaits Signature",
-   "title": "U.S. Chip Tool Bill Awaits Signature",
-   "summary": "A bill affecting semiconductor equipment exports and funding is awaiting presidential signature, which could impact Lam Research's sales and outlook.",
+   "ticker": "CBK.DE",
+   "type": "takeover",
+   "source": null,
+   "title": "UniCredit takeover of Commerzbank nearing completion",
+   "summary": "UniCredit now holds 50.05% voting rights and Commerzbank's top management has agreed to step aside, but key structural decisions (e.g., folding HypoVereinsbank) require 75%+ shareholder approval, and a German law change in Q1 2027 could add new thresholds. The deal's final terms and regulatory outco",
+   "key_date": "2027-02-04",
+   "outcomes": [
+    {
+     "label": "Deal completed on current terms",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Regulatory hurdles delay or alter deal",
+     "probability": 0.2,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Deal collapses or major renegotiation",
+     "probability": 0.1,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -0.5,
+   "lean": "up",
+   "id": "CBK.DE:takeover",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 35.87
+  },
+  {
+   "ticker": "UCG.MI",
+   "type": "takeover",
+   "source": "Commerzbank CEO to step down amid takeover by UniCredit",
+   "title": "UniCredit's Commerzbank takeover after CEO exit",
+   "summary": "Commerzbank's CEO stepped down amid UniCredit's takeover bid. The unresolved event is whether UniCredit will succeed in acquiring Commerzbank and on what terms.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bill signed with restrictive export controls",
-     "probability": 0.6,
-     "move_pct": -8.0
+     "label": "Friendly takeover agreed",
+     "probability": 0.5,
+     "move_pct": 5.0
     },
     {
-     "label": "Bill signed with favorable provisions",
+     "label": "Hostile bid fails or blocked",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Extended negotiation with higher bid",
      "probability": 0.2,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -0.1,
+   "lean": "up",
+   "id": "UCG.MI:takeover",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 87.62
+  },
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "US MATCH Act China export curbs pending Trump signature",
+   "summary": "Congress passed the MATCH Act restricting ASML's less advanced chip tool sales and servicing in China. President Trump has not yet signed or vetoed it, and ASML plans to lobby for changes during the 150-day implementation window.",
+   "key_date": "2026-12-31",
+   "outcomes": [
+    {
+     "label": "Trump signs, no major changes",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Trump vetoes or delays signing",
+     "probability": 0.25,
      "move_pct": 10.0
     },
     {
-     "label": "Bill vetoed or delayed",
-     "probability": 0.2,
-     "move_pct": 5.0
+     "label": "Signed but ASML wins servicing exemption",
+     "probability": 0.25,
+     "move_pct": 8.0
     }
    ],
-   "p_big": 0.2,
-   "p_up": 0.4,
-   "expected_move": -1.8,
-   "lean": "down",
-   "id": "LRCX:regulatory",
+   "p_big": 0.25,
+   "p_up": 0.5,
+   "expected_move": 2.0,
+   "lean": "either way",
+   "id": "ASML:regulatory",
    "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-23",
-   "price_at_flag": 175.75
+   "last_seen": "2026-12-24",
+   "price_at_flag": 1359.56
   },
   {
    "ticker": "MRVL",
@@ -1365,6 +1469,39 @@
    "first_flagged": "2026-12-18",
    "last_seen": "2026-12-23",
    "price_at_flag": 136.47
+  },
+  {
+   "ticker": "BATS.L",
+   "type": "takeover",
+   "source": null,
+   "title": "Imperial Brands bid by Altria and Japan Tobacco",
+   "summary": "Altria and Japan Tobacco have raised their bid for Imperial Brands to about £29 billion. The outcome of this takeover attempt is unresolved; if successful, it could reshape the tobacco industry and affect BAT's competitive position.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid succeeds, Imperial acquired",
+     "probability": 0.6,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Bid fails, Imperial remains independent",
+     "probability": 0.3,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.1,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.4,
+   "expected_move": -1.3,
+   "lean": "down",
+   "id": "BATS.L:takeover",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-24",
+   "price_at_flag": 57.91
   },
   {
    "ticker": "NOVN.SW",
