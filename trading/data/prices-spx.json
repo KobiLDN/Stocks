@@ -1,22 +1,22 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-23T19:40:24Z",
+  "generated": "2026-12-24T01:41:31Z",
   "date": "2026-12-23",
-  "price": 732.78,
-  "atr": 12.21,
+  "price": 734.44,
+  "atr": 12.33,
   "atr_pips": 12,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.31,
-  "ema200": 731.66,
-  "rsi": 53.64,
-  "macd_line": -3.955693,
-  "macd_signal": -7.608187,
-  "macd_hist": 3.652494,
-  "trend": "NEUTRAL",
+  "ema50": 734.37,
+  "ema200": 731.68,
+  "rsi": 54.34,
+  "macd_line": -3.823272,
+  "macd_signal": -7.581703,
+  "macd_hist": 3.758431,
+  "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
     {
@@ -736,10 +736,10 @@
     },
     {
       "date": "2026-12-23",
-      "open": 728.48,
-      "high": 733.06,
-      "low": 726.94,
-      "close": 732.78
+      "open": 728.51,
+      "high": 734.81,
+      "low": 726.95,
+      "close": 734.44
     }
   ],
   "history": [
@@ -2005,8 +2005,8 @@
     ],
     [
       "2026-12-23",
-      732.78,
-      12.21
+      734.44,
+      12.33
     ]
   ]
 }

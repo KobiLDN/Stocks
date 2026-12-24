@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-23 19:40 UTC",
-  "cot_updated": "2026-12-16",
+  "generated": "2026-12-24 01:41 UTC",
+  "cot_updated": "2026-12-21",
   "sessions_utc": {
     "asia": {
       "label": "Asia",
@@ -40,14 +40,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "13874A",
       "cftc_type": "tff",
-      "price": 7425.0,
-      "prev_close": 7383.5,
-      "change_pts": 41.5,
-      "change_pct": 0.56,
-      "atr_14": 145.59,
-      "atr_usd": 7279.5,
-      "pdh": 7431.25,
-      "pdl": 7344.25,
+      "price": 7442.75,
+      "prev_close": 7441.5,
+      "change_pts": 1.25,
+      "change_pct": 0.02,
+      "atr_14": 139.05,
+      "atr_usd": 6952.5,
+      "pdh": 7455.0,
+      "pdl": 7353.75,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -63,25 +63,25 @@
           "bars": 6
         },
         "ny": {
-          "high": 7429.0,
+          "high": 7446.25,
           "low": 7366.5,
-          "range": 62.5,
+          "range": 79.75,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 285988,
-        "short": 462272,
-        "net": -176284,
-        "wow_change": -17907,
-        "other_net": 890877,
-        "open_interest": 2648405,
-        "cot_index_52w": 95.0,
+        "long": 136459,
+        "short": 512642,
+        "net": -376183,
+        "wow_change": -199899,
+        "other_net": 899685,
+        "open_interest": 1873642,
+        "cot_index_52w": 39.0,
         "weeks_sampled": 52,
-        "bias": "Crowded Long"
+        "bias": "Bearish"
       }
     },
     {
@@ -102,14 +102,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "13874A",
       "cftc_type": "tff",
-      "price": 7425.0,
-      "prev_close": 7383.5,
-      "change_pts": 41.5,
-      "change_pct": 0.56,
-      "atr_14": 145.59,
-      "atr_usd": 727.95,
-      "pdh": 7431.25,
-      "pdl": 7344.25,
+      "price": 7442.75,
+      "prev_close": 7441.5,
+      "change_pts": 1.25,
+      "change_pct": 0.02,
+      "atr_14": 139.05,
+      "atr_usd": 695.25,
+      "pdh": 7455.0,
+      "pdl": 7353.75,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -125,25 +125,25 @@
           "bars": 6
         },
         "ny": {
-          "high": 7429.0,
+          "high": 7446.25,
           "low": 7366.5,
-          "range": 62.5,
+          "range": 79.75,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 285988,
-        "short": 462272,
-        "net": -176284,
-        "wow_change": -17907,
-        "other_net": 890877,
-        "open_interest": 2648405,
-        "cot_index_52w": 95.0,
+        "long": 136459,
+        "short": 512642,
+        "net": -376183,
+        "wow_change": -199899,
+        "other_net": 899685,
+        "open_interest": 1873642,
+        "cot_index_52w": 39.0,
         "weeks_sampled": 52,
-        "bias": "Crowded Long"
+        "bias": "Bearish"
       }
     },
     {
@@ -164,14 +164,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "209742",
       "cftc_type": "tff",
-      "price": 28040.75,
-      "prev_close": 27814.5,
-      "change_pts": 226.25,
-      "change_pct": 0.81,
-      "atr_14": 765.97,
-      "atr_usd": 15319.4,
-      "pdh": 28278.0,
-      "pdl": 27577.75,
+      "price": 28103.0,
+      "prev_close": 28142.5,
+      "change_pts": -39.5,
+      "change_pct": -0.14,
+      "atr_14": 725.17,
+      "atr_usd": 14503.4,
+      "pdh": 28205.0,
+      "pdl": 27585.0,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -187,25 +187,25 @@
           "bars": 6
         },
         "ny": {
-          "high": 28057.5,
+          "high": 28165.75,
           "low": 27701.0,
-          "range": 356.5,
+          "range": 464.75,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 57598,
-        "short": 51032,
-        "net": 6566,
-        "wow_change": 9739,
-        "other_net": 71798,
-        "open_interest": 327560,
-        "cot_index_52w": 92.8,
+        "long": 48354,
+        "short": 58311,
+        "net": -9957,
+        "wow_change": -16523,
+        "other_net": 72801,
+        "open_interest": 259330,
+        "cot_index_52w": 76.8,
         "weeks_sampled": 52,
-        "bias": "Crowded Long"
+        "bias": "Bullish"
       }
     },
     {
@@ -226,14 +226,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "209742",
       "cftc_type": "tff",
-      "price": 28040.75,
-      "prev_close": 27814.5,
-      "change_pts": 226.25,
-      "change_pct": 0.81,
-      "atr_14": 765.97,
-      "atr_usd": 1531.94,
-      "pdh": 28278.0,
-      "pdl": 27577.75,
+      "price": 28103.0,
+      "prev_close": 28142.5,
+      "change_pts": -39.5,
+      "change_pct": -0.14,
+      "atr_14": 725.17,
+      "atr_usd": 1450.34,
+      "pdh": 28205.0,
+      "pdl": 27585.0,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -249,25 +249,25 @@
           "bars": 6
         },
         "ny": {
-          "high": 28057.5,
+          "high": 28165.75,
           "low": 27701.0,
-          "range": 356.5,
+          "range": 464.75,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 57598,
-        "short": 51032,
-        "net": 6566,
-        "wow_change": 9739,
-        "other_net": 71798,
-        "open_interest": 327560,
-        "cot_index_52w": 92.8,
+        "long": 48354,
+        "short": 58311,
+        "net": -9957,
+        "wow_change": -16523,
+        "other_net": 72801,
+        "open_interest": 259330,
+        "cot_index_52w": 76.8,
         "weeks_sampled": 52,
-        "bias": "Crowded Long"
+        "bias": "Bullish"
       }
     },
     {
@@ -288,14 +288,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "088691",
       "cftc_type": "disagg",
-      "price": 3622.7,
-      "prev_close": 3607.3,
-      "change_pts": 15.4,
-      "change_pct": 0.43,
-      "atr_14": 96.6,
-      "atr_usd": 9660.0,
-      "pdh": 3646.4,
-      "pdl": 3583.9,
+      "price": 3624.7,
+      "prev_close": 3618.6,
+      "change_pts": 6.1,
+      "change_pct": 0.17,
+      "atr_14": 87.39,
+      "atr_usd": 8739.0,
+      "pdh": 3642.2,
+      "pdl": 3581.6,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -311,23 +311,23 @@
           "bars": 6
         },
         "ny": {
-          "high": 3626.9,
+          "high": 3638.1,
           "low": 3581.6,
-          "range": 45.3,
+          "range": 56.5,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Managed Money",
         "other_label": "Producers/Merchants",
-        "long": 131231,
-        "short": 24321,
-        "net": 106910,
-        "wow_change": -719,
-        "other_net": -152,
-        "open_interest": 365321,
-        "cot_index_52w": 31.2,
+        "long": 129294,
+        "short": 23643,
+        "net": 105651,
+        "wow_change": -1259,
+        "other_net": -851,
+        "open_interest": 370718,
+        "cot_index_52w": 28.9,
         "weeks_sampled": 52,
         "bias": "Bearish"
       }
@@ -350,14 +350,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "088691",
       "cftc_type": "disagg",
-      "price": 3622.7,
-      "prev_close": 3607.3,
-      "change_pts": 15.4,
-      "change_pct": 0.43,
-      "atr_14": 96.6,
-      "atr_usd": 966.0,
-      "pdh": 3646.4,
-      "pdl": 3583.9,
+      "price": 3624.7,
+      "prev_close": 3618.6,
+      "change_pts": 6.1,
+      "change_pct": 0.17,
+      "atr_14": 87.39,
+      "atr_usd": 873.9,
+      "pdh": 3642.2,
+      "pdl": 3581.6,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -373,23 +373,23 @@
           "bars": 6
         },
         "ny": {
-          "high": 3626.9,
+          "high": 3638.1,
           "low": 3581.6,
-          "range": 45.3,
+          "range": 56.5,
           "bars": 8
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Managed Money",
         "other_label": "Producers/Merchants",
-        "long": 131231,
-        "short": 24321,
-        "net": 106910,
-        "wow_change": -719,
-        "other_net": -152,
-        "open_interest": 365321,
-        "cot_index_52w": 31.2,
+        "long": 129294,
+        "short": 23643,
+        "net": 105651,
+        "wow_change": -1259,
+        "other_net": -851,
+        "open_interest": 370718,
+        "cot_index_52w": 28.9,
         "weeks_sampled": 52,
         "bias": "Bearish"
       }
@@ -412,14 +412,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "067651",
       "cftc_type": "disagg",
-      "price": 81.28,
-      "prev_close": 84.34,
-      "change_pts": -3.06,
-      "change_pct": -3.63,
-      "atr_14": 2.9,
-      "atr_usd": 2900.0,
-      "pdh": 85.08,
-      "pdl": 81.18,
+      "price": 81.25,
+      "prev_close": 81.29,
+      "change_pts": -0.04,
+      "change_pct": -0.05,
+      "atr_14": 2.72,
+      "atr_usd": 2720.0,
+      "pdh": 84.49,
+      "pdl": 80.63,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -442,16 +442,16 @@
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Managed Money",
         "other_label": "Producers/Merchants",
-        "long": 142987,
-        "short": 143632,
-        "net": -645,
-        "wow_change": 7030,
-        "other_net": 392868,
-        "open_interest": 1832155,
-        "cot_index_52w": 5.9,
+        "long": 150200,
+        "short": 140520,
+        "net": 9680,
+        "wow_change": 10325,
+        "other_net": 393212,
+        "open_interest": 1826935,
+        "cot_index_52w": 14.5,
         "weeks_sampled": 52,
         "bias": "Crowded Short"
       }
@@ -474,14 +474,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "067651",
       "cftc_type": "disagg",
-      "price": 81.28,
-      "prev_close": 84.34,
-      "change_pts": -3.06,
-      "change_pct": -3.63,
-      "atr_14": 2.9,
-      "atr_usd": 290.0,
-      "pdh": 85.08,
-      "pdl": 81.18,
+      "price": 81.25,
+      "prev_close": 81.29,
+      "change_pts": -0.04,
+      "change_pct": -0.05,
+      "atr_14": 2.72,
+      "atr_usd": 272.0,
+      "pdh": 84.49,
+      "pdl": 80.63,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -504,16 +504,16 @@
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Managed Money",
         "other_label": "Producers/Merchants",
-        "long": 142987,
-        "short": 143632,
-        "net": -645,
-        "wow_change": 7030,
-        "other_net": 392868,
-        "open_interest": 1832155,
-        "cot_index_52w": 5.9,
+        "long": 150200,
+        "short": 140520,
+        "net": 9680,
+        "wow_change": 10325,
+        "other_net": 393212,
+        "open_interest": 1826935,
+        "cot_index_52w": 14.5,
         "weeks_sampled": 52,
         "bias": "Crowded Short"
       }
@@ -536,14 +536,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "099741",
       "cftc_type": "tff",
-      "price": 1.0709,
-      "prev_close": 1.07155,
-      "change_pts": -0.00065,
-      "change_pct": -0.06,
-      "atr_14": 0.00689,
-      "atr_usd": 861.25,
-      "pdh": 1.07295,
-      "pdl": 1.0689,
+      "price": 1.0711,
+      "prev_close": 1.0683,
+      "change_pts": 0.0028,
+      "change_pct": 0.26,
+      "atr_14": 0.00661,
+      "atr_usd": 826.25,
+      "pdh": 1.0711,
+      "pdl": 1.06735,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -566,16 +566,16 @@
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 109554,
-        "short": 188778,
-        "net": -79224,
-        "wow_change": -2786,
-        "other_net": 241819,
-        "open_interest": 846693,
-        "cot_index_52w": 1.8,
+        "long": 111727,
+        "short": 191852,
+        "net": -80125,
+        "wow_change": -901,
+        "other_net": 247123,
+        "open_interest": 849851,
+        "cot_index_52w": 1.1,
         "weeks_sampled": 52,
         "bias": "Crowded Short"
       }
@@ -598,14 +598,14 @@
       "hours": "Sun 23:00 \u2013 Fri 22:00 UK (1h daily break 22:00\u201323:00)",
       "cftc_code": "096742",
       "cftc_type": "tff",
-      "price": 1.2757,
-      "prev_close": 1.2796,
-      "change_pts": -0.0039,
-      "change_pct": -0.3,
-      "atr_14": 0.007,
-      "atr_usd": 437.5,
-      "pdh": 1.28,
-      "pdl": 1.2754,
+      "price": 1.2762,
+      "prev_close": 1.275,
+      "change_pts": 0.0012,
+      "change_pct": 0.09,
+      "atr_14": 0.0064,
+      "atr_usd": 400.0,
+      "pdh": 1.279,
+      "pdl": 1.2736,
       "sessions": {
         "date": "2026-12-23",
         "asia": {
@@ -628,18 +628,18 @@
         }
       },
       "cot": {
-        "report_date": "2026-12-16",
+        "report_date": "2026-12-21",
         "group_label": "Leveraged Funds",
         "other_label": "Asset Managers",
-        "long": 62091,
-        "short": 56903,
-        "net": 5188,
-        "wow_change": 11737,
-        "other_net": -36213,
-        "open_interest": 247536,
-        "cot_index_52w": 21.6,
+        "long": 56981,
+        "short": 58648,
+        "net": -1667,
+        "wow_change": -6855,
+        "other_net": -35780,
+        "open_interest": 253724,
+        "cot_index_52w": 9.0,
         "weeks_sampled": 52,
-        "bias": "Bearish"
+        "bias": "Crowded Short"
       }
     }
   ]
