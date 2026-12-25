@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:03",
+  "updated": "2026-12-25 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "bd7f7c26191b",
+  "code_commit": "07955d8558c8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "AMT shows strong momentum (+19.93% YTD, +11.74% 1M) with a strong_buy consensus (an_score 1.5), supported by a $2B buyback top-up and 16% data center revenue growth.",
+      "drivers": [
+        "+19.93% YTD",
+        "strong_buy consensus",
+        "$2B buyback top-up",
+        "16% data center revenue growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "EQIX has outstanding momentum (+42.89% YTD, +9.18% 1M) and a strong_buy consensus (an_score 1.45), driven by AI and cloud demand for data centers.",
+      "drivers": [
+        "+42.89% YTD",
+        "strong_buy consensus",
+        "AI/cloud tailwinds",
+        "low short interest 2.28%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "IRM",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "IRM leads the sector with +43.91% YTD and +10.05% 1M momentum, supported by a buy consensus (an_score 1.71) and data management growth.",
+      "drivers": [
+        "+43.91% YTD",
+        "+10.05% 1M",
+        "buy consensus",
+        "data management demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "WELL has strong momentum (+45.80% YTD, +8.84% 1M) and a buy consensus (an_score 1.55), benefiting from aging demographics and healthcare real estate demand.",
+      "drivers": [
+        "+45.80% YTD",
+        "buy consensus",
+        "healthcare REIT tailwinds",
+        "low short interest 2.46%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.74,
+      "rationale": "DLR has a strong_buy consensus (an_score 1.38) with solid momentum (+16.08% YTD, +6.45% 1M), driven by data center demand from AI and cloud.",
+      "drivers": [
+        "strong_buy consensus",
+        "+16.08% YTD",
+        "data center demand",
+        "low short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CCI",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "CCI shows strong recent momentum (+12.50% 1M, +8.80% YTD) with a buy consensus (an_score 2.17), supported by tower leasing and potential SpaceX tenant growth.",
+      "drivers": [
+        "+12.50% 1M",
+        "buy consensus",
+        "tower leasing demand",
+        "SpaceX catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SBAC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "SBAC has strong 1M momentum (+11.59%) and a buy consensus (an_score 2.18), with potential growth from SpaceX and AI edge computing on towers.",
+      "drivers": [
+        "+11.59% 1M",
+        "buy consensus",
+        "SpaceX catalyst",
+        "AI edge computing"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "UDR",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "UDR has solid momentum (+10.71% YTD, +7.44% 1M) with a buy consensus (an_score 2.32) and a reasonable P/E of 18.26, benefiting from multifamily demand.",
+      "drivers": [
+        "+10.71% YTD",
+        "buy consensus",
+        "P/E 18.26",
+        "multifamily demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "VTR has strong momentum (+22.57% YTD, +6.84% 1M) and a buy consensus (an_score 1.61), driven by healthcare real estate and aging population trends.",
+      "drivers": [
+        "+22.57% YTD",
+        "buy consensus",
+        "healthcare REIT tailwinds",
+        "low short interest 2.97%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MAA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "MAA shows improving momentum (+6.65% 1M, +4.82% 1W) but a hold consensus (an_score 2.69) and -6.66% YTD; attractive for value-oriented investors.",
+      "drivers": [
+        "+6.65% 1M",
+        "improving momentum",
+        "multifamily demand",
+        "value opportunity"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EQIX",
@@ -175,179 +348,6 @@
         "+8.77% 1D",
         "oversold bounce potential",
         "no analyst rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Equinix has +40% YTD, +42% 1-year return, and a strong_buy consensus with an analyst score of 1.45, driven by structural tailwinds in data center demand and AI.",
-      "drivers": [
-        "+40% YTD",
-        "strong_buy consensus",
-        "data center AI tailwinds",
-        "low short interest 2.28%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IRM",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Iron Mountain surged +39.9% YTD and +43% over 1 year, with strong momentum (+10.98% 1M) and a buy consensus, benefiting from data center and records management growth.",
-      "drivers": [
-        "+39.9% YTD",
-        "+10.98% 1M",
-        "buy consensus",
-        "data center growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "American Tower has a strong_buy consensus (score 1.5), +17.63% YTD, and is benefiting from a $525M DISH settlement and data center growth via CoreSite, with Deutsche Bank naming it top pick.",
-      "drivers": [
-        "strong_buy consensus",
-        "DISH settlement catalyst",
-        "data center growth",
-        "lowest leverage 4.9x"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Welltower has +41.13% YTD and +40% 1-year return, with a buy consensus and strong momentum (+7.46% 1M), driven by aging demographics and healthcare real estate demand.",
-      "drivers": [
-        "+41.13% YTD",
-        "buy consensus",
-        "healthcare REIT tailwinds",
-        "low short interest 2.46%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SBAC",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "SBA Communications has +9.29% 1M momentum and a buy consensus, with potential upside from SpaceX tower leasing talks and a reasonable P/E of 20.35.",
-      "drivers": [
-        "+9.29% 1M",
-        "SpaceX catalyst",
-        "buy consensus",
-        "P/E 20.35"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CCI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Crown Castle surged +11.26% in the past month and +7.2% YTD, with a buy consensus and direct exposure to SpaceX tower leasing talks, though debt is high at 6.5x.",
-      "drivers": [
-        "+11.26% 1M",
-        "SpaceX catalyst",
-        "buy consensus",
-        "high debt 6.5x"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Healthpeak Properties has +35.59% YTD and +36% 1-year return, with strong momentum (+6.81% 1M) and a buy consensus, supported by healthcare real estate demand.",
-      "drivers": [
-        "+35.59% YTD",
-        "buy consensus",
-        "healthcare REIT",
-        "low P/E 37.67"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "PLD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Prologis has +6.95% 1M momentum and a buy consensus (score 1.71), with a P/E of 28.36 and strong fundamentals in industrial/logistics real estate.",
-      "drivers": [
-        "+6.95% 1M",
-        "buy consensus",
-        "industrial REIT",
-        "low short interest 2.16%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CBRE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "CBRE Group has +7.19% 1M momentum and a strong buy consensus (score 1.54), with a P/E of 28.99 and recovery in real estate services.",
-      "drivers": [
-        "+7.19% 1M",
-        "strong buy consensus",
-        "real estate services",
-        "low short interest 2.03%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CSGP",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CoStar Group has +8.29% 1M momentum and a buy consensus, despite a -52% YTD decline, with a high P/E of 77.05 but potential for turnaround in real estate data services.",
-      "drivers": [
-        "+8.29% 1M",
-        "buy consensus",
-        "data services",
-        "high P/E 77.05"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

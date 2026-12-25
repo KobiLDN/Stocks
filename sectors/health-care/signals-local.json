@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:03",
+  "updated": "2026-12-25 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,181 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "fd7d3bbc4061",
-  "code_commit": "bd7f7c26191b",
+  "code_commit": "07955d8558c8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "SAN.PA",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Sanofi's focused strategy on Immunology, Rare Diseases and Vaccines, plus the Insmed acquisition and Cheplapharm partnership, drive a +28.49% YTD and +18.06% 1M momentum with a P/E of 29.3 and 4.09% dividend yield.",
+      "drivers": [
+        "+28.49% YTD",
+        "+18.06% 1M",
+        "P/E 29.3",
+        "4.09% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "ARGX.BR",
+      "signal": "strong_buy",
+      "confidence": 0.82,
+      "rationale": "Argenx shows strong momentum with +50.81% YTD and +23.37% 1M, supported by a buy analyst consensus (score 1.53) and a low beta of -0.093, while VYVGART franchise continues to drive growth.",
+      "drivers": [
+        "+50.81% YTD",
+        "+23.37% 1M",
+        "analyst score 1.53",
+        "low beta -0.093"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ILMN",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Illumina's +77.46% YTD and +13.80% 1M reflect strong momentum from oncology partnerships and Diatech expansion, though a P/E of 40.06 and high short interest of 7.92% warrant caution.",
+      "drivers": [
+        "+77.46% YTD",
+        "+13.80% 1M",
+        "P/E 40.06",
+        "short interest 7.92%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "IQV",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "IQVIA has a strong_buy consensus (score 1.43), +22.74% YTD, +9.79% 1M, and a reasonable P/E of 33.66, benefiting from CRO demand and clinical trial activity.",
+      "drivers": [
+        "strong_buy consensus",
+        "+22.74% YTD",
+        "+9.79% 1M",
+        "P/E 33.66"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BIIB",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Biogen's +72.98% YTD and +13.12% 1M are driven by Alzheimer's drug momentum, but a high P/E of 131.79 and short interest of 3.88% suggest elevated expectations.",
+      "drivers": [
+        "+72.98% YTD",
+        "+13.12% 1M",
+        "P/E 131.79",
+        "short interest 3.88%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "COAG",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Hemab Therapeutics has a strong_buy analyst score of 1.12 (most bullish in the set) and +13.28% 1M, though limited trading history and no YTD data add uncertainty.",
+      "drivers": [
+        "strong_buy score 1.12",
+        "+13.28% 1M",
+        "market cap $2.29B"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CTEC.L",
+      "signal": "strong_buy",
+      "confidence": 0.73,
+      "rationale": "Convatec shows strong_buy consensus (score 1.40), +21.57% YTD, +9.89% 1M, and a dividend yield of 1.87%, though P/E of 59.28 is elevated.",
+      "drivers": [
+        "strong_buy consensus",
+        "+21.57% YTD",
+        "+9.89% 1M",
+        "dividend yield 1.87%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "SN.L",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Smith & Nephew has +9.82% 1M momentum, a P/E of 23.43, and a 2.33% dividend yield, with a buy consensus and moderate YTD of +1.64%.",
+      "drivers": [
+        "+9.82% 1M",
+        "P/E 23.43",
+        "dividend yield 2.33%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "MRNA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Moderna's extraordinary +750.66% YTD and +10.33% 1M reflect pandemic-related demand, but a hold consensus (score 3.0), no P/E, and high short interest of 9.01% signal extreme risk.",
+      "drivers": [
+        "+750.66% YTD",
+        "+10.33% 1M",
+        "hold consensus",
+        "short interest 9.01%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 10,
+      "ticker": "RXRX",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Recursion Pharmaceuticals has +9.70% 1M momentum and a buy consensus, but -28.12% YTD, no P/E, and high short interest of 24.06% indicate speculative AI-driven biotech play.",
+      "drivers": [
+        "+9.70% 1M",
+        "buy consensus",
+        "short interest 24.06%",
+        "market cap $1.83B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NTRA",
@@ -178,179 +350,6 @@
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ARGX.BR",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Up 48.37% YTD and 24.71% in the last month, with a P/E of 42.94 and a consensus Moderate Buy rating from 27 analysts; new coverage from Chardan Capital with a $1,285 target reinforces positive momentum [marketbeat.com].",
-      "drivers": [
-        "+48.37% YTD",
-        "+24.71% 1M",
-        "P/E 42.94",
-        "analyst score 1.53"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "RXRX",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Recent Phase 2 data for REC-4881 in FAP showed deep polyp burden reductions and FDA alignment on a registrational Phase 3 trial, while cash runway extended into 2029; stock up 20.61% in the past month despite a 27.75% YTD decline [globenewswire.com].",
-      "drivers": [
-        "Phase 3 alignment with FDA",
-        "+20.61% 1M",
-        "cash runway into 2029",
-        "analyst buy (1.53)"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BEAM",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy consensus (score 1.33) and a pivotal sickle cell therapy trial met all endpoints; up 24.88% in the past month despite high short interest of 35.57% and a YTD decline of 5.84% [yahoo.com].",
-      "drivers": [
-        "strong_buy analyst score 1.33",
-        "sickle cell trial success",
-        "+24.88% 1M",
-        "short interest 35.57%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "NTRA",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (score 1.42) with a 38.00% YTD gain and 15.63% monthly advance; high beta of 1.585 reflects growth expectations in liquid biopsy.",
-      "drivers": [
-        "38.00% YTD",
-        "+15.63% 1M",
-        "strong_buy score 1.42",
-        "beta 1.585"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DHR",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy analyst consensus (score 1.42), low beta of 0.796, and reasonable P/E of 39.49; up 7.45% in the past month and 4.06% YTD with solid fundamentals.",
-      "drivers": [
-        "strong_buy score 1.42",
-        "P/E 39.49",
-        "+7.45% 1M",
-        "beta 0.796"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "IQV",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (score 1.43) with 20.47% YTD return and 10.47% monthly momentum; P/E of 33.09 and beta of 1.167 indicate balanced growth and value.",
-      "drivers": [
-        "20.47% YTD",
-        "+10.47% 1M",
-        "strong_buy score 1.43",
-        "P/E 33.09"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TMO",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (score 1.47) with 24.38% YTD gain, 7.35% monthly rise, and a stable P/E of 38.06; low beta of 0.841 provides defensive growth.",
-      "drivers": [
-        "24.38% YTD",
-        "+7.35% 1M",
-        "strong_buy score 1.47",
-        "P/E 38.06"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "BIIB",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Up 69.32% YTD and 19.39% in the last month, with a buy analyst consensus (score 1.78); P/E of 127.63 is stretched but momentum is strong and beta is only 0.076.",
-      "drivers": [
-        "+69.32% YTD",
-        "+19.39% 1M",
-        "analyst buy (1.78)",
-        "beta 0.076"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ILMN",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong YTD return of 76.70% and 20.19% monthly gain; P/E of 40.93 is justified by growth, although beta of 1.465 indicates volatility; analyst consensus is buy (2.50).",
-      "drivers": [
-        "+76.70% YTD",
-        "+20.19% 1M",
-        "P/E 40.93",
-        "beta 1.465"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CVS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (score 1.46) with a P/E of only 9.19 and a 3.40% dividend yield; modest 3.06% YTD but recent weekly strength (+1.91%) offers value entry.",
-      "drivers": [
-        "strong_buy score 1.46",
-        "P/E 9.19",
-        "dividend yield 3.40%",
-        "low beta 0.603"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

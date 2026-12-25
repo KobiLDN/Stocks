@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-23 08:03",
+  "updated": "2026-12-25 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "1610732a1b2f",
-  "code_commit": "bd7f7c26191b",
+  "code_commit": "07955d8558c8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "VST has a strong_buy consensus (an_score 1.36), +23.4% in 1M, and a new 20-year Amazon PPA for Beaver Valley nuclear output, with 98% of 2027 generation hedged and 2027 EBITDA guidance of $7.7-8.5B.",
+      "drivers": [
+        "strong_buy consensus (1.36)",
+        "+23.4% 1M momentum",
+        "20-year Amazon nuclear PPA",
+        "98% of 2027 generation hedged"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "TLN has a strong_buy consensus (an_score 1.5), +26.4% in 1M, +12.8% in 1W, and +17.2% YTD, driven by surging AI data centre power demand and its Susquehanna nuclear assets.",
+      "drivers": [
+        "strong_buy consensus (1.5)",
+        "+26.4% 1M momentum",
+        "+17.2% YTD return",
+        "AI data centre power demand catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "NRG has a strong_buy consensus (an_score 1.47), +20.4% in 1M, and a low P/E of 19.1, benefiting from AI-driven power demand and a recent 8-K filing on Dec 23.",
+      "drivers": [
+        "strong_buy consensus (1.47)",
+        "+20.4% 1M momentum",
+        "P/E 19.1 attractive",
+        "AI power demand catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "CEG has a buy consensus (an_score 1.77), +14.6% in 1M, +4.7% in 1W, and 20-year nuclear PPAs with Amazon and Google, though YTD is -20.1% and P/E is 22.6.",
+      "drivers": [
+        "buy consensus (1.77)",
+        "+14.6% 1M momentum",
+        "20-year nuclear PPAs with Amazon/Google",
+        "P/E 22.6 reasonable"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "DNNGY",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "DNNGY has a strong_buy consensus (an_score 1.0), +12.3% in 1M, +18.9% YTD, and benefits from European renewables build-out and favourable regulation.",
+      "drivers": [
+        "strong_buy consensus (1.0)",
+        "+18.9% YTD return",
+        "+12.3% 1M momentum",
+        "European renewables regulation tailwind"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "ENGI.PA has a buy consensus (an_score 1.53), +24.4% YTD, +8.5% in 1M, a P/E of 16.3, and a 5.1% dividend yield, supported by European gas utility demand.",
+      "drivers": [
+        "buy consensus (1.53)",
+        "+24.4% YTD return",
+        "P/E 16.3 low",
+        "dividend yield 5.1%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "BEPC has no analyst consensus but shows strong momentum with +20.5% in 1M and +4.0% in 1W, and a 4.5% dividend yield, benefiting from renewable energy demand.",
+      "drivers": [
+        "+20.5% 1M momentum",
+        "dividend yield 4.5%",
+        "renewable energy demand catalyst",
+        "low short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CNA.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "CNA.L has a buy consensus (an_score 1.62), +8.9% in 1M, a low P/E of 10.9, and a 3.5% dividend yield, with UK utility regulation providing stability.",
+      "drivers": [
+        "buy consensus (1.62)",
+        "P/E 10.9 low",
+        "+8.9% 1M momentum",
+        "UK utility regulation stability"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "BEP has a buy consensus (an_score 2.17), +34.5% YTD, +15.7% in 1M, and a 4.5% dividend yield, driven by renewable energy expansion and low short interest of 1.0%.",
+      "drivers": [
+        "buy consensus (2.17)",
+        "+34.5% YTD return",
+        "dividend yield 4.5%",
+        "low short interest 1.0%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "OKLO",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "OKLO has a buy consensus (an_score 2.15), +7.9% in 1M, and a recent expanded fuel agreement with Lightbridge, but is down 71% YTD with no revenue and high short interest of 20.8%.",
+      "drivers": [
+        "buy consensus (2.15)",
+        "+7.9% 1M momentum",
+        "expanded Lightbridge fuel agreement",
+        "high short interest 20.8% risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TLN",
@@ -175,170 +348,6 @@ window.SIGNALS_DATA = {
         "4.50% dividend yield",
         "simplification catalyst",
         "convergence with BEP"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "VST",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "VST has strong analyst consensus (strong_buy, an_score 1.36), a +28.36% 1-month surge driven by AI power demand and nuclear deals with Amazon/Meta, and BofA raised its price target to $215 citing the Beaver Valley agreement.",
-      "drivers": [
-        "strong_buy consensus (an_score 1.36)",
-        "+28.36% 1M momentum",
-        "BofA PT raise to $215",
-        "nuclear/AI demand catalysts"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "TLN has a strong_buy rating (an_score 1.50), +26.55% 1-month and +13.15% 1-week momentum, benefiting from data centre power demand and its nuclear/hydro portfolio.",
-      "drivers": [
-        "strong_buy consensus (an_score 1.50)",
-        "+26.55% 1M momentum",
-        "data centre power demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CEG surged +17.74% in 1 month and +15.37% in 1 week on AI/nuclear demand, with a buy rating (an_score 1.77) and 20-year nuclear contracts with Amazon/Google.",
-      "drivers": [
-        "+17.74% 1M momentum",
-        "buy consensus (an_score 1.77)",
-        "nuclear/AI demand catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "NRG",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "NRG has a strong_buy rating (an_score 1.47) and +21.92% 1-month rebound, though Texas exposure and high beta (1.194) add risk; 2027 EPS guide of $8.05-$10.05 supports value.",
-      "drivers": [
-        "strong_buy consensus (an_score 1.47)",
-        "+21.92% 1M momentum",
-        "attractive 2027 EPS guide"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BEP",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "BEP has a buy rating (an_score 2.18), +42.33% YTD and +27.27% 1-month momentum, with a 4.51% dividend yield and corporate simplification closing on Dec 22, 2026.",
-      "drivers": [
-        "+42.33% YTD momentum",
-        "4.51% dividend yield",
-        "corporate simplification catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DNNGY",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "DNNGY has a strong_buy rating (an_score 1.00), +16.03% YTD and +14.58% 1-month momentum, benefiting from offshore wind build-out and regulatory support.",
-      "drivers": [
-        "strong_buy consensus (an_score 1.00)",
-        "+14.58% 1M momentum",
-        "offshore wind catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "ENGI.PA has a buy rating (an_score 1.53), +22.95% YTD, a low P/E of 15.91, and a high 5.24% dividend yield, with European gas/renewables tailwinds.",
-      "drivers": [
-        "buy consensus (an_score 1.53)",
-        "5.24% dividend yield",
-        "low P/E of 15.91"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RWE.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "RWE.DE has a buy rating (an_score 1.67), +34.96% YTD and +7.54% 1-month momentum, driven by renewables expansion and European energy transition, though P/E of 62.42 is elevated.",
-      "drivers": [
-        "buy consensus (an_score 1.67)",
-        "+34.96% YTD momentum",
-        "renewables expansion catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CNA.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "CNA.L has a buy rating (an_score 1.62), a low P/E of 10.76, a 3.57% dividend yield, and +9.80% 1-month momentum, with UK energy market stability.",
-      "drivers": [
-        "buy consensus (an_score 1.62)",
-        "low P/E of 10.76",
-        "3.57% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "BEPC",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "BEPC has +25.34% 1-month momentum and a 4.5% dividend yield, with the corporate simplification into BEP Inc. providing a catalyst, though no analyst rating is available.",
-      "drivers": [
-        "+25.34% 1M momentum",
-        "4.5% dividend yield",
-        "corporate simplification catalyst"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:03",
+  "updated": "2026-12-25 08:03",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,249 @@
   "group_kind": "market",
   "note": "Picks from the 11 sector runs that are members of the Nasdaq-100; no separate AI run (too many stocks for one prompt).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "+18.80% YTD, +8.69% 1M, P/E 22.17, strong_buy consensus (an_score 1.32).",
+      "drivers": [
+        "Strong YTD and 1M momentum",
+        "Strong buy analyst consensus",
+        "Reasonable P/E 22.17",
+        "Large-cap stability"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "AppLovin surged +32.68% in the past month and +12.35% in the past week, with a strong_buy consensus (an_score 1.5) and a pending Criteo acquisition that could boost its consumer advertising business.",
+      "drivers": [
+        "+32.68% 1M momentum",
+        "strong_buy consensus",
+        "Criteo acquisition catalyst",
+        "low short interest 4.27%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "PANW",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Palo Alto Networks is up +168% YTD and +41.92% in the last month, with a raised sales forecast and a $4.5B AI acquisition driving momentum. Analyst consensus is buy with a median PT of $425, and the stock closed at a record $493.26 on Dec 21.",
+      "drivers": [
+        "+168% YTD",
+        "+41.92% 1M",
+        "raised sales forecast",
+        "AI acquisition"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.687,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 1
+    },
+    {
+      "rank": 4,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Meta Platforms gained +25.03% in the past month and +4.70% in the past week, with a strong_buy consensus (an_score 1.4) and a reasonable P/E of 25.14, driven by strong advertising demand.",
+      "drivers": [
+        "+25.03% 1M momentum",
+        "strong_buy consensus",
+        "low P/E 25.14",
+        "advertising growth"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 3
+    },
+    {
+      "rank": 5,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Fortinet is up +149% YTD and +52.56% in the last month, with TD Cowen raising its PT to $225 on Dec 21. The stock is on pace for its best year ever, supported by AI-driven cybersecurity spending, though the P/E of 66 is elevated.",
+      "drivers": [
+        "+149% YTD",
+        "+52.56% 1M",
+        "PT raised to $225",
+        "AI cybersecurity tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.617,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 3
+    },
+    {
+      "rank": 6,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.76,
+      "rationale": "Cisco is up +74% YTD and +41.75% in the last month, with a reasonable P/E of 35.43 and a 1.26% dividend yield. The stock benefits from networking demand tied to AI and cloud infrastructure.",
+      "drivers": [
+        "+74% YTD",
+        "+41.75% 1M",
+        "P/E 35.43",
+        "dividend yield 1.26%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 4
+    },
+    {
+      "rank": 7,
+      "ticker": "DASH",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "+10.75% 1M, +4.35% 1W, strong_buy consensus (an_score 1.48). Food delivery demand resilient.",
+      "drivers": [
+        "Strong short-term momentum",
+        "Strong buy analyst consensus",
+        "Food delivery demand",
+        "High growth potential"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 4
+    },
+    {
+      "rank": 8,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "CEG has a buy consensus (an_score 1.77), +14.6% in 1M, +4.7% in 1W, and 20-year nuclear PPAs with Amazon and Google, though YTD is -20.1% and P/E is 22.6.",
+      "drivers": [
+        "buy consensus (1.77)",
+        "+14.6% 1M momentum",
+        "20-year nuclear PPAs with Amazon/Google",
+        "P/E 22.6 reasonable"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 4
+    },
+    {
+      "rank": 9,
+      "ticker": "MNST",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Energy drink leader with +16.1% YTD, +5.6% 1M, P/E 40.5 premium but growth profile supports; analyst buy (score 1.89).",
+      "drivers": [
+        "+16.1% YTD",
+        "+5.6% 1-month",
+        "Analyst score 1.89",
+        "Category growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 6
+    },
+    {
+      "rank": 10,
+      "ticker": "SHOP",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Shopify is up +11.82% YTD and +36.04% in the last month, with a buy analyst consensus and low short interest of 1.38%. The stock is benefiting from e-commerce growth and AI integration.",
+      "drivers": [
+        "+36.04% 1M",
+        "low short interest 1.38%",
+        "buy consensus",
+        "e-commerce AI"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 7
+    },
+    {
+      "rank": 11,
+      "ticker": "MRNA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Moderna's extraordinary +750.66% YTD and +10.33% 1M reflect pandemic-related demand, but a hold consensus (score 3.0), no P/E, and high short interest of 9.01% signal extreme risk.",
+      "drivers": [
+        "+750.66% YTD",
+        "+10.33% 1M",
+        "hold consensus",
+        "short interest 9.01%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 9
+    },
+    {
+      "rank": 12,
+      "ticker": "CRWV",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "CoreWeave is up +33.90% in the last month and +10.54% in the last week, with a buy analyst consensus. The stock is a pure-play AI cloud provider, but has no P/E and high short interest of 30.63%, adding risk.",
+      "drivers": [
+        "+33.90% 1M",
+        "buy consensus",
+        "AI cloud pure-play",
+        "high short interest"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 10
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MU",
@@ -371,248 +614,6 @@
         "Buy analyst consensus",
         "EV and autonomy growth",
         "China car ban tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 9
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "META has strong momentum (+30.5% 1M, +11.2% 1W, +11.2% YTD), a reasonable P/E of 24.7, and a strong_buy consensus with an analyst score of 1.4. Recent analyst reiterations (Rosenblatt Buy) and robust advertising revenue trends support the positive outlook.",
-      "drivers": [
-        "+30.5% 1M momentum",
-        "P/E 24.7",
-        "strong_buy consensus (score 1.4)",
-        "advertising revenue growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 1
-    },
-    {
-      "rank": 2,
-      "ticker": "PANW",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Palo Alto Networks up 167% YTD, with BofA and Wells Fargo raising targets to $560 and $540, citing AI-driven cybersecurity spending boom.",
-      "drivers": [
-        "analyst upgrades",
-        "AI cybersecurity tailwind",
-        "record high",
-        "strong YTD return"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.667,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 2
-    },
-    {
-      "rank": 3,
-      "ticker": "CSCO",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Cisco +71.72% YTD, CFO highlighted AI networking demand and $100B+ equipment replacement cycle, with $9B AI revenue outlook for FY2027.",
-      "drivers": [
-        "AI networking demand",
-        "equipment replacement cycle",
-        "strong YTD",
-        "low beta 1.014"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 4
-    },
-    {
-      "rank": 4,
-      "ticker": "BKR",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "YTD +6.70%, 1W +9.67%, strong_buy consensus (score 1.5), P/E 16.52 reasonable for oil services, beta 1.095.",
-      "drivers": [
-        "strong_buy consensus",
-        "1W +9.67%",
-        "P/E 16.52",
-        "oil services demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "energy",
-      "from_group_name": "Energy",
-      "group_rank": 3
-    },
-    {
-      "rank": 5,
-      "ticker": "FTNT",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Fortinet up 147% YTD with +57.78% 1M, benefiting from cybersecurity spending surge, though analyst consensus is hold (score 2.86).",
-      "drivers": [
-        "strong momentum",
-        "cybersecurity demand",
-        "record close",
-        "high short interest 2.08%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.589,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 3
-    },
-    {
-      "rank": 6,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "APP shows explosive 1M momentum (+42.3%) and a strong_buy consensus (score 1.5). Recent analyst upgrades (Needham raised target to $550) and strong advertising spend trends are key catalysts.",
-      "drivers": [
-        "+42.3% 1M momentum",
-        "strong_buy consensus (score 1.5)",
-        "analyst target raised to $550",
-        "advertising spend tailwind"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 3
-    },
-    {
-      "rank": 7,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "CEG surged +17.74% in 1 month and +15.37% in 1 week on AI/nuclear demand, with a buy rating (an_score 1.77) and 20-year nuclear contracts with Amazon/Google.",
-      "drivers": [
-        "+17.74% 1M momentum",
-        "buy consensus (an_score 1.77)",
-        "nuclear/AI demand catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 3
-    },
-    {
-      "rank": 8,
-      "ticker": "DASH",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy consensus (an_score 1.48), +14.66% 1M momentum, and a large addressable market in food delivery; P/E of 72.85 is elevated but justified by growth expectations.",
-      "drivers": [
-        "Strong_buy consensus",
-        "+14.66% 1M momentum",
-        "Large addressable market",
-        "Analyst score 1.48"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 4
-    },
-    {
-      "rank": 9,
-      "ticker": "PLTR",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Palantir +15.40% YTD with +42.96% 1M, strong AI-driven government and commercial demand, though P/E 136 is elevated.",
-      "drivers": [
-        "AI demand",
-        "strong 1M momentum",
-        "government contracts",
-        "high beta 1.637"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 6
-    },
-    {
-      "rank": 10,
-      "ticker": "SHOP",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Shopify +8.42% YTD with +41.07% 1M, benefiting from e-commerce growth and AI tools, though P/E 106.53 is high.",
-      "drivers": [
-        "e-commerce growth",
-        "AI tools",
-        "strong 1M momentum",
-        "low short interest 1.38%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 7
-    },
-    {
-      "rank": 11,
-      "ticker": "LITE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Lumentum +70.27% YTD with +36.28% 1M, driven by optical components demand for AI data centers, though P/E is negative.",
-      "drivers": [
-        "optical components demand",
-        "AI data centers",
-        "strong 1M momentum",
-        "high short interest 7.49%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 9
-    },
-    {
-      "rank": 12,
-      "ticker": "TSLA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Strong +13.29% 1M and +6.99% 1W momentum, but P/E of 435.04 is extremely high; a California driverless testing permit application adds a catalyst, though regulatory risk remains.",
-      "drivers": [
-        "+13.29% 1M momentum",
-        "Driverless testing catalyst",
-        "High P/E 435.04",
-        "Regulatory risk"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

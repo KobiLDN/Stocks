@@ -1,13 +1,186 @@
 {
-  "updated": "2026-12-23 08:02",
+  "updated": "2026-12-25 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "bd7f7c26191b",
+  "code_commit": "07955d8558c8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record Q2 revenue of $549M beat estimates, funded backlog hit $2B (+80% YoY), and LOCUST laser contracts position for growth [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news); 1m momentum +51.44%, news sentiment 0.271, analyst buy.",
+      "drivers": [
+        "Record $2B backlog",
+        "LOCUST laser contracts",
+        "+51% 1m momentum",
+        "Strong buy upgrade"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "KTOS",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Received $200M hypersonic funding and $70M air defense contract [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news); strong_buy consensus (score 1.32), news sentiment 0.316, 1m momentum +19.14%.",
+      "drivers": [
+        "$200M hypersonic funding",
+        "Strong buy consensus",
+        "+19% 1m momentum",
+        "Ark Invest buying"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +25.99%, 1m +18.63%, PE 30.9, dividend 1.75%, news sentiment 0.252, supported by Typhoon support deal.",
+      "drivers": [
+        "+26% YTD",
+        "Typhoon support deal",
+        "PE 30.9",
+        "Positive sentiment 0.25"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +30.84%, 1m +26.95%, PE 16.64, dividend 2.2%, news sentiment 0.152, attractive valuation with strong momentum.",
+      "drivers": [
+        "+31% YTD",
+        "PE 16.6",
+        "Dividend 2.2%",
+        "Strong 1m momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +19.33%, 1m +20.71%, analyst buy, news sentiment 0.117, short interest 10% could add upside.",
+      "drivers": [
+        "+19% YTD",
+        "+21% 1m momentum",
+        "Analyst buy",
+        "Short squeeze potential"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CACI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +32.42%, 1m +17.02%, PE 28.96, news sentiment 0.246, upgraded to Buy.",
+      "drivers": [
+        "+32% YTD",
+        "Upgraded to Buy",
+        "PE 29",
+        "Positive sentiment"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "DRS",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong_buy consensus (score 1.45), news sentiment 0.219, YTD +11.68%, 1m +15.27%, PE 27.76.",
+      "drivers": [
+        "Strong buy consensus",
+        "+15% 1m momentum",
+        "PE 27.8",
+        "Positive sentiment"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RCAT",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Takeover bid for Steyr Motors reached majority threshold [globenewswire.com](https://www.globenewswire.com/news-release/2026/12/19/3424790/0/en/voluntary-public-purchase-offer-by-smot-acquisition-gmbh-to-the-shareholders-of-steyr-motors-ag-minimum-acceptance-threshold-reached.html), won US Army xTech competition [defensehere.com](https://defensehere.com/en/red-cat-quaze-wins-us-army-xtech-kinetic-reach/); strong_buy consensus, 1m momentum +41.45%.",
+      "drivers": [
+        "Takeover bid progress",
+        "Army xTech win",
+        "Strong buy consensus",
+        "+41% 1m momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PLTR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +17.11%, 1m +29.15%, analyst buy, news sentiment 0.028, AI defence momentum despite high PE.",
+      "drivers": [
+        "+29% 1m momentum",
+        "AI defence play",
+        "Analyst buy",
+        "High PE risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "LMT",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +32.30%, 1m +7.14%, PE 22.19, dividend 2.3%, news sentiment 0.233, solid prime contractor.",
+      "drivers": [
+        "+32% YTD",
+        "PE 22",
+        "Dividend 2.3%",
+        "Prime contractor stability"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -172,179 +345,6 @@
         "+27.2% YTD",
         "low beta 0.97",
         "positive news sentiment"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CACI",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +35.97%, 1M +23.25%, P/E 28.8, strong_buy consensus, news sentiment 0.259. Strong momentum and fundamentals across the board.",
-      "drivers": [
-        "YTD +35.97%",
-        "P/E 28.8",
-        "strong_buy consensus",
-        "positive news sentiment 0.259"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +31.71%, 1M +33.15%, P/E 16.66, recent $9.41M Air Force contract modification. Low valuation and strong momentum despite hold rating.",
-      "drivers": [
-        "YTD +31.71%",
-        "P/E 16.66",
-        "Air Force contract win",
-        "1M +33.15%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "1M +61.94%, upgraded to Strong Buy on Seeking Alpha, LOCUST contracts boosted backlog 80% YoY to $2B. High short interest 14.87% but strong catalyst from Pentagon drone acceleration.",
-      "drivers": [
-        "1M +61.94%",
-        "LOCUST backlog growth",
-        "analyst upgrade",
-        "Pentagon drone acceleration"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "1M +49.51%, record Q3 revenue $909M (+28% YoY), bullish analyst commentary. High P/E 133.46 but strong software/ARR growth and drone opportunities.",
-      "drivers": [
-        "1M +49.51%",
-        "record Q3 revenue",
-        "bullish analyst notes",
-        "software/ARR growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +28.46%, 1M +16.08%, strong_buy consensus, news sentiment 0.414. Strong defence tailwinds in UK/Europe and positive analyst outlook.",
-      "drivers": [
-        "YTD +28.46%",
-        "strong_buy consensus",
-        "positive news sentiment 0.414",
-        "UK defence spending"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DRS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "YTD +11.59%, 1M +20.63%, P/E 28.24, strong_buy consensus. Solid defence play with reasonable valuation and strong momentum.",
-      "drivers": [
-        "YTD +11.59%",
-        "1M +20.63%",
-        "strong_buy consensus",
-        "P/E 28.24"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "LMT",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +30.52%, P/E 21.66, low beta 0.099, buy consensus. Stable prime contractor with strong YTD performance and low volatility.",
-      "drivers": [
-        "YTD +30.52%",
-        "P/E 21.66",
-        "low beta 0.099",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "YTD +23.22%, 1M +24.67%, positive news sentiment 0.187. Defence electronics momentum despite no analyst coverage.",
-      "drivers": [
-        "YTD +23.22%",
-        "1M +24.67%",
-        "positive news sentiment 0.187",
-        "defence electronics"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PL",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "1M +24.41%, won U.S. Navy satellite data contract, space stocks rally. High short interest 12.2% but catalyst-driven rebound.",
-      "drivers": [
-        "1M +24.41%",
-        "Navy contract win",
-        "space sector rally",
-        "analyst buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "GD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +14.57%, 1M +10.93%, P/E 21.58, buy consensus. Solid defence prime with good momentum and reasonable valuation.",
-      "drivers": [
-        "YTD +14.57%",
-        "1M +10.93%",
-        "P/E 21.58",
-        "buy consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

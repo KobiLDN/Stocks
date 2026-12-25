@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23 08:03",
+  "updated": "2026-12-25 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "5252af68367b",
-  "code_commit": "bd7f7c26191b",
+  "code_commit": "07955d8558c8",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus (an_score 1.40), +47% YTD, +49% 1-year return, P/E 8.9, +8.5% 1-month momentum, and +12.3% weekly gain.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "high YTD and 1-year returns",
+        "low P/E 8.9",
+        "strong short-term momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IBKR",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy consensus (an_score 1.71), +29.5% YTD, +26% 1-year, +11.1% 1-month momentum, strong fee income growth and AI trading platform launch.",
+      "drivers": [
+        "strong YTD and 1-year returns",
+        "buy analyst consensus",
+        "high 1-month momentum",
+        "AI trading catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "ENX.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy consensus (an_score 2.22), +43.7% YTD, +46% 1-year, +9.2% 1-month, P/E 24.6, benefiting from European exchange consolidation.",
+      "drivers": [
+        "high YTD and 1-year returns",
+        "strong 1-month momentum",
+        "buy analyst consensus",
+        "exchange consolidation tailwind"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "LSEG.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy consensus (an_score 1.56), +22.5% YTD, +24% 1-year, +12.7% 1-month, P/E 38.9, though JP Morgan cut to neutral citing limited near-term upside.",
+      "drivers": [
+        "strong 1-month momentum",
+        "buy analyst consensus",
+        "high YTD return",
+        "JP Morgan neutral note"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "NDAQ",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy consensus (an_score 1.78), +20.1% YTD, +18% 1-year, +8.5% 1-month, P/E 31.5, benefiting from market data and listing revenue growth.",
+      "drivers": [
+        "strong YTD return",
+        "buy analyst consensus",
+        "solid 1-month momentum",
+        "exchange data revenue catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "No analyst rating but +36% YTD, +36% 1-year, +11.4% 1-month, P/E 3.7, strong momentum driven by private equity and tech holdings.",
+      "drivers": [
+        "very high YTD and 1-year returns",
+        "strong 1-month momentum",
+        "low P/E 3.7",
+        "private equity/tech exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy consensus (an_score 1.75), +4.2% YTD, +5% 1-year, +8.9% 1-month, +9.6% weekly, P/E 8.6, cheap valuation with improving French bank sentiment.",
+      "drivers": [
+        "strong short-term momentum",
+        "low P/E 8.6",
+        "buy analyst consensus",
+        "cheap valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ZURN.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Hold consensus (an_score 2.69) but +21.8% YTD, +22% 1-year, +9.4% 1-month, P/E 17.7, 4.3% dividend yield, strong insurance underwriting and capital returns.",
+      "drivers": [
+        "strong YTD and 1-year returns",
+        "high 1-month momentum",
+        "attractive dividend yield",
+        "solid insurance fundamentals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HOOD",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Buy consensus (an_score 1.65), -32.2% YTD but +16.7% 1-month rebound, P/E 35.3, regulatory overhang on prediction markets but crypto and trading recovery potential.",
+      "drivers": [
+        "strong 1-month rebound",
+        "buy analyst consensus",
+        "crypto/trading recovery catalyst",
+        "regulatory risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "IGG.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "No analyst rating but -25.3% YTD, +7.9% 1-month, +6.3% weekly, P/E 9.1, 4.4% dividend yield, cheap valuation with potential turnaround in trading volumes.",
+      "drivers": [
+        "strong short-term momentum",
+        "low P/E 9.1",
+        "attractive dividend yield",
+        "potential trading volume recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "BGEO.L",
@@ -175,179 +348,6 @@
         "+20.72% 1M",
         "net deposits $9B",
         "Goldman Buy rating"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "BGEO.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong buy consensus (score 1.4), +45.63% YTD, +12.65% 1M, P/E 9.59, and robust momentum driven by Georgia's economic growth and banking sector expansion.",
-      "drivers": [
-        "strong_buy consensus",
-        "45.63% YTD return",
-        "P/E 9.59",
-        "12.65% 1M momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "V",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Strong buy consensus (score 1.48), +25.92% YTD, +9.04% 1M, P/E 35.12, with recent dividend hike and $20.5B buyback signaling strong capital returns.",
-      "drivers": [
-        "strong_buy consensus",
-        "25.92% YTD",
-        "9.04% 1M momentum",
-        "dividend hike and buybacks"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IBKR",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Buy consensus (score 1.71), +28.15% YTD, +15.42% 1M, P/E 31.21, benefiting from rising trading volumes and interest income in a high-rate environment.",
-      "drivers": [
-        "buy consensus",
-        "28.15% YTD",
-        "15.42% 1M momentum",
-        "high-rate beneficiary"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "SMT.L",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "No analyst rating but +34.32% YTD, +15.02% 1M, P/E 3.63, with strong momentum from tech-focused holdings and growth stock recovery.",
-      "drivers": [
-        "34.32% YTD",
-        "15.02% 1M momentum",
-        "P/E 3.63",
-        "tech recovery play"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Buy consensus (score 1.56), +21.17% YTD, +12.24% 1M, P/E 37.91, driven by strong data and analytics demand and post-Brexit exchange leadership.",
-      "drivers": [
-        "buy consensus",
-        "21.17% YTD",
-        "12.24% 1M momentum",
-        "data & analytics growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "GLE.PA",
-      "signal": "buy",
-      "confidence": 0.73,
-      "rationale": "Buy consensus (score 1.75), +2.90% YTD, +11.66% 1M, P/E 8.51, with turnaround momentum from cost cuts and improved trading income.",
-      "drivers": [
-        "buy consensus",
-        "11.66% 1M momentum",
-        "P/E 8.51",
-        "turnaround story"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "PCT.L",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "No analyst rating but +23.38% YTD, +11.17% 1M, P/E 5.5, with strong tech exposure and momentum from AI and semiconductor themes.",
-      "drivers": [
-        "23.38% YTD",
-        "11.17% 1M momentum",
-        "P/E 5.5",
-        "tech & AI exposure"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "NDAQ",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy consensus (score 1.78), +18.24% YTD, +10.46% 1M, P/E 30.67, benefiting from increased market volatility and exchange volumes.",
-      "drivers": [
-        "buy consensus",
-        "18.24% YTD",
-        "10.46% 1M momentum",
-        "exchange volume growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "HOOD",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy consensus (score 1.65), -33.91% YTD but +20.23% 1M, P/E 34.59, with recent analyst price target cuts but strong net deposits and options volumes as catalysts.",
-      "drivers": [
-        "buy consensus",
-        "20.23% 1M momentum",
-        "strong net deposits",
-        "options volume growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ZURN.SW",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Hold consensus (score 2.69), +20.11% YTD, +8.11% 1M, P/E 17.44, with solid insurance underwriting and dividend yield of 4.46%.",
-      "drivers": [
-        "20.11% YTD",
-        "8.11% 1M momentum",
-        "P/E 17.44",
-        "4.46% dividend yield"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
