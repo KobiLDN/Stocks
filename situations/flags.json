@@ -3452,5 +3452,27 @@
 "p_up": 0.6,
 "expected_move": 0.8,
 "lean": "up"
+},
+{
+"id": "ASML.AS:policy",
+"date": "2026-12-25",
+"ticker": "ASML.AS",
+"type": "policy",
+"price_usd": 1360.69,
+"p_big": 0.5,
+"p_up": 0.7,
+"expected_move": 2.0,
+"lean": "up"
+},
+{
+"id": "SMTC:policy",
+"date": "2026-12-25",
+"ticker": "SMTC",
+"type": "policy",
+"price_usd": 112.11,
+"p_big": 0.6,
+"p_up": 0.8,
+"expected_move": 2.8,
+"lean": "up"
 }
 ]
