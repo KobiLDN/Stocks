@@ -3430,5 +3430,27 @@
 "p_up": 0.5,
 "expected_move": 1.0,
 "lean": "either way"
+},
+{
+"id": "SMTC:regulatory",
+"date": "2026-12-25",
+"ticker": "SMTC",
+"type": "regulatory",
+"price_usd": 112.11,
+"p_big": 0.7,
+"p_up": 0.3,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "MO:takeover",
+"date": "2026-12-25",
+"ticker": "MO",
+"type": "takeover",
+"price_usd": 77.42,
+"p_big": 0.2,
+"p_up": 0.6,
+"expected_move": 0.8,
+"lean": "up"
 }
 ]
