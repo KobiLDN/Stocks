@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-24 19:38 UTC",
+  "generated": "2026-12-25 01:33 UTC",
   "cot_updated": "2026-12-21",
   "sessions_utc": {
     "asia": {
@@ -401,8 +401,8 @@
         "london": null,
         "ny": {
           "high": 81.25,
-          "low": 80.34,
-          "range": 0.91,
+          "low": 80.24,
+          "range": 1.01,
           "bars": 5
         }
       },
@@ -458,8 +458,8 @@
         "london": null,
         "ny": {
           "high": 81.25,
-          "low": 80.34,
-          "range": 0.91,
+          "low": 80.24,
+          "range": 1.01,
           "bars": 5
         }
       },
@@ -515,8 +515,8 @@
         "london": null,
         "ny": {
           "high": 1.07535,
-          "low": 1.0738,
-          "range": 0.00155,
+          "low": 1.07345,
+          "range": 0.0019,
           "bars": 5
         }
       },
@@ -572,8 +572,8 @@
         "london": null,
         "ny": {
           "high": 1.2831,
-          "low": 1.2792,
-          "range": 0.0039,
+          "low": 1.2787,
+          "range": 0.0044,
           "bars": 5
         }
       },
