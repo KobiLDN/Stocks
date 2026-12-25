@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 20:37",
+ "updated": "2026-12-25 07:46",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,41 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 54,
+ "count": 32,
  "situations": [
-  {
-   "ticker": "CRWV",
-   "type": "financing",
-   "source": "‘Big Short’ Steve Eisman Says CoreWeave Could Go Bankrupt — Here’s How Wall Street Could Bet $100M Against Its Debt",
-   "title": "CoreWeave faces short-seller bankruptcy claims; debt overhang",
-   "summary": "Steve Eisman warned CoreWeave could go bankrupt; short sellers circling despite recent rally. The company's ability to service its large debt load is in question.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No near-term crisis, but sentiment negative",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Debt refinancing / equity raise successful",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Default / restructuring risk materializes",
-     "probability": 0.3,
-     "move_pct": -40.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -10.0,
-   "lean": "down",
-   "id": "CRWV:financing",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 54.86
-  },
   {
    "ticker": "LEGN",
    "type": "regulatory",
@@ -86,80 +53,24 @@
   {
    "ticker": "KLAC",
    "type": "regulatory",
-   "source": "KLA Stock Is 51% Below Its June 30 Close. Time to Buy Before Trump Decides on the Chip Bill?",
-   "title": "Chip bill veto decision pending for KLA",
-   "summary": "KLA faces new China export limits if the bill is signed; 34% of Q1 FY27 sales came from China. Trump's decision by Jan 1 will determine the severity of restrictions.",
-   "key_date": "2027-01-01",
+   "source": "KLA (KLAC) Is Facing New China Export Limits After Congress Passed 2026 Act",
+   "title": "New China export limits on KLA",
+   "summary": "Congress passed the 2026 Act imposing new China export limits on KLA. The law is passed but implementation details and Trump's decision on the Chip Bill are pending, which could further restrict sales.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Trump signs bill into law",
-     "probability": 0.85,
+     "label": "Strict enforcement as passed",
+     "probability": 0.5,
      "move_pct": -10.0
     },
     {
-     "label": "Trump vetoes the bill",
-     "probability": 0.15,
+     "label": "Lenient implementation or waiver",
+     "probability": 0.3,
      "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.15,
-   "expected_move": -6.2,
-   "lean": "down",
-   "id": "KLAC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 147.04
-  },
-  {
-   "ticker": "ASTS",
-   "type": "regulatory",
-   "source": "ASTS Stock Gets Another Boost After Big Three Carrier Win As Nokia Pushes FCC To Approve 96-Satellite Broadband Plan",
-   "title": "FCC decision on AST SpaceMobile's satellite broadband plan",
-   "summary": "Nokia is pushing FCC to approve AST's 96-satellite broadband plan; FCC decision pending, could enable significant expansion.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "FCC approves plan",
-     "probability": 0.6,
-     "move_pct": 20.0
     },
     {
-     "label": "FCC denies or delays",
-     "probability": 0.4,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 6.0,
-   "lean": "up",
-   "id": "ASTS:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 32.83
-  },
-  {
-   "ticker": "HUT",
-   "type": "financing",
-   "source": "Hut 8 CEO speaks to financing plans, deal economics for new $7.2B AI lease",
-   "title": "Hut 8 needs to finance $7.2B AI lease; execution risk high",
-   "summary": "Hut 8 signed large AI leases but stock is down 55%; CEO outlines financing plans; market skeptical of execution.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Financing delayed or unfavorable terms",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Successful financing at reasonable terms",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Lease cancellation or major setback",
-     "probability": 0.3,
+     "label": "Further escalation or ban",
+     "probability": 0.2,
      "move_pct": -25.0
     }
    ],
@@ -167,10 +78,10 @@
    "p_up": 0.3,
    "expected_move": -5.5,
    "lean": "down",
-   "id": "HUT:financing",
+   "id": "KLAC:regulatory",
    "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 60.82
+   "last_seen": "2026-12-25",
+   "price_at_flag": 147.04
   },
   {
    "ticker": "KTOS",
@@ -199,34 +110,6 @@
    "first_flagged": "2026-12-24",
    "last_seen": "2026-12-24",
    "price_at_flag": 33.6
-  },
-  {
-   "ticker": "WDC",
-   "type": "regulatory",
-   "source": "Nvidia stock sinks, leading the chip sector lower as export bill heads to Trump's desk",
-   "title": "Western Digital faces export bill risk",
-   "summary": "The export bill heading to Trump could impact WDC's storage sales to China. Outcome uncertain.",
-   "key_date": "2027-01-01",
-   "outcomes": [
-    {
-     "label": "Bill signed into law",
-     "probability": 0.8,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Bill vetoed",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.2,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "WDC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 345.52
   },
   {
    "ticker": "CRDO",
@@ -285,39 +168,6 @@
    "price_at_flag": 183.73
   },
   {
-   "ticker": "LITE",
-   "type": "regulatory",
-   "source": null,
-   "title": "China review clouds Lumentum's pending takeover",
-   "summary": "Lumentum's pending takeover (likely of Coherent or another optical firm) faces a China regulatory review that could block or delay the deal. The outcome is uncertain and could significantly impact LITE stock, which has already fallen on the news.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "China approves deal without conditions",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "China imposes conditions or delays",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "China blocks deal",
-     "probability": 0.2,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": -3.0,
-   "lean": "either way",
-   "id": "LITE:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 688.78
-  },
-  {
    "ticker": "LRCX",
    "type": "regulatory",
    "source": "Mizuho Cuts Lam Research Stock Target to $275 as U.S. Chip Tool Bill Awaits Signature",
@@ -344,34 +194,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-24",
    "price_at_flag": 175.75
-  },
-  {
-   "ticker": "MU",
-   "type": "regulatory",
-   "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-   "title": "US export control bill pending Trump's signature",
-   "summary": "Congress passed sweeping export controls on chips to China; bill awaits Trump's decision, could significantly impact Micron's revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trump signs bill",
-     "probability": 0.7,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -2.5,
-   "lean": "down",
-   "id": "MU:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 767.74
   },
   {
    "ticker": "MRNA",
@@ -407,6 +229,62 @@
    "price_at_flag": 245.66
   },
   {
+   "ticker": "CHTR",
+   "type": "legal",
+   "source": "Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
+   "title": "Charter Seeks Court Ruling to End Lakers Broadcasting Deal",
+   "summary": "Charter Communications is in court seeking to terminate its broadcasting deal with the Los Angeles Lakers. The court's decision could materially affect Charter's costs and profitability.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Court allows termination",
+     "probability": 0.5,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Court denies termination",
+     "probability": 0.5,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 1.0,
+   "lean": "either way",
+   "id": "CHTR:legal",
+   "first_flagged": "2026-12-25",
+   "last_seen": "2026-12-25",
+   "price_at_flag": 184.47
+  },
+  {
+   "ticker": "LITE",
+   "type": "regulatory",
+   "source": "Lumentum (LITE) Stock Could Be 35% Undervalued Despite Deal Scrutiny",
+   "title": "Lumentum deal under scrutiny",
+   "summary": "Lumentum's acquisition or partnership deal is under regulatory scrutiny, with potential to be blocked or approved, impacting its valuation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal approved",
+     "probability": 0.6,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Deal blocked or delayed",
+     "probability": 0.4,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "LITE:regulatory",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-25",
+   "price_at_flag": 688.78
+  },
+  {
    "ticker": "MRNA",
    "type": "regulatory",
    "source": null,
@@ -435,37 +313,37 @@
    "price_at_flag": 246.15
   },
   {
-   "ticker": "CBK.DE",
-   "type": "leadership",
-   "source": null,
-   "title": "Commerzbank CEO to step down amid UniCredit takeover",
-   "summary": "Commerzbank CEO's resignation is pending amid a takeover by UniCredit, with the leadership change and deal outcome still unresolved.",
+   "ticker": "SMCI",
+   "type": "product",
+   "source": "Forget Nvidia: Super Micro Has More Riding on SpaceX’s $250 Billion Chip Plan",
+   "title": "Super Micro's SpaceX chip plan",
+   "summary": "Super Micro has a major chip plan tied to SpaceX's $250 billion initiative. The outcome of this partnership or contract award is unresolved and could significantly impact revenue.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Takeover completed, smooth transition",
-     "probability": 0.6,
-     "move_pct": 10.0
+     "label": "Contract secured",
+     "probability": 0.4,
+     "move_pct": 25.0
     },
     {
-     "label": "Takeover blocked or delayed",
-     "probability": 0.3,
-     "move_pct": -15.0
+     "label": "Contract delayed or reduced",
+     "probability": 0.4,
+     "move_pct": -10.0
     },
     {
-     "label": "CEO stays, deal renegotiated",
-     "probability": 0.1,
-     "move_pct": 5.0
+     "label": "Contract lost",
+     "probability": 0.2,
+     "move_pct": -30.0
     }
    ],
-   "p_big": 0.9,
-   "p_up": 0.7,
-   "expected_move": 2.0,
-   "lean": "up",
-   "id": "CBK.DE:leadership",
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": 0.0,
+   "lean": "down",
+   "id": "SMCI:product",
    "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 35.4
+   "last_seen": "2026-12-25",
+   "price_at_flag": 25.52
   },
   {
    "ticker": "LITE",
@@ -567,39 +445,6 @@
    "price_at_flag": 56.1
   },
   {
-   "ticker": "IREN",
-   "type": "regulatory",
-   "source": "NVDA, MU, SNDK, APLD Slide Overnight — China Reportedly Weighs Pushback Against US Chip Bill Targeting GPU Rentals",
-   "title": "China weighs pushback against US chip bill targeting GPU rentals",
-   "summary": "China reportedly considering retaliatory measures against US chip export controls that target GPU rentals, which could impact IREN's AI cloud business. Decision pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Restrictions imposed",
-     "probability": 0.4,
-     "move_pct": -20.0
-    },
-    {
-     "label": "No restrictions",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Mild restrictions or delay",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.3,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "IREN:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 13.5
-  },
-  {
    "ticker": "MRVL",
    "type": "takeover",
    "source": null,
@@ -636,62 +481,34 @@
    "ticker": "AMRZ.SW",
    "type": "activist",
    "source": "Elliott Takes Amrize Stake, Says the Stock Undervalues Its Cement Business",
-   "title": "Elliott Management pushes for change at Amrize",
-   "summary": "Elliott reveals stake, argues cement business is undervalued. Activist pressure could lead to spin-off, sale, or strategic shift.",
+   "title": "Elliott Management takes stake, pushes for cement business value",
+   "summary": "Elliott Management disclosed a significant stake in Amrize AG, arguing the stock undervalues its cement business. The activist may push for a spin-off, sale, or operational changes. Outcome depends on management engagement and shareholder support.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Activist success (spin-off/sale)",
+     "label": "Elliott pushes successful restructuring/spin-off",
      "probability": 0.4,
-     "move_pct": 15.0
+     "move_pct": 20.0
     },
     {
-     "label": "No major change",
-     "probability": 0.4,
+     "label": "Limited engagement, stock drifts",
+     "probability": 0.35,
      "move_pct": -5.0
     },
     {
-     "label": "Takeover bid emerges",
-     "probability": 0.2,
-     "move_pct": 30.0
+     "label": "Activist conflict, management resists",
+     "probability": 0.25,
+     "move_pct": -10.0
     }
    ],
-   "p_big": 0.6,
-   "p_up": 0.6,
-   "expected_move": 10.0,
-   "lean": "up",
+   "p_big": 0.65,
+   "p_up": 0.4,
+   "expected_move": 3.8,
+   "lean": "down",
    "id": "AMRZ.SW:activist",
    "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_at_flag": 45.69
-  },
-  {
-   "ticker": "INTC",
-   "type": "regulatory",
-   "source": "Intel Slides 6% as Congress Sends Sweeping China Chip Curbs to Trump, Cooling a Rally That Has Lifted the Stock 54% This Year",
-   "title": "Trump decision on China chip export bill",
-   "summary": "Same bill could restrict Nvidia's AI chip sales to China, potentially boosting Intel's market share. Trump's decision is pending.",
-   "key_date": "2026-12-31",
-   "outcomes": [
-    {
-     "label": "Trump signs bill (positive for Intel)",
-     "probability": 0.6,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Trump vetoes bill (negative for Intel)",
-     "probability": 0.4,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.6,
-   "expected_move": 2.8,
-   "lean": "up",
-   "id": "INTC:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 59.2
   },
   {
    "ticker": "EBAY",
@@ -760,72 +577,6 @@
    "price_at_flag": 98.79
   },
   {
-   "ticker": "TRX",
-   "type": "activist",
-   "source": null,
-   "title": "Justin Sun exit and stablecoin feud with WLFI",
-   "summary": "Justin Sun's exit call and public feud with WLFI's CEO over USD1 stablecoin backing create uncertainty for TRON. The resolution of the stablecoin dispute and Sun's future involvement are unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Dispute resolved, stablecoin trust restored",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Continued uncertainty, no resolution",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Regulatory intervention or de-pegging",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "TRX:activist",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 0.278871
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "MTU Aero Engines mulls possible offer for Melrose",
-   "summary": "MTU Aero Engines has expressed preliminary interest in acquiring Melrose, which also has a conditional offer from Advent and Bain Capital. MTU must announce a firm offer or walk away by mid-January 2027.",
-   "key_date": "2027-01-15",
-   "outcomes": [
-    {
-     "label": "MTU walks away, PE bid proceeds or fails",
-     "probability": 0.45,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Firm offer from MTU, likely topping PE bid",
-     "probability": 0.35,
-     "move_pct": 10.0
-    },
-    {
-     "label": "No offer from either, Melrose remains independent",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.55,
-   "p_up": 0.35,
-   "expected_move": -1.8,
-   "lean": "down",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 8.86
-  },
-  {
    "ticker": "AAOI",
    "type": "regulatory",
    "source": "Trump Reportedly Says New Chip Export Legislation Could Harm US Industry — Photonic Stocks COHR, AAOI Worst Hit",
@@ -857,72 +608,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-24",
    "price_at_flag": 30.66
-  },
-  {
-   "ticker": "INTC",
-   "type": "product",
-   "source": null,
-   "title": "Intel D270 GPU and Chinese chip orders",
-   "summary": "Intel's upcoming D270 GPU for AI inference and reports of Chinese tech giants committing to buy over 2 million of Intel's new chips are pending. The D270's success and the Chinese orders' finalization are unresolved, with significant revenue implications.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mixed reception, partial orders",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "D270 succeeds, Chinese orders confirmed",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "D270 fails, Chinese orders fall through",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.8,
-   "expected_move": 5.5,
-   "lean": "up",
-   "id": "INTC:product",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 59.2
-  },
-  {
-   "ticker": "SMCI",
-   "type": "product",
-   "source": null,
-   "title": "Petascale storage launch impact on earnings",
-   "summary": "Super Micro unveiled a petascale all-flash storage server. The product's adoption and impact on upcoming earnings are unresolved. The stock has been volatile amid AI hardware demand shifts.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Moderate adoption, in line with expectations",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Strong early orders, raised guidance",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Weak demand, competitive pressure",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.8,
-   "expected_move": 5.0,
-   "lean": "up",
-   "id": "SMCI:product",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 25.52
   },
   {
    "ticker": "ASML.AS",
@@ -991,37 +676,37 @@
    "price_at_flag": 13.56
   },
   {
-   "ticker": "PEP",
-   "type": "leadership",
-   "source": "PepsiCo (PEP) Stock Could Trade At A Discount On Its 7% Slide",
-   "title": "PepsiCo board weighs CEO change amid activist pressure",
-   "summary": "Board discussions about replacing CEO Ramon Laguarta are ongoing; a decision could reshape strategy and margins.",
+   "ticker": "INTC",
+   "type": "product",
+   "source": "Intel Has Up to $22 Billion in AI Chip Commitments. Can It Deliver?",
+   "title": "Intel's AI chip commitments",
+   "summary": "Intel has up to $22 billion in AI chip commitments but faces execution risk. Whether it can deliver on these commitments is unresolved and will determine future revenue.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "CEO replaced with turnaround focus",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "CEO stays, activist pressure rises",
-     "probability": 0.4,
+     "label": "Partial delivery or delays",
+     "probability": 0.5,
      "move_pct": -5.0
     },
     {
-     "label": "No change, status quo continues",
+     "label": "Delivers on schedule",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Major shortfall",
      "probability": 0.2,
-     "move_pct": -2.0
+     "move_pct": -20.0
     }
    ],
-   "p_big": 0.4,
-   "p_up": 0.4,
-   "expected_move": 1.6,
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -0.5,
    "lean": "down",
-   "id": "PEP:leadership",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 136.83
+   "id": "INTC:product",
+   "first_flagged": "2026-12-23",
+   "last_seen": "2026-12-25",
+   "price_at_flag": 59.2
   },
   {
    "ticker": "HOOD",
@@ -1052,194 +737,6 @@
    "price_at_flag": 76.64
   },
   {
-   "ticker": "MTX.DE",
-   "type": "takeover",
-   "source": null,
-   "title": "MTU Aero Engines evaluating Melrose acquisition",
-   "summary": "MTU confirmed it is in early stages of reviewing a possible offer for Melrose. The deal would be large and could strain MTU's finances; MTU shares fell 8.8% on the news. Deadline to announce firm offer is mid-January 2027.",
-   "key_date": "2027-01-15",
-   "outcomes": [
-    {
-     "label": "MTU walks away, shares recover",
-     "probability": 0.45,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Firm offer announced, deal proceeds",
-     "probability": 0.35,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Extended deadline or no decision",
-     "probability": 0.2,
-     "move_pct": -2.0
-    }
-   ],
-   "p_big": 0.35,
-   "p_up": 0.45,
-   "expected_move": -0.3,
-   "lean": "either way",
-   "id": "MTX.DE:takeover",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 322.87
-  },
-  {
-   "ticker": "DELL",
-   "type": "regulatory",
-   "source": null,
-   "title": "Nscale data center collapse and financing risk",
-   "summary": "A data center Nscale is building for Anthropic partly collapsed; Nscale paused construction over financing. Dell is a key server supplier to Nscale. If financing fails or Anthropic walks, Dell could lose a major customer.",
-   "key_date": "2027-02-28",
-   "outcomes": [
-    {
-     "label": "Financing secured, construction resumes",
-     "probability": 0.5,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Financing fails, Anthropic walks",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Partial resolution with delays",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.5,
-   "expected_move": -3.0,
-   "lean": "either way",
-   "id": "DELL:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 340.21
-  },
-  {
-   "ticker": "DELL",
-   "type": "financing",
-   "source": "Forget Anthropic: Dell Has More to Lose From the Nscale Data Center Partial Collapse",
-   "title": "Nscale financing deadline threatens Dell's revenue",
-   "summary": "Nscale must secure financing by February or Anthropic may cancel $45B deal. Dell has 12% of FY2028 revenue at risk and $2.54B in leases.",
-   "key_date": "2027-02-28",
-   "outcomes": [
-    {
-     "label": "Nscale secures financing",
-     "probability": 0.4,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Nscale fails, Anthropic walks",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Partial resolution or delay",
-     "probability": 0.3,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.4,
-   "expected_move": -2.2,
-   "lean": "down",
-   "id": "DELL:financing",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 346.27
-  },
-  {
-   "ticker": "HAS",
-   "type": "regulatory",
-   "source": "Toy Prices Jumped 8.7% And Hasbro Rose 37%",
-   "title": "Tariff refund class actions against Mattel could set precedent for Hasbro",
-   "summary": "Three class actions filed against Mattel argue it should not keep tariff refunds whose cost was passed on to buyers. Hasbro also booked $54.5M in refunds. A ruling against Mattel could pressure Hasbro to return refunds or face similar suits.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mattel wins or cases dismissed",
-     "probability": 0.6,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Mattel loses, Hasbro faces similar claims",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Settlement with no clear precedent",
-     "probability": 0.1,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.6,
-   "expected_move": -2.1,
-   "lean": "up",
-   "id": "HAS:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 105.07
-  },
-  {
-   "ticker": "AMD",
-   "type": "regulatory",
-   "source": "Chip Stocks Sink As Congress Mails Trump A 331-0 Export Bill",
-   "title": "US export control bill pending Trump's signature",
-   "summary": "Congress passed sweeping export controls on chips to China; bill awaits Trump's decision, could significantly impact AMD's sales to China.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trump signs bill",
-     "probability": 0.7,
-     "move_pct": -8.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.3,
-     "move_pct": 12.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -2.0,
-   "lean": "down",
-   "id": "AMD:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 469.06
-  },
-  {
-   "ticker": "AVGO",
-   "type": "regulatory",
-   "source": null,
-   "title": "US export control bill pending Trump's signature",
-   "summary": "Congress passed sweeping export controls on chips to China; bill awaits Trump's decision, could impact Broadcom's semiconductor sales.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Trump signs bill",
-     "probability": 0.7,
-     "move_pct": -7.0
-    },
-    {
-     "label": "Trump vetoes bill",
-     "probability": 0.3,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": -1.9,
-   "lean": "down",
-   "id": "AVGO:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 381.41
-  },
-  {
    "ticker": "APP",
    "type": "takeover",
    "source": "AppLovin to Acquire Criteo in $1.5 Billion All-Cash Deal",
@@ -1266,39 +763,6 @@
    "first_flagged": "2026-12-24",
    "last_seen": "2026-12-24",
    "price_at_flag": 505.65
-  },
-  {
-   "ticker": "CBK.DE",
-   "type": "takeover",
-   "source": null,
-   "title": "UniCredit takeover of Commerzbank nearing completion",
-   "summary": "UniCredit now holds 50.05% voting rights and Commerzbank's top management has agreed to step aside, but key structural decisions (e.g., folding HypoVereinsbank) require 75%+ shareholder approval, and a German law change in Q1 2027 could add new thresholds. The deal's final terms and regulatory outco",
-   "key_date": "2027-02-04",
-   "outcomes": [
-    {
-     "label": "Deal completed on current terms",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Regulatory hurdles delay or alter deal",
-     "probability": 0.2,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Deal collapses or major renegotiation",
-     "probability": 0.1,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -0.5,
-   "lean": "up",
-   "id": "CBK.DE:takeover",
-   "first_flagged": "2026-12-24",
-   "last_seen": "2026-12-24",
-   "price_at_flag": 35.87
   },
   {
    "ticker": "UCG.MI",
@@ -1336,29 +800,34 @@
   {
    "ticker": "IMB.L",
    "type": "takeover",
-   "source": null,
-   "title": "Altria/Japan Tobacco £40 offer for Imperial Brands",
-   "summary": "Board conditionally backs final £40/share bid from Altria and Japan Tobacco, but firm offer and regulatory hurdles remain. Deadline extended to Jan 15.",
+   "source": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
+   "title": "Altria/Japan Tobacco best and final £40/share bid for Imperial Brands",
+   "summary": "Imperial Brands board is 'minded to recommend' the £40/share cash offer from Altria and Japan Tobacco, but final terms including regulatory commitments and employee treatment are still being negotiated. Deadline for firm offer is 15 Jan 2027.",
    "key_date": "2027-01-15",
    "outcomes": [
     {
-     "label": "Deal completed at £40",
-     "probability": 0.8,
-     "move_pct": 4.3
+     "label": "Firm offer agreed and recommended",
+     "probability": 0.65,
+     "move_pct": 2.0
     },
     {
-     "label": "Deal fails or blocked",
-     "probability": 0.2,
-     "move_pct": -20.0
+     "label": "Talks collapse, no deal",
+     "probability": 0.25,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Revised lower offer or delayed",
+     "probability": 0.1,
+     "move_pct": -5.0
     }
    ],
-   "p_big": 0.2,
-   "p_up": 0.8,
-   "expected_move": -0.6,
+   "p_big": 0.25,
+   "p_up": 0.65,
+   "expected_move": -3.0,
    "lean": "up",
    "id": "IMB.L:takeover",
    "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-24",
+   "last_seen": "2026-12-25",
    "price_at_flag": 47.37
   },
   {
@@ -1446,131 +915,37 @@
    "price_at_flag": 1359.56
   },
   {
-   "ticker": "REGN",
-   "type": "product",
-   "source": "Regeneron's Cemdisiran, Pozelimab Combination Therapy Meets Co-Primary Endpoints in Phase 3 Trial",
-   "title": "Regeneron's cemdisiran/pozelimab combo meets Phase 3 endpoints",
-   "summary": "Combination therapy met co-primary endpoints in Phase 3 trial for a complement-mediated disease. Regulatory filing decisions and commercial potential are pending.",
-   "key_date": null,
+   "ticker": "CBK.DE",
+   "type": "takeover",
+   "source": "UniCredit Is Finally Getting the Commerzbank It Wants",
+   "title": "UniCredit secures Commerzbank CEO exit, governance control pending",
+   "summary": "Commerzbank's CEO and three other top executives agreed to leave once successors are found. UniCredit now owns ~50% and seeks to replace most supervisory board members at the Feb 4 EGM. The takeover is effectively decided, but integration terms and leadership transition details remain unresolved.",
+   "key_date": "2027-02-04",
    "outcomes": [
     {
-     "label": "Regulatory filings accepted / fast track",
-     "probability": 0.6,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Regulatory hurdles / additional data needed",
-     "probability": 0.25,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Competitive setback or safety issue",
-     "probability": 0.15,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.15,
-   "p_up": 0.6,
-   "expected_move": 1.3,
-   "lean": "up",
-   "id": "REGN:product",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 1035.29
-  },
-  {
-   "ticker": "GILD",
-   "type": "regulatory",
-   "source": "Gilead Sciences rises after FDA grants accelerated approval to Zenddmya",
-   "title": "Gilead's Zenddmya FDA approval is accelerated; confirmatory trial pending",
-   "summary": "FDA granted accelerated approval for anito-cel in multiple myeloma. Continued approval depends on confirmatory trial results, creating uncertainty about long-term label.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Confirmatory trial positive",
+     "label": "Smooth transition, integration on track",
      "probability": 0.7,
-     "move_pct": 5.0
+     "move_pct": 3.0
     },
     {
-     "label": "Confirmatory trial negative / withdrawal",
-     "probability": 0.15,
-     "move_pct": -20.0
+     "label": "Regulatory or integration delays",
+     "probability": 0.2,
+     "move_pct": -8.0
     },
     {
-     "label": "Mixed results / delayed",
-     "probability": 0.15,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.15,
-   "p_up": 0.7,
-   "expected_move": -0.2,
-   "lean": "up",
-   "id": "GILD:regulatory",
-   "first_flagged": "2026-12-16",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 155.27
-  },
-  {
-   "ticker": "GILD",
-   "type": "product",
-   "source": "Gilead Sciences rises after FDA grants accelerated approval to Zenddmya",
-   "title": "Zenddmya approval priced in, confirmatory trial pending",
-   "summary": "FDA granted accelerated approval for Gilead's CAR-T therapy Zenddmya on Dec 22. The stock rose 4% on the news. Continued approval depends on a confirmatory trial, which is a future event.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Confirmatory trial positive, sales ramp",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Trial mixed or delayed, uncertainty",
-     "probability": 0.3,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Safety or efficacy issue, approval risk",
+     "label": "Surprise counterbid or shareholder revolt",
      "probability": 0.1,
-     "move_pct": -15.0
+     "move_pct": -12.0
     }
    ],
    "p_big": 0.1,
-   "p_up": 0.6,
-   "expected_move": 0.0,
-   "lean": "up",
-   "id": "GILD:product",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 161.72
-  },
-  {
-   "ticker": "NUE",
-   "type": "policy",
-   "source": "Canada nearing tariff reduction deal with U.S., Carney says",
-   "title": "Canada-US tariff reduction deal pending",
-   "summary": "Canada nearing a tariff reduction deal with the US. If agreed, could benefit Nucor by reducing steel tariffs.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal reached",
-     "probability": 0.7,
-     "move_pct": 8.0
-    },
-    {
-     "label": "No deal",
-     "probability": 0.3,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0,
    "p_up": 0.7,
-   "expected_move": 4.1,
+   "expected_move": -0.7,
    "lean": "up",
-   "id": "NUE:policy",
-   "first_flagged": "2026-12-21",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 264.51
+   "id": "CBK.DE:takeover",
+   "first_flagged": "2026-12-24",
+   "last_seen": "2026-12-25",
+   "price_at_flag": 35.87
   },
   {
    "ticker": "PEP",
@@ -1637,72 +1012,6 @@
    "first_flagged": "2026-12-24",
    "last_seen": "2026-12-24",
    "price_at_flag": 57.91
-  },
-  {
-   "ticker": "NOVN.SW",
-   "type": "regulatory",
-   "source": "Novartis immune drug inherited in buyout deal stumbles in latest key test",
-   "title": "Novartis' ianalumab misses primary endpoint in ITP trial",
-   "summary": "Novartis' ianalumab failed to meet its primary goal in a late-stage trial for immune thrombocytopenia (ITP). The future of the program and its impact on Novartis' pipeline is uncertain.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Program discontinued, write-down",
-     "probability": 0.5,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Program continues with modified approach",
-     "probability": 0.3,
-     "move_pct": 1.0
-    },
-    {
-     "label": "Positive data from other indications offsets",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.5,
-   "expected_move": -0.8,
-   "lean": "either way",
-   "id": "NOVN.SW:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 149.84
-  },
-  {
-   "ticker": "PAYX",
-   "type": "results",
-   "source": "Weekly earnings preview: Paychex guidance in focus ahead of Dec 22 report",
-   "title": "Paychex Q2 earnings and guidance",
-   "summary": "Paychex reports earnings today with focus on guidance. Could move stock based on outlook.",
-   "key_date": "2026-12-22",
-   "outcomes": [
-    {
-     "label": "In line results",
-     "probability": 0.5,
-     "move_pct": 1.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.3,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Miss and lower guidance",
-     "probability": 0.2,
-     "move_pct": -8.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.8,
-   "expected_move": 0.4,
-   "lean": "up",
-   "id": "PAYX:results",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-22",
-   "price_at_flag": 107.46
   }
  ]
 }

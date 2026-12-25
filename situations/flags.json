@@ -3419,5 +3419,16 @@
 "p_up": 0.6,
 "expected_move": 5.0,
 "lean": "up"
+},
+{
+"id": "CHTR:legal",
+"date": "2026-12-25",
+"ticker": "CHTR",
+"type": "legal",
+"price_usd": 184.47,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": 1.0,
+"lean": "either way"
 }
 ]
