@@ -1,21 +1,21 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-25T01:32:00Z",
+  "generated": "2026-12-25T14:59:35Z",
   "date": "2026-12-25",
-  "price": 1.07011,
-  "atr": 0.00647,
+  "price": 1.0704,
+  "atr": 0.00651,
   "atr_pips": 65,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.09431,
+  "ema50": 1.09432,
   "ema200": 1.13035,
-  "rsi": 36.26,
-  "macd_line": -0.008331,
-  "macd_signal": -0.008771,
-  "macd_hist": 0.00044,
+  "rsi": 36.48,
+  "macd_line": -0.008308,
+  "macd_signal": -0.008766,
+  "macd_hist": 0.000458,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -24,12 +24,6 @@ window.PRICES_DATA_EURUSD = {
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-25",
-      "name": "Hanging Man",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
     }
   ],
   "score": 7,
@@ -731,9 +725,9 @@ window.PRICES_DATA_EURUSD = {
     {
       "date": "2026-12-25",
       "open": 1.07067,
-      "high": 1.07093,
+      "high": 1.07152,
       "low": 1.06874,
-      "close": 1.07011
+      "close": 1.0704
     }
   ],
   "history": [
@@ -2049,8 +2043,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2026-12-25",
-      1.07011,
-      0.00647
+      1.0704,
+      0.00651
     ]
   ]
 };

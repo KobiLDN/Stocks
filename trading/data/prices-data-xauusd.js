@@ -1,21 +1,21 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-25T01:32:01Z",
+  "generated": "2026-12-25T14:59:36Z",
   "date": "2026-12-25",
-  "price": 3639.45,
-  "atr": 85.46,
-  "atr_pips": 85,
+  "price": 3639.68,
+  "atr": 85.52,
+  "atr_pips": 86,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3807.26,
+  "ema50": 3807.27,
   "ema200": 4108.24,
-  "rsi": 44.25,
-  "macd_line": -49.08078,
-  "macd_signal": -52.396242,
-  "macd_hist": 3.315462,
+  "rsi": 44.27,
+  "macd_line": -49.062328,
+  "macd_signal": -52.392552,
+  "macd_hist": 3.330224,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -725,9 +725,9 @@ window.PRICES_DATA_XAUUSD = {
     {
       "date": "2026-12-25",
       "open": 3636.88,
-      "high": 3640.15,
+      "high": 3640.95,
       "low": 3634.87,
-      "close": 3639.45
+      "close": 3639.68
     }
   ],
   "history": [
@@ -2043,8 +2043,8 @@ window.PRICES_DATA_XAUUSD = {
     ],
     [
       "2026-12-25",
-      3639.45,
-      85.46
+      3639.68,
+      85.52
     ]
   ]
 };
