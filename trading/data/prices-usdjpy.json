@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-25T14:59:36Z",
+  "generated": "2026-12-25T19:23:45Z",
   "date": "2026-12-25",
-  "price": 161.933,
-  "atr": 0.699,
-  "atr_pips": 70,
+  "price": 162.019,
+  "atr": 0.713,
+  "atr_pips": 71,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.17541e-05,
+  "pip_value": 6.17213e-05,
   "decimals": 3,
-  "ema50": 160.142,
-  "ema200": 158.886,
-  "rsi": 63.95,
-  "macd_line": 0.654408,
-  "macd_signal": 0.689972,
-  "macd_hist": -0.035564,
+  "ema50": 160.145,
+  "ema200": 158.887,
+  "rsi": 64.8,
+  "macd_line": 0.661269,
+  "macd_signal": 0.691344,
+  "macd_hist": -0.030075,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -24,12 +24,6 @@
       "name": "Morning Star",
       "signal": "STRONG BULLISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-25",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
   "score": 4,
@@ -731,9 +725,9 @@
     {
       "date": "2026-12-25",
       "open": 161.946,
-      "high": 162.027,
+      "high": 162.219,
       "low": 161.733,
-      "close": 161.933
+      "close": 162.019
     }
   ],
   "history": [
@@ -2049,8 +2043,8 @@
     ],
     [
       "2026-12-25",
-      161.933,
-      0.699
+      162.019,
+      0.713
     ]
   ]
 }

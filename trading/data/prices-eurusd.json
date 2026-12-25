@@ -1,9 +1,9 @@
 {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-25T14:59:35Z",
+  "generated": "2026-12-25T19:23:45Z",
   "date": "2026-12-25",
-  "price": 1.0704,
+  "price": 1.07041,
   "atr": 0.00651,
   "atr_pips": 65,
   "pip_label": "pips",
@@ -12,10 +12,10 @@
   "decimals": 5,
   "ema50": 1.09432,
   "ema200": 1.13035,
-  "rsi": 36.48,
-  "macd_line": -0.008308,
+  "rsi": 36.49,
+  "macd_line": -0.008307,
   "macd_signal": -0.008766,
-  "macd_hist": 0.000458,
+  "macd_hist": 0.000459,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -727,7 +727,7 @@
       "open": 1.07067,
       "high": 1.07152,
       "low": 1.06874,
-      "close": 1.0704
+      "close": 1.07041
     }
   ],
   "history": [
@@ -2043,7 +2043,7 @@
     ],
     [
       "2026-12-25",
-      1.0704,
+      1.07041,
       0.00651
     ]
   ]
