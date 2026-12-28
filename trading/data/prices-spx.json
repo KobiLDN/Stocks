@@ -1,21 +1,21 @@
 {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-28T18:02:52Z",
+  "generated": "2026-12-28T23:28:15Z",
   "date": "2026-12-28",
-  "price": 737.23,
+  "price": 738.58,
   "atr": 11.42,
   "atr_pips": 11,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.7,
-  "ema200": 731.97,
-  "rsi": 55.14,
-  "macd_line": -0.83893,
-  "macd_signal": -5.344671,
-  "macd_hist": 4.505741,
+  "ema50": 734.76,
+  "ema200": 731.98,
+  "rsi": 55.86,
+  "macd_line": -0.731236,
+  "macd_signal": -5.323133,
+  "macd_hist": 4.591896,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -36,12 +36,6 @@
       "name": "Bullish Engulfing",
       "signal": "STRONG BULLISH",
       "strength": 4
-    },
-    {
-      "date": "2026-12-28",
-      "name": "Hanging Man",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
     }
   ],
   "score": 4,
@@ -742,10 +736,10 @@
     },
     {
       "date": "2026-12-28",
-      "open": 736.53,
-      "high": 737.67,
+      "open": 736.55,
+      "high": 739.12,
       "low": 734.78,
-      "close": 737.23
+      "close": 738.58
     }
   ],
   "history": [
@@ -2001,7 +1995,7 @@
     ],
     [
       "2026-12-28",
-      737.23,
+      738.58,
       11.42
     ]
   ]

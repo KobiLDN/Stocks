@@ -1,23 +1,23 @@
 {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-28T18:01:47Z",
-  "date": "2026-12-28",
-  "price": 3588.6,
-  "atr": 83.73,
-  "atr_pips": 84,
+  "generated": "2026-12-28T23:27:10Z",
+  "date": "2026-12-29",
+  "price": 3599.22,
+  "atr": 78.51,
+  "atr_pips": 79,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3798.69,
-  "ema200": 4103.07,
-  "rsi": 40.84,
-  "macd_line": -50.81602,
-  "macd_signal": -52.078224,
-  "macd_hist": 1.262204,
+  "ema50": 3790.95,
+  "ema200": 4097.22,
+  "rsi": 41.78,
+  "macd_line": -50.61843,
+  "macd_signal": -51.757191,
+  "macd_hist": 1.138761,
   "trend": "STRONG DOWNTREND",
-  "divergence": "None",
+  "divergence": "BULLISH",
   "patterns": [
     {
       "date": "2026-12-24",
@@ -26,16 +26,9 @@
       "strength": 5
     }
   ],
-  "score": 5,
-  "verdict": "WATCH",
+  "score": 8,
+  "verdict": "BUY/SELL",
   "candles": [
-    {
-      "date": "2026-08-11",
-      "open": 4389.82,
-      "high": 4435.47,
-      "low": 4356.49,
-      "close": 4368.46
-    },
     {
       "date": "2026-08-12",
       "open": 4368.48,
@@ -727,7 +720,14 @@
       "open": 3632.83,
       "high": 3642.91,
       "low": 3582.43,
-      "close": 3588.6
+      "close": 3590.87
+    },
+    {
+      "date": "2026-12-29",
+      "open": 3590.77,
+      "high": 3599.64,
+      "low": 3588.99,
+      "close": 3599.22
     }
   ],
   "history": [
@@ -2033,8 +2033,13 @@
     ],
     [
       "2026-12-28",
-      3588.6,
+      3590.87,
       83.73
+    ],
+    [
+      "2026-12-29",
+      3599.22,
+      78.51
     ]
   ]
 }
