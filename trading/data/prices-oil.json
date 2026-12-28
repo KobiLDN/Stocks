@@ -1,21 +1,21 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-26T01:29:39Z",
-  "date": "2026-12-24",
-  "price": 136.02,
-  "atr": 4.15,
+  "generated": "2026-12-28T18:02:53Z",
+  "date": "2026-12-28",
+  "price": 134.87,
+  "atr": 4.02,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 140.87,
-  "ema200": 130.08,
-  "rsi": 46.84,
-  "macd_line": -1.716894,
-  "macd_signal": -2.676744,
-  "macd_hist": 0.959849,
+  "ema50": 140.63,
+  "ema200": 130.12,
+  "rsi": 45.46,
+  "macd_line": -1.722098,
+  "macd_signal": -2.485815,
+  "macd_hist": 0.763716,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -36,18 +36,23 @@
       "name": "Inverted Hammer",
       "signal": "BULLISH REVERSAL",
       "strength": 3
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Bearish Engulfing",
+      "signal": "STRONG BEARISH",
+      "strength": 4
+    },
+    {
+      "date": "2026-12-28",
+      "name": "Evening Star",
+      "signal": "STRONG BEARISH REVERSAL",
+      "strength": 5
     }
   ],
-  "score": 3,
-  "verdict": "NO TRADE",
+  "score": 5,
+  "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-08-05",
-      "open": 115.96,
-      "high": 116.01,
-      "low": 113.86,
-      "close": 114.88
-    },
     {
       "date": "2026-08-06",
       "open": 116.46,
@@ -740,24 +745,16 @@
       "high": 137.22,
       "low": 135.69,
       "close": 136.02
+    },
+    {
+      "date": "2026-12-28",
+      "open": 136.51,
+      "high": 136.51,
+      "low": 134.18,
+      "close": 134.87
     }
   ],
   "history": [
-    [
-      "2025-12-23",
-      70.3,
-      1.39
-    ],
-    [
-      "2025-12-24",
-      70.2,
-      1.33
-    ],
-    [
-      "2025-12-26",
-      68.48,
-      1.38
-    ],
     [
       "2025-12-29",
       69.61,
@@ -2007,6 +2004,11 @@
       "2026-12-24",
       136.02,
       4.15
+    ],
+    [
+      "2026-12-28",
+      134.87,
+      4.02
     ]
   ]
 }
