@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +48.65%, 1M +14.79%, P/E 8.81, strong_buy consensus (score 1.4). Strong momentum and value.",
+      "drivers": [
+        "YTD +48.65%",
+        "P/E 8.81",
+        "strong_buy consensus",
+        "1M +14.79%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "IMB.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Received a \u00a338.50/share cash offer from Altria/Japan Tobacco (27.1% premium), stock up 34.30% in 1M, P/E 15.91. [londonstockexchange.com](https://www.londonstockexchange.com/en/news/article/IMB/statement-re-possible-offer/f0da-24-bc-67-be-44379f)",
+      "drivers": [
+        "Takeover bid at \u00a338.50",
+        "1M +34.30%",
+        "P/E 15.91",
+        "YTD +23.03%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Multiple bidders including Advent/Bain (\u00a37.054/share) and MTU Aero Engines considering bid; stock surged 45.75% in 1M. [simplywall.st](https://simplywall.st/stocks/gb/capital-goods/lse-mro/melrose-industries-shares/news/melrose-industries-lse-mro-jumped-so-what-is-behind-the-move)",
+      "drivers": [
+        "Multiple takeover bids",
+        "1M +45.75%",
+        "YTD +17.45%",
+        "Buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong profit and cash flow expectations, share buyback, YTD +30.45%, 1M +15.17%, strong_buy consensus (score 1.45). [simplywall.st](https://simplywall.st/stocks/gb/capital-goods/lse-rr./rolls-royce-holdings-shares/news/what-is-drawing-fresh-attention-to-rolls-royce-holdings-lser)",
+      "drivers": [
+        "YTD +30.45%",
+        "1M +15.17%",
+        "strong_buy consensus",
+        "Share buyback"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CCC.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +74.94%, 1M +12.29%, P/E 26.42, buy analyst (score 1.73). Exceptional momentum.",
+      "drivers": [
+        "YTD +74.94%",
+        "1M +12.29%",
+        "P/E 26.42",
+        "Buy analyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +45.78%, 1M +5.28%, P/E 14.71, buy analyst (score 1.92). Strong value and momentum.",
+      "drivers": [
+        "YTD +45.78%",
+        "P/E 14.71",
+        "Buy analyst",
+        "1M +5.28%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CPG.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +56.90%, 1M +3.60%, P/E 37.24, buy analyst (score 1.8). Strong long-term momentum.",
+      "drivers": [
+        "YTD +56.90%",
+        "1M +3.60%",
+        "Buy analyst",
+        "P/E 37.24"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +26.22%, 1M +16.60%, P/E 31.35, buy analyst (score 2.4). Defense sector momentum.",
+      "drivers": [
+        "YTD +26.22%",
+        "1M +16.60%",
+        "Buy analyst",
+        "P/E 31.35"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +36.98%, 1M +15.01%, P/E 3.68. Strong momentum and low valuation.",
+      "drivers": [
+        "YTD +36.98%",
+        "1M +15.01%",
+        "P/E 3.68",
+        "Strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "PRU.L",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "YTD -16.44% but P/E 9.02, strong_buy consensus (score 1.42). Value play with strong analyst support.",
+      "drivers": [
+        "P/E 9.02",
+        "strong_buy consensus",
+        "YTD -16.44%",
+        "Value opportunity"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "MRO.L",
@@ -175,170 +348,6 @@
         "YTD +21.62%",
         "Buy consensus",
         "Beta 0.772"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "+28% YTD, strong_buy consensus, new \u00a31.5bn buyback announced, BofA reiterates buy with 1625p target [uk.finance.yahoo.com](https://uk.finance.yahoo.com/news/rolls-royce-share-price-1-101500851.html).",
-      "drivers": [
-        "+28% YTD",
-        "strong_buy consensus",
-        "\u00a31.5bn buyback",
-        "BofA buy rating"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+34% YTD, P/E 18.4, strong_buy analyst consensus, strong momentum.",
-      "drivers": [
-        "+34% YTD",
-        "P/E 18.4",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BGEO.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "+46% YTD, P/E 8.6, strong_buy consensus, low valuation.",
-      "drivers": [
-        "+46% YTD",
-        "P/E 8.6",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ITH.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+48% YTD, dividend yield 8.5%, P/E 20.5, buy consensus.",
-      "drivers": [
-        "+48% YTD",
-        "div yield 8.5%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+39% YTD, P/E 8.9, dividend yield 3.2%, strong energy sector.",
-      "drivers": [
-        "+39% YTD",
-        "P/E 8.9",
-        "div yield 3.2%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "+25% YTD, P/E 30.5, buy consensus, strong defence demand.",
-      "drivers": [
-        "+25% YTD",
-        "buy consensus",
-        "defence sector"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "EXPN.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "-3% YTD but +15% 1M, P/E 25.4, buy consensus, recovery play.",
-      "drivers": [
-        "+15% 1M",
-        "P/E 25.4",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+18% YTD, +50% 1M, buy consensus, strong momentum but high P/E 53.",
-      "drivers": [
-        "+50% 1M",
-        "buy consensus",
-        "high momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SMT.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+34% YTD, P/E 3.6, strong momentum, no analyst rating but diversified.",
-      "drivers": [
-        "+34% YTD",
-        "P/E 3.6",
-        "strong momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SMIN.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+21% YTD, P/E 57.9, buy consensus, Stifel retains buy with 3000p target despite Citi downgrade [proactiveinvestors.com](https://www.proactiveinvestors.com/companies/news/1098870/smiths-group-jumps-6-as-margin-beat-reinforces-stifel-buy-case-1098870.html).",
-      "drivers": [
-        "+21% YTD",
-        "buy consensus",
-        "Stifel buy rating"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

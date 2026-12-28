@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "fd7d3bbc4061",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "IQV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus with an_score 1.43, YTD +22.74%, 1M +9.79%, P/E 33.66, and low short interest of 2.42%.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "YTD +22.74%",
+        "1M +9.79% momentum",
+        "P/E 33.66 reasonable"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "ARGX.BR",
+      "signal": "buy",
+      "confidence": 0.82,
+      "rationale": "YTD +51.86%, 1M +22.14%, P/E 43.8, analyst buy with an_score 1.53, and recent earnings beat (EPS $7.80 vs $7.44) with 56.9% revenue growth.",
+      "drivers": [
+        "YTD +51.86%",
+        "1M +22.14% strong momentum",
+        "earnings beat and revenue growth",
+        "low beta -0.093"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "WST",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy with an_score 1.29, YTD +39.82%, P/E 44.7, and low short interest of 3.68%.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "YTD +39.82%",
+        "P/E 44.7",
+        "low short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "TMO",
+      "signal": "strong_buy",
+      "confidence": 0.78,
+      "rationale": "Strong buy with an_score 1.47, YTD +26.12%, 1M +4.77%, P/E 38.41, and low short interest of 1.42%.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "YTD +26.12%",
+        "P/E 38.41",
+        "low short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CVS",
+      "signal": "strong_buy",
+      "confidence": 0.76,
+      "rationale": "Strong buy with an_score 1.46, P/E 9.34, dividend yield 3.31%, YTD +4.46%, and low short interest of 1.47%.",
+      "drivers": [
+        "strong_buy analyst consensus",
+        "P/E 9.34 value",
+        "dividend yield 3.31%",
+        "low short interest"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "LONN.SW",
+      "signal": "buy",
+      "confidence": 0.74,
+      "rationale": "YTD +34.34%, 1M +8.40%, P/E 47.35, analyst buy with an_score 1.58, and catalysts from CHF 500M buyback and ADC acquisition.",
+      "drivers": [
+        "YTD +34.34%",
+        "1M +8.40% momentum",
+        "CHF 500M buyback catalyst",
+        "ADC acquisition"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ILMN",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "YTD +77.46%, 1M +13.80%, P/E 40.06, analyst buy with an_score 2.5, and strong momentum in life sciences tools.",
+      "drivers": [
+        "YTD +77.46%",
+        "1M +13.80% strong momentum",
+        "P/E 40.06",
+        "life sciences tools leader"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BIIB",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "YTD +72.98%, 1M +13.12%, analyst buy with an_score 1.78, low beta 0.076, and short interest 3.73%.",
+      "drivers": [
+        "YTD +72.98%",
+        "1M +13.12% momentum",
+        "low beta 0.076",
+        "analyst buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SN.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +2.17%, 1M +8.91%, P/E 23.0, dividend yield 2.33%, analyst buy with an_score 2.5, and stable equipment & services exposure.",
+      "drivers": [
+        "1M +8.91% momentum",
+        "P/E 23.0 reasonable",
+        "dividend yield 2.33%",
+        "stable sector"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "COAG",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Strong buy with an_score 1.12 (most bullish), 1M +13.28%, small cap $2.3B, and no YTD data suggesting early stage with high upside potential.",
+      "drivers": [
+        "strong_buy analyst consensus (1.12)",
+        "1M +13.28% momentum",
+        "small cap high potential",
+        "biotech catalyst risk"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "MRNA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 750.66,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 750.66 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 750.66 \u2265 300.2% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "SAN.PA",
@@ -174,179 +359,6 @@
         "buy consensus",
         "short interest 24.06%",
         "market cap $1.83B"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NTRA",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Natera has strong momentum with +41.89% YTD, +18.90% 1M, and +12.23% 1W, supported by a strong_buy analyst consensus (score 1.42) and a market cap of $45.7B.",
-      "drivers": [
-        "+41.89% YTD",
-        "+18.90% 1M",
-        "strong_buy consensus",
-        "low short interest 3.93%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "COAG",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Hemab Therapeutics (COAG) has the best analyst score in the sector at 1.12 (strong_buy), with +28.66% 1M and +8.64% 1W momentum, though lacks YTD data as a newly listed stock.",
-      "drivers": [
-        "strong_buy consensus (1.12)",
-        "+28.66% 1M",
-        "+8.64% 1W",
-        "small cap $2.3B"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BEAM",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "Beam Therapeutics reported positive pivotal trial results for its sickle cell therapy (BEACON trial), meeting primary efficacy and safety endpoints, with analyst consensus strong_buy (score 1.33) and +28.66% 1M momentum.",
-      "drivers": [
-        "strong_buy consensus (1.33)",
-        "+28.66% 1M",
-        "positive pivotal trial data",
-        "BLA submission planned"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "ALNY",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Alnylam has attractive valuation with P/E of 8.75 and +20.48% 1M momentum, supported by positive interim Phase 1b data for brezosiran in Huntington's disease and a buy consensus (score 1.83).",
-      "drivers": [
-        "P/E 8.75",
-        "+20.48% 1M",
-        "positive HD trial data",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "LEGN",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Legend Biotech shows strong short-term momentum with +28.07% 1M and +21.68% 1W, and a buy analyst consensus (score 2.14) with Morgan Stanley maintaining an Overweight rating.",
-      "drivers": [
-        "+28.07% 1M",
-        "+21.68% 1W",
-        "buy consensus",
-        "Morgan Stanley overweight"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BIIB",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Biogen has impressive +68.98% YTD and +19.15% 1M returns, with a buy consensus (score 1.78) and Morgan Stanley raising its price target to $305.",
-      "drivers": [
-        "+68.98% YTD",
-        "+19.15% 1M",
-        "buy consensus",
-        "price target raised to $305"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "ILMN",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Illumina has strong momentum with +81.32% YTD, +23.34% 1M, and +18.41% 1W, though high short interest of 7.92% and a buy consensus (score 2.5) suggest caution.",
-      "drivers": [
-        "+81.32% YTD",
-        "+23.34% 1M",
-        "+18.41% 1W",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RXRX",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Recursion Pharmaceuticals has strong recent momentum with +29.39% 1M and +14.44% 1W, revenue up 258.5% YoY, and a buy consensus (score 2.11) despite a -22.49% YTD.",
-      "drivers": [
-        "+29.39% 1M",
-        "+14.44% 1W",
-        "revenue +258.5% YoY",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MRNA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Moderna has exceptional +733.03% YTD and +25.98% 1M returns, but a hold consensus (score 3.0) and high short interest of 9.01% indicate caution; Morgan Stanley rates it Equal-Weight.",
-      "drivers": [
-        "+733.03% YTD",
-        "+25.98% 1M",
-        "hold consensus",
-        "high short interest 9.01%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "strong_buy",
-      "momentum_score": 1.0
-    },
-    {
-      "rank": 10,
-      "ticker": "ARGX.BR",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "Argenx has strong momentum with +48.86% YTD and +25.12% 1M, a buy consensus (score 1.53), and Morgan Stanley maintains an Overweight rating with a $1,180 price target.",
-      "drivers": [
-        "+48.86% YTD",
-        "+25.12% 1M",
-        "buy consensus (1.53)",
-        "Morgan Stanley overweight"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

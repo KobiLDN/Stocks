@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Equinix has delivered a stellar +42.89% YTD return with strong momentum (+9.18% 1M) and a strong_buy consensus (score 1.45), driven by surging data center demand from AI and cloud workloads.",
+      "drivers": [
+        "+42.89% YTD",
+        "strong_buy consensus 1.45",
+        "data center AI demand",
+        "+9.18% 1M momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "American Tower is on a 10-day winning streak (+19.93% YTD) with a strong_buy rating (score 1.5), benefiting from a $525M Dish settlement and CEO guidance that 2026 is the growth trough with AFFO accelerating in 2027.",
+      "drivers": [
+        "+19.93% YTD",
+        "strong_buy consensus 1.5",
+        "$525M Dish settlement catalyst",
+        "2027 AFFO growth acceleration"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Digital Realty shows a strong_buy consensus (score 1.38), +16.08% YTD, and minimal short interest (0.01%), with data center tailwinds from AI and cloud expansion supporting its growth.",
+      "drivers": [
+        "strong_buy consensus 1.38",
+        "+16.08% YTD",
+        "0.01% short interest",
+        "data center AI demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Welltower has surged +45.80% YTD with strong 1M momentum (+8.84%) and a buy consensus (score 1.59), driven by robust senior housing occupancy and rent growth in the healthcare REIT sector.",
+      "drivers": [
+        "+45.80% YTD",
+        "buy consensus 1.59",
+        "+8.84% 1M momentum",
+        "senior housing demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "IRM",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Iron Mountain has rallied +43.91% YTD with +10.05% 1M momentum and a buy consensus (score 1.71), benefiting from data management and record storage demand tailwinds.",
+      "drivers": [
+        "+43.91% YTD",
+        "buy consensus 1.71",
+        "+10.05% 1M momentum",
+        "data management demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CCI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Crown Castle gained +8.80% YTD with strong 1M momentum (+12.50%) and a buy consensus (score 2.17), supported by tower leasing activity and a 4.63% dividend yield.",
+      "drivers": [
+        "+12.50% 1M momentum",
+        "buy consensus 2.17",
+        "4.63% dividend yield",
+        "tower leasing activity"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "SBAC",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "SBA Communications has +11.59% 1M momentum and a P/E of 20.8, with an $88M Dish settlement and tower sector tailwinds from 5G and potential SpaceX leases.",
+      "drivers": [
+        "+11.59% 1M momentum",
+        "P/E 20.8",
+        "$88M Dish settlement",
+        "tower sector tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "UDR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "UDR has +10.71% YTD, +7.44% 1M momentum, a P/E of 18.26, and a buy consensus (score 2.32), with multifamily fundamentals improving as interest rate expectations stabilize.",
+      "drivers": [
+        "+10.71% YTD",
+        "P/E 18.26",
+        "buy consensus 2.32",
+        "multifamily demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VTR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Ventas has gained +22.57% YTD with +6.84% 1M momentum and a buy consensus (score 1.61), driven by healthcare real estate demand and a low beta of 0.75.",
+      "drivers": [
+        "+22.57% YTD",
+        "buy consensus 1.61",
+        "+6.84% 1M momentum",
+        "healthcare REIT demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MAA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Mid-America Apartment Communities shows +6.65% 1M momentum and a 4.97% dividend yield, with a hold consensus (score 2.69) but attractive valuation at P/E 37.44 and improving multifamily rents.",
+      "drivers": [
+        "+6.65% 1M momentum",
+        "4.97% dividend yield",
+        "multifamily rent growth",
+        "low beta 0.696"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMT",
@@ -175,179 +348,6 @@
         "improving momentum",
         "multifamily demand",
         "value opportunity"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "EQIX shows exceptional momentum with +40.50% YTD and +8.96% in the past month, supported by a strong_buy analyst consensus (score 1.45). Data center demand remains a powerful secular tailwind, and the stock's 1.97% dividend yield adds income.",
-      "drivers": [
-        "+40.5% YTD",
-        "+8.96% 1M",
-        "strong_buy consensus",
-        "data center demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "AMT has rallied for eight straight sessions to $200.66, with YTD +17.79% and 1M +8.93%, and a strong_buy rating (score 1.5). The pending $525M DISH settlement and management's view that 2026 is the leasing trough provide catalysts.",
-      "drivers": [
-        "+17.79% YTD",
-        "8-session win streak",
-        "DISH settlement catalyst",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IRM",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "IRM is up +40.97% YTD and +11.83% in the past month, with a buy rating (score 1.71). The company benefits from data center and records management growth, though the P/E of 73.99 is elevated.",
-      "drivers": [
-        "+40.97% YTD",
-        "+11.83% 1M",
-        "data center growth",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "WELL has strong YTD performance at +41.34% and a 1M gain of +7.62%, with a buy rating (score 1.55). The healthcare REIT benefits from aging demographics, though the P/E of 109.6 is stretched.",
-      "drivers": [
-        "+41.34% YTD",
-        "+7.62% 1M",
-        "buy consensus",
-        "healthcare demographics"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DOC",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "DOC is up +35.82% YTD with a 1M gain of +6.99%, a buy rating (score 2.41), and an attractive dividend yield of 6.12%. The P/E of 37.93 is reasonable relative to peers.",
-      "drivers": [
-        "+35.82% YTD",
-        "+6.99% 1M",
-        "6.12% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CCI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "CCI gained +7.00% YTD and +11.05% in the past month, with a buy rating (score 2.17) and a 4.82% yield. The DISH settlement opposition adds risk, but recent momentum and low beta of 0.909 support the case.",
-      "drivers": [
-        "+11.05% 1M",
-        "4.82% dividend yield",
-        "low beta 0.909",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "PLD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "PLD shows solid momentum with +4.95% YTD and +6.87% 1M, a buy rating (score 1.71), and a P/E of 28.34 that is reasonable. Industrial/logistics demand remains stable, and the 3.32% yield provides income.",
-      "drivers": [
-        "+6.87% 1M",
-        "P/E 28.34",
-        "buy consensus",
-        "industrial demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "SBAC",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "SBAC is nearly flat YTD (+0.02%) but has surged +8.72% in the past month, with a buy rating (score 2.18) and a low P/E of 20.43. The DISH settlement of $88M is a potential catalyst, and low valuation offers a margin of safety.",
-      "drivers": [
-        "+8.72% 1M",
-        "P/E 20.43",
-        "low valuation",
-        "DISH settlement catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CBRE",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "CBRE is down -15.15% YTD but has rebounded +7.66% in the past month, with a strong buy rating (score 1.54) and a P/E of 29.21. The real estate services sector may be bottoming, and the recent momentum is encouraging.",
-      "drivers": [
-        "+7.66% 1M",
-        "strong buy consensus (1.54)",
-        "YTD decline may reverse",
-        "real estate services rebound"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "CSGP",
-      "signal": "buy",
-      "confidence": 0.4,
-      "rationale": "CSGP has plunged -50.73% YTD but shows a sharp reversal with +11.89% in the past month and +8.77% in the last trading day. No analyst rating is available, but the extreme oversold condition and recent volume suggest a potential turn.",
-      "drivers": [
-        "+11.89% 1M",
-        "+8.77% 1D",
-        "oversold bounce potential",
-        "no analyst rating"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

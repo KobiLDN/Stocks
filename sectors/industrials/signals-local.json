@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record Q2 revenue of $549.5M (+16% YoY) and funded backlog of $2B (+80% YoY) drove a +51.44% 1M surge; analyst consensus is buy with a score of 1.64 and Barclays raised its target to $239 [tradingview.com](https://www.tradingview.com/news/tradingview:7f8add1596ae1:0-key-facts-aerovironment-posts-record-q2-revenue-ark-adds-shares-barclays-lifts-target/).",
+      "drivers": [
+        "+51.44% 1M momentum",
+        "record Q2 revenue $549.5M",
+        "funded backlog $2B +80%",
+        "analyst score 1.64 (buy)"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Massive +45.75% 1M momentum driven by aerospace restructuring and aftermarket strength; analyst consensus is buy with a score of 2.0 and P/E of 53.15 reflects growth expectations.",
+      "drivers": [
+        "+45.75% 1M momentum",
+        "buy analyst consensus",
+        "aerospace restructuring catalyst",
+        "P/E 53.15 growth priced in"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "RCAT",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Surged +41.45% in 1M on Steyr Motors takeover reaching minimum acceptance threshold and U.S. Army xTech win; analyst consensus is strong_buy with a score of 1.43 [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news).",
+      "drivers": [
+        "+41.45% 1M momentum",
+        "strong_buy analyst score 1.43",
+        "Steyr Motors takeover progress",
+        "U.S. Army xTech win"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Strong +37.96% 1M recovery on public safety tech demand and TASER adoption; analyst consensus is buy with a score of 1.73, though P/E of 141.65 is elevated.",
+      "drivers": [
+        "+37.96% 1M recovery",
+        "buy analyst consensus",
+        "public safety tech demand",
+        "P/E 141.65 high but justified"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Exceptional +144.47% YTD and +35.81% 1M on fuel cell momentum and data center demand; analyst consensus is buy with a score of 2.18, but beta of 3.616 signals high risk.",
+      "drivers": [
+        "+144.47% YTD",
+        "+35.81% 1M",
+        "fuel cell & data center catalyst",
+        "beta 3.616 high risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.577
+    },
+    {
+      "rank": 6,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Strong +30.84% YTD and +26.95% 1M on defense and intelligence contract wins; P/E of 16.64 is attractive and analyst consensus is hold (2.56) but momentum is compelling.",
+      "drivers": [
+        "+30.84% YTD",
+        "+26.95% 1M",
+        "P/E 16.64 attractive",
+        "defense contract wins"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BWXT",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Gained +24.67% in 1M on nuclear propulsion and defense spending tailwinds; analyst consensus is buy with a score of 1.65 and P/E of 34.66 reflects growth.",
+      "drivers": [
+        "+24.67% 1M",
+        "buy analyst score 1.65",
+        "nuclear defense catalyst",
+        "P/E 34.66 growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Strong +23.79% 1M on defense electronics and cybersecurity demand; analyst consensus is buy with a score of 2.05 and P/E of 38.99 reflects premium valuation.",
+      "drivers": [
+        "+23.79% 1M",
+        "buy analyst consensus",
+        "defense electronics demand",
+        "P/E 38.99 premium"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SPCX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Gained +23.32% in 1M on Starship progress and Starlink revenue growth; analyst consensus is buy with a score of 1.72, but P/E of 674.57 is extremely high and market cap is $2.1T.",
+      "drivers": [
+        "+23.32% 1M",
+        "buy analyst score 1.72",
+        "Starship & Starlink catalyst",
+        "P/E 674.57 extreme"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RKLB",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Recovered +22.75% in 1M on launch contract wins and space systems growth; analyst consensus is buy with a score of 1.77, but beta of 3.157 and negative earnings add risk.",
+      "drivers": [
+        "+22.75% 1M",
+        "buy analyst score 1.77",
+        "launch contract wins",
+        "beta 3.157 high risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -175,191 +348,6 @@
         "Acquisition catalyst",
         "Strong_buy consensus",
         "High short interest 24.96%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.577,
-      "ytd": 144.47,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 144.47 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 144.47 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "AeroVironment surged +65% in the past month and +10% in the past week, with a record $2.0B funded backlog (+80% YoY) and a $405M Middle East LOCUST win; analyst consensus is Buy (score 1.64) and JPMorgan rates it Overweight with a $185 target, implying 34.7% upside.",
-      "drivers": [
-        "+65% 1M momentum",
-        "record $2.0B backlog",
-        "LOCUST contract catalyst",
-        "analyst Overweight rating"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "RKLB",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Rocket Lab completed its transformative Iridium acquisition and launched its first mission under a $266M Space Force contract, with a 100% success rate on 23 launches in 2026; the stock gained +34.6% in the past month and analyst consensus is Buy (score 1.77).",
-      "drivers": [
-        "Iridium acquisition closed",
-        "$266M Space Force contract",
-        "+34.6% 1M momentum",
-        "100% launch success rate"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "Axon Enterprise rebounded +53% in the past month and +13.7% in the past week, with a Buy consensus (score 1.73); the stock benefits from strong law-enforcement and defense demand for its TASER and cloud evidence platforms.",
-      "drivers": [
-        "+53% 1M rebound",
-        "defense & public safety demand",
-        "Buy analyst consensus",
-        "strong weekly momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Melrose Industries soared +50% in the past month on aerospace aftermarket strength and restructuring progress; analyst consensus is Buy (score 2.00) and the stock has a +19% 1-year return.",
-      "drivers": [
-        "+50% 1M surge",
-        "aerospace aftermarket tailwinds",
-        "Buy consensus",
-        "positive 1Y return"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.73,
-      "rationale": "Booz Allen Hamilton gained +33% in the past month and +31.6% YTD, with a low P/E of 16.7 and a 2.31% dividend yield; analyst consensus is Hold (score 2.56) but strong government IT and defense consulting demand supports the momentum.",
-      "drivers": [
-        "+33% 1M momentum",
-        "low P/E 16.7",
-        "2.31% dividend yield",
-        "defense consulting tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Bloom Energy surged +124% over the past year and +45.4% in the past month, driven by demand for clean energy and data-center power solutions; analyst consensus is Buy (score 2.14) but high beta (3.62) and P/E (124.7) add risk.",
-      "drivers": [
-        "+124% 1Y return",
-        "clean energy catalyst",
-        "data-center power demand",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.552
-    },
-    {
-      "rank": 7,
-      "ticker": "BWXT",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "BWX Technologies gained +26.7% in the past month and +8.9% in the past week, with a Buy consensus (score 1.65); the company benefits from nuclear propulsion and defense contracts, though P/E of 34 is elevated.",
-      "drivers": [
-        "+26.7% 1M momentum",
-        "nuclear defense catalyst",
-        "Buy consensus",
-        "defense budget tailwinds"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "KTOS",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Kratos Defense rebounded +29.3% in the past month and +6.7% in the past week, with a Strong Buy consensus (score 1.32); the company focuses on drones and space systems, though P/E of 287 reflects high risk and a -54% 1-year decline.",
-      "drivers": [
-        "+29.3% 1M rebound",
-        "Strong Buy consensus",
-        "drone & space focus",
-        "high-risk turnaround"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "Mercury Systems gained +28.7% in the past month and +33% over the past year, with strong defense electronics demand; the stock has no P/E due to negative earnings but benefits from a growing backlog and a Buy consensus.",
-      "drivers": [
-        "+28.7% 1M momentum",
-        "+33% 1Y return",
-        "defense electronics demand",
-        "growing backlog"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RCAT",
-      "signal": "strong_buy",
-      "confidence": 0.58,
-      "rationale": "Red Cat Holdings surged +39.3% in the past month and +29.5% in the past week, with a Strong Buy consensus (score 1.43); the drone company is a high-risk play on defense spending, but short interest of 25% and a -69% 1-year return signal extreme volatility.",
-      "drivers": [
-        "+39.3% 1M surge",
-        "Strong Buy consensus",
-        "drone defense catalyst",
-        "high short interest"
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",

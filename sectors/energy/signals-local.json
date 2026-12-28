@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Targa Resources has the best analyst score (1.26) in the sector, with a strong_buy consensus, +74.79% YTD, and strong 1M (+11.78%) and 1W (+5.89%) momentum.",
+      "drivers": [
+        "an_score 1.26 (strong_buy)",
+        "+74.79% YTD",
+        "+11.78% 1M",
+        "Permian NGL exposure"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Williams Companies has a strong_buy consensus (an_score 1.40), +28.14% YTD, +14.19% 1M momentum, and recent analyst price target upgrades to $92.",
+      "drivers": [
+        "an_score 1.40 (strong_buy)",
+        "+14.19% 1M",
+        "P/E 28.77",
+        "analyst upgrades to $92"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DVN",
+      "signal": "strong_buy",
+      "confidence": 0.78,
+      "rationale": "Devon Energy shows a strong_buy analyst consensus (an_score 1.38), +22.22% YTD, +9.30% 1W momentum, and a low P/E of 9.97.",
+      "drivers": [
+        "an_score 1.38 (strong_buy)",
+        "P/E 9.97",
+        "+9.30% 1W",
+        "dividend yield 2.94%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.72,
+      "rationale": "ONEOK has a buy consensus, +35.53% YTD, +11.92% 1M momentum, and a P/E of 14.74 with a 4.51% dividend yield, though Wells Fargo recently downgraded on fading commodity tailwinds.",
+      "drivers": [
+        "+35.53% YTD",
+        "+11.92% 1M",
+        "P/E 14.74",
+        "dividend yield 4.51%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Kinder Morgan has a buy consensus, +28.57% YTD, +9.59% 1M momentum, and a 3.49% dividend yield, supported by stable midstream cash flows.",
+      "drivers": [
+        "+28.57% YTD",
+        "+9.59% 1M",
+        "dividend yield 3.49%",
+        "P/E 21.02"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "PSX",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Phillips 66 has a buy consensus, +101.04% YTD, a low P/E of 8.11, and recent analyst upgrades (Evercore ISI raised target to $270, Goldman Sachs upgraded to Buy).",
+      "drivers": [
+        "+101.04% YTD",
+        "P/E 8.11",
+        "analyst upgrades to $270",
+        "beta 0.717"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "VLO",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Valero Energy has a buy consensus, +128.69% YTD, +12.58% 1M momentum, and a low P/E of 8.31, though recent refinery flare events add operational risk.",
+      "drivers": [
+        "+128.69% YTD",
+        "+12.58% 1M",
+        "P/E 8.31",
+        "consensus target $396.99"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.514
+    },
+    {
+      "rank": 8,
+      "ticker": "CCJ",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Cameco has a buy consensus (an_score 1.52), +13.44% 1M momentum, and recent leadership changes to support growth, though P/E is high at 102.5 and YTD is -25.86%.",
+      "drivers": [
+        "an_score 1.52 (buy)",
+        "+13.44% 1M",
+        "leadership changes",
+        "nuclear fuel demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "TPL",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Texas Pacific Land has no analyst consensus but shows +11.30% 1M momentum and a low beta of 0.647, though P/E is elevated at 32.77 and short interest is 8.94%.",
+      "drivers": [
+        "+11.30% 1M",
+        "beta 0.647",
+        "low debt",
+        "royalty business model"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "SHEL.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Shell plc (London listing) has +40.05% YTD, +8.00% 1M momentum, a low P/E of 8.92, and a 3.14% dividend yield, with no analyst score available.",
+      "drivers": [
+        "+40.05% YTD",
+        "+8.00% 1M",
+        "P/E 8.92",
+        "dividend yield 3.14%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "MPC",
+      "signal": "buy",
+      "confidence": 0.513,
+      "ytd": 128.39,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 128.39 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 128.39 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -175,191 +360,6 @@
         "+6.82% 1M",
         "high short interest 17.66%",
         "uranium sector"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MPC",
-      "signal": "buy",
-      "confidence": 0.513,
-      "ytd": 128.39,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 128.39 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 128.39 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "TRGP has a strong_buy consensus (an_score 1.26), +72% YTD, +12% 1M, and is boosted by a $13.3B accretive Kinetik deal with mid-single-digit CFPS accretion and multiple analyst PT hikes (Truist to $361, Wells Fargo to $337).",
-      "drivers": [
-        "strong_buy consensus",
-        "+72% YTD",
-        "accretive Kinetik acquisition",
-        "multiple PT upgrades"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "VLO",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "VLO surged +129% YTD, +12% 1W, with a P/E of 8.3 and strong earnings beat (13% above forecast). Barclays maintains Overweight with a $443 PT, and the stock is trending well above its 200-day average.",
-      "drivers": [
-        "+129% YTD",
-        "P/E 8.3",
-        "earnings beat",
-        "Barclays Overweight"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.514
-    },
-    {
-      "rank": 3,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "WMB has a strong_buy consensus (an_score 1.40), +26% YTD, +15% 1M momentum, and Barclays raised its PT to $86 with an Overweight rating, citing stable cash flows and growth.",
-      "drivers": [
-        "strong_buy consensus",
-        "+15% 1M",
-        "Barclays PT $86",
-        "stable cash flows"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DVN",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "DVN carries a strong_buy consensus (an_score 1.38), +20% YTD, P/E of 10, and a 3.2% dividend yield, offering value with momentum and analyst support.",
-      "drivers": [
-        "strong_buy consensus",
-        "P/E 10",
-        "3.2% dividend yield",
-        "+20% YTD"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SLB",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "SLB has a strong_buy consensus (an_score 1.50), +23% YTD, +11% 1W, and a P/E of 21.7, reflecting solid fundamentals and recent momentum in oilfield services.",
-      "drivers": [
-        "strong_buy consensus",
-        "+11% 1W",
-        "+23% YTD",
-        "P/E 21.7"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "BKR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "BKR has a strong_buy consensus (an_score 1.50), +7% YTD, +8% 1W, and a P/E of 16.4, with a 2% dividend yield, offering a balanced risk/reward in equipment & services.",
-      "drivers": [
-        "strong_buy consensus",
-        "P/E 16.4",
-        "+8% 1W",
-        "2% dividend yield"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "KMI has a buy consensus (an_score 2.04), +26% YTD, +10% 1M, and Barclays raised its PT to $37 with Overweight, supported by a 3.7% dividend yield and strong midstream positioning.",
-      "drivers": [
-        "+26% YTD",
-        "+10% 1M",
-        "Barclays PT $37",
-        "3.7% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "OKE has a buy consensus (an_score 2.35), +32% YTD, +9% 1M, P/E of 14.1, and a 4.8% dividend yield. Barclays maintains Equal-Weight with a $98 PT, reflecting steady performance.",
-      "drivers": [
-        "+32% YTD",
-        "P/E 14.1",
-        "4.8% dividend yield",
-        "Barclays PT $98"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "SHEL.L has a buy consensus (an_score 2.16), +39% YTD, +9% 1W, P/E of 8.9, and a 3.2% dividend yield, offering attractive valuation and steady returns in integrated oil.",
-      "drivers": [
-        "+39% YTD",
-        "P/E 8.9",
-        "3.2% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ITH.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "ITH.L has a buy consensus (an_score 2.00), +48% YTD, +9% 1W, and an 8.5% dividend yield, providing high income and strong momentum despite a higher P/E of 20.5.",
-      "drivers": [
-        "+48% YTD",
-        "8.5% dividend yield",
-        "buy consensus",
-        "+9% 1W"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

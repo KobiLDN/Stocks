@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CRH",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Strong buy consensus, deeply undervalued after -30% 1Y, P/E 16.7, recent weekly bounce +3.8%.",
+      "drivers": [
+        "Strong buy consensus",
+        "-30% 1Y deep value",
+        "P/E 16.7",
+        "Weekly bounce +3.8%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GLEN.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy rating, +23% 1Y, P/E 14.2, M&A speculation and copper growth catalysts per web search.",
+      "drivers": [
+        "Buy rating",
+        "P/E 14.2",
+        "M&A catalyst",
+        "Copper growth"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "RIO.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy rating, cheap P/E 11.0, 5.74% yield, upgraded by UBS and J.P. Morgan.",
+      "drivers": [
+        "P/E 11.0",
+        "5.74% dividend yield",
+        "UBS/JPM upgrades",
+        "M&A speculation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "NEM",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy rating, low P/E 12.6, gold exposure, +9.3% 1M momentum.",
+      "drivers": [
+        "P/E 12.6",
+        "Gold exposure",
+        "+9.3% 1M",
+        "Low beta 0.58"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "EDV.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy rating, cheap P/E 13.6, 3.93% yield, +13.4% 1M momentum.",
+      "drivers": [
+        "P/E 13.6",
+        "3.93% dividend yield",
+        "+13.4% 1M",
+        "Gold miner"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong buy, +70% YTD, P/E 17.6, steel demand momentum but high beta 1.82.",
+      "drivers": [
+        "Strong buy",
+        "+70% YTD",
+        "P/E 17.6",
+        "Steel momentum"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "STLD",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy rating, +32% YTD, P/E 16.5, strong weekly momentum +8.8%.",
+      "drivers": [
+        "Buy rating",
+        "+32% YTD",
+        "P/E 16.5",
+        "Weekly +8.8%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy rating, J.P. Morgan highest conviction pick, +48% YTD, but high P/E 48.6.",
+      "drivers": [
+        "JPM conviction pick",
+        "+48% YTD",
+        "High beta 1.68",
+        "Steel"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SW",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Strong buy, 4.62% yield, packaging leader, but P/E 43.5.",
+      "drivers": [
+        "Strong buy",
+        "4.62% dividend yield",
+        "Packaging",
+        "Low beta 0.93"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "AI.PA",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "Strong buy, +30% YTD, P/E 33.5, stable industrial gases.",
+      "drivers": [
+        "Strong buy",
+        "+30% YTD",
+        "P/E 33.5",
+        "Low beta 0.59"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -178,177 +351,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Nucor: +66.55% YTD, P/E 17.34, strong_buy consensus, 1M +12.44%.",
-      "drivers": [
-        "+66.55% YTD",
-        "P/E 17.34",
-        "strong_buy rating",
-        "strong 1M momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "GLEN.L",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Glencore: +18.39% YTD, P/E 14.15, Berenberg Buy target GBX 780, merger catalyst.",
-      "drivers": [
-        "+18.39% YTD",
-        "P/E 14.15",
-        "Berenberg Buy",
-        "merger potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NEM",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Newmont: +7.64% YTD, P/E 12.36, Q3 beat estimates, lower cost guidance.",
-      "drivers": [
-        "P/E 12.36",
-        "Q3 earnings beat",
-        "cost guidance lowered",
-        "gold price support"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "MT.AS",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "ArcelorMittal: +45.04% YTD, 1M +8.76%, P/E 47.63, buy consensus.",
-      "drivers": [
-        "+45% YTD",
-        "strong 1M momentum",
-        "buy rating",
-        "steel demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "FCX",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Freeport-McMoRan: +10.46% 1M, P/E 21.62, copper demand catalyst.",
-      "drivers": [
-        "+10.46% 1M",
-        "P/E 21.62",
-        "copper exposure",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "EDV.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Endeavour Mining: +12.10% 1M, P/E 13.28, div 4.01%, gold value.",
-      "drivers": [
-        "+12.1% 1M",
-        "P/E 13.28",
-        "4.01% dividend",
-        "gold miner"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "CRH: P/E 16.26, strong_buy consensus, cheap after -29.73% YTD.",
-      "drivers": [
-        "P/E 16.26",
-        "strong_buy rating",
-        "contrarian value",
-        "construction materials"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "SW",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Smurfit Westrock: strong_buy score 1.29, div 4.81%, P/E 44.34.",
-      "drivers": [
-        "top analyst rating",
-        "4.81% dividend yield",
-        "packaging sector"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ECL",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Ecolab: +16.59% YTD, strong_buy, P/E 41.19, steady growth.",
-      "drivers": [
-        "+16.59% YTD",
-        "strong_buy rating",
-        "specialty chemicals"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RIO.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Rio Tinto: P/E 10.95, div 5.75%, +6.76% 1M, value play.",
-      "drivers": [
-        "P/E 10.95",
-        "5.75% dividend",
-        "diversified mining",
-        "value"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

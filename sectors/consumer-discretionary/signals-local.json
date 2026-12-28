@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25 08:03",
+  "updated": "2026-12-28 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,175 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "08a53ee8abd4",
-  "code_commit": "07955d8558c8",
+  "code_commit": "1062c526de31",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong momentum with +8.69% in 1M and +5.70% in 1W, backed by a strong_buy consensus (score 1.32) and solid P/E of 22.17, making it a top pick in broadline retail.",
+      "drivers": [
+        "+8.69% 1M return",
+        "strong_buy consensus",
+        "P/E 22.17"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GM",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Powerful near-term surge with +11.60% in 1M and +9.96% in 1W, supported by a buy rating (score 1.52) and reasonable P/E of 20.06, reflecting strong auto demand.",
+      "drivers": [
+        "+11.60% 1M return",
+        "+9.96% 1W return",
+        "buy consensus 1.52"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DASH",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong_buy consensus (score 1.48) with +10.75% 1M and +4.35% 1W momentum, though P/E is elevated at 73.59 the analyst outlook is bullish on delivery demand.",
+      "drivers": [
+        "+10.75% 1M return",
+        "strong_buy consensus",
+        "delivery demand catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "PRX.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Attractive value play with +12.47% 1M, low P/E of 8.68, and a buy rating (score 1.58), benefiting from e-commerce and tech investment recovery.",
+      "drivers": [
+        "+12.47% 1M return",
+        "P/E 8.68",
+        "buy consensus 1.58"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CVNA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Highest 1M momentum at +22.27% and +4.24% 1W, with a buy rating (score 2.0), but high beta (3.607) and short interest (13.66%) add risk; momentum driven by used-car demand.",
+      "drivers": [
+        "+22.27% 1M return",
+        "buy consensus",
+        "used-car demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Strong all-round performance with +10.84% 1M, +20.92% YTD, and a buy rating (score 1.69); P/E of 19.93 is reasonable for the auto parts supplier.",
+      "drivers": [
+        "+10.84% 1M return",
+        "+20.92% YTD",
+        "buy consensus 1.69"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BMW.DE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Massive 1M rally of +17.24% driven by a double-notch Barclays upgrade and a \u20ac500M buyback [investing.com](https://www.investing.com/news/stock-market-news/why-is-bayerische-motoren-werke-stock-rallying-today-93CH-5085068); P/E 6.2 and 7.02% dividend yield offer deep value despite hold consensus.",
+      "drivers": [
+        "+17.24% 1M return",
+        "P/E 6.2",
+        "Barclays upgrade",
+        "7.02% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RNO.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Solid momentum with +9.12% 1M and +9.45% 1W, low P/E of 8.93, high dividend yield of 7.53%, and a buy rating (score 2.16), making it a value-oriented auto pick.",
+      "drivers": [
+        "+9.12% 1M return",
+        "P/E 8.93",
+        "7.53% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VOW3.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Rallying with +8.57% 1M and +7.46% 1W, supported by a buy rating (score 2.15) and a high 7.57% dividend yield; P/E 32.91 is elevated but the stock is recovering from YTD losses [stooq.com](https://proxy1.stooq.com/t/?d=20261223&i=560&o=2&v=4).",
+      "drivers": [
+        "+8.57% 1M return",
+        "7.57% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MBG.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Attractive value with P/E of 6.98 and 8.8% dividend yield, +5.73% 1M and +8.66% 1W momentum, and a buy rating (score 2.48), offering upside in the auto recovery.",
+      "drivers": [
+        "P/E 6.98",
+        "8.8% dividend yield",
+        "buy consensus",
+        "+8.66% 1W return"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMZN",
@@ -175,179 +341,6 @@
         "Luxury brand resilience",
         "Positive 1M momentum",
         "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "GM",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "GM surged 7.44% on its Nasdaq-100 debut, with Goldman Sachs forecasting a 20% jump in global auto profits for 2027 and HSBC upgrading to Buy with a $105 target; the stock has +13.43% YTD, P/E 19.16, and a $20B buyback.",
-      "drivers": [
-        "Nasdaq-100 inclusion",
-        "Goldman Sachs bullish auto profit forecast",
-        "HSBC upgrade to Buy",
-        "China car ban bill support"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Amazon shows strong momentum with +16.81% YTD, +9.24% 1M, and a strong_buy analyst consensus (score 1.32), supported by a P/E of 22.06 and massive market cap of $2.95T.",
-      "drivers": [
-        "Strong YTD and 1M momentum",
-        "Strong buy consensus",
-        "Low P/E relative to growth",
-        "Broadline retail leader"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "F",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Ford rallied 10.11% in the last week on the China car ban bill and Morgan Stanley's upgrade citing Ford Energy upside and moderating commodity prices; P/E is negative but dividend yield is 5.17%.",
-      "drivers": [
-        "China car ban tailwind",
-        "Morgan Stanley upgrade",
-        "Strong 1W momentum",
-        "High dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CCL",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Carnival has strong 1M momentum (+14.86%) and a P/E of 12.62, with a buy analyst consensus (score 1.60) and improving travel demand; YTD is +2.12%.",
-      "drivers": [
-        "Strong 1M momentum",
-        "Low P/E",
-        "Travel demand recovery",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DASH",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "DoorDash has a strong_buy consensus (score 1.48) and strong 1M momentum (+15.05%), though P/E is elevated at 72.87; YTD is -22.48% offering a potential turnaround.",
-      "drivers": [
-        "Strong buy consensus",
-        "Strong 1M momentum",
-        "Potential turnaround play",
-        "Food delivery demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "NCLH",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Norwegian Cruise Line has strong 1M momentum (+15.07%) and a low P/E of 10.17, with a buy analyst consensus (score 2.31); YTD is -17.56% but travel demand is recovering.",
-      "drivers": [
-        "Strong 1M momentum",
-        "Low P/E",
-        "Travel demand recovery",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CON.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Continental has +17.54% YTD, +10.04% 1M, a P/E of 19.84, and a buy analyst consensus (score 1.69); benefits from auto industry recovery and cost cuts.",
-      "drivers": [
-        "Strong YTD and 1M momentum",
-        "Buy analyst consensus",
-        "Auto industry recovery",
-        "Cost cutting"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "CVNA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Carvana has explosive 1M momentum (+26.89%) and a buy analyst consensus (score 1.96), though P/E is 38.95 and short interest is high at 13.38%; YTD is -4.01%.",
-      "drivers": [
-        "Explosive 1M momentum",
-        "Buy analyst consensus",
-        "Used car market recovery",
-        "High short interest potential squeeze"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TSLA",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Tesla has strong 1M momentum (+13.22%) and a buy analyst consensus (score 2.32), but P/E is extremely high at 435.73; YTD is -12.94% and benefits from EV and autonomy growth.",
-      "drivers": [
-        "Strong 1M momentum",
-        "Buy analyst consensus",
-        "EV and autonomy growth",
-        "China car ban tailwind"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "PRX.AS",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Prosus has strong 1M momentum (+11.06%) and a low P/E of 8.49, with a buy analyst consensus (score 1.58); YTD is -36.08% offering a deep value play.",
-      "drivers": [
-        "Strong 1M momentum",
-        "Low P/E",
-        "Buy analyst consensus",
-        "Deep value play"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
