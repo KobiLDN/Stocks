@@ -3573,5 +3573,60 @@
 "p_up": 0.4,
 "expected_move": 0.0,
 "lean": "down"
+},
+{
+"id": "ASML:regulatory",
+"date": "2026-12-28",
+"ticker": "ASML",
+"type": "regulatory",
+"price_usd": 1398.83,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": -5.0,
+"lean": "down"
+},
+{
+"id": "GIS:leadership",
+"date": "2026-12-28",
+"ticker": "GIS",
+"type": "leadership",
+"price_usd": 31.47,
+"p_big": 0.8,
+"p_up": 0.35,
+"expected_move": -4.5,
+"lean": "down"
+},
+{
+"id": "NET:regulatory",
+"date": "2026-12-28",
+"ticker": "NET",
+"type": "regulatory",
+"price_usd": 393.23,
+"p_big": 0.6,
+"p_up": 0.8,
+"expected_move": 6.0,
+"lean": "up"
+},
+{
+"id": "NOC:regulatory",
+"date": "2026-12-28",
+"ticker": "NOC",
+"type": "regulatory",
+"price_usd": 581.96,
+"p_big": 0.2,
+"p_up": 0.3,
+"expected_move": -0.6,
+"lean": "down"
+},
+{
+"id": "RCAT:regulatory",
+"date": "2026-12-28",
+"ticker": "RCAT",
+"type": "regulatory",
+"price_usd": 2.42,
+"p_big": 0.5,
+"p_up": 0.8,
+"expected_move": 7.5,
+"lean": "up"
 }
 ]

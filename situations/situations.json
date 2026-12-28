@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 15:42",
+ "updated": "2026-12-28 20:39",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,36 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 14,
+ "count": 19,
  "situations": [
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
+   "title": "US China chip export control bill pending",
+   "summary": "Congress passed sweeping China chip crackdown bill; Trump says he won't sign it. The outcome will determine if ASML faces severe restrictions on sales to China, a key market.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Export controls become law",
+     "probability": 0.6,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Export controls fail",
+     "probability": 0.4,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -5.0,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 1398.83
+  },
   {
    "ticker": "HOOD",
    "type": "legal",
@@ -72,34 +100,6 @@
    "first_flagged": "2026-12-23",
    "last_seen": "2026-12-28",
    "price_at_flag": 688.78
-  },
-  {
-   "ticker": "NVO",
-   "type": "regulatory",
-   "source": "Novo Nordisk's Next Big Catalyst Arrives in January (Hint: It's a Weight-Loss Drug)",
-   "title": "Novo Nordisk's Glemway approval catalyst in January",
-   "summary": "Novo Nordisk's next major catalyst is the expected approval decision for Glemway, a weight-loss drug, in January 2027. Approval could unlock a new growth driver, while rejection would be a setback.",
-   "key_date": "2027-01-31",
-   "outcomes": [
-    {
-     "label": "Glemway approved",
-     "probability": 0.65,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Glemway rejected or delayed",
-     "probability": 0.35,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.65,
-   "expected_move": 2.6,
-   "lean": "up",
-   "id": "NVO:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 39.61
   },
   {
    "ticker": "IMB.L",
@@ -160,35 +160,101 @@
   {
    "ticker": "SMCI",
    "type": "financing",
-   "source": null,
-   "title": "Super Micro seeks approval for 750 million more shares",
-   "summary": "Super Micro is seeking shareholder approval to issue 750 million additional shares, which would significantly dilute existing holders. The vote and subsequent dilution are pending.",
+   "source": "Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low",
+   "title": "Super Micro seeks approval for 750M new shares",
+   "summary": "Super Micro is asking shareholders to approve issuing 750 million new shares to raise capital. If approved, significant dilution; if denied, stock may rebound.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Approval and full dilution",
-     "probability": 0.6,
+     "label": "Share dilution approved",
+     "probability": 0.7,
      "move_pct": -15.0
     },
     {
-     "label": "Approval with limited use",
-     "probability": 0.3,
-     "move_pct": -5.0
+     "label": "Dilution denied",
+     "probability": 0.2,
+     "move_pct": 10.0
     },
     {
-     "label": "Shareholders reject",
+     "label": "Modified dilution",
      "probability": 0.1,
-     "move_pct": 10.0
+     "move_pct": -5.0
     }
    ],
-   "p_big": 0.7,
-   "p_up": 0.1,
-   "expected_move": -9.5,
+   "p_big": 0.9,
+   "p_up": 0.2,
+   "expected_move": -9.0,
    "lean": "down",
    "id": "SMCI:financing",
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 27.68
+  },
+  {
+   "ticker": "GIS",
+   "type": "leadership",
+   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
+   "title": "New CEO starts Jan 1, 2027",
+   "summary": "General Mills' new CEO takes over on Jan 1, 2027. Uncertainty about dividend policy and strategy after Conagra's new CEO halved dividend. Stock down 27% YTD.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Signal dividend cut or restructuring",
+     "probability": 0.45,
+     "move_pct": -18.0
+    },
+    {
+     "label": "Maintain dividend and growth plan",
+     "probability": 0.35,
+     "move_pct": 12.0
+    },
+    {
+     "label": "No immediate action, status quo",
+     "probability": 0.2,
+     "move_pct": -3.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.35,
+   "expected_move": -4.5,
+   "lean": "down",
+   "id": "GIS:leadership",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 31.47
+  },
+  {
+   "ticker": "NVO",
+   "type": "regulatory",
+   "source": "Novo Nordisk's Next Big Catalyst Arrives in January (Hint: It's a Weight-Loss Drug)",
+   "title": "Novo Nordisk's January weight-loss drug catalyst",
+   "summary": "Novo Nordisk expects a key catalyst in January 2027, likely an FDA decision on its weight-loss drug CagriSema. Approval could boost sales; rejection would be a setback.",
+   "key_date": "2027-01-31",
+   "outcomes": [
+    {
+     "label": "Drug approved",
+     "probability": 0.6,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Drug rejected",
+     "probability": 0.2,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Mixed outcome",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.6,
+   "expected_move": 4.0,
+   "lean": "up",
+   "id": "NVO:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 39.61
   },
   {
    "ticker": "HPQ",
@@ -224,6 +290,39 @@
    "price_at_flag": 32.94
   },
   {
+   "ticker": "CHTR",
+   "type": "legal",
+   "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
+   "title": "Charter lawsuit over Lakers broadcasting rights",
+   "summary": "Charter filed a declaratory judgment lawsuit on Dec 23 seeking to end its $200M/year Lakers TV rights payments. A ruling could save or cost the company significantly.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Charter wins lawsuit",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Charter loses lawsuit",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Settlement reached",
+     "probability": 0.3,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.7,
+   "expected_move": 1.6,
+   "lean": "up",
+   "id": "CHTR:legal",
+   "first_flagged": "2026-12-25",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 184.47
+  },
+  {
    "ticker": "MSTR",
    "type": "other",
    "source": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
@@ -255,6 +354,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 65.9
+  },
+  {
+   "ticker": "NET",
+   "type": "regulatory",
+   "source": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
+   "title": "Post-quantum encryption mandate impact on Cloudflare",
+   "summary": "NSA and AI labs urge rapid shift to post-quantum encryption, with Cloudflare CEO calling it urgent. The unresolved question is how much this will accelerate Cloudflare's revenue vs. competitors like Akamai.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Strong adoption boost",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Moderate adoption, competition limits gains",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Mandate delayed or diluted",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.8,
+   "expected_move": 6.0,
+   "lean": "up",
+   "id": "NET:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 393.23
   },
   {
    "ticker": "DELL",
@@ -321,6 +453,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 40.26
+  },
+  {
+   "ticker": "RCAT",
+   "type": "regulatory",
+   "source": "Counter Drone Defense Stocks To Watch After The Cuba Strike",
+   "title": "Counter-drone demand after Cuba strike",
+   "summary": "US struck Havana over alleged drone capabilities; counter-drone stocks like Red Cat rose. The unresolved issue is whether this leads to sustained government contracts for counter-UAS systems.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate interest, no immediate orders",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Major contract wins",
+     "probability": 0.3,
+     "move_pct": 30.0
+    },
+    {
+     "label": "Geopolitical tensions ease",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.8,
+   "expected_move": 7.5,
+   "lean": "up",
+   "id": "RCAT:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 2.42
   },
   {
    "ticker": "HOOD",
@@ -422,37 +587,37 @@
    "price_at_flag": 87.62
   },
   {
-   "ticker": "CHTR",
-   "type": "legal",
-   "source": null,
-   "title": "Charter seeks court ruling to end Lakers broadcasting deal",
-   "summary": "Charter is seeking a court ruling to terminate its Lakers broadcasting deal, which could significantly alter its content costs and regional sports strategy. The outcome is pending.",
-   "key_date": null,
+   "ticker": "NOC",
+   "type": "regulatory",
+   "source": "One Strike Isn't a Defense Budget",
+   "title": "US defense budget stopgap and Cuba strike",
+   "summary": "Congress adjourned without passing the $1.15 trillion defense policy bill; Pentagon runs on stopgap through March 19. The Cuba strike may affect 2027 appropriations, but the budget outcome is unresolved.",
+   "key_date": "2027-03-19",
    "outcomes": [
     {
-     "label": "Court allows termination",
-     "probability": 0.4,
-     "move_pct": 5.0
+     "label": "Another stopgap or flat budget",
+     "probability": 0.5,
+     "move_pct": -2.0
     },
     {
-     "label": "Court denies termination",
-     "probability": 0.4,
-     "move_pct": -3.0
+     "label": "Full budget passed with increases",
+     "probability": 0.3,
+     "move_pct": 8.0
     },
     {
-     "label": "Settlement or delay",
+     "label": "Budget cuts due to political gridlock",
      "probability": 0.2,
-     "move_pct": 1.0
+     "move_pct": -10.0
     }
    ],
-   "p_big": 0,
-   "p_up": 0.6,
-   "expected_move": 1.0,
-   "lean": "up",
-   "id": "CHTR:legal",
-   "first_flagged": "2026-12-25",
+   "p_big": 0.2,
+   "p_up": 0.3,
+   "expected_move": -0.6,
+   "lean": "down",
+   "id": "NOC:regulatory",
+   "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
-   "price_at_flag": 184.47
+   "price_at_flag": 581.96
   }
  ]
 }
