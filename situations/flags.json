@@ -3474,5 +3474,82 @@
 "p_up": 0.8,
 "expected_move": 2.8,
 "lean": "up"
+},
+{
+"id": "HOOD:legal",
+"date": "2026-12-28",
+"ticker": "HOOD",
+"type": "legal",
+"price_usd": 76.64,
+"p_big": 1.0,
+"p_up": 0.8,
+"expected_move": 5.0,
+"lean": "up"
+},
+{
+"id": "PEP:leadership",
+"date": "2026-12-28",
+"ticker": "PEP",
+"type": "leadership",
+"price_usd": 141.93,
+"p_big": 0.5,
+"p_up": 0.25,
+"expected_move": 0.0,
+"lean": "down"
+},
+{
+"id": "SMCI:financing",
+"date": "2026-12-28",
+"ticker": "SMCI",
+"type": "financing",
+"price_usd": 27.68,
+"p_big": 0.25,
+"p_up": 0.25,
+"expected_move": 0.2,
+"lean": "down"
+},
+{
+"id": "DELL:results",
+"date": "2026-12-28",
+"ticker": "DELL",
+"type": "results",
+"price_usd": 369.71,
+"p_big": 0.6,
+"p_up": 0.4,
+"expected_move": -1.0,
+"lean": "down"
+},
+{
+"id": "NVO:regulatory",
+"date": "2026-12-28",
+"ticker": "NVO",
+"type": "regulatory",
+"price_usd": 39.61,
+"p_big": 1.0,
+"p_up": 0.65,
+"expected_move": 2.6,
+"lean": "up"
+},
+{
+"id": "HPQ:leadership",
+"date": "2026-12-28",
+"ticker": "HPQ",
+"type": "leadership",
+"price_usd": 32.94,
+"p_big": 0.7,
+"p_up": 0.5,
+"expected_move": 1.7,
+"lean": "either way"
+},
+{
+"id": "MSTR:other",
+"date": "2026-12-28",
+"ticker": "MSTR",
+"type": "other",
+"price_usd": 65.9,
+"p_big": 0.65,
+"p_up": 0.75,
+"expected_move": 3.5,
+"lean": "up"
 }
 ]
