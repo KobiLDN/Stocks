@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 07:47",
+ "updated": "2026-12-28 15:42",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 12,
+ "count": 14,
  "situations": [
   {
    "ticker": "HOOD",
@@ -158,32 +158,37 @@
    "price_at_flag": 159.99
   },
   {
-   "ticker": "CHTR",
-   "type": "legal",
-   "source": "Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
-   "title": "Charter seeks court ruling to end Lakers broadcasting deal",
-   "summary": "Charter Communications is seeking a court ruling to terminate its broadcasting deal with the Los Angeles Lakers. The outcome could significantly affect Charter's content costs and strategy.",
+   "ticker": "SMCI",
+   "type": "financing",
+   "source": null,
+   "title": "Super Micro seeks approval for 750 million more shares",
+   "summary": "Super Micro is seeking shareholder approval to issue 750 million additional shares, which would significantly dilute existing holders. The vote and subsequent dilution are pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Favorable court ruling for Charter",
-     "probability": 0.5,
-     "move_pct": 10.0
+     "label": "Approval and full dilution",
+     "probability": 0.6,
+     "move_pct": -15.0
     },
     {
-     "label": "Unfavorable court ruling for Charter",
-     "probability": 0.5,
-     "move_pct": -10.0
+     "label": "Approval with limited use",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Shareholders reject",
+     "probability": 0.1,
+     "move_pct": 10.0
     }
    ],
-   "p_big": 1.0,
-   "p_up": 0.5,
-   "expected_move": 0.0,
-   "lean": "either way",
-   "id": "CHTR:legal",
-   "first_flagged": "2026-12-25",
+   "p_big": 0.7,
+   "p_up": 0.1,
+   "expected_move": -9.5,
+   "lean": "down",
+   "id": "SMCI:financing",
+   "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
-   "price_at_flag": 184.47
+   "price_at_flag": 27.68
   },
   {
    "ticker": "HPQ",
@@ -285,6 +290,72 @@
    "price_at_flag": 369.71
   },
   {
+   "ticker": "NVO",
+   "type": "product",
+   "source": null,
+   "title": "Novo Nordisk's next weight-loss drug catalyst in January",
+   "summary": "Novo Nordisk has a key catalyst in January for its next-generation weight-loss drug. The readout could significantly impact its competitive position against Eli Lilly and others.",
+   "key_date": "2027-01-15",
+   "outcomes": [
+    {
+     "label": "Positive trial results",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Mixed or modest results",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Negative trial results",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.4,
+   "expected_move": 0.0,
+   "lean": "down",
+   "id": "NVO:product",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 40.26
+  },
+  {
+   "ticker": "HOOD",
+   "type": "regulatory",
+   "source": null,
+   "title": "Robinhood faces regulatory and legal risks on AI and prediction markets",
+   "summary": "Robinhood's AI trading and prediction markets face regulatory challenges, including lawsuits from states over sports event contracts. Adverse rulings could restrict products and raise costs.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Mixed outcomes, some restrictions",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Favorable rulings, limited impact",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Major adverse rulings, product bans",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "HOOD:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-28",
+   "price_at_flag": 74.99
+  },
+  {
    "ticker": "PEP",
    "type": "leadership",
    "source": "PepsiCo (PEP) Board Is Weighing CEO Succession Options",
@@ -351,32 +422,37 @@
    "price_at_flag": 87.62
   },
   {
-   "ticker": "SMCI",
-   "type": "financing",
-   "source": "Why Is Super Micro Computer (SMCI) Seeking 1.75 Billion Authorized Shares?",
-   "title": "Shareholder vote on increasing authorized shares to 1.75B",
-   "summary": "Super Micro seeks shareholder approval to raise authorized common shares from 1B to 1.75B for future fundraising and equity compensation. The vote is pending and could affect dilution perception.",
+   "ticker": "CHTR",
+   "type": "legal",
+   "source": null,
+   "title": "Charter seeks court ruling to end Lakers broadcasting deal",
+   "summary": "Charter is seeking a court ruling to terminate its Lakers broadcasting deal, which could significantly alter its content costs and regional sports strategy. The outcome is pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Approval of share increase",
-     "probability": 0.75,
+     "label": "Court allows termination",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Court denies termination",
+     "probability": 0.4,
      "move_pct": -3.0
     },
     {
-     "label": "Rejection of share increase",
-     "probability": 0.25,
-     "move_pct": 10.0
+     "label": "Settlement or delay",
+     "probability": 0.2,
+     "move_pct": 1.0
     }
    ],
-   "p_big": 0.25,
-   "p_up": 0.25,
-   "expected_move": 0.2,
-   "lean": "down",
-   "id": "SMCI:financing",
-   "first_flagged": "2026-12-28",
+   "p_big": 0,
+   "p_up": 0.6,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "CHTR:legal",
+   "first_flagged": "2026-12-25",
    "last_seen": "2026-12-28",
-   "price_at_flag": 27.68
+   "price_at_flag": 184.47
   }
  ]
 }
