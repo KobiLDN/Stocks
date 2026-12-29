@@ -3628,5 +3628,16 @@
 "p_up": 0.8,
 "expected_move": 7.5,
 "lean": "up"
+},
+{
+"id": "CHTR:results",
+"date": "2026-12-29",
+"ticker": "CHTR",
+"type": "results",
+"price_usd": 185.51,
+"p_big": 0.6,
+"p_up": 0.65,
+"expected_move": -1.4,
+"lean": "up"
 }
 ]

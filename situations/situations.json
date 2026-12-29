@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 20:39",
+ "updated": "2026-12-29 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,36 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 19,
+ "count": 20,
  "situations": [
+  {
+   "ticker": "SMCI",
+   "type": "financing",
+   "source": "Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low",
+   "title": "Super Micro seeks approval for 750M share dilution",
+   "summary": "Super Micro is seeking shareholder approval to issue 750 million new shares, which would massively dilute existing holders. The vote outcome is pending. If approved, the stock could fall further; if denied, the company may face a cash crunch.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Dilution approved, stock drops",
+     "probability": 0.7,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Dilution rejected, relief rally",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -9.5,
+   "lean": "down",
+   "id": "SMCI:financing",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 27.68
+  },
   {
    "ticker": "ASML",
    "type": "regulatory",
@@ -102,32 +130,37 @@
    "price_at_flag": 688.78
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Japan Tobacco shares rise as Imperial Brands signals support for joint Altria bid",
-   "title": "Imperial Brands signals support for Altria-JT bid",
-   "summary": "Imperial Brands has signaled support for a joint bid from Altria and Japan Tobacco, suggesting a potential takeover offer. The likelihood of a formal bid is uncertain.",
+   "ticker": "MSTR",
+   "type": "other",
+   "source": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
+   "title": "MicroStrategy pauses Bitcoin buys, stock at risk",
+   "summary": "MicroStrategy paused Bitcoin purchases to fund a $243M STRC buyback. Bitcoin has fallen below $50K, and the stock is down 58% YTD. The unresolved question is whether the company will resume Bitcoin buying or face further pressure from falling crypto prices and debt.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No formal bid materializes",
-     "probability": 0.6,
+     "label": "Bitcoin stays weak, no new buys",
+     "probability": 0.5,
      "move_pct": -10.0
     },
     {
-     "label": "Formal takeover bid announced",
-     "probability": 0.4,
+     "label": "Bitcoin rebounds, MSTR follows",
+     "probability": 0.3,
      "move_pct": 20.0
+    },
+    {
+     "label": "Debt covenant or margin call risk",
+     "probability": 0.2,
+     "move_pct": -30.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": 2.0,
+   "p_up": 0.3,
+   "expected_move": -5.0,
    "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 47.37
+   "id": "MSTR:other",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 65.9
   },
   {
    "ticker": "MRVL",
@@ -156,39 +189,6 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-28",
    "price_at_flag": 159.99
-  },
-  {
-   "ticker": "SMCI",
-   "type": "financing",
-   "source": "Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low",
-   "title": "Super Micro seeks approval for 750M new shares",
-   "summary": "Super Micro is asking shareholders to approve issuing 750 million new shares to raise capital. If approved, significant dilution; if denied, stock may rebound.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Share dilution approved",
-     "probability": 0.7,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Dilution denied",
-     "probability": 0.2,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Modified dilution",
-     "probability": 0.1,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.9,
-   "p_up": 0.2,
-   "expected_move": -9.0,
-   "lean": "down",
-   "id": "SMCI:financing",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 27.68
   },
   {
    "ticker": "GIS",
@@ -257,6 +257,39 @@
    "price_at_flag": 39.61
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands takeover bid not yet accepted",
+   "summary": "Imperial Brands is reportedly warming to a takeover bid from a larger tobacco company. The board has not accepted or rejected a formal offer. A deal would value the company at a premium; rejection or no bid could reverse recent 34% monthly gain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Formal bid accepted at premium",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bid talks collapse or no offer",
+     "probability": 0.35,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Rival bidder emerges",
+     "probability": 0.25,
+     "move_pct": 8.0
+    }
+   ],
+   "p_big": 0.75,
+   "p_up": 0.65,
+   "expected_move": 0.8,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 47.37
+  },
+  {
    "ticker": "HPQ",
    "type": "leadership",
    "source": "HP Stock Is Up 7 Straight Days and 23% Above Analysts’ Average Target. Time to Take Profits?",
@@ -323,39 +356,6 @@
    "price_at_flag": 184.47
   },
   {
-   "ticker": "MSTR",
-   "type": "other",
-   "source": "Short Sellers Target ASST, MSTR, IBIT – But Bitcoin’s Rebound In December Has Complicated The Trade",
-   "title": "Bitcoin rebound complicates short seller thesis",
-   "summary": "MicroStrategy's stock is highly correlated with Bitcoin. A December rebound in Bitcoin has pressured short sellers, but the stock is still down 56% YTD. The unresolved event is whether Bitcoin's recovery continues or falters, determining MSTR's next move.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bitcoin rally sustains above $100k",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Bitcoin stabilizes near current levels",
-     "probability": 0.35,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Bitcoin selloff resumes",
-     "probability": 0.25,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.65,
-   "p_up": 0.75,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "MSTR:other",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 65.9
-  },
-  {
    "ticker": "NET",
    "type": "regulatory",
    "source": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
@@ -387,6 +387,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 393.23
+  },
+  {
+   "ticker": "CHTR",
+   "type": "results",
+   "source": "Charter Stock Is Up 23% Since Its CEO Waved Off Starlink",
+   "title": "Charter Q4 earnings and Cox savings update due Jan 29",
+   "summary": "Charter reports Q4 results on Jan 29, 2027. Key unresolved items: internet customer losses (worsening), Cox merger savings pace, and 2027 cost-cutting plan. Stock has rallied 23% in 3 weeks and now trades near analyst average target, leaving little room for error.",
+   "key_date": "2027-01-29",
+   "outcomes": [
+    {
+     "label": "In-line: losses stable, savings as expected",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Miss: losses widen, savings delayed",
+     "probability": 0.35,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Strong beat: losses narrow, savings on track",
+     "probability": 0.25,
+     "move_pct": 12.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.65,
+   "expected_move": -1.4,
+   "lean": "up",
+   "id": "CHTR:results",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 185.51
   },
   {
    "ticker": "DELL",
