@@ -1,21 +1,21 @@
 {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-29T15:55:32Z",
+  "generated": "2026-12-29T20:55:07Z",
   "date": "2026-12-29",
-  "price": 37.6,
-  "atr": 1.32,
+  "price": 37.09,
+  "atr": 1.37,
   "atr_pips": 1,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 42.74,
-  "ema200": 52.03,
-  "rsi": 39.6,
-  "macd_line": -1.392146,
-  "macd_signal": -1.544606,
-  "macd_hist": 0.15246,
+  "ema50": 42.72,
+  "ema200": 52.02,
+  "rsi": 37.95,
+  "macd_line": -1.433228,
+  "macd_signal": -1.552822,
+  "macd_hist": 0.119594,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [
@@ -726,8 +726,8 @@
       "date": "2026-12-29",
       "open": 38.12,
       "high": 38.13,
-      "low": 37.56,
-      "close": 37.6
+      "low": 36.94,
+      "close": 37.09
     }
   ],
   "history": [
@@ -1988,8 +1988,8 @@
     ],
     [
       "2026-12-29",
-      37.6,
-      1.32
+      37.09,
+      1.37
     ]
   ]
 }

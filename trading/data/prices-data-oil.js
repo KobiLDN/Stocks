@@ -1,21 +1,21 @@
 window.PRICES_DATA_OIL = {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-29T15:55:33Z",
+  "generated": "2026-12-29T20:55:08Z",
   "date": "2026-12-29",
-  "price": 135.22,
-  "atr": 3.79,
+  "price": 133.13,
+  "atr": 3.93,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 140.45,
-  "ema200": 130.19,
-  "rsi": 45.85,
-  "macd_line": -1.639828,
-  "macd_signal": -2.308576,
-  "macd_hist": 0.668748,
+  "ema50": 140.36,
+  "ema200": 130.17,
+  "rsi": 43.33,
+  "macd_line": -1.806153,
+  "macd_signal": -2.341841,
+  "macd_hist": 0.535688,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -42,12 +42,6 @@ window.PRICES_DATA_OIL = {
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-29",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
   "score": 5,
@@ -750,8 +744,8 @@ window.PRICES_DATA_OIL = {
       "date": "2026-12-29",
       "open": 135.19,
       "high": 135.73,
-      "low": 134.95,
-      "close": 135.22
+      "low": 132.94,
+      "close": 133.13
     }
   ],
   "history": [
@@ -2012,8 +2006,8 @@ window.PRICES_DATA_OIL = {
     ],
     [
       "2026-12-29",
-      135.22,
-      3.79
+      133.13,
+      3.93
     ]
   ]
 };
