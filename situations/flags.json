@@ -3683,5 +3683,49 @@
 "p_up": 0.55,
 "expected_move": 1.2,
 "lean": "either way"
+},
+{
+"id": "CHTR:regulatory",
+"date": "2026-12-29",
+"ticker": "CHTR",
+"type": "regulatory",
+"price_usd": 182.83,
+"p_big": 0,
+"p_up": 0.6,
+"expected_move": 1.6,
+"lean": "up"
+},
+{
+"id": "ARM:leadership",
+"date": "2026-12-29",
+"ticker": "ARM",
+"type": "leadership",
+"price_usd": 179.93,
+"p_big": 0.3,
+"p_up": 0.4,
+"expected_move": -1.0,
+"lean": "down"
+},
+{
+"id": "CRM:takeover",
+"date": "2026-12-29",
+"ticker": "CRM",
+"type": "takeover",
+"price_usd": 155.9,
+"p_big": 0.1,
+"p_up": 0.4,
+"expected_move": 0.1,
+"lean": "down"
+},
+{
+"id": "DASH:regulatory",
+"date": "2026-12-29",
+"ticker": "DASH",
+"type": "regulatory",
+"price_usd": 174.36,
+"p_big": 0.2,
+"p_up": 0.3,
+"expected_move": -1.5,
+"lean": "down"
 }
 ]

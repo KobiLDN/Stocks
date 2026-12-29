@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 15:40",
+ "updated": "2026-12-29 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 24,
+ "count": 28,
  "situations": [
   {
    "ticker": "SMCI",
@@ -46,32 +46,37 @@
    "price_at_flag": 27.68
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "Trump won't sign chip export control bill, saying it 'does serious damage' to US-China relations",
-   "title": "US China chip export control bill pending",
-   "summary": "Congress passed sweeping China chip crackdown bill; Trump says he won't sign it. The outcome will determine if ASML faces severe restrictions on sales to China, a key market.",
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands Takeover Bid Interest",
+   "summary": "Imperial Brands is reportedly warming to a takeover bid from a big tobacco company. The outcome of these discussions is unresolved.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Export controls become law",
-     "probability": 0.6,
-     "move_pct": -15.0
+     "label": "Takeover agreed",
+     "probability": 0.4,
+     "move_pct": 15.0
     },
     {
-     "label": "Export controls fail",
+     "label": "Takeover talks collapse",
      "probability": 0.4,
-     "move_pct": 10.0
+     "move_pct": -10.0
+    },
+    {
+     "label": "Rival bidder emerges",
+     "probability": 0.2,
+     "move_pct": 20.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -5.0,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 1398.83
+   "p_up": 0.6,
+   "expected_move": 6.0,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "HOOD",
@@ -191,39 +196,6 @@
    "price_at_flag": 159.99
   },
   {
-   "ticker": "GIS",
-   "type": "leadership",
-   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
-   "title": "New CEO starts Jan 1, 2027",
-   "summary": "General Mills' new CEO takes over on Jan 1, 2027. Uncertainty about dividend policy and strategy after Conagra's new CEO halved dividend. Stock down 27% YTD.",
-   "key_date": "2027-01-01",
-   "outcomes": [
-    {
-     "label": "Signal dividend cut or restructuring",
-     "probability": 0.45,
-     "move_pct": -18.0
-    },
-    {
-     "label": "Maintain dividend and growth plan",
-     "probability": 0.35,
-     "move_pct": 12.0
-    },
-    {
-     "label": "No immediate action, status quo",
-     "probability": 0.2,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.35,
-   "expected_move": -4.5,
-   "lean": "down",
-   "id": "GIS:leadership",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 31.47
-  },
-  {
    "ticker": "NVO",
    "type": "regulatory",
    "source": "Novo Nordisk's Next Big Catalyst Arrives in January (Hint: It's a Weight-Loss Drug)",
@@ -261,29 +233,29 @@
    "type": "takeover",
    "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
    "title": "Melrose Industries Draws Takeover Interest",
-   "summary": "Melrose Industries is attracting takeover interest from potential buyers. No formal bid has been announced, and the outcome remains uncertain, with potential for a premium offer or a collapse of talks.",
+   "summary": "Melrose Industries is drawing takeover interest, as per recent news. The outcome of any potential deal is pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Interest fades, no bid",
-     "probability": 0.45,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Formal bid announced at premium",
-     "probability": 0.35,
+     "label": "Takeover bid announced",
+     "probability": 0.4,
      "move_pct": 20.0
     },
     {
-     "label": "Low-ball bid or hostile offer",
+     "label": "No bid materializes",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Interest fades, stock drops",
      "probability": 0.2,
-     "move_pct": 5.0
+     "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
-   "p_up": 0.55,
-   "expected_move": 1.2,
-   "lean": "either way",
+   "p_up": 0.4,
+   "expected_move": 3.0,
+   "lean": "down",
    "id": "MRO.L:takeover",
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
@@ -387,39 +359,6 @@
    "first_flagged": "2026-12-25",
    "last_seen": "2026-12-28",
    "price_at_flag": 184.47
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands takeover bid status",
-   "summary": "Imperial Brands is reportedly warming to a takeover bid from a large tobacco competitor. The deal is not yet accepted or finalized. If completed, it could offer a significant premium; if it falls through, the stock may retreat from recent gains.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Takeover agreed at premium",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Bid withdrawn or rejected",
-     "probability": 0.3,
-     "move_pct": -12.0
-    },
-    {
-     "label": "Talks continue without deal",
-     "probability": 0.3,
-     "move_pct": -3.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.4,
-   "expected_move": 1.5,
-   "lean": "down",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 47.37
   },
   {
    "ticker": "NET",
@@ -554,6 +493,39 @@
    "price_at_flag": 369.71
   },
   {
+   "ticker": "GIS",
+   "type": "leadership",
+   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
+   "title": "General Mills Gets New CEO Jan 1",
+   "summary": "General Mills gets a new CEO on Jan 1. The market is waiting to see the new strategy, especially after Conagra's new CEO halved the dividend.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "No major changes initially",
+     "probability": 0.4,
+     "move_pct": 2.0
+    },
+    {
+     "label": "New strategy boosts confidence",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Dividend cut announced",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": -0.7,
+   "lean": "up",
+   "id": "GIS:leadership",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 31.47
+  },
+  {
    "ticker": "NVO",
    "type": "product",
    "source": null,
@@ -653,6 +625,39 @@
    "price_at_flag": 74.99
   },
   {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": "Why ASML Holding Stock Triumphed Today",
+   "title": "US chip export enforcement uncertainty",
+   "summary": "The MATCH Act export controls on chip tools have become law, but President Trump signaled he won't enforce aggressively. The actual enforcement stance and ASML's 2027 guidance in late January will determine impact on China sales.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate enforcement",
+     "probability": 0.5,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Strict enforcement",
+     "probability": 0.25,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Lax enforcement",
+     "probability": 0.25,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.75,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 1398.83
+  },
+  {
    "ticker": "PEP",
    "type": "leadership",
    "source": "PepsiCo (PEP) Board Is Weighing CEO Succession Options",
@@ -719,6 +724,72 @@
    "price_at_flag": 87.62
   },
   {
+   "ticker": "ARM",
+   "type": "leadership",
+   "source": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
+   "title": "Arm CEO potentially leaving for Nvidia",
+   "summary": "Arm's CEO Rene Haas is reportedly a candidate for Nvidia's top job, creating uncertainty about his future at Arm. A decision could significantly affect Arm's leadership and stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "CEO stays at Arm",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "CEO leaves for Nvidia",
+     "probability": 0.3,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Uncertainty continues",
+     "probability": 0.3,
+     "move_pct": -2.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "ARM:leadership",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 179.93
+  },
+  {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": null,
+   "title": "DOJ review of DoorDash's Instacart acquisition",
+   "summary": "The Justice Department issued a second request on DoorDash's $17B Instacart deal, extending antitrust review. California AG also reviewing. Outcome could determine if deal closes or is blocked.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Extended delay, no decision",
+     "probability": 0.5,
+     "move_pct": -3.0
+    },
+    {
+     "label": "Deal cleared without conditions",
+     "probability": 0.3,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Deal blocked by regulators",
+     "probability": 0.2,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.3,
+   "expected_move": -1.5,
+   "lean": "down",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 174.36
+  },
+  {
    "ticker": "NOC",
    "type": "regulatory",
    "source": "One Strike Isn't a Defense Budget",
@@ -752,37 +823,103 @@
    "price_at_flag": 581.96
   },
   {
-   "ticker": "UNH",
+   "ticker": "CRM",
    "type": "takeover",
-   "source": "UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?",
-   "title": "UNH's $28 bid for Surgery Partners pending",
-   "summary": "UnitedHealth's $28-per-share takeover bid for Surgery Partners is still awaiting shareholder and regulatory approval; rejection or a raised bid could shift UNH's surgical services expansion plans.",
+   "source": "Will Anthropic Buy Salesforce? It Would Cost Just 6% of Anthropic’s Market Value",
+   "title": "Anthropic acquisition speculation",
+   "summary": "Speculation that AI company Anthropic could acquire Salesforce, given its large market value. Though unlikely, any confirmation or denial could move the stock.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bid accepted at $28",
-     "probability": 0.5,
-     "move_pct": 5.0
+     "label": "No acquisition, rumor fades",
+     "probability": 0.6,
+     "move_pct": -5.0
     },
     {
-     "label": "Bid sweetened to $30+ per share",
+     "label": "Continued speculation",
      "probability": 0.3,
      "move_pct": 2.0
     },
     {
-     "label": "Bid rejected, UNH walks away",
+     "label": "Acquisition announced",
+     "probability": 0.1,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 0.1,
+   "p_up": 0.4,
+   "expected_move": 0.1,
+   "lean": "down",
+   "id": "CRM:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 155.9
+  },
+  {
+   "ticker": "UNH",
+   "type": "takeover",
+   "source": "UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?",
+   "title": "UnitedHealth's $28 Bid for Surgery Partners",
+   "summary": "UnitedHealth's unsolicited cash offer for Surgery Partners is being considered by a special committee as a superior proposal. The outcome is pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted",
+     "probability": 0.5,
+     "move_pct": 3.0
+    },
+    {
+     "label": "Bid rejected, no deal",
+     "probability": 0.3,
+     "move_pct": -2.0
+    },
+    {
+     "label": "Higher bid emerges",
      "probability": 0.2,
-     "move_pct": -5.0
+     "move_pct": 5.0
     }
    ],
    "p_big": 0,
-   "p_up": 0.8,
-   "expected_move": 2.1,
+   "p_up": 0.7,
+   "expected_move": 1.9,
    "lean": "up",
    "id": "UNH:takeover",
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
    "price_at_flag": 353.86
+  },
+  {
+   "ticker": "CHTR",
+   "type": "regulatory",
+   "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
+   "title": "Charter Seeks Court Ruling to End Lakers Deal",
+   "summary": "Charter is seeking a court ruling to end its broadcasting deal with the Lakers. The outcome is unresolved and could significantly impact costs and revenue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Court allows termination",
+     "probability": 0.4,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Court forces continuation",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Settlement reached",
+     "probability": 0.2,
+     "move_pct": 2.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.6,
+   "expected_move": 1.6,
+   "lean": "up",
+   "id": "CHTR:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 182.83
   }
  ]
 }
