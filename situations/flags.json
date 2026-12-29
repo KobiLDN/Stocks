@@ -3639,5 +3639,49 @@
 "p_up": 0.65,
 "expected_move": -1.4,
 "lean": "up"
+},
+{
+"id": "MSTR:regulatory",
+"date": "2026-12-29",
+"ticker": "MSTR",
+"type": "regulatory",
+"price_usd": 62.69,
+"p_big": 0.6,
+"p_up": 0.3,
+"expected_move": -3.5,
+"lean": "down"
+},
+{
+"id": "MRVL:takeover",
+"date": "2026-12-29",
+"ticker": "MRVL",
+"type": "takeover",
+"price_usd": 160.42,
+"p_big": 0.8,
+"p_up": 0.5,
+"expected_move": -0.5,
+"lean": "either way"
+},
+{
+"id": "UNH:takeover",
+"date": "2026-12-29",
+"ticker": "UNH",
+"type": "takeover",
+"price_usd": 353.86,
+"p_big": 0,
+"p_up": 0.8,
+"expected_move": 2.1,
+"lean": "up"
+},
+{
+"id": "MRO.L:takeover",
+"date": "2026-12-29",
+"ticker": "MRO.L",
+"type": "takeover",
+"price_usd": 8.78,
+"p_big": 0.8,
+"p_up": 0.55,
+"expected_move": 1.2,
+"lean": "either way"
 }
 ]

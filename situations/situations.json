@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 07:47",
+ "updated": "2026-12-29 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 20,
+ "count": 24,
  "situations": [
   {
    "ticker": "SMCI",
@@ -257,37 +257,70 @@
    "price_at_flag": 39.61
   },
   {
-   "ticker": "IMB.L",
+   "ticker": "MRO.L",
    "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands takeover bid not yet accepted",
-   "summary": "Imperial Brands is reportedly warming to a takeover bid from a larger tobacco company. The board has not accepted or rejected a formal offer. A deal would value the company at a premium; rejection or no bid could reverse recent 34% monthly gain.",
+   "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
+   "title": "Melrose Industries Draws Takeover Interest",
+   "summary": "Melrose Industries is attracting takeover interest from potential buyers. No formal bid has been announced, and the outcome remains uncertain, with potential for a premium offer or a collapse of talks.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Formal bid accepted at premium",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Bid talks collapse or no offer",
-     "probability": 0.35,
+     "label": "Interest fades, no bid",
+     "probability": 0.45,
      "move_pct": -15.0
     },
     {
-     "label": "Rival bidder emerges",
-     "probability": 0.25,
-     "move_pct": 8.0
+     "label": "Formal bid announced at premium",
+     "probability": 0.35,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Low-ball bid or hostile offer",
+     "probability": 0.2,
+     "move_pct": 5.0
     }
    ],
-   "p_big": 0.75,
-   "p_up": 0.65,
-   "expected_move": 0.8,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "p_big": 0.8,
+   "p_up": 0.55,
+   "expected_move": 1.2,
+   "lean": "either way",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
-   "price_at_flag": 47.37
+   "price_at_flag": 8.78
+  },
+  {
+   "ticker": "MRVL",
+   "type": "takeover",
+   "source": null,
+   "title": "Lumentum deal faces Chinese regulatory risk",
+   "summary": "Marvell's $5.5B acquisition of Lumentum may be blocked or delayed by Chinese regulators due to export-control tensions, threatening a key growth driver and adding uncertainty to fiscal 2028 targets.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal closes without conditions",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Deal blocked by regulators",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Deal delayed or forced divestitures",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.5,
+   "expected_move": -0.5,
+   "lean": "either way",
+   "id": "MRVL:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 160.42
   },
   {
    "ticker": "HPQ",
@@ -356,6 +389,39 @@
    "price_at_flag": 184.47
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands takeover bid status",
+   "summary": "Imperial Brands is reportedly warming to a takeover bid from a large tobacco competitor. The deal is not yet accepted or finalized. If completed, it could offer a significant premium; if it falls through, the stock may retreat from recent gains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Takeover agreed at premium",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Bid withdrawn or rejected",
+     "probability": 0.3,
+     "move_pct": -12.0
+    },
+    {
+     "label": "Talks continue without deal",
+     "probability": 0.3,
+     "move_pct": -3.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": 1.5,
+   "lean": "down",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 47.37
+  },
+  {
    "ticker": "NET",
    "type": "regulatory",
    "source": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
@@ -391,35 +457,68 @@
   {
    "ticker": "CHTR",
    "type": "results",
-   "source": "Charter Stock Is Up 23% Since Its CEO Waved Off Starlink",
-   "title": "Charter Q4 earnings and Cox savings update due Jan 29",
-   "summary": "Charter reports Q4 results on Jan 29, 2027. Key unresolved items: internet customer losses (worsening), Cox merger savings pace, and 2027 cost-cutting plan. Stock has rallied 23% in 3 weeks and now trades near analyst average target, leaving little room for error.",
-   "key_date": "2027-01-29",
+   "source": "Charter Stock Is Cheap Because Lenders Come First",
+   "title": "Charter Q4 earnings and internet subscriber losses",
+   "summary": "Charter reports December quarter results in January 2027. Key unresolved: whether internet customer losses are stabilizing or worsening, and if cost savings from Cox and $2B plan are on track. Stock surged 23% in 3 weeks on CEO's Starlink comments, now near analyst target.",
+   "key_date": "2027-01-31",
    "outcomes": [
     {
-     "label": "In-line: losses stable, savings as expected",
+     "label": "Subscriber losses similar to Q3, mixed cost progress",
      "probability": 0.4,
-     "move_pct": 2.0
+     "move_pct": -5.0
     },
     {
-     "label": "Miss: losses widen, savings delayed",
-     "probability": 0.35,
+     "label": "Subscriber losses narrow, cost savings on track",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Subscriber losses worsen, cost savings disappoint",
+     "probability": 0.3,
      "move_pct": -15.0
-    },
-    {
-     "label": "Strong beat: losses narrow, savings on track",
-     "probability": 0.25,
-     "move_pct": 12.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.65,
-   "expected_move": -1.4,
-   "lean": "up",
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
    "id": "CHTR:results",
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
    "price_at_flag": 185.51
+  },
+  {
+   "ticker": "MSTR",
+   "type": "regulatory",
+   "source": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
+   "title": "MicroStrategy Bitcoin strategy and buyback",
+   "summary": "MicroStrategy paused Bitcoin buying to fund a $243M STRC buyback, while Bitcoin fell below $50K. The unresolved situation is whether the company will resume aggressive Bitcoin purchases or shift strategy, and how further Bitcoin price drops affect its leveraged position.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bitcoin stays flat, MSTR holds course",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Bitcoin rebounds, MSTR resumes buying",
+     "probability": 0.3,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Bitcoin falls further, MSTR faces margin pressure",
+     "probability": 0.3,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "MSTR:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 62.69
   },
   {
    "ticker": "DELL",
@@ -651,6 +750,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 581.96
+  },
+  {
+   "ticker": "UNH",
+   "type": "takeover",
+   "source": "UnitedHealth's $28 Bid for Surgery Partners: What's at Stake?",
+   "title": "UNH's $28 bid for Surgery Partners pending",
+   "summary": "UnitedHealth's $28-per-share takeover bid for Surgery Partners is still awaiting shareholder and regulatory approval; rejection or a raised bid could shift UNH's surgical services expansion plans.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted at $28",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Bid sweetened to $30+ per share",
+     "probability": 0.3,
+     "move_pct": 2.0
+    },
+    {
+     "label": "Bid rejected, UNH walks away",
+     "probability": 0.2,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0,
+   "p_up": 0.8,
+   "expected_move": 2.1,
+   "lean": "up",
+   "id": "UNH:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-29",
+   "price_at_flag": 353.86
   }
  ]
 }
