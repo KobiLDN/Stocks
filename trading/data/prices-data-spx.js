@@ -1,7 +1,7 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-28T23:28:15Z",
+  "generated": "2026-12-29T03:54:14Z",
   "date": "2026-12-28",
   "price": 738.58,
   "atr": 11.42,

@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2026-12-28T23:27:09Z",
+  "generated": "2026-12-29T03:53:08Z",
   "date": "2026-12-29",
-  "price": 162.655,
-  "atr": 0.703,
-  "atr_pips": 70,
+  "price": 162.749,
+  "atr": 0.706,
+  "atr_pips": 71,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.14797e-05,
+  "pip_value": 6.14442e-05,
   "decimals": 3,
-  "ema50": 160.332,
-  "ema200": 159.017,
-  "rsi": 69.59,
-  "macd_line": 0.707296,
-  "macd_signal": 0.692432,
-  "macd_hist": 0.014864,
+  "ema50": 160.336,
+  "ema200": 159.018,
+  "rsi": 70.26,
+  "macd_line": 0.714795,
+  "macd_signal": 0.693932,
+  "macd_hist": 0.020863,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -24,15 +24,9 @@
       "name": "Morning Star",
       "signal": "STRONG BULLISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-29",
-      "name": "Shooting Star",
-      "signal": "BEARISH REVERSAL",
-      "strength": 3
     }
   ],
-  "score": 5,
+  "score": 7,
   "verdict": "WATCH",
   "candles": [
     {
@@ -732,8 +726,8 @@
       "date": "2026-12-29",
       "open": 162.626,
       "high": 162.776,
-      "low": 162.608,
-      "close": 162.655
+      "low": 162.565,
+      "close": 162.749
     }
   ],
   "history": [
@@ -2044,8 +2038,8 @@
     ],
     [
       "2026-12-29",
-      162.655,
-      0.703
+      162.749,
+      0.706
     ]
   ]
 }

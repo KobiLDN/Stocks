@@ -1,21 +1,21 @@
 {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2026-12-28T23:27:10Z",
+  "generated": "2026-12-29T03:53:09Z",
   "date": "2026-12-29",
-  "price": 3599.22,
-  "atr": 78.51,
-  "atr_pips": 79,
+  "price": 3613.58,
+  "atr": 79.61,
+  "atr_pips": 80,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 3790.95,
-  "ema200": 4097.22,
-  "rsi": 41.78,
-  "macd_line": -50.61843,
-  "macd_signal": -51.757191,
-  "macd_hist": 1.138761,
+  "ema50": 3791.52,
+  "ema200": 4097.37,
+  "rsi": 43.1,
+  "macd_line": -49.473152,
+  "macd_signal": -51.528136,
+  "macd_hist": 2.054983,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -26,8 +26,8 @@
       "strength": 5
     }
   ],
-  "score": 8,
-  "verdict": "BUY/SELL",
+  "score": 7,
+  "verdict": "WATCH",
   "candles": [
     {
       "date": "2026-08-12",
@@ -725,9 +725,9 @@
     {
       "date": "2026-12-29",
       "open": 3590.77,
-      "high": 3599.64,
+      "high": 3615.07,
       "low": 3588.99,
-      "close": 3599.22
+      "close": 3613.58
     }
   ],
   "history": [
@@ -2038,8 +2038,8 @@
     ],
     [
       "2026-12-29",
-      3599.22,
-      78.51
+      3613.58,
+      79.61
     ]
   ]
 }
