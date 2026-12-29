@@ -1,30 +1,24 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-29T03:54:14Z",
-  "date": "2026-12-28",
-  "price": 738.58,
-  "atr": 11.42,
+  "generated": "2026-12-29T15:55:32Z",
+  "date": "2026-12-29",
+  "price": 736.6,
+  "atr": 10.75,
   "atr_pips": 11,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.76,
-  "ema200": 731.98,
-  "rsi": 55.86,
-  "macd_line": -0.731236,
-  "macd_signal": -5.323133,
-  "macd_hist": 4.591896,
+  "ema50": 734.83,
+  "ema200": 731.96,
+  "rsi": 54.72,
+  "macd_line": 0.135695,
+  "macd_signal": -4.231367,
+  "macd_hist": 4.367062,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-21",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    },
     {
       "date": "2026-12-22",
       "name": "Doji",
@@ -38,16 +32,9 @@ window.PRICES_DATA_SPX = {
       "strength": 4
     }
   ],
-  "score": 4,
-  "verdict": "NO TRADE",
+  "score": 5,
+  "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-08-06",
-      "open": 770.21,
-      "high": 771.82,
-      "low": 767.46,
-      "close": 768.56
-    },
     {
       "date": "2026-08-07",
       "open": 771.02,
@@ -740,6 +727,13 @@ window.PRICES_DATA_SPX = {
       "high": 739.12,
       "low": 734.78,
       "close": 738.58
+    },
+    {
+      "date": "2026-12-29",
+      "open": 737.67,
+      "high": 738.64,
+      "low": 736.6,
+      "close": 736.6
     }
   ],
   "history": [
@@ -1997,6 +1991,11 @@ window.PRICES_DATA_SPX = {
       "2026-12-28",
       738.58,
       11.42
+    ],
+    [
+      "2026-12-29",
+      736.6,
+      10.75
     ]
   ]
 };

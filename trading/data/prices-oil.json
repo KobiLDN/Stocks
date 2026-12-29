@@ -1,30 +1,24 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-29T03:54:15Z",
-  "date": "2026-12-28",
-  "price": 135.5,
-  "atr": 4.02,
+  "generated": "2026-12-29T15:55:33Z",
+  "date": "2026-12-29",
+  "price": 135.22,
+  "atr": 3.79,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 140.66,
-  "ema200": 130.12,
-  "rsi": 46.21,
-  "macd_line": -1.671842,
-  "macd_signal": -2.475763,
-  "macd_hist": 0.803922,
+  "ema50": 140.45,
+  "ema200": 130.19,
+  "rsi": 45.85,
+  "macd_line": -1.639828,
+  "macd_signal": -2.308576,
+  "macd_hist": 0.668748,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-21",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    },
     {
       "date": "2026-12-23",
       "name": "Doji",
@@ -48,18 +42,17 @@
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-29",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
     }
   ],
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-08-06",
-      "open": 116.46,
-      "high": 119.73,
-      "low": 116.19,
-      "close": 118.87
-    },
     {
       "date": "2026-08-07",
       "open": 117.67,
@@ -752,6 +745,13 @@
       "high": 136.53,
       "low": 134.17,
       "close": 135.5
+    },
+    {
+      "date": "2026-12-29",
+      "open": 135.19,
+      "high": 135.73,
+      "low": 134.95,
+      "close": 135.22
     }
   ],
   "history": [
@@ -2009,6 +2009,11 @@
       "2026-12-28",
       135.5,
       4.02
+    ],
+    [
+      "2026-12-29",
+      135.22,
+      3.79
     ]
   ]
 }

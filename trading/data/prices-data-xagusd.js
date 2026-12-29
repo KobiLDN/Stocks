@@ -1,34 +1,34 @@
 window.PRICES_DATA_XAGUSD = {
   "symbol": "SLV",
   "slug": "xagusd",
-  "generated": "2026-12-29T03:54:15Z",
-  "date": "2026-12-28",
-  "price": 37.72,
-  "atr": 1.38,
+  "generated": "2026-12-29T15:55:32Z",
+  "date": "2026-12-29",
+  "price": 37.6,
+  "atr": 1.32,
   "atr_pips": 1,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 42.95,
-  "ema200": 52.18,
-  "rsi": 40.01,
-  "macd_line": -1.424835,
-  "macd_signal": -1.582721,
-  "macd_hist": 0.157886,
+  "ema50": 42.74,
+  "ema200": 52.03,
+  "rsi": 39.6,
+  "macd_line": -1.392146,
+  "macd_signal": -1.544606,
+  "macd_hist": 0.15246,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
-  "patterns": [],
-  "score": 1,
-  "verdict": "NO TRADE",
-  "candles": [
+  "patterns": [
     {
-      "date": "2026-08-06",
-      "open": 55.46,
-      "high": 55.88,
-      "low": 55.0,
-      "close": 55.85
-    },
+      "date": "2026-12-29",
+      "name": "Evening Star",
+      "signal": "STRONG BEARISH REVERSAL",
+      "strength": 5
+    }
+  ],
+  "score": 5,
+  "verdict": "WATCH",
+  "candles": [
     {
       "date": "2026-08-07",
       "open": 58.0,
@@ -721,6 +721,13 @@ window.PRICES_DATA_XAGUSD = {
       "high": 37.82,
       "low": 37.52,
       "close": 37.72
+    },
+    {
+      "date": "2026-12-29",
+      "open": 38.12,
+      "high": 38.13,
+      "low": 37.56,
+      "close": 37.6
     }
   ],
   "history": [
@@ -1978,6 +1985,11 @@ window.PRICES_DATA_XAGUSD = {
       "2026-12-28",
       37.72,
       1.38
+    ],
+    [
+      "2026-12-29",
+      37.6,
+      1.32
     ]
   ]
 };
