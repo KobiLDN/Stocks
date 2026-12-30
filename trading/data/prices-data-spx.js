@@ -1,47 +1,40 @@
 window.PRICES_DATA_SPX = {
   "symbol": "SPY",
   "slug": "spx",
-  "generated": "2026-12-30T02:04:50Z",
-  "date": "2026-12-29",
-  "price": 736.27,
-  "atr": 10.9,
-  "atr_pips": 11,
+  "generated": "2026-12-30T15:26:31Z",
+  "date": "2026-12-30",
+  "price": 735.88,
+  "atr": 10.22,
+  "atr_pips": 10,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 734.82,
-  "ema200": 731.96,
-  "rsi": 54.54,
-  "macd_line": 0.109371,
-  "macd_signal": -4.236632,
-  "macd_hist": 4.346003,
+  "ema50": 734.86,
+  "ema200": 732.04,
+  "rsi": 54.3,
+  "macd_line": 0.735608,
+  "macd_signal": -3.242184,
+  "macd_hist": 3.977792,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
-    {
-      "date": "2026-12-22",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
-    },
     {
       "date": "2026-12-23",
       "name": "Bullish Engulfing",
       "signal": "STRONG BULLISH",
       "strength": 4
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Evening Star",
+      "signal": "STRONG BEARISH REVERSAL",
+      "strength": 5
     }
   ],
   "score": 5,
   "verdict": "WATCH",
   "candles": [
-    {
-      "date": "2026-08-07",
-      "open": 771.02,
-      "high": 773.92,
-      "low": 769.61,
-      "close": 773.26
-    },
     {
       "date": "2026-08-10",
       "open": 772.6,
@@ -734,6 +727,13 @@ window.PRICES_DATA_SPX = {
       "high": 738.67,
       "low": 734.55,
       "close": 736.27
+    },
+    {
+      "date": "2026-12-30",
+      "open": 736.38,
+      "high": 736.96,
+      "low": 735.61,
+      "close": 735.88
     }
   ],
   "history": [
@@ -1996,6 +1996,11 @@ window.PRICES_DATA_SPX = {
       "2026-12-29",
       736.27,
       10.9
+    ],
+    [
+      "2026-12-30",
+      735.88,
+      10.22
     ]
   ]
 };
