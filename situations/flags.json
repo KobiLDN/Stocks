@@ -3793,5 +3793,16 @@
 "p_up": 0.6,
 "expected_move": 0.4,
 "lean": "up"
+},
+{
+"id": "NCLH:regulatory",
+"date": "2026-12-30",
+"ticker": "NCLH",
+"type": "regulatory",
+"price_usd": 17.98,
+"p_big": 0.1,
+"p_up": 0.6,
+"expected_move": -3.2,
+"lean": "up"
 }
 ]

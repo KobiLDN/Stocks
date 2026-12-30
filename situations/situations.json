@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 15:40",
+ "updated": "2026-12-30 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,41 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 34,
+ "count": 35,
  "situations": [
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands warming to Big Tobacco takeover bid",
+   "summary": "Imperial Brands is reportedly considering a takeover bid from another big tobacco company. The outcome of negotiations could lead to a premium bid or a rejection, significantly moving the stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted at current terms",
+     "probability": 0.5,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Bid rejected, no deal",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Higher bid emerges from another party",
+     "probability": 0.2,
+     "move_pct": 30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 13.0,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 47.37
+  },
   {
    "ticker": "SMCI",
    "type": "financing",
@@ -234,39 +267,6 @@
    "price_at_flag": 160.42
   },
   {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands Warms to Takeover Bid",
-   "summary": "Imperial Brands is reportedly considering a takeover bid from a big tobacco company. A formal offer could emerge, driving the stock higher.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Formal bid at premium",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "No bid, talks collapse",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Extended negotiations",
-     "probability": 0.3,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 3.6,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 47.37
-  },
-  {
    "ticker": "MRO.L",
    "type": "takeover",
    "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
@@ -300,6 +300,39 @@
    "price_at_flag": 8.78
   },
   {
+   "ticker": "HOOD",
+   "type": "regulatory",
+   "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+   "title": "CFTC rule on stock perpetuals temporarily halted",
+   "summary": "A federal judge temporarily blocked the CFTC's rule on stock perpetuals, finding the agency likely overstepped. The final ruling could either permanently block or allow the rule, affecting Robinhood's product offerings.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Rule permanently blocked",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Rule allowed to take effect",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Settlement or compromise reached",
+     "probability": 0.3,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.7,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "HOOD:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 74.99
+  },
+  {
    "ticker": "HPQ",
    "type": "leadership",
    "source": "HP Stock Is Up 7 Straight Days and 23% Above Analysts’ Average Target. Time to Take Profits?",
@@ -331,6 +364,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 32.94
+  },
+  {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+   "title": "DOJ antitrust review of DoorDash-Instacart deal",
+   "summary": "The Justice Department requested more information on DoorDash's $17B acquisition of Instacart, delaying the grocery payoff. The deal's approval is uncertain and could significantly impact DoorDash's stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal approved without conditions",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Approved with conditions",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Deal blocked",
+     "probability": 0.2,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.5,
+   "expected_move": -0.5,
+   "lean": "either way",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 174.36
   },
   {
    "ticker": "CHTR",
@@ -401,25 +467,25 @@
   {
    "ticker": "CHTR",
    "type": "results",
-   "source": "Is It Too Early To Buy Charter Stock?",
-   "title": "Charter Q4 2026 Earnings Report Due January 2027",
-   "summary": "Charter reports Q4 results in January, first to show Cox savings and cost cuts. Stock has run 65% since Sept; results will test if turnaround is on track.",
+   "source": "Charter Stock Is Cheap Because Lenders Come First",
+   "title": "Charter's turnaround plan faces first test in January earnings",
+   "summary": "Charter reports Q4 2026 earnings in January; cost savings and internet subscriber losses will determine if the stock can sustain its recent rally. Also pending Lakers contract lawsuit.",
    "key_date": "2027-01-31",
    "outcomes": [
     {
-     "label": "In line, no clear improvement",
+     "label": "Mixed results, subscriber losses steady",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Beat expectations, strong cost savings",
+     "label": "Strong earnings and lawsuit progress",
      "probability": 0.3,
-     "move_pct": 15.0
+     "move_pct": 20.0
     },
     {
-     "label": "Miss, customer losses worsen",
+     "label": "Weak earnings and negative lawsuit ruling",
      "probability": 0.3,
-     "move_pct": -20.0
+     "move_pct": -25.0
     }
    ],
    "p_big": 0.6,
@@ -496,6 +562,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-30",
    "price_at_flag": 76.64
+  },
+  {
+   "ticker": "FFIV",
+   "type": "results",
+   "source": "What to Expect From F5’s Next Quarterly Earnings Report",
+   "title": "F5's next quarterly earnings report",
+   "summary": "F5 reports earnings in late January or early February. The stock has surged 41% in a month, pricing in strong results. A miss or weak guidance could trigger a sharp selloff.",
+   "key_date": "2027-01-31",
+   "outcomes": [
+    {
+     "label": "In-line results and guidance",
+     "probability": 0.4,
+     "move_pct": 0.0
+    },
+    {
+     "label": "Beat and raise guidance",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Miss and lower guidance",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": -1.5,
+   "lean": "down",
+   "id": "FFIV:results",
+   "first_flagged": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 456.97
   },
   {
    "ticker": "DELL",
@@ -668,105 +767,6 @@
    "price_at_flag": 2.42
   },
   {
-   "ticker": "FFIV",
-   "type": "results",
-   "source": "What to Expect From F5’s Next Quarterly Earnings Report",
-   "title": "F5 Q1 Fiscal 2027 Earnings Report",
-   "summary": "F5 is due to report quarterly earnings. Stock has surged 45% in a month; results will determine if the rally is justified.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "In line, guidance steady",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Beat and raise guidance",
-     "probability": 0.25,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Miss and lower guidance",
-     "probability": 0.25,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.25,
-   "expected_move": -3.8,
-   "lean": "down",
-   "id": "FFIV:results",
-   "first_flagged": "2026-12-30",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 456.97
-  },
-  {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
-   "title": "DOJ Review of DoorDash's Instacart Acquisition",
-   "summary": "The DOJ has requested more information on DoorDash's $17B Instacart deal, delaying closure. The outcome could determine DoorDash's grocery strategy.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Further delay, no decision",
-     "probability": 0.5,
-     "move_pct": -2.0
-    },
-    {
-     "label": "DOJ files lawsuit to block",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "DOJ clears deal quickly",
-     "probability": 0.2,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.2,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 174.36
-  },
-  {
-   "ticker": "HOOD",
-   "type": "regulatory",
-   "source": null,
-   "title": "Robinhood faces regulatory and legal risks on AI and prediction markets",
-   "summary": "Robinhood's AI trading and prediction markets face regulatory challenges, including lawsuits from states over sports event contracts. Adverse rulings could restrict products and raise costs.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Mixed outcomes, some restrictions",
-     "probability": 0.5,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Favorable rulings, limited impact",
-     "probability": 0.3,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Major adverse rulings, product bans",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "HOOD:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 74.99
-  },
-  {
    "ticker": "ASML",
    "type": "regulatory",
    "source": "Why ASML Holding Stock Triumphed Today",
@@ -831,6 +831,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 141.93
+  },
+  {
+   "ticker": "UNH",
+   "type": "takeover",
+   "source": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
+   "title": "UnitedHealth's bid for Surgery Partners at $28",
+   "summary": "UnitedHealth offered $28 per share for Surgery Partners, and the stock trades at $27.53. The bid's outcome is pending, with potential for a higher offer or deal failure, affecting UnitedHealth's stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted at $28 or higher",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal falls through",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Higher bid from competing buyer",
+     "probability": 0.1,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.7,
+   "expected_move": 1.5,
+   "lean": "up",
+   "id": "UNH:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 353.86
   },
   {
    "ticker": "UCG.MI",
@@ -998,37 +1031,37 @@
    "price_at_flag": 581.96
   },
   {
-   "ticker": "UNH",
-   "type": "takeover",
-   "source": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
-   "title": "UnitedHealth Bids $28 for Surgery Partners",
-   "summary": "UnitedHealth has made a $28/share bid for Surgery Partners. The deal faces regulatory review; approval could strengthen UNH's surgical services.",
+   "ticker": "NCLH",
+   "type": "regulatory",
+   "source": "Wells Fargo Spots a Surprise Opportunity in 3 Cruise Stocks",
+   "title": "Cuba travel restrictions and cruise bookings",
+   "summary": "U.S. military strikes on Cuba create uncertainty for Caribbean cruise bookings during the crucial Wave season. Wells Fargo sees limited near-term impact but notes potential for itinerary changes and weaker demand.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Deal approved without conditions",
+     "label": "No material impact on bookings",
      "probability": 0.6,
-     "move_pct": 5.0
+     "move_pct": 2.0
     },
     {
-     "label": "Deal blocked or challenged",
-     "probability": 0.2,
-     "move_pct": -10.0
+     "label": "Moderate booking weakness",
+     "probability": 0.3,
+     "move_pct": -8.0
     },
     {
-     "label": "Approved with conditions",
-     "probability": 0.2,
-     "move_pct": -2.0
+     "label": "Severe disruption or escalation",
+     "probability": 0.1,
+     "move_pct": -20.0
     }
    ],
-   "p_big": 0.2,
+   "p_big": 0.1,
    "p_up": 0.6,
-   "expected_move": 0.6,
+   "expected_move": -3.2,
    "lean": "up",
-   "id": "UNH:takeover",
-   "first_flagged": "2026-12-29",
+   "id": "NCLH:regulatory",
+   "first_flagged": "2026-12-30",
    "last_seen": "2026-12-30",
-   "price_at_flag": 353.86
+   "price_at_flag": 17.98
   },
   {
    "ticker": "DOGE",
