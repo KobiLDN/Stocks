@@ -3738,5 +3738,60 @@
 "p_up": 0.25,
 "expected_move": -3.2,
 "lean": "down"
+},
+{
+"id": "SMCI:results",
+"date": "2026-12-30",
+"ticker": "SMCI",
+"type": "results",
+"price_usd": 26.21,
+"p_big": 0.6,
+"p_up": 0.7,
+"expected_move": 1.0,
+"lean": "up"
+},
+{
+"id": "CCL:other",
+"date": "2026-12-30",
+"ticker": "CCL",
+"type": "other",
+"price_usd": 29.81,
+"p_big": 0.25,
+"p_up": 0.75,
+"expected_move": -0.6,
+"lean": "up"
+},
+{
+"id": "CRWV:takeover",
+"date": "2026-12-30",
+"ticker": "CRWV",
+"type": "takeover",
+"price_usd": 54.92,
+"p_big": 1.0,
+"p_up": 0.4,
+"expected_move": 1.0,
+"lean": "down"
+},
+{
+"id": "DOGE:regulatory",
+"date": "2026-12-30",
+"ticker": "DOGE",
+"type": "regulatory",
+"price_usd": 0.046656,
+"p_big": 0.1,
+"p_up": 0.1,
+"expected_move": -3.0,
+"lean": "down"
+},
+{
+"id": "NCLH:other",
+"date": "2026-12-30",
+"ticker": "NCLH",
+"type": "other",
+"price_usd": 17.66,
+"p_big": 0.3,
+"p_up": 0.6,
+"expected_move": 0.4,
+"lean": "up"
 }
 ]
