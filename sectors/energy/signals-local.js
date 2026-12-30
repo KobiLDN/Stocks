@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "TRGP has a strong_buy consensus (an_score 1.26), +76.79% YTD, and a 14.11% 1-month gain. The company hit a new 52-week high on record Permian volumes and raised 2026 EBITDA guidance to at least $6B, with plans for a 20% dividend hike in 2027.",
+      "drivers": [
+        "strong_buy consensus",
+        "+76.79% YTD",
+        "record Permian volumes",
+        "20% dividend hike planned"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "VLO",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "VLO surged +136.32% YTD with a 14.67% 1-month gain, P/E of 8.59, and strong refining margins. Recent analyst upgrades (RBC, JPM, Goldman) and a large share buyback authorization support the bullish case.",
+      "drivers": [
+        "+136.32% YTD",
+        "P/E 8.59",
+        "analyst upgrades",
+        "share buyback"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.544
+    },
+    {
+      "rank": 3,
+      "ticker": "PSX",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "PSX gained +108.23% YTD with an 8.15% 1-month move, P/E of 8.40, and a buy consensus. Refining tailwinds and strong earnings momentum make it attractive.",
+      "drivers": [
+        "+108.23% YTD",
+        "P/E 8.40",
+        "buy consensus",
+        "refining tailwinds"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MPC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "MPC returned +134.89% YTD with a 4.66% 1-month gain, P/E of 7.46, and a buy rating. Its low valuation and strong refining margins are key drivers.",
+      "drivers": [
+        "+134.89% YTD",
+        "P/E 7.46",
+        "buy rating",
+        "strong refining margins"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.539
+    },
+    {
+      "rank": 5,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "WMB has a strong_buy consensus (an_score 1.40), +27.56% YTD, and an 11.76% 1-month gain. Its midstream infrastructure and stable cash flows support the positive outlook.",
+      "drivers": [
+        "strong_buy consensus",
+        "+27.56% YTD",
+        "11.76% 1-month gain",
+        "stable cash flows"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "OKE gained +36.24% YTD with an 8.73% 1-month move, P/E of 14.56, and a 4.49% dividend yield. The buy consensus and strong midstream performance are supportive.",
+      "drivers": [
+        "+36.24% YTD",
+        "P/E 14.56",
+        "4.49% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "KMI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "KMI is up +28.72% YTD with a 6.33% 1-month gain, P/E of 21.05, and a 3.49% dividend yield. The buy consensus and midstream stability underpin the pick.",
+      "drivers": [
+        "+28.72% YTD",
+        "6.33% 1-month gain",
+        "3.49% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "TPL",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "TPL is down -1.16% YTD but has a 7.27% 1-month rebound, P/E of 33.34, and no analyst coverage. Its unique land holdings in the Permian offer long-term value.",
+      "drivers": [
+        "7.27% 1-month rebound",
+        "Permian land holdings",
+        "long-term value",
+        "no analyst coverage"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SHEL.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "SHEL.L gained +41.93% YTD with a 6.71% 1-month move, P/E of 9.04, and a 3.09% dividend yield. The buy consensus and integrated model provide stability.",
+      "drivers": [
+        "+41.93% YTD",
+        "P/E 9.04",
+        "3.09% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ITH.L",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "ITH.L returned +52.71% YTD with a 6.75% 1-month gain, P/E of 23.00, and an 8.09% dividend yield. The high yield and strong momentum are attractive despite no analyst coverage.",
+      "drivers": [
+        "+52.71% YTD",
+        "8.09% dividend yield",
+        "6.75% 1-month gain",
+        "high yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -175,191 +348,6 @@ window.SIGNALS_DATA = {
         "+8.00% 1M",
         "P/E 8.92",
         "dividend yield 3.14%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "MPC",
-      "signal": "buy",
-      "confidence": 0.513,
-      "ytd": 128.39,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 128.39 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 128.39 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "TRGP has a strong_buy consensus (an_score 1.26), +74.79% YTD, +11.78% 1M momentum, and a P/E of 28.01, supported by robust midstream demand.",
-      "drivers": [
-        "strong_buy consensus",
-        "+74.79% YTD",
-        "+11.78% 1M",
-        "P/E 28.01"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "WMB has a strong_buy consensus (an_score 1.40), +28.14% YTD, +14.19% 1M, and a P/E of 29.45, boosted by a 2.5 GW Texas power project deal.",
-      "drivers": [
-        "strong_buy consensus",
-        "+14.19% 1M",
-        "2.5 GW Texas power project",
-        "P/E 29.45"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "VLO",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "VLO has a buy consensus (an_score 2.36), +128.69% YTD, +12.58% 1M, P/E 8.31, and was upgraded to outperform by Mizuho on Dec 21.",
-      "drivers": [
-        "+128.69% YTD",
-        "+12.58% 1M",
-        "P/E 8.31",
-        "Mizuho upgrade"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.514
-    },
-    {
-      "rank": 4,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "OKE has a buy consensus (an_score 2.35), +35.53% YTD, +11.92% 1M, P/E 14.49, and raised 2026 guidance after strong Q3 results.",
-      "drivers": [
-        "+11.92% 1M",
-        "P/E 14.49",
-        "raised 2026 guidance",
-        "strong Q3 results"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "KMI has a buy consensus (an_score 2.04), +28.57% YTD, +9.59% 1M, P/E 21.02, and a 3.49% dividend yield with strong midstream fundamentals.",
-      "drivers": [
-        "+9.59% 1M",
-        "P/E 21.02",
-        "3.49% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "PSX",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "PSX has a buy consensus (an_score 1.95), +101.04% YTD, +6.69% 1M, P/E 8.11, and short interest fell 25.3% indicating bullish sentiment.",
-      "drivers": [
-        "+101.04% YTD",
-        "P/E 8.11",
-        "short interest -25.3%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "SHEL.L has +39.52% YTD, +7.13% 1M, P/E 8.92, and a 3.14% dividend yield, with strong integrated oil & gas cash flows and low beta of -0.209.",
-      "drivers": [
-        "+39.52% YTD",
-        "P/E 8.92",
-        "3.14% dividend yield",
-        "low beta -0.209"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "TPL",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "TPL has +11.30% 1M momentum, P/E 33.0, and a 0.86% dividend yield, with a unique land-royalty model benefiting from Permian activity.",
-      "drivers": [
-        "+11.30% 1M",
-        "P/E 33.0",
-        "Permian exposure",
-        "unique business model"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CCJ",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "CCJ has a buy consensus (an_score 1.52), +13.44% 1M rebound, P/E 102.5, and is a key uranium play benefiting from nuclear energy demand.",
-      "drivers": [
-        "+13.44% 1M",
-        "buy consensus",
-        "uranium demand",
-        "nuclear energy catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "UEC",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "UEC has a buy consensus (an_score 1.73), +6.82% 1M, +7.99% 1W, and is a speculative uranium play with high short interest of 17.66%.",
-      "drivers": [
-        "buy consensus",
-        "+6.82% 1M",
-        "high short interest 17.66%",
-        "uranium sector"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

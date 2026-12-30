@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "08a53ee8abd4",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong buy consensus with an analyst score of 1.32, +18.70% YTD, and a reasonable P/E of 22.13; recent news of a UK Autos launch and a raised Oppenheimer price target to $310 provide fresh catalysts.",
+      "drivers": [
+        "strong_buy consensus (an_score 1.32)",
+        "+18.70% YTD",
+        "P/E 22.13",
+        "UK Autos expansion & Oppenheimer target raise"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "GM",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Buy-rated with an analyst score of 1.52, +12.42% YTD, and a P/E of 19.83; Argus raised its price target to $78 citing Q3 earnings beat and guidance raise, signaling strong management.",
+      "drivers": [
+        "buy consensus (an_score 1.52)",
+        "+12.42% YTD",
+        "P/E 19.83",
+        "Argus PT raise to $78 on Q3 beat"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DPZ",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy-rated with an analyst score of 2.23, +7.20% 1M momentum, and a P/E of 21.05; strong short-term price action and a 2.08% dividend yield support a balanced risk/reward.",
+      "drivers": [
+        "+7.20% 1M momentum",
+        "P/E 21.05",
+        "dividend yield 2.08%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "No analyst rating but strong momentum with +20.52% YTD and +10.98% 1M, P/E 19.99, and a 3.44% dividend yield; the auto supplier benefits from solid demand trends.",
+      "drivers": [
+        "+20.52% YTD",
+        "+10.98% 1M momentum",
+        "P/E 19.99",
+        "dividend yield 3.44%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "ML.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy-rated with an analyst score of 2.43, +21.91% YTD, and a very low P/E of 3.2; strong value and momentum despite no beta data, with +5.84% 1M move.",
+      "drivers": [
+        "P/E 3.2",
+        "+21.91% YTD",
+        "+5.84% 1M momentum",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "CCL",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Buy-rated with an analyst score of 1.63, +6.04% 1M momentum, and a P/E of 13.82; cruise demand remains robust, supported by a 2.68% dividend yield and low valuation.",
+      "drivers": [
+        "buy consensus (an_score 1.63)",
+        "+6.04% 1M momentum",
+        "P/E 13.82",
+        "dividend yield 2.68%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "TPR",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Buy-rated with an analyst score of 1.77, +9.28% 1W momentum, and a P/E of 17.2; strong recent price action and a 1.38% dividend yield reflect positive consumer spending trends.",
+      "drivers": [
+        "+9.28% 1W momentum",
+        "P/E 17.2",
+        "buy consensus (an_score 1.77)",
+        "dividend yield 1.38%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "CVNA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Buy consensus (an_score 2.0) with +13.81% 1M momentum, though P/E of 38.35 is elevated and short interest is high at 13.66%; recent news highlights growth but margin pressure.",
+      "drivers": [
+        "+13.81% 1M momentum",
+        "buy consensus",
+        "high short interest 13.66%",
+        "P/E 38.35"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "PRX.AS",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Buy-rated with an analyst score of 1.58, +9.21% 1M momentum, and a low P/E of 8.53; despite a -34.78% YTD, the value proposition and recent momentum are attractive.",
+      "drivers": [
+        "P/E 8.53",
+        "+9.21% 1M momentum",
+        "buy consensus (an_score 1.58)",
+        "low valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "BMW.DE",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "No analyst rating but a P/E of 6.27 and a 7.1% dividend yield offer deep value; +5.59% 1M momentum and a recent profitability outlook cut create a contrarian opportunity.",
+      "drivers": [
+        "P/E 6.27",
+        "dividend yield 7.1%",
+        "+5.59% 1M momentum",
+        "value play after outlook cut"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMZN",
@@ -168,179 +341,6 @@ window.SIGNALS_DATA = {
         "8.8% dividend yield",
         "buy consensus",
         "+8.66% 1W return"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "+18.80% YTD, +8.69% 1M, P/E 22.17, strong_buy consensus (an_score 1.32).",
-      "drivers": [
-        "Strong YTD and 1M momentum",
-        "Strong buy analyst consensus",
-        "Reasonable P/E 22.17",
-        "Large-cap stability"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "GM",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "+13.72% YTD, +11.60% 1M, P/E 19.67, buy consensus (an_score 1.52). Auto sector recovery tailwind.",
-      "drivers": [
-        "Strong 1M and 1W momentum",
-        "Attractive P/E 19.67",
-        "Auto sector recovery catalyst",
-        "Low short interest 2.25%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "CON.DE",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "+20.92% YTD, +10.84% 1M, P/E 20.13, buy consensus (an_score 1.69). Auto parts demand improving.",
-      "drivers": [
-        "Strong YTD and 1M momentum",
-        "Reasonable valuation",
-        "Auto parts sector tailwind",
-        "Low analyst score 1.69"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "DASH",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "+10.75% 1M, +4.35% 1W, strong_buy consensus (an_score 1.48). Food delivery demand resilient.",
-      "drivers": [
-        "Strong short-term momentum",
-        "Strong buy analyst consensus",
-        "Food delivery demand",
-        "High growth potential"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "PRX.AS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "+9.42% 1M, +8.08% 1W, P/E 8.68, buy consensus (an_score 1.58). Deep value with tech exposure.",
-      "drivers": [
-        "Very low P/E 8.68",
-        "Strong recent momentum",
-        "Buy analyst consensus",
-        "Value play in tech"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CVNA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+22.27% 1M, +4.24% 1W, buy consensus (an_score 2.0). Used car market momentum.",
-      "drivers": [
-        "Exceptional 1M momentum",
-        "Used car market recovery",
-        "High short interest may squeeze",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BMW.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+17.24% 1M, P/E 6.2, div yield 7.02%. EU tariff relief and JPMorgan upgrade [aktiencheck.de](https://aktiencheck.de/artikel/warum-steigt-bmw-aktie-heute-23-dezember-2026).",
-      "drivers": [
-        "Very low P/E 6.2",
-        "Strong 1M momentum",
-        "High dividend yield 7.02%",
-        "EU tariff relief catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "VOW3.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+8.57% 1M, +7.46% 1W, div yield 7.57%, buy consensus (an_score 2.15). Auto sector recovery [finanzen.net](https://www.finanzen.net/nachricht/aktien/marktbericht-bmw-vw-und-mercedes-benz-aktien-gesucht-autowerte-setzen-erholung-fort-00-16128970).",
-      "drivers": [
-        "Strong 1W momentum",
-        "High dividend yield",
-        "Auto sector recovery",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CPG.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "+17.35% YTD, +8.73% 1M, buy consensus (an_score 1.8). Stable contract catering demand.",
-      "drivers": [
-        "Strong YTD performance",
-        "Good 1M momentum",
-        "Stable business model",
-        "Buy analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RACE.MI",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "+22.29% YTD, +5.47% 1M, P/E 39.52, buy consensus (an_score 1.83). Luxury brand resilience.",
-      "drivers": [
-        "Strong YTD return",
-        "Luxury brand resilience",
-        "Positive 1M momentum",
-        "Buy analyst consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

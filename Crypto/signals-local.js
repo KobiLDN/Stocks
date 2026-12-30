@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "6adaf3180793",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ALGO",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Explosive +50.70% 1-month and +10.19% 1-week momentum, YTD +6.14%, with Solidity compatibility catalyst enabling 81% of Ethereum contracts to deploy on Algorand [tlt.ng].",
+      "drivers": [
+        "+50.70% 1-month",
+        "+10.19% 1-week",
+        "Solidity compatibility",
+        "YTD +6.14%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "NEAR",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong YTD +53.11% and +7.75% 1-week, positive news sentiment 0.367, despite recent pullback; privacy coin narrative may support.",
+      "drivers": [
+        "YTD +53.11%",
+        "+7.75% 1-week",
+        "news sentiment 0.367",
+        "market cap $3.047B"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PEPE",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Positive 1-month +7.51% and 1-day +1.40%, meme coin with $1.579B market cap; high beta play in risk-on environment.",
+      "drivers": [
+        "+7.51% 1-month",
+        "+1.40% 1-day",
+        "meme coin momentum",
+        "market cap $1.579B"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "WLD",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Positive news sentiment 0.421, SCEX exchange listing in Vietnam expands access, 1-week +1.23% and 1-month +0.70% [coinstats.app].",
+      "drivers": [
+        "news sentiment 0.421",
+        "SCEX listing catalyst",
+        "+1.23% 1-week",
+        "market cap $0.948B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "TRX",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Stable YTD +0.51%, large cap $27.183B, positive news sentiment 0.082, low volatility relative to peers.",
+      "drivers": [
+        "YTD +0.51%",
+        "market cap $27.183B",
+        "news sentiment 0.082",
+        "low volatility"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ETH",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Leading L1 with $191.6B market cap, +2.59% 1-week, despite ETF closure news; oversold after -47% YTD.",
+      "drivers": [
+        "+2.59% 1-week",
+        "market cap $191.6B",
+        "oversold YTD -47%",
+        "news sentiment 0.021"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "BTC",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Benchmark asset, +2.39% 1-week, $975.9B market cap, safe haven in crypto; negative YTD -44.61% but stabilizing.",
+      "drivers": [
+        "+2.39% 1-week",
+        "market cap $975.9B",
+        "safe haven",
+        "news sentiment -0.005"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "TAO",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "Supply cuts and Musk AI shoutout narrative, +0.57% 1-week, but hacker dump caused -8.01% 1-day; high risk/reward [crypto.news].",
+      "drivers": [
+        "supply cuts narrative",
+        "+0.57% 1-week",
+        "hacker dump risk",
+        "market cap $1.917B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AVAX",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "Positive news sentiment 0.125, market cap $2.482B, oversold after -54.91% YTD; potential for mean reversion.",
+      "drivers": [
+        "news sentiment 0.125",
+        "market cap $2.482B",
+        "oversold YTD -54.91%",
+        "1-week -2.63% (stabilizing)"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "ALT",
+      "signal": "buy",
+      "confidence": 0.35,
+      "rationale": "Small cap $0.031B with +2.06% 1-day and +0.33% 1-week, high beta; speculative play on AI narrative.",
+      "drivers": [
+        "+2.06% 1-day",
+        "+0.33% 1-week",
+        "small cap high beta",
+        "AI narrative"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "ALGO",
@@ -172,179 +345,6 @@ window.SIGNALS_DATA = {
         "AI narrative",
         "small cap",
         "weekly reversal"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ALGO",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "ALGO is the top momentum pick with +39.82% 1-month return, near-flat YTD (-0.63%) vs severe market drawdowns, and a market cap of $0.995B. Web search confirms a 34% 30-day gain (second-best in top 100), Solidity compatibility unlocking 81% of Ethereum's smart contracts, and post-quantum security upgrades.",
-      "drivers": [
-        "+39.82% 1M return",
-        "Solidity compatibility catalyst",
-        "Post-quantum security narrative",
-        "Near-flat YTD vs market"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WLD",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "WLD shows strong momentum with +16.09% 1W and +12.82% 1M returns, positive news sentiment of 0.421, and a market cap of $1.008B. Web search reveals a 30%+ 7-day surge driven by Sam Altman's AI regulation proposal and Eightco's massive WLD holdings, plus World Chain DEX volume up 160%.",
-      "drivers": [
-        "+16.09% 1W return",
-        "Sam Altman AI regulation catalyst",
-        "Positive news sentiment 0.421",
-        "World Chain DEX volume +160%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "ETH",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "ETH has a market cap of $191.82B, positive news sentiment of 0.282, and a 1W return of +9.84% as the leading smart-contract L1. Web search confirms a 11.6% price increase since Algorand's Solidity compatibility news, reinforcing Ethereum's ecosystem dominance.",
-      "drivers": [
-        "$191.82B market cap",
-        "Positive news sentiment 0.282",
-        "+9.84% 1W return",
-        "Ecosystem dominance"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "PEPE",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "PEPE has a strong +12.24% 1M return, near-flat YTD (-3.20%), and a market cap of $1.616B. Web search indicates a whale added a $1.67M position with rising derivatives activity, signaling speculative interest despite a slight 1D dip.",
-      "drivers": [
-        "+12.24% 1M return",
-        "Whale accumulation $1.67M",
-        "Near-flat YTD",
-        "Rising derivatives activity"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "XLM",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "XLM shows a +3.84% 1D gain, -2.45% 1M (resilient vs market), and a market cap of $4.318B. Web search highlights a rebound with weak volume but notes that a single day in its 2024 rally exceeded all December activity, suggesting potential for renewed momentum.",
-      "drivers": [
-        "+3.84% 1D gain",
-        "Resilient 1M return",
-        "Rebound catalyst",
-        "Historical volume patterns"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "HBAR",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "HBAR has a +4.01% 1D gain, -4.87% 1M (outperforming many peers), and a market cap of $2.129B. Web search confirms an analyst sees signs of a broader recovery, with a 7%+ gain in an earlier snapshot.",
-      "drivers": [
-        "+4.01% 1D gain",
-        "Recovery analyst call",
-        "Outperforming peers",
-        "$2.129B market cap"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TAO",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "TAO has a relatively strong 1Y return of -23% (best among AI tokens), +5.80% 1W, and a market cap of $1.981B. Web search notes it is gaining ground on Bitcoin with resistance near $190.50, and the AI narrative remains alive.",
-      "drivers": [
-        "Best 1Y return among AI tokens",
-        "+5.80% 1W return",
-        "AI narrative catalyst",
-        "$1.981B market cap"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "NMR",
-      "signal": "buy",
-      "confidence": 0.62,
-      "rationale": "NMR has a strong +16.50% 1M return, a 1Y return of -8% (best in the AI category), and a market cap of $0.065B. The 1W dip of -5.87% offers a potential entry point given the monthly momentum.",
-      "drivers": [
-        "+16.50% 1M return",
-        "Best 1Y return in AI",
-        "Low market cap $0.065B",
-        "Potential entry after 1W dip"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "MINA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "MINA shows a +4.45% 1W return, +3.63% 1D gain, and a market cap of $0.05B. The small cap offers high beta potential, and the 1M return of -4.73% is relatively resilient.",
-      "drivers": [
-        "+4.45% 1W return",
-        "+3.63% 1D gain",
-        "Small cap high beta",
-        "Resilient 1M return"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ALT",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "ALT has a +7.62% 1W return, +3.05% 1D gain, and a market cap of $0.032B. The small market cap and recent weekly momentum make it a speculative pick with potential for outsized moves.",
-      "drivers": [
-        "+7.62% 1W return",
-        "+3.05% 1D gain",
-        "Small cap $0.032B",
-        "Speculative momentum"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

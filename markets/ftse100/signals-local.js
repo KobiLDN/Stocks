@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "variant": "live-2",
   "prompt_version": "251adb6a3542",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "BGEO.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +49%, P/E 8.86, strong_buy consensus with an_score 1.4, and 1M momentum +13.8%.",
+      "drivers": [
+        "YTD +49%",
+        "P/E 8.86",
+        "strong_buy consensus",
+        "1M +13.8%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "YTD +31%, 1M +15%, strong_buy with an_score 1.45, supported by strong profit expectations and a large share buyback per web search [simplywall.st](https://simplywall.st/stocks/gb/capital-goods/lse-rr./rolls-royce-holdings-shares/news/what-is-drawing-fresh-attention-to-rolls-royce-holdings-lser).",
+      "drivers": [
+        "YTD +31%",
+        "strong_buy consensus",
+        "profit & buyback catalyst",
+        "1M +15%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "CCC.L",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "YTD +78%, 1M +20%, P/E 26.86, buy consensus with an_score 1.73.",
+      "drivers": [
+        "YTD +78%",
+        "1M +20%",
+        "P/E 26.86",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "HSX.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +47%, 1M +6%, P/E 14.91, buy consensus with an_score 1.92.",
+      "drivers": [
+        "YTD +47%",
+        "P/E 14.91",
+        "buy consensus",
+        "1M +6%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +26%, 1M +12%, P/E 30.91, buy consensus with an_score 2.4, defence sector tailwind.",
+      "drivers": [
+        "YTD +26%",
+        "1M +12%",
+        "defence sector",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SMT.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +37%, 1M +11%, P/E 3.68, buy consensus with an_score 2.0.",
+      "drivers": [
+        "YTD +37%",
+        "P/E 3.68",
+        "1M +11%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "IMI.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +26%, 1M +11%, P/E 23.01, buy consensus with an_score 2.24.",
+      "drivers": [
+        "YTD +26%",
+        "1M +11%",
+        "P/E 23.01",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "1M +39% on takeover bid from Advent/Bain at \u00a37.054/sh, YTD +18%, buy consensus with an_score 2.0 [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/melrose-industries-lse-mro-jumped-130546292.html).",
+      "drivers": [
+        "takeover bid catalyst",
+        "1M +39%",
+        "buy consensus",
+        "P/E 53.23"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "ADM.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +32%, 1M +7%, P/E 19.36, buy consensus with an_score 2.29.",
+      "drivers": [
+        "YTD +32%",
+        "P/E 19.36",
+        "buy consensus",
+        "1M +7%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "GLEN.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +20%, 1M +4%, P/E 14.73, buy consensus with an_score 1.6.",
+      "drivers": [
+        "YTD +20%",
+        "P/E 14.73",
+        "buy consensus",
+        "an_score 1.6"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "BGEO.L",
@@ -178,179 +351,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "MRO.L",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Melrose has surged +42.74% in the past month on a conditional takeover proposal from Advent and Bain at a price the board is minded to recommend, offering a substantial premium. With a +16.88% YTD return and strong momentum, the bid catalyst provides a clear near-term upside.",
-      "drivers": [
-        "+42.74% 1M surge",
-        "Takeover proposal from Advent/Bain",
-        "Board minded to recommend",
-        "Strong YTD +16.88%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "IMB.L",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "Imperial Brands jumped +30.39% in the past month after receiving a further improved takeover proposal from Altria and Japan Tobacco at \u00a338.50 per share, valuing the company at \u00a329.1bn. With a +17.32% YTD return and a low beta of 0.056, the bid premium offers a compelling risk/reward.",
-      "drivers": [
-        "+30.39% 1M on takeover bid",
-        "Improved proposal at \u00a338.50/share",
-        "Low beta 0.056",
-        "YTD +17.32%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BA.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "BAE Systems has rallied +18.63% in the past month and +25.99% YTD, driven by a $6bn CV90 contract win and a \u00a33.85bn RAF Typhoon support contract, boosting revenue visibility. With a wide economic moat and strong free cash flow guidance of ~\u00a33bn, the defense tailwind remains powerful.",
-      "drivers": [
-        "+18.63% 1M",
-        "$6bn CV90 contract win",
-        "\u00a33.85bn Typhoon support contract",
-        "Wide economic moat"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "Rolls-Royce has gained +29.96% YTD and +11.87% in the past month, supported by a reported \u00a3600m Royal Navy submarine reactor contract and a defense rally amid Middle East tensions. With a strong_buy analyst consensus and a 1-year target of \u00a317.42, momentum is intact.",
-      "drivers": [
-        "+29.96% YTD",
-        "\u00a3600m submarine reactor contract",
-        "Defense sector rally",
-        "Strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BAB.L",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "Babcock International has surged +19.49% in the past month, benefiting from the broader defense rally as Iranian attacks on tankers escalate energy supply fears. With a buy rating and a beta of 0.867, the stock offers a balanced risk profile in the defense space.",
-      "drivers": [
-        "+19.49% 1M",
-        "Defense rally catalyst",
-        "Buy analyst consensus",
-        "Low beta 0.867"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "EXPN.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Experian has rebounded +15.79% in the past month, though it remains down -2.93% YTD, offering a potential value entry. With a buy rating, a P/E of 25.09, and a beta of 0.862, the stock combines defensive qualities with recent momentum.",
-      "drivers": [
-        "+15.79% 1M rebound",
-        "Buy analyst consensus",
-        "P/E 25.09",
-        "Beta 0.862"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "REL.L",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "RELX has gained +13.94% in the past month and +10.69% YTD, with a buy rating and a low beta of 0.259. The information analytics company offers steady growth with a P/E of 26.66 and a dividend yield of 2.07%.",
-      "drivers": [
-        "+13.94% 1M",
-        "Low beta 0.259",
-        "Buy consensus",
-        "YTD +10.69%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LSEG.L",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "London Stock Exchange Group has risen +12.72% in the past month and +22.51% YTD, supported by a buy rating and a low beta of 0.327. With a P/E of 38.85, the stock reflects premium valuation but strong momentum.",
-      "drivers": [
-        "+12.72% 1M",
-        "YTD +22.51%",
-        "Buy consensus",
-        "Low beta 0.327"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VOD.L",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Vodafone has rallied +23.19% in the past month and +28.19% YTD, driven by a hold rating but strong recent momentum. With a beta of 0.361 and a dividend yield of 3.11%, the stock offers a defensive profile with upside.",
-      "drivers": [
-        "+23.19% 1M",
-        "YTD +28.19%",
-        "Low beta 0.361",
-        "Dividend yield 3.11%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SMIN.L",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Smiths Group has gained +11.50% in the past month and +21.62% YTD, with a buy rating and a beta of 0.772. The stock's P/E of 58.73 is elevated, but the industrial sector momentum and analyst support justify inclusion.",
-      "drivers": [
-        "+11.50% 1M",
-        "YTD +21.62%",
-        "Buy consensus",
-        "Beta 0.772"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

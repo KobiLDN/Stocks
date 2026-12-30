@@ -1,13 +1,186 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "332c67941eb1",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Record Q2 revenue of $549.5M (+16% YoY), a $465M Army contract win, and a funded backlog approaching $2B drove a 33.8% one-day surge; despite a -49% 1-year return, the 1-month momentum of +33.88% and strong analyst buy consensus (score 1.67) signal a powerful turnaround.",
+      "drivers": [
+        "Record Q2 revenue $549.5M",
+        "$465M Army contract win",
+        "Funded backlog ~$2B",
+        "1-month momentum +33.88%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Booz Allen surged +22.27% in the past month, driven by the SAIC earnings catalyst and Pentagon software spending; with a P/E of 16.87, a 2.17% dividend yield, and positive news sentiment of 0.106, it offers a balanced risk/reward despite elevated short interest of 8.02%.",
+      "drivers": [
+        "1-month momentum +22.27%",
+        "P/E 16.87",
+        "Dividend yield 2.17%",
+        "Pentagon software spending catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "PLTR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Palantir rallied +21.12% in the past month on Maven funding and commercial deal momentum; analyst consensus is buy (score 1.74) and news sentiment is positive at 0.024, though a P/E of 137.19 and beta of 1.637 warrant caution on valuation.",
+      "drivers": [
+        "1-month momentum +21.12%",
+        "Analyst consensus buy",
+        "Maven funding catalyst",
+        "Positive news sentiment 0.024"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Axon rebounded +18.20% in the past month from its 35% high-to-low decline; analyst consensus is buy (score 1.73) and news sentiment is strong at 0.227, though a P/E of 138.14 and short interest of 8.89% reflect lingering uncertainty.",
+      "drivers": [
+        "1-month momentum +18.20%",
+        "Analyst consensus buy",
+        "News sentiment 0.227",
+        "Rebound from 35% decline"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "SPCX",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "SpaceX (SPCX) gained +15.65% in the past month with a buy analyst consensus (score 1.72) and strong news sentiment of 0.324; however, a P/E of 643.75 and massive market cap of $2.1T indicate extreme valuation, limiting upside conviction.",
+      "drivers": [
+        "1-month momentum +15.65%",
+        "Analyst consensus buy",
+        "News sentiment 0.324",
+        "Massive market cap $2.1T"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Rolls-Royce delivered a +14.67% 1-month gain and +30.64% YTD return, with a strong_buy analyst consensus (score 1.45) and the highest news sentiment in the universe at 0.414; a P/E of 41.73 is elevated but justified by defence and aerospace momentum.",
+      "drivers": [
+        "1-month momentum +14.67%",
+        "YTD return +30.64%",
+        "Strong_buy analyst consensus",
+        "News sentiment 0.414"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CACI",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "CACI gained +12.68% in the past month and +33.51% YTD, with positive news sentiment of 0.144; a P/E of 29.2 and short interest of 4.08% are manageable, though the stock has no current analyst rating, adding uncertainty.",
+      "drivers": [
+        "1-month momentum +12.68%",
+        "YTD return +33.51%",
+        "Positive news sentiment 0.144",
+        "No analyst rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MRCY",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Mercury Systems rose +14.64% in the past month and +18.33% YTD, with a buy analyst consensus (score 1.85) and positive news sentiment of 0.117; a P/E is not available due to negative earnings, and short interest of 10.71% signals risk.",
+      "drivers": [
+        "1-month momentum +14.64%",
+        "YTD return +18.33%",
+        "Analyst consensus buy",
+        "News sentiment 0.117"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "QQ.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "QinetiQ posted a +13.54% 1-month gain and +24.58% YTD return, with a buy analyst consensus (score 2.25) and strong news sentiment of 0.346; a P/E is not available, and the small market cap of $3.5B limits liquidity.",
+      "drivers": [
+        "1-month momentum +13.54%",
+        "YTD return +24.58%",
+        "Analyst consensus buy",
+        "News sentiment 0.346"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RCAT",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Red Cat surged +26.60% in the past month, catalyzed by the US strike on Cuba's drone program and Pentagon drone procurement acceleration; however, a -70% 1-year return, 27.53% short interest, and no analyst rating make this a high-risk, high-reward play.",
+      "drivers": [
+        "1-month momentum +26.60%",
+        "Cuba drone strike catalyst",
+        "Pentagon drone procurement",
+        "High short interest 27.53%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -172,179 +345,6 @@ window.SIGNALS_DATA = {
         "buy consensus 1.72",
         "positive news sentiment 0.302",
         "SpaceX launch dominance"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record Q2 revenue of $549M beat estimates, funded backlog hit $2B (+80% YoY), and LOCUST laser contracts position for growth [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news); 1m momentum +51.44%, news sentiment 0.271, analyst buy.",
-      "drivers": [
-        "Record $2B backlog",
-        "LOCUST laser contracts",
-        "+51% 1m momentum",
-        "Strong buy upgrade"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "KTOS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Received $200M hypersonic funding and $70M air defense contract [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news); strong_buy consensus (score 1.32), news sentiment 0.316, 1m momentum +19.14%.",
-      "drivers": [
-        "$200M hypersonic funding",
-        "Strong buy consensus",
-        "+19% 1m momentum",
-        "Ark Invest buying"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "BA.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +25.99%, 1m +18.63%, PE 30.9, dividend 1.75%, news sentiment 0.252, supported by Typhoon support deal.",
-      "drivers": [
-        "+26% YTD",
-        "Typhoon support deal",
-        "PE 30.9",
-        "Positive sentiment 0.25"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +30.84%, 1m +26.95%, PE 16.64, dividend 2.2%, news sentiment 0.152, attractive valuation with strong momentum.",
-      "drivers": [
-        "+31% YTD",
-        "PE 16.6",
-        "Dividend 2.2%",
-        "Strong 1m momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "MRCY",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "YTD +19.33%, 1m +20.71%, analyst buy, news sentiment 0.117, short interest 10% could add upside.",
-      "drivers": [
-        "+19% YTD",
-        "+21% 1m momentum",
-        "Analyst buy",
-        "Short squeeze potential"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CACI",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "YTD +32.42%, 1m +17.02%, PE 28.96, news sentiment 0.246, upgraded to Buy.",
-      "drivers": [
-        "+32% YTD",
-        "Upgraded to Buy",
-        "PE 29",
-        "Positive sentiment"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "DRS",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy consensus (score 1.45), news sentiment 0.219, YTD +11.68%, 1m +15.27%, PE 27.76.",
-      "drivers": [
-        "Strong buy consensus",
-        "+15% 1m momentum",
-        "PE 27.8",
-        "Positive sentiment"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "RCAT",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Takeover bid for Steyr Motors reached majority threshold [globenewswire.com](https://www.globenewswire.com/news-release/2026/12/19/3424790/0/en/voluntary-public-purchase-offer-by-smot-acquisition-gmbh-to-the-shareholders-of-steyr-motors-ag-minimum-acceptance-threshold-reached.html), won US Army xTech competition [defensehere.com](https://defensehere.com/en/red-cat-quaze-wins-us-army-xtech-kinetic-reach/); strong_buy consensus, 1m momentum +41.45%.",
-      "drivers": [
-        "Takeover bid progress",
-        "Army xTech win",
-        "Strong buy consensus",
-        "+41% 1m momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "PLTR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "YTD +17.11%, 1m +29.15%, analyst buy, news sentiment 0.028, AI defence momentum despite high PE.",
-      "drivers": [
-        "+29% 1m momentum",
-        "AI defence play",
-        "Analyst buy",
-        "High PE risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "LMT",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "YTD +32.30%, 1m +7.14%, PE 22.19, dividend 2.3%, news sentiment 0.233, solid prime contractor.",
-      "drivers": [
-        "+32% YTD",
-        "PE 22",
-        "Dividend 2.3%",
-        "Prime contractor stability"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

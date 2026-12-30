@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,194 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "AVAV",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Record funded backlog of $2.0B (+80% YoY) and raised FY27 revenue guidance to $2.175-2.275B drove a 33.88% 1-month gain; analyst consensus is buy (score 1.67) despite a -46.99% YTD.",
+      "drivers": [
+        "record backlog $2.0B",
+        "raised guidance",
+        "+33.88% 1M",
+        "buy consensus 1.67"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BAH",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +32.63% and 1-month +22.27% on peer SAIC guidance raise; P/E 16.87 is reasonable and backlog stands at $40.9B, though analyst consensus is hold (score 2.56).",
+      "drivers": [
+        "+32.63% YTD",
+        "P/E 16.87",
+        "backlog $40.9B",
+        "low beta 0.285"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +26.80% and 1-month +20.18% with very low beta of 0.103; analyst consensus buy (score 2.05) and European defence spending tailwinds support further upside.",
+      "drivers": [
+        "+26.80% YTD",
+        "+20.18% 1M",
+        "beta 0.103",
+        "buy consensus 2.05"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "BWXT",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "1-month +19.39% on defence nuclear demand; analyst consensus buy (score 1.65) with P/E 34.19 and beta 0.751, offering a balanced risk/reward.",
+      "drivers": [
+        "+19.39% 1M",
+        "buy consensus 1.65",
+        "P/E 34.19",
+        "defence nuclear catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "1-month surge of +38.68% and YTD +17.62%; analyst consensus buy (score 2.0) but P/E of 53.23 is elevated, reflecting strong aerospace aftermarket momentum.",
+      "drivers": [
+        "+38.68% 1M",
+        "+17.62% YTD",
+        "buy consensus 2.0",
+        "aerospace aftermarket"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ENR.DE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +14.94% and 1-month +15.62% with analyst consensus buy (score 1.57); P/E 32.11 is reasonable for the energy transition theme and grid investment.",
+      "drivers": [
+        "+15.62% 1M",
+        "buy consensus 1.57",
+        "P/E 32.11",
+        "energy transition"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "1-month +18.20% despite YTD -24.35%; analyst consensus buy (score 1.73) but P/E of 138.14 is stretched; Q3 revenue grew 28% YoY and software revenue +43%.",
+      "drivers": [
+        "+18.20% 1M",
+        "buy consensus 1.73",
+        "Q3 revenue +28%",
+        "software revenue +43%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "PWR",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "YTD +58.68% and 1-month +15.26% with analyst strong_buy (score 1.44); P/E 60.56 is high but infrastructure and grid modernisation demand provide a strong catalyst.",
+      "drivers": [
+        "+58.68% YTD",
+        "+15.26% 1M",
+        "strong_buy 1.44",
+        "grid infrastructure"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "HWM",
+      "signal": "strong_buy",
+      "confidence": 0.6,
+      "rationale": "YTD +21.31% and 1-month +14.15% with analyst strong_buy (score 1.27); P/E 48.38 is elevated but aerospace content growth and strong margins support the rating.",
+      "drivers": [
+        "+21.31% YTD",
+        "+14.15% 1M",
+        "strong_buy 1.27",
+        "aerospace content"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.55,
+      "rationale": "YTD +30.64% and 1-month +14.67% with analyst strong_buy (score 1.45); P/E 41.73 reflects recovery in widebody engine flying hours and defence orders.",
+      "drivers": [
+        "+30.64% YTD",
+        "+14.67% 1M",
+        "strong_buy 1.45",
+        "engine flying hours recovery"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "BE",
+      "signal": "buy",
+      "confidence": 0.559,
+      "ytd": 139.97,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 139.97 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 139.97 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -178,179 +363,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Record Q2 revenue of $549.5M and backlog up 80% to $2B, with 1M momentum of +51.44% and analyst consensus buy (1.64).",
-      "drivers": [
-        "Record backlog $2B",
-        "1M +51.44% momentum",
-        "Raised FY2027 guidance",
-        "Analyst buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "BAH",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "YTD +30.84%, P/E 16.64 well below 5-year median of 23.94, with multiple analyst PT raises including Truist to $113.",
-      "drivers": [
-        "P/E 16.64 vs 5-year median 23.94",
-        "YTD +30.84%",
-        "Analyst PT upgrades",
-        "Low beta 0.285"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "HWM",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Strong_buy consensus (1.27), YTD +22.13% and 1M +18.50% momentum, benefiting from aerospace aftermarket strength.",
-      "drivers": [
-        "Strong_buy analyst consensus",
-        "1M +18.50%",
-        "YTD +22.13%",
-        "Aerospace & Defense exposure"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RR.L",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy consensus (1.45), YTD +29.96% and 1M +11.87%, driven by defence spending and civil aerospace recovery.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +29.96%",
-        "1M +11.87%",
-        "Defence budget tailwinds"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "PWR",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy consensus (1.44), YTD +58.36% and 1M +13.26%, supported by infrastructure and energy transition spending.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +58.36%",
-        "1M +13.26%",
-        "Infrastructure & energy transition"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "DRS",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (1.45), YTD +11.68% and 1M +15.27%, with reasonable P/E of 27.76 and defence electronics backlog.",
-      "drivers": [
-        "Strong_buy consensus",
-        "1M +15.27%",
-        "P/E 27.76",
-        "Defence electronics backlog"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BBY.L",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (1.4), YTD +35.75% and 1M +10.98%, P/E 18.66 attractive with construction exposure.",
-      "drivers": [
-        "Strong_buy consensus",
-        "YTD +35.75%",
-        "P/E 18.66",
-        "Construction & infrastructure"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "DAL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong_buy consensus (1.32), P/E 16.49 cheap, YTD +22.70%, benefiting from airline demand recovery.",
-      "drivers": [
-        "Strong_buy consensus",
-        "P/E 16.49",
-        "YTD +22.70%",
-        "Airline travel demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "UAL",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong_buy consensus (1.32), P/E 9.92 very cheap, offering upside as travel normalizes.",
-      "drivers": [
-        "Strong_buy consensus",
-        "P/E 9.92",
-        "Low valuation",
-        "Airline recovery"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RCAT",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong_buy consensus (1.43), 1M +41.45% momentum, Steyr Motors acquisition catalyst, but high short interest of 24.96%.",
-      "drivers": [
-        "1M +41.45%",
-        "Acquisition catalyst",
-        "Strong_buy consensus",
-        "High short interest 24.96%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "b154b2988db3",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Data center REIT with +42.77% YTD, +8.85% 1M, strong_buy consensus (an_score 1.45) and soaring demand for digital infrastructure.",
+      "drivers": [
+        "+42.77% YTD",
+        "+8.85% 1M",
+        "strong_buy consensus",
+        "data center tailwinds"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Telecom tower REIT with +18.97% YTD, +9.59% 1M, strong_buy rating, new 52-week high, $2B buyback, and 3.56% dividend yield.",
+      "drivers": [
+        "+9.59% 1M",
+        "strong_buy consensus",
+        "$2B buyback",
+        "3.56% dividend yield"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "IRM",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Data storage/records REIT with +42.52% YTD, +10.74% 1M, buy consensus (an_score 1.71), benefiting from secular data growth.",
+      "drivers": [
+        "+42.52% YTD",
+        "+10.74% 1M",
+        "buy consensus",
+        "data demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "DLR",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Data center REIT with +14.05% YTD, +3.43% 1M, strongest analyst score (1.38), low short interest (0.01%), and robust leasing demand.",
+      "drivers": [
+        "strong_buy (an_score 1.38)",
+        "low short interest 0.01%",
+        "data center growth",
+        "+14.05% YTD"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "WELL",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Healthcare REIT with +43.76% YTD, +5.36% 1M, buy consensus (an_score 1.59), driven by aging demographics and medical office demand.",
+      "drivers": [
+        "+43.76% YTD",
+        "+5.36% 1M",
+        "buy consensus",
+        "healthcare demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "PLD",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Industrial/logistics REIT with +6.43% YTD, +4.57% 1M, buy consensus (an_score 1.71), P/E 29x, and e-commerce tailwinds.",
+      "drivers": [
+        "+4.57% 1M",
+        "buy consensus",
+        "P/E 29.0",
+        "e-commerce demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CCI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Telecom tower REIT with +7.73% YTD, +9.41% 1M, buy consensus (an_score 2.17), 4.67% dividend yield, and 5G deployment catalyst.",
+      "drivers": [
+        "+9.41% 1M",
+        "buy consensus",
+        "4.67% dividend yield",
+        "5G catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "UDR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Multi-family REIT with +9.54% YTD, +4.57% 1M, buy consensus (an_score 2.32), P/E 18.1x, and resilient rental demand.",
+      "drivers": [
+        "+4.57% 1M",
+        "buy consensus",
+        "P/E 18.07",
+        "rental demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "VTR",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Healthcare REIT with +21.38% YTD, +4.11% 1M, buy consensus (an_score 1.61), low beta 0.75, and stable medical office cash flows.",
+      "drivers": [
+        "+21.38% YTD",
+        "+4.11% 1M",
+        "buy consensus",
+        "low beta 0.75"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "LAND.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "UK diversified REIT with +18.08% YTD, +6.61% 1M, P/E 11.3x, and high dividend yield of 8.26%, attractive value play.",
+      "drivers": [
+        "+18.08% YTD",
+        "+6.61% 1M",
+        "P/E 11.29",
+        "8.26% dividend yield"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "EQIX",
@@ -175,179 +348,6 @@
         "4.97% dividend yield",
         "multifamily rent growth",
         "low beta 0.696"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "AMT shows strong momentum (+19.93% YTD, +11.74% 1M) with a strong_buy consensus (an_score 1.5), supported by a $2B buyback top-up and 16% data center revenue growth.",
-      "drivers": [
-        "+19.93% YTD",
-        "strong_buy consensus",
-        "$2B buyback top-up",
-        "16% data center revenue growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "EQIX",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "EQIX has outstanding momentum (+42.89% YTD, +9.18% 1M) and a strong_buy consensus (an_score 1.45), driven by AI and cloud demand for data centers.",
-      "drivers": [
-        "+42.89% YTD",
-        "strong_buy consensus",
-        "AI/cloud tailwinds",
-        "low short interest 2.28%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "IRM",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "IRM leads the sector with +43.91% YTD and +10.05% 1M momentum, supported by a buy consensus (an_score 1.71) and data management growth.",
-      "drivers": [
-        "+43.91% YTD",
-        "+10.05% 1M",
-        "buy consensus",
-        "data management demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "WELL",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "WELL has strong momentum (+45.80% YTD, +8.84% 1M) and a buy consensus (an_score 1.55), benefiting from aging demographics and healthcare real estate demand.",
-      "drivers": [
-        "+45.80% YTD",
-        "buy consensus",
-        "healthcare REIT tailwinds",
-        "low short interest 2.46%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DLR",
-      "signal": "strong_buy",
-      "confidence": 0.74,
-      "rationale": "DLR has a strong_buy consensus (an_score 1.38) with solid momentum (+16.08% YTD, +6.45% 1M), driven by data center demand from AI and cloud.",
-      "drivers": [
-        "strong_buy consensus",
-        "+16.08% YTD",
-        "data center demand",
-        "low short interest"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "CCI",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "CCI shows strong recent momentum (+12.50% 1M, +8.80% YTD) with a buy consensus (an_score 2.17), supported by tower leasing and potential SpaceX tenant growth.",
-      "drivers": [
-        "+12.50% 1M",
-        "buy consensus",
-        "tower leasing demand",
-        "SpaceX catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "SBAC",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "SBAC has strong 1M momentum (+11.59%) and a buy consensus (an_score 2.18), with potential growth from SpaceX and AI edge computing on towers.",
-      "drivers": [
-        "+11.59% 1M",
-        "buy consensus",
-        "SpaceX catalyst",
-        "AI edge computing"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "UDR",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "UDR has solid momentum (+10.71% YTD, +7.44% 1M) with a buy consensus (an_score 2.32) and a reasonable P/E of 18.26, benefiting from multifamily demand.",
-      "drivers": [
-        "+10.71% YTD",
-        "buy consensus",
-        "P/E 18.26",
-        "multifamily demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VTR",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "VTR has strong momentum (+22.57% YTD, +6.84% 1M) and a buy consensus (an_score 1.61), driven by healthcare real estate and aging population trends.",
-      "drivers": [
-        "+22.57% YTD",
-        "buy consensus",
-        "healthcare REIT tailwinds",
-        "low short interest 2.97%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "MAA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "MAA shows improving momentum (+6.65% 1M, +4.82% 1W) but a hold consensus (an_score 2.69) and -6.66% YTD; attractive for value-oriented investors.",
-      "drivers": [
-        "+6.65% 1M",
-        "improving momentum",
-        "multifamily demand",
-        "value opportunity"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

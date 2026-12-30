@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "8bcbc797d58a",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "META has strong momentum with +14.89% in the past month and +9.76% YTD, supported by a strong_buy consensus (an_score 1.4) and a reasonable P/E of 24.64. The company continues to benefit from robust digital ad spending and AI-driven engagement.",
+      "drivers": [
+        "+14.89% 1M momentum",
+        "strong_buy consensus",
+        "P/E 24.64",
+        "digital ad tailwinds"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "APP surged +23.73% in the past month and +70.07% over 90 days, with a strong_buy consensus and a BTIG price target of $705 implying 43% upside. The pure-play AI ad platform story is gaining traction despite YTD weakness.",
+      "drivers": [
+        "+23.73% 1M momentum",
+        "strong_buy consensus",
+        "BTIG $705 PT",
+        "AI ad platform pivot"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "TKO",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "TKO has strong_buy consensus with an average price target of $222.93, and +15.12% in the past month. The stock benefits from live sports and entertainment demand, with BTIG reiterating a Buy and $235 PT.",
+      "drivers": [
+        "strong_buy consensus",
+        "+15.12% 1M",
+        "BTIG Buy rating",
+        "live sports demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "FOXA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "FOXA gained +13.15% in the past month and +2.56% YTD, with a buy consensus (an_score 1.68) and a P/E of 15.73. The company benefits from strong political and sports advertising ahead of the midterm cycle.",
+      "drivers": [
+        "+13.15% 1M momentum",
+        "buy consensus",
+        "P/E 15.73",
+        "political ad cycle"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CHTR",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "CHTR rallied +18.90% in the past month and +4.13% in the past week, with a P/E of 16.19. However, high short interest of 31.82% and a hold consensus suggest caution, but momentum is strong.",
+      "drivers": [
+        "+18.90% 1M momentum",
+        "P/E 16.19",
+        "31.82% short interest",
+        "hold consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "ORA.PA is up +26.78% YTD and +13.72% in the past month, with a low P/E of 4.25 and a buy consensus. The stock offers a 4.36% dividend yield and benefits from stable telecom cash flows.",
+      "drivers": [
+        "+26.78% YTD",
+        "P/E 4.25",
+        "4.36% dividend yield",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "VOD.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "VOD.L has strong YTD performance of +27.43% and +21.16% in the past month, with a 3.14% dividend yield. However, a hold consensus and negative P/E keep it as a momentum play rather than a fundamental standout.",
+      "drivers": [
+        "+27.43% YTD",
+        "+21.16% 1M momentum",
+        "3.14% dividend yield",
+        "hold consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "ECHO",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "ECHO has a strong_buy consensus (an_score 1.4) and a very low P/E of 3.69, with +14.64% in the past month. The stock is attractively valued despite high short interest of 22.23%.",
+      "drivers": [
+        "strong_buy consensus",
+        "P/E 3.69",
+        "+14.64% 1M",
+        "value play"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "SKYD",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "SKYD surged +31.87% in the past month driven by the Harry Potter series record of 46.8M viewers and record HBO Max signups. However, the stock is down -33.90% YTD with a hold consensus, making it a high-risk momentum trade.",
+      "drivers": [
+        "+31.87% 1M momentum",
+        "Harry Potter record 46.8M viewers",
+        "hold consensus",
+        "high risk"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "RDDT",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "RDDT gained +14.75% in the past month but is down -53.16% YTD, with a buy consensus and P/E of 21.97. High beta of 2.165 and short interest of 16.9% indicate speculative interest, but recent momentum is positive.",
+      "drivers": [
+        "+14.75% 1M momentum",
+        "buy consensus",
+        "P/E 21.97",
+        "high beta"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "META",
@@ -175,179 +348,6 @@
         "hold consensus",
         "no P/E",
         "speculative rally"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "AppLovin surged +32.68% in the past month and +12.35% in the past week, with a strong_buy consensus (an_score 1.5) and a pending Criteo acquisition that could boost its consumer advertising business.",
-      "drivers": [
-        "+32.68% 1M momentum",
-        "strong_buy consensus",
-        "Criteo acquisition catalyst",
-        "low short interest 4.27%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "CHTR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Charter Communications rallied +35.77% in the past month and +6.54% in the past week, with BofA raising its price target to $220 on improving Cox broadband trends, despite a high short interest of 40.76%.",
-      "drivers": [
-        "+35.77% 1M momentum",
-        "BofA target raise to $220",
-        "Cox broadband improvement",
-        "low P/E 16.32"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Meta Platforms gained +25.03% in the past month and +4.70% in the past week, with a strong_buy consensus (an_score 1.4) and a reasonable P/E of 25.14, driven by strong advertising demand.",
-      "drivers": [
-        "+25.03% 1M momentum",
-        "strong_buy consensus",
-        "low P/E 25.14",
-        "advertising growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "RDDT",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Reddit surged +27.60% in the past month and +14.66% in the past week, with a buy consensus (an_score 2.18) and a P/E of 23.52, benefiting from strong user growth and advertising revenue.",
-      "drivers": [
-        "+27.60% 1M momentum",
-        "buy consensus",
-        "P/E 23.52",
-        "user growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "SKYD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Skydance jumped +34.92% in the past month and +3.79% in the past week, with a hold consensus (an_score 3.08) but strong momentum and a 2.28% dividend yield.",
-      "drivers": [
-        "+34.92% 1M momentum",
-        "low short interest 2.84%",
-        "dividend yield 2.28%",
-        "entertainment sector strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "FOXA",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Fox Corporation (Class A) rose +13.66% in the past month and +8.25% in the past week, with a buy consensus (an_score 1.68) and a P/E of 15.71, supported by strong broadcasting results.",
-      "drivers": [
-        "+13.66% 1M momentum",
-        "buy consensus",
-        "P/E 15.71",
-        "broadcasting strength"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "TKO",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "TKO Group Holdings gained +20.29% in the past month and +7.84% in the past week, with a strong_buy consensus (an_score 1.5) and a beta of 0.619, driven by live events and media rights.",
-      "drivers": [
-        "+20.29% 1M momentum",
-        "strong_buy consensus",
-        "low beta 0.619",
-        "live events growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "ECHO",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "EchoStar surged +20.20% in the past month and +2.99% in the past week, with a strong_buy consensus (an_score 1.4) and a very low P/E of 3.73, despite high short interest of 21.78%.",
-      "drivers": [
-        "+20.20% 1M momentum",
-        "strong_buy consensus",
-        "P/E 3.73",
-        "low beta 1.109"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "VOD.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Vodafone Group rallied +23.19% in the past month and +5.36% in the past week, with a hold consensus (an_score 2.73) but a strong YTD of +28.19% and a dividend yield of 3.11%.",
-      "drivers": [
-        "+23.19% 1M momentum",
-        "YTD +28.19%",
-        "dividend yield 3.11%",
-        "low beta 0.361"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Orange gained +18.21% in the past month and +4.04% in the past week, with a buy consensus (an_score 1.56) and a very low P/E of 4.25, supported by a 4.35% dividend yield.",
-      "drivers": [
-        "+18.21% 1M momentum",
-        "buy consensus",
-        "P/E 4.25",
-        "dividend yield 4.35%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

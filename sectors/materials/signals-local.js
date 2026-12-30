@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:03",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,182 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Nucor leads with +75.46% YTD, +10.56% 1M momentum, P/E 18.27, and a strong_buy analyst consensus (score 1.47), driven by robust steel demand and pricing power.",
+      "drivers": [
+        "+75.46% YTD",
+        "strong_buy consensus",
+        "P/E 18.27",
+        "strong 1M momentum +10.56%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "RIO.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Rio Tinto trades at P/E 11.0 with a 5.75% dividend yield, +4.53% 1M, and recent upgrades from J.P. Morgan and UBS citing improved risk-reward and copper expansion via McEwen Copper deal.",
+      "drivers": [
+        "P/E 11.0",
+        "5.75% dividend yield",
+        "analyst upgrades",
+        "copper growth catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "GLEN.L",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Glencore shows +19.58% YTD, P/E 14.73, buy consensus (score 1.6), and a strong December investor update with upgraded 2026 marketing EBIT >$5.5bn and copper growth to ~1Mt by 2028.",
+      "drivers": [
+        "+19.58% YTD",
+        "P/E 14.73",
+        "upgraded 2026 marketing EBIT",
+        "copper growth outlook"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "ArcelorMittal surged +47.88% YTD, +5.10% 1M, with buy consensus (score 1.57) and J.P. Morgan naming it highest conviction pick, supported by strong steel pricing and demand.",
+      "drivers": [
+        "+47.88% YTD",
+        "buy consensus",
+        "J.P. Morgan highest conviction pick",
+        "strong 1M momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Croda International gained +52.26% YTD, +6.24% 1M, with buy consensus (score 1.71), though P/E 71.96 is elevated; momentum and specialty chemical demand are key drivers.",
+      "drivers": [
+        "+52.26% YTD",
+        "buy consensus",
+        "strong 1M momentum +6.24%",
+        "specialty chemicals demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "MLM",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Martin Marietta Materials has +4.49% 1M, buy consensus (score 1.79), and benefits from infrastructure spending and construction demand, despite a higher P/E of 42.24.",
+      "drivers": [
+        "buy consensus",
+        "infrastructure demand",
+        "positive 1M momentum +4.49%",
+        "construction materials pricing"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "ANTO.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "Antofagasta has +7.17% 1M, P/E 23.21, but hold consensus (score 2.55) and -11.51% YTD; copper exposure is a positive catalyst but near-term caution is warranted.",
+      "drivers": [
+        "copper exposure",
+        "1M momentum +7.17%",
+        "hold consensus",
+        "YTD decline -11.51%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "MOS",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Mosaic has +5.91% 1M, 3.99% dividend yield, but hold consensus (score 2.55) and -4.97% YTD; fertilizer demand and crop prices are supportive but earnings visibility is low.",
+      "drivers": [
+        "+5.91% 1M",
+        "3.99% dividend yield",
+        "hold consensus",
+        "fertilizer demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "AMRZ.SW",
+      "signal": "buy",
+      "confidence": 0.45,
+      "rationale": "Amrize AG has +7.86% 1M, P/E 22.29, but hold consensus (score 2.92) and -7.48% YTD; building materials sector is mixed with some recovery momentum.",
+      "drivers": [
+        "+7.86% 1M",
+        "hold consensus",
+        "building materials recovery",
+        "YTD decline -7.48%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "GIVN.SW",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "Givaudan has +38.79% YTD, +4.42% 1M, but hold consensus (score 2.53) and P/E 41.37; strong performance in specialty chemicals but valuation limits upside.",
+      "drivers": [
+        "+38.79% YTD",
+        "hold consensus",
+        "P/E 41.37",
+        "specialty chemicals demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "CRH",
@@ -175,179 +348,6 @@ window.SIGNALS_DATA = {
         "+30% YTD",
         "P/E 33.5",
         "Low beta 0.59"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Nucor shows exceptional momentum with +70.46% YTD and +11.19% in the last month, supported by a strong_buy analyst consensus and a reasonable P/E of 17.75.",
-      "drivers": [
-        "YTD +70.46%",
-        "1M +11.19%",
-        "P/E 17.75",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "SIKA.SW",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Sika benefits from a Deutsche Bank upgrade to Buy with a raised price target, combined with solid YTD return of +23.22% and a 1M gain of +4.90%.",
-      "drivers": [
-        "Deutsche Bank upgrade",
-        "YTD +23.22%",
-        "1M +4.90%",
-        "P/E 30.06"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NEM",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Newmont offers attractive gold exposure with a low P/E of 12.61, +9.84% YTD, and a buy analyst consensus.",
-      "drivers": [
-        "P/E 12.61",
-        "YTD +9.84%",
-        "1M +9.31%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "FCX",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Freeport-McMoRan is a copper play with improving momentum (+7.23% 1M), a buy rating, and a P/E of 21.5, benefiting from electrification demand.",
-      "drivers": [
-        "1M +7.23%",
-        "P/E 21.5",
-        "buy consensus",
-        "copper demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "RIO.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Rio Tinto combines a cheap P/E of 11.02, a high dividend yield of 5.74%, and a positive capital release catalyst from asset sales.",
-      "drivers": [
-        "P/E 11.02",
-        "div yield 5.74%",
-        "capital release catalyst",
-        "1M +5.55%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "EDV.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Endeavour Mining is a gold miner with a low P/E of 13.65, a 3.93% dividend yield, and a buy consensus, despite a negative YTD.",
-      "drivers": [
-        "P/E 13.65",
-        "div yield 3.93%",
-        "1M +8.29%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "CRDA.L",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Croda International has outstanding YTD performance of +51.48% and a 1M gain of +5.10%, with a buy rating, though P/E is elevated at 71.82.",
-      "drivers": [
-        "YTD +51.48%",
-        "1M +5.10%",
-        "buy consensus",
-        "momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Air Liquide is a defensive industrial gas leader with a strong_buy consensus, +29.62% YTD, and a P/E of 33.7.",
-      "drivers": [
-        "strong_buy consensus",
-        "YTD +29.62%",
-        "P/E 33.7",
-        "defensive"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "CRH offers value with a strong_buy rating, a P/E of 16.67, and a recent weekly gain of +3.80%, despite a negative YTD.",
-      "drivers": [
-        "strong_buy consensus",
-        "P/E 16.67",
-        "1W +3.80%",
-        "value play"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SW",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Smurfit Westrock has a strong_buy consensus, a high dividend yield of 4.62%, and a 1W gain of +4.23%.",
-      "drivers": [
-        "strong_buy consensus",
-        "div yield 4.62%",
-        "1W +4.23%",
-        "P/E 45.55"
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",

@@ -1,13 +1,209 @@
 {
-  "updated": "2026-12-28 08:02",
+  "updated": "2026-12-30 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "a6e04ed12f02",
-  "code_commit": "1062c526de31",
+  "code_commit": "21f2955502e2",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "Strong buy consensus (an_score 1.36), P/E 19.84, positive news sentiment 0.345, and 1M +19.88% momentum. Recent Amazon 20-year nuclear power deal provides long-term revenue visibility [simplywall.st](https://simplywall.st/stocks/us/utilities/nyse-vst/vistra/news/what-vistra-vsts-amazon-nuclear-power-deal-means-for-shareho).",
+      "drivers": [
+        "Strong buy analyst consensus",
+        "Amazon nuclear deal catalyst",
+        "1M momentum +19.88%",
+        "P/E 19.84 reasonable"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "STX",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Buy rating, P/E 31.61, news sentiment 0.477, 1M +18.42%, YTD +119.87%. Web search highlights low forward P/E (~13x) and strong demand with orders booked through 2027 [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/seagate-15-week-western-digital-034104608.html).",
+      "drivers": [
+        "Low forward P/E ~13x",
+        "Strong news sentiment 0.477",
+        "1M momentum +18.42%",
+        "YTD +119.87%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 3,
+      "ticker": "DELL",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Buy rating, P/E 15.06, news sentiment 0.375, YTD +186.74%, 1M +12.69%. Strong AI infrastructure demand driving revenue growth and reasonable valuation.",
+      "drivers": [
+        "YTD +186.74% momentum",
+        "P/E 15.06 attractive",
+        "Positive news sentiment 0.375",
+        "AI infrastructure beneficiary"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.746
+    },
+    {
+      "rank": 4,
+      "ticker": "SNDK",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy rating, P/E 5.53 extremely low, news sentiment 0.163, YTD +191.58%. Memory cycle upswing with cheap valuation and strong analyst support.",
+      "drivers": [
+        "P/E 5.53 very cheap",
+        "Strong buy analyst consensus",
+        "YTD +191.58%",
+        "Memory sector tailwind"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.765
+    },
+    {
+      "rank": 5,
+      "ticker": "LITE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy rating, news sentiment 0.402, YTD +70.09%, 1M +21.82%. Web search indicates major design win in co-packaged optics and potential M&A interest from Marvell [longbridge.com](https://longbridge.com/en/quote/LITE.US/news.md).",
+      "drivers": [
+        "Major design win catalyst",
+        "1M momentum +21.82%",
+        "Positive news sentiment 0.402",
+        "M&A speculation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SMTC",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "Strong buy rating with best an_score 1.22, P/E 40.86, news sentiment 0.287, YTD +45.27%. DSP semiconductor play benefiting from AI networking demand.",
+      "drivers": [
+        "Best analyst score 1.22",
+        "Strong buy consensus",
+        "YTD +45.27%",
+        "AI networking demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Buy rating, P/E 22.41, highest news sentiment 0.573, 1M +17.10%. Nuclear operator with strong retail platform and data center demand tailwind.",
+      "drivers": [
+        "Highest news sentiment 0.573",
+        "P/E 22.41 reasonable",
+        "1M momentum +17.10%",
+        "Nuclear power demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "RR.",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Strong buy rating, P/E 41.73, news sentiment 0.414, YTD +30.64%, 1M +14.67%. Defense and nuclear operations benefiting from increased government spending.",
+      "drivers": [
+        "Strong buy consensus",
+        "Positive news sentiment 0.414",
+        "1M momentum +14.67%",
+        "Defense spending tailwind"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "WDC",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Buy rating, P/E 12.34 low, YTD +104%, 1M +20.18%. Web search indicates no inventory buildup and strong HDD demand from data centers [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/seagate-15-week-western-digital-034104608.html).",
+      "drivers": [
+        "P/E 12.34 attractive",
+        "YTD +104% momentum",
+        "1M momentum +20.18%",
+        "Strong HDD demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "MU",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Strong buy rating, P/E 6.43 very low, YTD +149.82%, news sentiment 0.109. Recent pullback (1W -7.94%) offers entry point in memory upcycle.",
+      "drivers": [
+        "P/E 6.43 extremely low",
+        "Strong buy consensus",
+        "YTD +149.82%",
+        "Pullback buying opportunity"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.598
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "285A",
+      "signal": "buy",
+      "confidence": 0.645,
+      "ytd": 161.51,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 161.51 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 161.51 \u2265 125.2% B"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "buy",
+      "confidence": 0.634,
+      "ytd": 158.75,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 158.75 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 158.75 \u2265 125.2% B"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "DELL",
@@ -172,224 +368,6 @@
         "strong_buy consensus",
         "news sentiment 0.414",
         "defense & nuclear catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "SNDK",
-      "signal": "buy",
-      "confidence": 0.778,
-      "ytd": 194.75,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 194.75 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 194.75 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.683,
-      "ytd": 171.08,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 171.08 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 171.08 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MU",
-      "signal": "buy",
-      "confidence": 0.665,
-      "ytd": 166.54,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 166.54 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 166.54 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.585,
-      "ytd": 146.51,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 146.51 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 146.51 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DELL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "DELL has surged +196.80% YTD with strong +25.21% 1M momentum, a reasonable P/E of 15.89, and positive news sentiment of 0.315, supported by easing trade tensions fueling a Santa Claus rally.",
-      "drivers": [
-        "+196.80% YTD",
-        "P/E 15.89",
-        "news_s 0.315",
-        "+25.21% 1M"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.786
-    },
-    {
-      "rank": 2,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.82,
-      "rationale": "META shows strong +25.03% 1M momentum, a reasonable P/E of 25.14, and the highest news sentiment in the universe at 0.488, with analyst consensus at strong_buy.",
-      "drivers": [
-        "+25.03% 1M",
-        "P/E 25.14",
-        "news_s 0.488",
-        "strong_buy consensus"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "STX",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "STX has gained +24.73% in the past month with positive news sentiment of 0.115, and analysts expect normalized EPS to more than double in fiscal 2027, yet it trades at ~13x forward earnings, half its 5-year average.",
-      "drivers": [
-        "+24.73% 1M",
-        "~13x forward P/E",
-        "EPS growth catalyst",
-        "news_s 0.115"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "WDC",
-      "signal": "buy",
-      "confidence": 0.76,
-      "rationale": "WDC has rallied +31.40% in the past month with a P/E of 12.65, and customers are requesting drive agreements through 2031, yet the stock trades at ~13x forward earnings with a 0.19% dividend yield.",
-      "drivers": [
-        "+31.40% 1M",
-        "P/E 12.65",
-        "long-term demand catalyst",
-        "~13x forward P/E"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "COHR",
-      "signal": "strong_buy",
-      "confidence": 0.74,
-      "rationale": "COHR surged +31.17% in the past month with strong_buy analyst consensus and news sentiment of 0.20, driven by easing China trade fears and a chip rally, though its P/E of 53.29 reflects high growth expectations.",
-      "drivers": [
-        "+31.17% 1M",
-        "strong_buy consensus",
-        "news_s 0.20",
-        "China trade catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "LITE",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "LITE has gained +29.81% in the past month with positive news sentiment of 0.252 and a buy analyst consensus, benefiting from the same chip rally as Coherent amid easing trade tensions.",
-      "drivers": [
-        "+29.81% 1M",
-        "news_s 0.252",
-        "buy consensus",
-        "chip rally catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "SMTC",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "SMTC has rallied +29.67% in the past month with the strongest analyst score in the universe (1.22, strong_buy), record data center revenue, and a 72% upside to consensus price target.",
-      "drivers": [
-        "+29.67% 1M",
-        "an_score 1.22",
-        "record data center revenue",
-        "72% upside to target"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "285A has surged +28.31% in the past month with a P/E of 12.09 and the highest news sentiment among memory stocks at 0.333, driven by a memory rally ahead of Micron results.",
-      "drivers": [
-        "+28.31% 1M",
-        "P/E 12.09",
-        "news_s 0.333",
-        "memory rally catalyst"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.618
-    },
-    {
-      "rank": 9,
-      "ticker": "P",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "P has soared +52.59% in the past month and +10.76% in the past week with positive news sentiment of 0.13, though its P/E of 154.6 is extremely high, reflecting speculative momentum.",
-      "drivers": [
-        "+52.59% 1M",
-        "+10.76% 1W",
-        "news_s 0.13",
-        "high momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.62,
-      "rationale": "TLN has gained +26.36% in the past month and +12.77% in the past week with strong_buy analyst consensus, driven by grid shortage concerns, though it has no P/E and high short interest of 9.04%.",
-      "drivers": [
-        "+26.36% 1M",
-        "+12.77% 1W",
-        "strong_buy consensus",
-        "grid shortage catalyst"
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
