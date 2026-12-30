@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 20:37",
+ "updated": "2026-12-30 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 28,
+ "count": 29,
  "situations": [
   {
    "ticker": "SMCI",
@@ -44,67 +44,6 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-29",
    "price_at_flag": 27.68
-  },
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands Takeover Bid Interest",
-   "summary": "Imperial Brands is reportedly warming to a takeover bid from a big tobacco company. The outcome of these discussions is unresolved.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Takeover agreed",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Takeover talks collapse",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Rival bidder emerges",
-     "probability": 0.2,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.6,
-   "expected_move": 6.0,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 47.37
-  },
-  {
-   "ticker": "HOOD",
-   "type": "legal",
-   "source": "The Supreme Court Could Take Up Robinhood’s $173 Million Betting Business on Jan. 8",
-   "title": "Supreme Court to decide on Robinhood betting case",
-   "summary": "The U.S. Supreme Court will decide on January 8 whether to hear a case regarding Robinhood's betting business. The decision could impact Robinhood's product offerings and regulatory exposure.",
-   "key_date": "2027-01-08",
-   "outcomes": [
-    {
-     "label": "Supreme Court denies certiorari",
-     "probability": 0.8,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Supreme Court grants certiorari",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.8,
-   "expected_move": 5.0,
-   "lean": "up",
-   "id": "HOOD:legal",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 76.64
   },
   {
    "ticker": "LITE",
@@ -168,6 +107,62 @@
    "price_at_flag": 65.9
   },
   {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands warms to takeover bid",
+   "summary": "Imperial Brands is reportedly warming to a takeover bid from a big tobacco company. The stock has risen 10% in a week on deal speculation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted at premium",
+     "probability": 0.6,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Bid fails or lower",
+     "probability": 0.4,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 3.2,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 47.37
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
+   "title": "Melrose Industries draws takeover interest",
+   "summary": "Melrose Industries is among UK defence stocks attracting takeover interest. The stock has surged 38% in a month on bid speculation.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No bid",
+     "probability": 0.6,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Takeover bid announced",
+     "probability": 0.4,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.4,
+   "expected_move": -1.0,
+   "lean": "down",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 8.78
+  },
+  {
    "ticker": "MRVL",
    "type": "regulatory",
    "source": null,
@@ -194,6 +189,34 @@
    "first_flagged": "2026-12-22",
    "last_seen": "2026-12-28",
    "price_at_flag": 159.99
+  },
+  {
+   "ticker": "CHTR",
+   "type": "legal",
+   "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
+   "title": "Charter seeks court ruling to end Lakers deal",
+   "summary": "Charter Communications is seeking a court ruling to terminate its broadcasting deal with the Lakers. The outcome could significantly affect costs and profitability.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Favorable ruling",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Unfavorable ruling",
+     "probability": 0.5,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": 0.0,
+   "lean": "either way",
+   "id": "CHTR:legal",
+   "first_flagged": "2026-12-25",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 184.47
   },
   {
    "ticker": "NVO",
@@ -227,39 +250,6 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 39.61
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
-   "title": "Melrose Industries Draws Takeover Interest",
-   "summary": "Melrose Industries is drawing takeover interest, as per recent news. The outcome of any potential deal is pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Takeover bid announced",
-     "probability": 0.4,
-     "move_pct": 20.0
-    },
-    {
-     "label": "No bid materializes",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Interest fades, stock drops",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.4,
-   "expected_move": 3.0,
-   "lean": "down",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 8.78
   },
   {
    "ticker": "MRVL",
@@ -328,37 +318,37 @@
    "price_at_flag": 32.94
   },
   {
-   "ticker": "CHTR",
+   "ticker": "HOOD",
    "type": "legal",
-   "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
-   "title": "Charter lawsuit over Lakers broadcasting rights",
-   "summary": "Charter filed a declaratory judgment lawsuit on Dec 23 seeking to end its $200M/year Lakers TV rights payments. A ruling could save or cost the company significantly.",
+   "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+   "title": "Judge halts Robinhood stock perpetuals",
+   "summary": "A federal judge temporarily halted Robinhood's stock perpetuals, ruling the CFTC likely overstepped. The final decision could impact a key revenue stream.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Charter wins lawsuit",
+     "label": "Permanent ban",
      "probability": 0.4,
-     "move_pct": 10.0
+     "move_pct": -20.0
     },
     {
-     "label": "Charter loses lawsuit",
+     "label": "Allowed to continue",
      "probability": 0.3,
-     "move_pct": -10.0
+     "move_pct": 25.0
     },
     {
-     "label": "Settlement reached",
+     "label": "Settlement",
      "probability": 0.3,
-     "move_pct": 2.0
+     "move_pct": 5.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 1.6,
+   "p_up": 0.6,
+   "expected_move": 1.0,
    "lean": "up",
-   "id": "CHTR:legal",
-   "first_flagged": "2026-12-25",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 184.47
+   "id": "HOOD:legal",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 76.64
   },
   {
    "ticker": "NET",
@@ -394,37 +384,37 @@
    "price_at_flag": 393.23
   },
   {
-   "ticker": "CHTR",
-   "type": "results",
-   "source": "Charter Stock Is Cheap Because Lenders Come First",
-   "title": "Charter Q4 earnings and internet subscriber losses",
-   "summary": "Charter reports December quarter results in January 2027. Key unresolved: whether internet customer losses are stabilizing or worsening, and if cost savings from Cox and $2B plan are on track. Stock surged 23% in 3 weeks on CEO's Starlink comments, now near analyst target.",
-   "key_date": "2027-01-31",
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+   "title": "DOJ review delays DoorDash's Instacart acquisition",
+   "summary": "The DOJ has requested more information on DoorDash's $17B Instacart deal, delaying closure. The outcome could determine DoorDash's grocery strategy and stock valuation.",
+   "key_date": null,
    "outcomes": [
     {
-     "label": "Subscriber losses similar to Q3, mixed cost progress",
+     "label": "Extended review",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Subscriber losses narrow, cost savings on track",
+     "label": "Deal approved",
      "probability": 0.3,
-     "move_pct": 10.0
+     "move_pct": 15.0
     },
     {
-     "label": "Subscriber losses worsen, cost savings disappoint",
+     "label": "Deal blocked",
      "probability": 0.3,
-     "move_pct": -15.0
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.6,
    "p_up": 0.3,
    "expected_move": -3.5,
    "lean": "down",
-   "id": "CHTR:results",
+   "id": "DASH:regulatory",
    "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 185.51
+   "last_seen": "2026-12-30",
+   "price_at_flag": 174.36
   },
   {
    "ticker": "MSTR",
@@ -493,36 +483,69 @@
    "price_at_flag": 369.71
   },
   {
-   "ticker": "GIS",
-   "type": "leadership",
-   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
-   "title": "General Mills Gets New CEO Jan 1",
-   "summary": "General Mills gets a new CEO on Jan 1. The market is waiting to see the new strategy, especially after Conagra's new CEO halved the dividend.",
-   "key_date": "2027-01-01",
+   "ticker": "CHTR",
+   "type": "results",
+   "source": "Charter Stock Is Cheap Because Lenders Come First",
+   "title": "Charter Q4 earnings report due January 2027",
+   "summary": "Charter will report Q4 results in January 2027, with internet customer losses a key metric. The stock has rallied on cost-cut hopes, making the report a high-impact event.",
+   "key_date": "2027-01-31",
    "outcomes": [
     {
-     "label": "No major changes initially",
+     "label": "In line",
      "probability": 0.4,
      "move_pct": 2.0
     },
     {
-     "label": "New strategy boosts confidence",
+     "label": "Better than expected",
      "probability": 0.3,
-     "move_pct": 10.0
+     "move_pct": 15.0
     },
     {
-     "label": "Dividend cut announced",
+     "label": "Worse than expected",
      "probability": 0.3,
      "move_pct": -15.0
     }
    ],
    "p_big": 0.6,
    "p_up": 0.7,
-   "expected_move": -0.7,
+   "expected_move": 0.8,
    "lean": "up",
+   "id": "CHTR:results",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 185.51
+  },
+  {
+   "ticker": "GIS",
+   "type": "leadership",
+   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
+   "title": "New CEO starts at General Mills on Jan 1",
+   "summary": "General Mills' new CEO begins January 1, with potential for strategic shifts including dividend policy. The stock is down 28% YTD, and the market awaits initial moves.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Neutral",
+     "probability": 0.4,
+     "move_pct": 0.0
+    },
+    {
+     "label": "Positive early actions",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Negative surprise",
+     "probability": 0.3,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.3,
+   "expected_move": 0.0,
+   "lean": "down",
    "id": "GIS:leadership",
    "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-30",
    "price_at_flag": 31.47
   },
   {
@@ -623,6 +646,39 @@
    "first_flagged": "2026-12-28",
    "last_seen": "2026-12-28",
    "price_at_flag": 74.99
+  },
+  {
+   "ticker": "FFIV",
+   "type": "results",
+   "source": null,
+   "title": "F5 Q1 FY2027 Earnings Report",
+   "summary": "F5 reports Q1 earnings on Jan 26; after a 41% monthly surge, results and FY27 guidance will determine if the stock can justify its valuation.",
+   "key_date": "2027-01-26",
+   "outcomes": [
+    {
+     "label": "In-line results, cautious guidance",
+     "probability": 0.5,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strong beat & raised guidance",
+     "probability": 0.25,
+     "move_pct": 12.0
+    },
+    {
+     "label": "Miss & lowered guidance",
+     "probability": 0.25,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.25,
+   "expected_move": -3.2,
+   "lean": "down",
+   "id": "FFIV:results",
+   "first_flagged": "2026-12-30",
+   "last_seen": "2026-12-30",
+   "price_at_flag": 456.97
   },
   {
    "ticker": "ASML",
@@ -755,39 +811,6 @@
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
    "price_at_flag": 179.93
-  },
-  {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": null,
-   "title": "DOJ review of DoorDash's Instacart acquisition",
-   "summary": "The Justice Department issued a second request on DoorDash's $17B Instacart deal, extending antitrust review. California AG also reviewing. Outcome could determine if deal closes or is blocked.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Extended delay, no decision",
-     "probability": 0.5,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Deal cleared without conditions",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Deal blocked by regulators",
-     "probability": 0.2,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.3,
-   "expected_move": -1.5,
-   "lean": "down",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 174.36
   },
   {
    "ticker": "NOC",

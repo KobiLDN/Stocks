@@ -3727,5 +3727,16 @@
 "p_up": 0.3,
 "expected_move": -1.5,
 "lean": "down"
+},
+{
+"id": "FFIV:results",
+"date": "2026-12-30",
+"ticker": "FFIV",
+"type": "results",
+"price_usd": 456.97,
+"p_big": 0.5,
+"p_up": 0.25,
+"expected_move": -3.2,
+"lean": "down"
 }
 ]
