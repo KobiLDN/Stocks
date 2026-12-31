@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 07:47",
+ "updated": "2026-12-31 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,8 +15,41 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 27,
+ "count": 30,
  "situations": [
+  {
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands warms to takeover bid",
+   "summary": "Imperial Brands is reportedly warming to a takeover bid from a big tobacco competitor. The deal is not yet accepted, and the outcome could significantly impact the stock price.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Takeover agreed, premium paid",
+     "probability": 0.5,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Bid withdrawn, stock falls",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Higher bid emerges",
+     "probability": 0.2,
+     "move_pct": 30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 11.5,
+   "lean": "up",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 47.37
+  },
   {
    "ticker": "SMCI",
    "type": "financing",
@@ -79,69 +112,69 @@
    "price_at_flag": 620.41
   },
   {
-   "ticker": "SMCI",
-   "type": "legal",
-   "source": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
-   "title": "Super Micro faces lawsuit over alleged China smuggling scheme",
-   "summary": "A lawsuit alleges Super Micro engaged in a $2.5B scheme to smuggle restricted Nvidia chips to China. The legal outcome could significantly impact the company.",
+   "ticker": "IREN",
+   "type": "activist",
+   "source": "What to Know About the M&A Rumors Impacting IREN Stock Today",
+   "title": "M&A rumors and activist interest",
+   "summary": "IREN stock is down 66% YTD amid Bitcoin mining downturn. Multiple large funds bought shares last quarter, while others sold. Rumors of M&A activity are circulating, but no deal is confirmed. The company is pivoting to AI data centers.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Settlement with fine",
-     "probability": 0.4,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Dismissal",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Adverse judgment with severe penalties",
-     "probability": 0.3,
-     "move_pct": -30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -8.5,
-   "lean": "down",
-   "id": "SMCI:legal",
-   "first_flagged": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 26.07
-  },
-  {
-   "ticker": "MSTR",
-   "type": "other",
-   "source": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-   "title": "MicroStrategy pauses Bitcoin buys, stock at risk",
-   "summary": "MicroStrategy paused Bitcoin purchases to fund a $243M STRC buyback. Bitcoin has fallen below $50K, and the stock is down 58% YTD. The unresolved question is whether the company will resume Bitcoin buying or face further pressure from falling crypto prices and debt.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bitcoin stays weak, no new buys",
+     "label": "No deal, continued operational losses",
      "probability": 0.5,
      "move_pct": -10.0
     },
     {
-     "label": "Bitcoin rebounds, MSTR follows",
+     "label": "Acquisition bid announced",
      "probability": 0.3,
-     "move_pct": 20.0
+     "move_pct": 30.0
     },
     {
-     "label": "Debt covenant or margin call risk",
+     "label": "Major AI customer contract signed",
      "probability": 0.2,
-     "move_pct": -30.0
+     "move_pct": 20.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -5.0,
-   "lean": "down",
+   "p_up": 0.5,
+   "expected_move": 8.0,
+   "lean": "either way",
+   "id": "IREN:activist",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 12.73
+  },
+  {
+   "ticker": "MSTR",
+   "type": "other",
+   "source": "How MicroStrategy, BlackRock and Tesla handled Bitcoin crash in 2026",
+   "title": "Bitcoin crash impact on convertible debt",
+   "summary": "MicroStrategy's stock is down 56% YTD as Bitcoin fell 42%. The company holds large Bitcoin reserves funded by convertible debt. There is unresolved risk of margin calls or forced liquidation if Bitcoin falls further, which could wipe out equity.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bitcoin stabilizes above $45k",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Bitcoin drops below $40k, triggering debt concerns",
+     "probability": 0.35,
+     "move_pct": -30.0
+    },
+    {
+     "label": "Bitcoin recovers above $60k",
+     "probability": 0.25,
+     "move_pct": 40.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.65,
+   "expected_move": 5.5,
+   "lean": "up",
    "id": "MSTR:other",
    "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_at_flag": 65.9
   },
   {
@@ -178,37 +211,136 @@
    "price_at_flag": 54.92
   },
   {
-   "ticker": "IMB.L",
+   "ticker": "MRO.L",
    "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands considers takeover bid from Big Tobacco",
-   "summary": "Imperial Brands has warmed to a takeover bid from a major tobacco company. The board's decision and potential regulatory review are pending.",
+   "source": "Reform join calls for US takeover of British defence giant to be blocked",
+   "title": "Melrose Industries faces potential US takeover block",
+   "summary": "Reform UK has joined calls to block a US takeover of Melrose Industries, a British defence firm. The deal is pending regulatory approval, and political opposition could derail it, affecting the stock price.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Bid accepted at premium",
+     "label": "Takeover approved, stock rises",
+     "probability": 0.5,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Takeover blocked, stock falls",
+     "probability": 0.4,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Extended review, stock volatile",
+     "probability": 0.1,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.9,
+   "p_up": 0.5,
+   "expected_move": -1.0,
+   "lean": "either way",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 8.78
+  },
+  {
+   "ticker": "MRVL",
+   "type": "regulatory",
+   "source": "Marvell Is Down 52% From Its June High. What Will It Take to Get Back to $320?",
+   "title": "China approval of Lumentum deal",
+   "summary": "Marvell's all-stock acquisition of Lumentum requires approval from Chinese regulators. A new chip export law takes effect Jan 1, and Beijing has promised countermeasures. A blocked deal would cost Marvell a $3.2 billion fee.",
+   "key_date": "2027-02-09",
+   "outcomes": [
+    {
+     "label": "Approved",
+     "probability": 0.6,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Blocked",
+     "probability": 0.3,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Delayed beyond Feb",
+     "probability": 0.1,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.9,
+   "p_up": 0.6,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "MRVL:regulatory",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 155.27
+  },
+  {
+   "ticker": "HOOD",
+   "type": "regulatory",
+   "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
+   "title": "Judge halts stock perpetuals, CFTC ruling pending",
+   "summary": "A federal judge temporarily halted Robinhood's stock perpetuals, ruling the CFTC likely overstepped. The final decision on the product's legality is pending, which could impact Robinhood's revenue from new offerings.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "CFTC wins, perpetuals banned",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Robinhood wins, perpetuals allowed",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Settlement or compromise",
+     "probability": 0.2,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.6,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "HOOD:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 74.99
+  },
+  {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+   "title": "DOJ seeks more info on DoorDash-Instacart deal",
+   "summary": "The US Justice Department requested additional information on DoorDash's $17 billion acquisition of Instacart, delaying the deal. Regulatory approval is pending, and a block could hurt DoorDash's grocery strategy.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal approved, stock gains",
      "probability": 0.5,
      "move_pct": 10.0
     },
     {
-     "label": "Bid rejected",
+     "label": "Deal blocked, stock falls",
      "probability": 0.3,
-     "move_pct": -15.0
+     "move_pct": -20.0
     },
     {
-     "label": "Regulatory challenge",
+     "label": "Extended review, stock flat",
      "probability": 0.2,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
    "p_up": 0.5,
-   "expected_move": -0.5,
+   "expected_move": -2.0,
    "lean": "either way",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
    "last_seen": "2026-12-31",
-   "price_at_flag": 47.37
+   "price_at_flag": 174.36
   },
   {
    "ticker": "MRVL",
@@ -242,72 +374,6 @@
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-29",
    "price_at_flag": 160.42
-  },
-  {
-   "ticker": "KER.PA",
-   "type": "leadership",
-   "source": "Kering CEO under fire over customer remarks as stock hits 10-year low",
-   "title": "Kering CEO's future in doubt after controversial remarks",
-   "summary": "Kering CEO made controversial 'milk like cows' comments about customers, sparking backlash and sending stock to 10-year low. His position is uncertain, with potential ouster or resignation.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "CEO resigns or is fired",
-     "probability": 0.5,
-     "move_pct": 15.0
-    },
-    {
-     "label": "CEO stays, backlash fades",
-     "probability": 0.3,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Board issues vote of confidence",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.5,
-   "expected_move": 4.0,
-   "lean": "either way",
-   "id": "KER.PA:leadership",
-   "first_flagged": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 158.99
-  },
-  {
-   "ticker": "HOOD",
-   "type": "regulatory",
-   "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
-   "title": "CFTC rule on stock perpetuals temporarily halted",
-   "summary": "A federal judge temporarily blocked the CFTC's rule on stock perpetuals, finding the agency likely overstepped. The final ruling could either permanently block or allow the rule, affecting Robinhood's product offerings.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Rule permanently blocked",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Rule allowed to take effect",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Settlement or compromise reached",
-     "probability": 0.3,
-     "move_pct": 5.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.7,
-   "expected_move": 3.0,
-   "lean": "up",
-   "id": "HOOD:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 74.99
   },
   {
    "ticker": "CHTR",
@@ -475,6 +541,39 @@
    "price_at_flag": 456.97
   },
   {
+   "ticker": "GIS",
+   "type": "leadership",
+   "source": "General Mills’ CEO Hands Over the Job This Week After Saying the Company Returned $17 Billion to Shareholders. A 67-Year-Old Who Bought 1,000 Shares on His First Day Has Collected Every Dividend and Still Has Less Than He Paid",
+   "title": "General Mills CEO handover this week",
+   "summary": "General Mills' CEO is handing over the job this week after a challenging period. The new CEO's strategy is unknown, and the stock is down 31% YTD. The transition could signal a shift in direction.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "New CEO inspires confidence",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "No immediate change, stock flat",
+     "probability": 0.4,
+     "move_pct": -2.0
+    },
+    {
+     "label": "New CEO signals major restructuring",
+     "probability": 0.2,
+     "move_pct": -10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.4,
+   "expected_move": 1.2,
+   "lean": "down",
+   "id": "GIS:leadership",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 31.47
+  },
+  {
    "ticker": "SMCI",
    "type": "results",
    "source": "Super Micro Is Down 12% in a Year. What Will It Take to Get SMCI Stock Back to $30?",
@@ -513,136 +612,103 @@
    "price_at_flag": 26.21
   },
   {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
-   "title": "DOJ review of DoorDash's Instacart acquisition",
-   "summary": "The DOJ has requested more information on DoorDash's $17B acquisition of Instacart, delaying the deal. The outcome of antitrust review is pending.",
+   "ticker": "SMCI",
+   "type": "legal",
+   "source": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
+   "title": "Lawsuit alleging bribery of Nvidia inspector",
+   "summary": "A lawsuit claims Super Micro paid off an Nvidia inspector to pass data centers. This could lead to legal penalties, reputational damage, or loss of Nvidia business. The outcome is unresolved and could significantly impact revenue.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Approved with conditions",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Approved without conditions",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Blocked",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 174.36
-  },
-  {
-   "ticker": "GIS",
-   "type": "leadership",
-   "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
-   "title": "New CEO starts at General Mills on Jan 1",
-   "summary": "General Mills' new CEO begins January 1, with potential for strategic shifts including dividend policy. The stock is down 28% YTD, and the market awaits initial moves.",
-   "key_date": "2027-01-01",
-   "outcomes": [
-    {
-     "label": "Neutral",
-     "probability": 0.4,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Positive early actions",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Negative surprise",
-     "probability": 0.3,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "GIS:leadership",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 31.47
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Reform join calls for US takeover of British defence giant to be blocked",
-   "title": "US takeover bid for Melrose Industries faces political opposition",
-   "summary": "Melrose Industries is the target of a US takeover bid, but UK politicians are calling for it to be blocked. The outcome of the bid and regulatory approval is pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bid approved and completed",
+     "label": "Lawsuit dismissed or settled quietly",
      "probability": 0.5,
      "move_pct": 5.0
     },
     {
-     "label": "Bid blocked by UK government",
+     "label": "Regulatory investigation launched",
      "probability": 0.3,
-     "move_pct": -30.0
+     "move_pct": -15.0
     },
     {
-     "label": "No bid materializes or lower bid",
+     "label": "Evidence of wrongdoing, Nvidia cuts ties",
      "probability": 0.2,
-     "move_pct": -15.0
+     "move_pct": -30.0
     }
    ],
    "p_big": 0.5,
    "p_up": 0.5,
-   "expected_move": -9.5,
+   "expected_move": -8.0,
    "lean": "either way",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
+   "id": "SMCI:legal",
+   "first_flagged": "2026-12-31",
    "last_seen": "2026-12-31",
-   "price_at_flag": 8.78
+   "price_at_flag": 26.07
   },
   {
    "ticker": "ASML",
    "type": "regulatory",
-   "source": "Why ASML Holding Stock Triumphed Today",
-   "title": "US chip export enforcement uncertainty",
-   "summary": "The MATCH Act export controls on chip tools have become law, but President Trump signaled he won't enforce aggressively. The actual enforcement stance and ASML's 2027 guidance in late January will determine impact on China sales.",
+   "source": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
+   "title": "US advances new export curbs on chip machines",
+   "summary": "The US is advancing new export restrictions on chip-making equipment, which could limit ASML's sales to China. China relies heavily on foreign chip machines, and the final rules are pending, impacting ASML's revenue.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Moderate enforcement",
+     "label": "Moderate curbs, limited impact",
      "probability": 0.5,
-     "move_pct": 2.0
+     "move_pct": -5.0
     },
     {
-     "label": "Strict enforcement",
-     "probability": 0.25,
-     "move_pct": -15.0
+     "label": "Strict curbs, significant revenue loss",
+     "probability": 0.3,
+     "move_pct": -20.0
     },
     {
-     "label": "Lax enforcement",
-     "probability": 0.25,
-     "move_pct": 15.0
+     "label": "Curbs delayed or weakened",
+     "probability": 0.2,
+     "move_pct": 10.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.75,
-   "expected_move": 1.0,
-   "lean": "up",
+   "p_up": 0.2,
+   "expected_move": -6.5,
+   "lean": "down",
    "id": "ASML:regulatory",
    "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-29",
+   "last_seen": "2026-12-31",
    "price_at_flag": 1398.83
+  },
+  {
+   "ticker": "KER.PA",
+   "type": "leadership",
+   "source": null,
+   "title": "Kering CEO's future in doubt after client remarks",
+   "summary": "CEO Luca de Meo apologized for calling Gucci's top clients 'crazies' one could 'milk like cows'. The Pinault family expressed trust, but the controversy adds pressure on his turnaround plan amid 50% YTD stock drop. His leadership is unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "CEO survives, stock stabilizes",
+     "probability": 0.6,
+     "move_pct": 5.0
+    },
+    {
+     "label": "CEO forced out, new strategy uncertainty",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Further backlash, sales drop accelerates",
+     "probability": 0.1,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 0.4,
+   "p_up": 0.6,
+   "expected_move": -4.0,
+   "lean": "up",
+   "id": "KER.PA:leadership",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 158.99
   },
   {
    "ticker": "UNH",
@@ -775,6 +841,39 @@
    "first_flagged": "2026-12-30",
    "last_seen": "2026-12-30",
    "price_at_flag": 29.81
+  },
+  {
+   "ticker": "ABT",
+   "type": "legal",
+   "source": "How Much Could Baby-Formula Lawsuits Cost Abbott?",
+   "title": "Baby formula lawsuit outcome uncertainty",
+   "summary": "Abbott faces thousands of NEC lawsuits; Reckitt's recent $425M settlement sets precedent but Abbott's cases are unresolved. A major verdict or settlement could significantly impact stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "No material news in next month",
+     "probability": 0.4,
+     "move_pct": 1.0
+    },
+    {
+     "label": "Favorable resolution (low cost)",
+     "probability": 0.35,
+     "move_pct": 8.0
+    },
+    {
+     "label": "Adverse verdict or large settlement",
+     "probability": 0.25,
+     "move_pct": -12.0
+    }
+   ],
+   "p_big": 0.25,
+   "p_up": 0.75,
+   "expected_move": 0.2,
+   "lean": "up",
+   "id": "ABT:legal",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 110.6
   },
   {
    "ticker": "NCLH",

@@ -3837,5 +3837,38 @@
 "p_up": 0.5,
 "expected_move": 4.0,
 "lean": "either way"
+},
+{
+"id": "MRVL:regulatory",
+"date": "2026-12-31",
+"ticker": "MRVL",
+"type": "regulatory",
+"price_usd": 155.27,
+"p_big": 0.9,
+"p_up": 0.6,
+"expected_move": 1.0,
+"lean": "up"
+},
+{
+"id": "IREN:activist",
+"date": "2026-12-31",
+"ticker": "IREN",
+"type": "activist",
+"price_usd": 12.73,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": 8.0,
+"lean": "either way"
+},
+{
+"id": "ABT:legal",
+"date": "2026-12-31",
+"ticker": "ABT",
+"type": "legal",
+"price_usd": 110.6,
+"p_big": 0.25,
+"p_up": 0.75,
+"expected_move": 0.2,
+"lean": "up"
 }
 ]
