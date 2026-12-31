@@ -1,39 +1,33 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-31T01:49:45Z",
+  "generated": "2026-12-31T15:36:16Z",
   "date": "2026-12-31",
-  "price": 1.05967,
-  "atr": 0.00583,
-  "atr_pips": 58,
+  "price": 1.05735,
+  "atr": 0.00618,
+  "atr_pips": 62,
   "pip_label": "pips",
   "pip_mult": 10000,
   "pip_value": 0.0001,
   "decimals": 5,
-  "ema50": 1.08957,
-  "ema200": 1.12716,
-  "rsi": 28.88,
-  "macd_line": -0.008738,
-  "macd_signal": -0.008621,
-  "macd_hist": -0.000116,
+  "ema50": 1.08948,
+  "ema200": 1.12714,
+  "rsi": 27.4,
+  "macd_line": -0.008923,
+  "macd_signal": -0.008658,
+  "macd_hist": -0.000265,
   "trend": "STRONG DOWNTREND",
-  "divergence": "None",
+  "divergence": "BULLISH",
   "patterns": [
     {
       "date": "2026-12-28",
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Doji",
-      "signal": "INDECISION",
-      "strength": 2
     }
   ],
-  "score": 6,
-  "verdict": "WATCH",
+  "score": 9,
+  "verdict": "BUY/SELL",
   "candles": [
     {
       "date": "2026-08-14",
@@ -731,9 +725,9 @@ window.PRICES_DATA_EURUSD = {
     {
       "date": "2026-12-31",
       "open": 1.05964,
-      "high": 1.06022,
-      "low": 1.05958,
-      "close": 1.05967
+      "high": 1.06117,
+      "low": 1.0556,
+      "close": 1.05735
     }
   ],
   "history": [
@@ -2049,8 +2043,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2026-12-31",
-      1.05967,
-      0.00583
+      1.05735,
+      0.00618
     ]
   ]
 };
