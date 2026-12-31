@@ -1,22 +1,22 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-30T20:21:49Z",
+  "generated": "2026-12-31T01:50:53Z",
   "date": "2026-12-30",
-  "price": 129.56,
+  "price": 130.31,
   "atr": 3.97,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 139.94,
+  "ema50": 139.97,
   "ema200": 130.15,
-  "rsi": 39.34,
-  "macd_line": -2.176292,
-  "macd_signal": -2.308795,
-  "macd_hist": 0.132503,
-  "trend": "BEARISH BIAS",
+  "rsi": 40.11,
+  "macd_line": -2.116463,
+  "macd_signal": -2.29683,
+  "macd_hist": 0.180366,
+  "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
     {
@@ -42,6 +42,12 @@
       "name": "Evening Star",
       "signal": "STRONG BEARISH REVERSAL",
       "strength": 5
+    },
+    {
+      "date": "2026-12-30",
+      "name": "Hammer",
+      "signal": "BULLISH REVERSAL",
+      "strength": 3
     }
   ],
   "score": 5,
@@ -742,10 +748,10 @@
     },
     {
       "date": "2026-12-30",
-      "open": 130.54,
-      "high": 130.55,
-      "low": 128.77,
-      "close": 129.56
+      "open": 130.7,
+      "high": 130.7,
+      "low": 128.76,
+      "close": 130.31
     }
   ],
   "history": [
@@ -2011,7 +2017,7 @@
     ],
     [
       "2026-12-30",
-      129.56,
+      130.31,
       3.97
     ]
   ]
