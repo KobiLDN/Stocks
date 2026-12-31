@@ -1,6 +1,13 @@
 {
   "snapshots": [
     {
+      "date": "2026-12-31",
+      "generated": "2026-12-31 21:31 GMT",
+      "total": 837,
+      "json": "2026-12-31.json",
+      "csv": "2026-12-31.csv"
+    },
+    {
       "date": "2026-12-30",
       "generated": "2026-12-30 21:31 GMT",
       "total": 837,
