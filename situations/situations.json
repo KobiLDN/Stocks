@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 20:37",
+ "updated": "2026-12-31 07:47",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,41 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 35,
+ "count": 27,
  "situations": [
-  {
-   "ticker": "IMB.L",
-   "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands warming to Big Tobacco takeover bid",
-   "summary": "Imperial Brands is reportedly considering a takeover bid from another big tobacco company. The outcome of negotiations could lead to a premium bid or a rejection, significantly moving the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bid accepted at current terms",
-     "probability": 0.5,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Bid rejected, no deal",
-     "probability": 0.3,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid emerges from another party",
-     "probability": 0.2,
-     "move_pct": 30.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.7,
-   "expected_move": 13.0,
-   "lean": "up",
-   "id": "IMB.L:takeover",
-   "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 47.37
-  },
   {
    "ticker": "SMCI",
    "type": "financing",
@@ -80,31 +47,69 @@
   },
   {
    "ticker": "LITE",
-   "type": "regulatory",
-   "source": "Trump Will Sign the Chip Bill. Lumentum’s $115 Billion Marvell Deal Still Needs Beijing’s Approval",
-   "title": "Lumentum's Marvell deal awaits Beijing approval",
-   "summary": "Lumentum's $115 billion acquisition of Marvell still requires approval from Chinese regulators. The decision will determine whether the deal proceeds, affecting Lumentum's valuation and strategy.",
+   "type": "takeover",
+   "source": "Lumentum (LITE) Gained 11 Hedge Fund Holders in Q3 Before Marvell’s Buyout Offer",
+   "title": "Marvell's buyout offer for Lumentum",
+   "summary": "Marvell Technology has reportedly made a buyout offer for Lumentum. The offer is pending acceptance or negotiation, which could move the stock significantly.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Beijing rejects deal",
-     "probability": 0.6,
-     "move_pct": -15.0
+     "label": "Offer accepted or negotiated",
+     "probability": 0.4,
+     "move_pct": 25.0
     },
     {
-     "label": "Beijing approves deal",
-     "probability": 0.4,
+     "label": "Higher bid or competing offer",
+     "probability": 0.3,
      "move_pct": 10.0
+    },
+    {
+     "label": "No deal / offer withdrawn",
+     "probability": 0.3,
+     "move_pct": -15.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -5.0,
+   "p_up": 0.7,
+   "expected_move": 8.5,
+   "lean": "up",
+   "id": "LITE:takeover",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 620.41
+  },
+  {
+   "ticker": "SMCI",
+   "type": "legal",
+   "source": "Cash, Bribes And Restricted Nvidia Chips: Super Micro Lawsuit Lifts Lid On Alleged $2.5 Billion China Smuggling Scheme",
+   "title": "Super Micro faces lawsuit over alleged China smuggling scheme",
+   "summary": "A lawsuit alleges Super Micro engaged in a $2.5B scheme to smuggle restricted Nvidia chips to China. The legal outcome could significantly impact the company.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Settlement with fine",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Dismissal",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Adverse judgment with severe penalties",
+     "probability": 0.3,
+     "move_pct": -30.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.3,
+   "expected_move": -8.5,
    "lean": "down",
-   "id": "LITE:regulatory",
-   "first_flagged": "2026-12-23",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 688.78
+   "id": "SMCI:legal",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 26.07
   },
   {
    "ticker": "MSTR",
@@ -173,65 +178,37 @@
    "price_at_flag": 54.92
   },
   {
-   "ticker": "MRVL",
-   "type": "regulatory",
-   "source": null,
-   "title": "Marvell's acquisition by Lumentum needs China nod",
-   "summary": "Marvell's $115 billion acquisition by Lumentum still requires Chinese regulatory approval. The outcome will determine the deal's completion and Marvell's share price.",
+   "ticker": "IMB.L",
+   "type": "takeover",
+   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
+   "title": "Imperial Brands considers takeover bid from Big Tobacco",
+   "summary": "Imperial Brands has warmed to a takeover bid from a major tobacco company. The board's decision and potential regulatory review are pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Beijing rejects deal",
-     "probability": 0.6,
+     "label": "Bid accepted at premium",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Bid rejected",
+     "probability": 0.3,
      "move_pct": -15.0
     },
     {
-     "label": "Beijing approves deal",
-     "probability": 0.4,
-     "move_pct": 20.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "MRVL:regulatory",
-   "first_flagged": "2026-12-22",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 159.99
-  },
-  {
-   "ticker": "NVO",
-   "type": "regulatory",
-   "source": "Novo Nordisk's Next Big Catalyst Arrives in January (Hint: It's a Weight-Loss Drug)",
-   "title": "Novo Nordisk's January weight-loss drug catalyst",
-   "summary": "Novo Nordisk expects a key catalyst in January 2027, likely an FDA decision on its weight-loss drug CagriSema. Approval could boost sales; rejection would be a setback.",
-   "key_date": "2027-01-31",
-   "outcomes": [
-    {
-     "label": "Drug approved",
-     "probability": 0.6,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Drug rejected",
-     "probability": 0.2,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Mixed outcome",
+     "label": "Regulatory challenge",
      "probability": 0.2,
      "move_pct": -5.0
     }
    ],
    "p_big": 0.8,
-   "p_up": 0.6,
-   "expected_move": 4.0,
-   "lean": "up",
-   "id": "NVO:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 39.61
+   "p_up": 0.5,
+   "expected_move": -0.5,
+   "lean": "either way",
+   "id": "IMB.L:takeover",
+   "first_flagged": "2026-12-15",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 47.37
   },
   {
    "ticker": "MRVL",
@@ -267,37 +244,37 @@
    "price_at_flag": 160.42
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
-   "title": "Melrose Industries Draws Takeover Interest",
-   "summary": "Melrose Industries is attracting takeover interest, according to reports. A bid could value the company at a premium.",
+   "ticker": "KER.PA",
+   "type": "leadership",
+   "source": "Kering CEO under fire over customer remarks as stock hits 10-year low",
+   "title": "Kering CEO's future in doubt after controversial remarks",
+   "summary": "Kering CEO made controversial 'milk like cows' comments about customers, sparking backlash and sending stock to 10-year low. His position is uncertain, with potential ouster or resignation.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "No bid, interest fades",
-     "probability": 0.4,
+     "label": "CEO resigns or is fired",
+     "probability": 0.5,
+     "move_pct": 15.0
+    },
+    {
+     "label": "CEO stays, backlash fades",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Board issues vote of confidence",
+     "probability": 0.2,
      "move_pct": -10.0
-    },
-    {
-     "label": "Formal bid announced",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Interest continues, no offer",
-     "probability": 0.3,
-     "move_pct": 5.0
     }
    ],
    "p_big": 0.7,
-   "p_up": 0.6,
-   "expected_move": 3.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 8.78
+   "p_up": 0.5,
+   "expected_move": 4.0,
+   "lean": "either way",
+   "id": "KER.PA:leadership",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 158.99
   },
   {
    "ticker": "HOOD",
@@ -333,72 +310,6 @@
    "price_at_flag": 74.99
   },
   {
-   "ticker": "HPQ",
-   "type": "leadership",
-   "source": "HP Stock Is Up 7 Straight Days and 23% Above Analysts’ Average Target. Time to Take Profits?",
-   "title": "New HP CEO Emma Walmsley starts Jan 4",
-   "summary": "Emma Walmsley becomes HP's permanent CEO on Jan 4, 2027, after a period of interim leadership. The market will watch for strategic direction, especially on AI PCs and margin recovery, which could drive a re-rating or disappointment.",
-   "key_date": "2027-01-04",
-   "outcomes": [
-    {
-     "label": "Positive strategy and margin outlook",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Mixed or unclear messaging",
-     "probability": 0.3,
-     "move_pct": -3.0
-    },
-    {
-     "label": "Disappointing guidance or cost issues",
-     "probability": 0.2,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.5,
-   "expected_move": 1.7,
-   "lean": "either way",
-   "id": "HPQ:leadership",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 32.94
-  },
-  {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
-   "title": "DOJ antitrust review of DoorDash-Instacart deal",
-   "summary": "The Justice Department requested more information on DoorDash's $17B acquisition of Instacart, delaying the grocery payoff. The deal's approval is uncertain and could significantly impact DoorDash's stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal approved without conditions",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Approved with conditions",
-     "probability": 0.3,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.7,
-   "p_up": 0.5,
-   "expected_move": -0.5,
-   "lean": "either way",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 174.36
-  },
-  {
    "ticker": "CHTR",
    "type": "legal",
    "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
@@ -430,39 +341,6 @@
    "first_flagged": "2026-12-25",
    "last_seen": "2026-12-30",
    "price_at_flag": 184.47
-  },
-  {
-   "ticker": "NET",
-   "type": "regulatory",
-   "source": "IonQ Is Up 38% in a Month After Cloudflare’s CEO Called the Post-Quantum Switch “Urgent.” Take Profits, or Buy More?",
-   "title": "Post-quantum encryption mandate impact on Cloudflare",
-   "summary": "NSA and AI labs urge rapid shift to post-quantum encryption, with Cloudflare CEO calling it urgent. The unresolved question is how much this will accelerate Cloudflare's revenue vs. competitors like Akamai.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Strong adoption boost",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Moderate adoption, competition limits gains",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Mandate delayed or diluted",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.8,
-   "expected_move": 6.0,
-   "lean": "up",
-   "id": "NET:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 393.23
   },
   {
    "ticker": "CHTR",
@@ -597,39 +475,6 @@
    "price_at_flag": 456.97
   },
   {
-   "ticker": "DELL",
-   "type": "results",
-   "source": null,
-   "title": "Dell's AI backlog and margin outlook",
-   "summary": "Dell reported record $132.3B AI backlog and raised FY2027 revenue outlook to $202B. However, CFO expects lower server/storage margins as North American sales boost eases. Next earnings report will show if margins compress.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Margins hold, AI demand sustains",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Margins compress as expected",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "AI orders slow or delivery issues",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "DELL:results",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 369.71
-  },
-  {
    "ticker": "SMCI",
    "type": "results",
    "source": "Super Micro Is Down 12% in a Year. What Will It Take to Get SMCI Stock Back to $30?",
@@ -668,6 +513,39 @@
    "price_at_flag": 26.21
   },
   {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+   "title": "DOJ review of DoorDash's Instacart acquisition",
+   "summary": "The DOJ has requested more information on DoorDash's $17B acquisition of Instacart, delaying the deal. The outcome of antitrust review is pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Approved with conditions",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Approved without conditions",
+     "probability": 0.3,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Blocked",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 0.5,
+   "lean": "up",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 174.36
+  },
+  {
    "ticker": "GIS",
    "type": "leadership",
    "source": "General Mills Gets a New CEO Jan. 1. Conagra’s New CEO Halved the Dividend in 6 Weeks",
@@ -701,70 +579,37 @@
    "price_at_flag": 31.47
   },
   {
-   "ticker": "NVO",
-   "type": "product",
-   "source": null,
-   "title": "Novo Nordisk's next weight-loss drug catalyst in January",
-   "summary": "Novo Nordisk has a key catalyst in January for its next-generation weight-loss drug. The readout could significantly impact its competitive position against Eli Lilly and others.",
-   "key_date": "2027-01-15",
-   "outcomes": [
-    {
-     "label": "Positive trial results",
-     "probability": 0.4,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Mixed or modest results",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Negative trial results",
-     "probability": 0.2,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.4,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "NVO:product",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 40.26
-  },
-  {
-   "ticker": "RCAT",
-   "type": "regulatory",
-   "source": "Counter Drone Defense Stocks To Watch After The Cuba Strike",
-   "title": "Counter-drone demand after Cuba strike",
-   "summary": "US struck Havana over alleged drone capabilities; counter-drone stocks like Red Cat rose. The unresolved issue is whether this leads to sustained government contracts for counter-UAS systems.",
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "Reform join calls for US takeover of British defence giant to be blocked",
+   "title": "US takeover bid for Melrose Industries faces political opposition",
+   "summary": "Melrose Industries is the target of a US takeover bid, but UK politicians are calling for it to be blocked. The outcome of the bid and regulatory approval is pending.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Moderate interest, no immediate orders",
+     "label": "Bid approved and completed",
      "probability": 0.5,
      "move_pct": 5.0
     },
     {
-     "label": "Major contract wins",
+     "label": "Bid blocked by UK government",
      "probability": 0.3,
-     "move_pct": 30.0
+     "move_pct": -30.0
     },
     {
-     "label": "Geopolitical tensions ease",
+     "label": "No bid materializes or lower bid",
      "probability": 0.2,
-     "move_pct": -20.0
+     "move_pct": -15.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.8,
-   "expected_move": 7.5,
-   "lean": "up",
-   "id": "RCAT:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 2.42
+   "p_up": 0.5,
+   "expected_move": -9.5,
+   "lean": "either way",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2026-12-31",
+   "price_at_flag": 8.78
   },
   {
    "ticker": "ASML",
@@ -800,39 +645,6 @@
    "price_at_flag": 1398.83
   },
   {
-   "ticker": "PEP",
-   "type": "leadership",
-   "source": "PepsiCo (PEP) Board Is Weighing CEO Succession Options",
-   "title": "PepsiCo board weighs CEO succession",
-   "summary": "PepsiCo's board is considering options for CEO succession. The choice of a new CEO could signal strategic direction and impact investor confidence.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No decision or internal promotion",
-     "probability": 0.5,
-     "move_pct": 0.0
-    },
-    {
-     "label": "Positive market reaction to new CEO",
-     "probability": 0.25,
-     "move_pct": 12.0
-    },
-    {
-     "label": "Negative market reaction to new CEO",
-     "probability": 0.25,
-     "move_pct": -12.0
-    }
-   ],
-   "p_big": 0.5,
-   "p_up": 0.25,
-   "expected_move": 0.0,
-   "lean": "down",
-   "id": "PEP:leadership",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 141.93
-  },
-  {
    "ticker": "UNH",
    "type": "takeover",
    "source": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
@@ -864,39 +676,6 @@
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-30",
    "price_at_flag": 353.86
-  },
-  {
-   "ticker": "UCG.MI",
-   "type": "takeover",
-   "source": null,
-   "title": "UniCredit's Commerzbank takeover and leadership change",
-   "summary": "UniCredit holds 50.05% voting stake in Commerzbank; four Commerzbank executives agreed to leave. The extraordinary general meeting on Feb 4, 2027, will decide if Orcel becomes chairman of the supervisory board, finalizing control.",
-   "key_date": "2027-02-04",
-   "outcomes": [
-    {
-     "label": "Orcel becomes chairman, full control",
-     "probability": 0.6,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Regulatory or legal hurdles delay deal",
-     "probability": 0.25,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Deal collapses or blocked",
-     "probability": 0.15,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.6,
-   "expected_move": -0.7,
-   "lean": "up",
-   "id": "UCG.MI:takeover",
-   "first_flagged": "2026-12-24",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 87.62
   },
   {
    "ticker": "ARM",
@@ -996,39 +775,6 @@
    "first_flagged": "2026-12-30",
    "last_seen": "2026-12-30",
    "price_at_flag": 29.81
-  },
-  {
-   "ticker": "NOC",
-   "type": "regulatory",
-   "source": "One Strike Isn't a Defense Budget",
-   "title": "US defense budget stopgap and Cuba strike",
-   "summary": "Congress adjourned without passing the $1.15 trillion defense policy bill; Pentagon runs on stopgap through March 19. The Cuba strike may affect 2027 appropriations, but the budget outcome is unresolved.",
-   "key_date": "2027-03-19",
-   "outcomes": [
-    {
-     "label": "Another stopgap or flat budget",
-     "probability": 0.5,
-     "move_pct": -2.0
-    },
-    {
-     "label": "Full budget passed with increases",
-     "probability": 0.3,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Budget cuts due to political gridlock",
-     "probability": 0.2,
-     "move_pct": -10.0
-    }
-   ],
-   "p_big": 0.2,
-   "p_up": 0.3,
-   "expected_move": -0.6,
-   "lean": "down",
-   "id": "NOC:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-28",
-   "price_at_flag": 581.96
   },
   {
    "ticker": "NCLH",

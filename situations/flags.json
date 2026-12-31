@@ -3804,5 +3804,38 @@
 "p_up": 0.6,
 "expected_move": -3.2,
 "lean": "up"
+},
+{
+"id": "SMCI:legal",
+"date": "2026-12-31",
+"ticker": "SMCI",
+"type": "legal",
+"price_usd": 26.07,
+"p_big": 1.0,
+"p_up": 0.3,
+"expected_move": -8.5,
+"lean": "down"
+},
+{
+"id": "LITE:takeover",
+"date": "2026-12-31",
+"ticker": "LITE",
+"type": "takeover",
+"price_usd": 620.41,
+"p_big": 1.0,
+"p_up": 0.7,
+"expected_move": 8.5,
+"lean": "up"
+},
+{
+"id": "KER.PA:leadership",
+"date": "2026-12-31",
+"ticker": "KER.PA",
+"type": "leadership",
+"price_usd": 158.99,
+"p_big": 0.7,
+"p_up": 0.5,
+"expected_move": 4.0,
+"lean": "either way"
 }
 ]
