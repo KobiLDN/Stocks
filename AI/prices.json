@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 07:39",
+  "updated": "2027-01-01 15:35",
   "fx_gbp_usd": 1.2667,
   "stocks": [
     {
@@ -33,42 +33,42 @@
       "vol_1m": 2082411700,
       "news": [
         {
-          "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w",
-          "published": 1798756588,
-          "sentiment": 0.296
-        },
-        {
-          "title": "AI was supposed to kill cybersecurity stocks. Now they're 2026's top AI trade.",
-          "publisher": "Yahoo Finance",
-          "url": "https://finance.yahoo.com/markets/article/ai-was-supposed-to-kill-cybersecurity-stocks-now-theyre-2026s-top-ai-trade-155536391.html",
-          "published": 1798732536,
-          "sentiment": -0.599
-        },
-        {
-          "title": "Here's Why Sandisk Could Have the Most Upside of Any Stock in the Market in 2027",
+          "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/here-s-why-sandisk-could-have-the-most-upside-of-any-stock-in-the-market-in-2027/",
-          "published": 1798731181,
-          "sentiment": 0.0
+          "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/",
+          "published": 1798815061,
+          "sentiment": 0.7
         },
         {
-          "title": "BC-Most Active Stocks",
-          "publisher": "Associated Press",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/bc-most-active-stocks-153016253.html",
-          "published": 1798731016,
-          "sentiment": 0.402
+          "title": "Opinion: Nvidia and Micron Are \u201cGrossly Under Appreciated\u201d While Carrying Half of 2027 Profit Growth, per Daniel Newman",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8",
+          "published": 1798814553,
+          "sentiment": 0.67
         },
         {
-          "title": "SanDisk Was One of 2026\u2019s Best Stocks. Our Model Sees 51% More Upside",
+          "title": "One Stock Surged 464% on AI Memory While CoreWeave Bled 28%\u2014Retail Bought the Wrong Side of the Data Center",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/31/sandisk-was-one-of-2026s-best-stocks-our-model-sees-51-more-upside/",
-          "published": 1798729432,
-          "sentiment": 0.637
+          "url": "https://247wallst.com/investing/2027/01/01/one-stock-surged-464-on-ai-memory-while-coreweave-bled-28-retail-bought-the-wrong-side-of-the-data-center/",
+          "published": 1798811992,
+          "sentiment": -0.477
+        },
+        {
+          "title": "Micron vs. Sandisk: Which Stock Could Win Big as the AI Memory Boom Faces a Major Test in 2027?",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/coverage/better-buy/2027/01/01/micron-vs-sandisk-which-stock-could-win-big-as-the-ai-memory-boom-faces-a-major-test-in-2027/",
+          "published": 1798801862,
+          "sentiment": 0.586
+        },
+        {
+          "title": "Apple Reportedly Agreed to Samsung\u2019s 30% Phone DRAM Hike Despite a Record $14.5 Billion Inventory. Micron\u2019s Phone Memory Pricing Holds",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/apple-reportedly-agreed-to-samsungs-30-phone-dram-hike-despite-a-record-14-5-billion-inventory-microns-phone-memory-pricing-holds?ref=yahoofinance&tlnk=yf-270101-rvrxxx7w",
+          "published": 1798800706,
+          "sentiment": 0.273
         }
       ],
-      "news_sentiment": 0.147,
+      "news_sentiment": 0.35,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -273,42 +273,42 @@
       "vol_1m": 755324600,
       "news": [
         {
-          "title": "Did AI Demand And Export Curbs Just Shift Micron's (MU) Investment Narrative?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/did-ai-demand-export-curbs-050900651.html",
-          "published": 1798780140,
-          "sentiment": -0.128
-        },
-        {
-          "title": "Should You Buy Micron Stock After Its Longest Losing Streak Since 2015?",
+          "title": "Sandisk or Micron: Here's the Stock I Think Is Better Protected If Memory Prices Fall",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/should-you-buy-micron-stock-after-its-longest-losing-streak-since-2015/",
-          "published": 1798779661,
-          "sentiment": -0.382
+          "url": "https://www.fool.com/investing/2027/01/01/sandisk-or-micron-here-s-the-stock-i-think-is-better-protected-if-memory-prices-fall/",
+          "published": 1798815061,
+          "sentiment": 0.7
         },
         {
-          "title": "Unless US Buyers Replace China, Memory Could \u201cEnd Up in a Down Cycle,\u201d per Matt Bryson. Micron Isn\u2019t Immune",
+          "title": "Opinion: Nvidia and Micron Are \u201cGrossly Under Appreciated\u201d While Carrying Half of 2027 Profit Growth, per Daniel Newman",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/unless-us-buyers-replace-china-memory-could-end-up-in-a-down-cycle-per-matt-bryson-micron-isnt-immune?ref=yahoofinance&tlnk=yf-261231-mf537c3w",
-          "published": 1798756588,
-          "sentiment": 0.296
+          "url": "https://www.tikr.com/blog/opinion-nvidia-and-micron-are-grossly-under-appreciated-while-carrying-half-of-2027-profit-growth-per-daniel-newman?ref=yahoofinance&tlnk=yf-270101-h9g9ggf8",
+          "published": 1798814553,
+          "sentiment": 0.67
         },
         {
-          "title": "These Were the Hottest S&P 500 Stocks of 2026",
-          "publisher": "Kiplinger",
-          "url": "https://www.kiplinger.com/investing/stocks/these-were-the-hottest-stocks-of-2026",
-          "published": 1798754256,
+          "title": "AI Compute Demand Outpaces Supply \u201cby About 50% Annually.\u201d That\u2019s Great News for Nvidia",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/ai-compute-demand-outpaces-supply-by-about-50-annually-thats-great-news-for-nvidia?ref=yahoofinance&tlnk=yf-270101-xphhrf7f",
+          "published": 1798812395,
+          "sentiment": 0.557
+        },
+        {
+          "title": "$100,000 In Micron Became $811,000. Hold A Third Year?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/mu/articles/638192/100-000-in-micron-became-811-000-hold-a-third-year/2027-01-01",
+          "published": 1798810305,
           "sentiment": 0.0
         },
         {
-          "title": "Dow Slides 441 Points in Final Session of 2026: Stock Market Today",
-          "publisher": "Kiplinger",
-          "url": "https://www.kiplinger.com/investing/stocks/dow-slides-441-points-in-final-session-of-2026-stock-market-today",
-          "published": 1798751355,
+          "title": "AMD Is Now Bigger Than Micron, Which Earns 17 Times as Much",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amd-is-now-bigger-than-micron-which-earns-17-times-as-much/",
+          "published": 1798810101,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.043,
+      "news_sentiment": 0.385,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -436,6 +436,13 @@
       "vol_1m": 458420900,
       "news": [
         {
+          "title": "Is Trending Stock Marvell Technology, Inc. (MRVL) a Buy Now?",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/trending-stock-marvell-technology-inc-130006071.html",
+          "published": 1798808406,
+          "sentiment": 0.0
+        },
+        {
           "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
           "publisher": "Benzinga",
           "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
@@ -462,16 +469,9 @@
           "url": "https://247wallst.com/investing/2026/12/31/prediction-this-tiny-ai-infrastructure-stock-could-be-a-big-winner/",
           "published": 1798738427,
           "sentiment": 0.586
-        },
-        {
-          "title": "Broadcom, Marvell Can\u2019t Keep Up With Demand for Key AI Chips, Leaving Some Buyers Waiting Up to 2 Years",
-          "publisher": "Benzinga Prediction Markets",
-          "url": "https://www.benzinga.com/markets/prediction-markets/26/12/64531345/broadcom-marvell-ai-chip-shortage?utm_source=yahooFinance&utm_campaign=partner_feed&utm_medium=referral",
-          "published": 1798731906,
-          "sentiment": -0.128
         }
       ],
-      "news_sentiment": 0.209,
+      "news_sentiment": 0.234,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -571,18 +571,18 @@
       "company_name": "Rolls-Royce Holdings",
       "category": "nuclear-ops",
       "exchange": "LSE",
-      "price_gbp": 14.97,
-      "price_usd": 18.96,
-      "change_1d": -0.37,
-      "change_1w": 0.15,
-      "change_1m": 13.34,
-      "change_ytd": 30.15,
-      "return_1yr": 30,
+      "price_gbp": 14.78,
+      "price_usd": 18.72,
+      "change_1d": -1.24,
+      "change_1w": -1.47,
+      "change_1m": 9.9,
+      "change_ytd": 28.53,
+      "return_1yr": 29,
       "low_gbp": 9.9,
       "low_usd": 12.54,
       "high_gbp": 15.86,
       "high_usd": 20.09,
-      "bar_pct": 85,
+      "bar_pct": 82,
       "market_cap_gbp_b": 120.258,
       "market_cap_usd_b": 152.329,
       "beta": 1.267,
@@ -592,9 +592,9 @@
       "short_pct": null,
       "analyst": "strong_buy",
       "analyst_score": 1.45,
-      "vol_1d": 11822627,
-      "vol_1w": 46249979,
-      "vol_1m": 307500164,
+      "vol_1d": 5336589,
+      "vol_1w": 43597750,
+      "vol_1m": 296515730,
       "news": [
         {
           "title": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
@@ -645,7 +645,7 @@
       "t212": "yes",
       "isin": "GB00B63H8491",
       "currency": "GBp",
-      "price_as_of": "2026-12-30"
+      "price_as_of": "2026-12-31"
     },
     {
       "ticker": "CEG",
@@ -678,6 +678,13 @@
       "vol_1m": 76323500,
       "news": [
         {
+          "title": "NRG's AI Plant Costs Five Times Its Spare Cash",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/nrg/articles/640740/nrg-s-ai-plant-costs-five-times-its-spare-cash/2026-12-31",
+          "published": 1798810305,
+          "sentiment": 0.0
+        },
+        {
           "title": "Fervo Energy Is Down 61% From Its May High. Wall Street Still Sees $29",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/fervo-energy-is-down-62-from-its-may-high-wall-street-still-sees-29?ref=yahoofinance&tlnk=yf-261231-q9p6v375",
@@ -704,16 +711,9 @@
           "url": "https://www.tikr.com/blog/vistra-is-down-14-in-a-year-what-will-it-take-to-get-vst-stock-back-to-160?ref=yahoofinance&tlnk=yf-261231-hc4jqccq",
           "published": 1798676421,
           "sentiment": 0.0
-        },
-        {
-          "title": "Constellation Energy Corporation (CEG) Suffers a Larger Drop Than the General Market: Key Insights",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/constellation-energy-corporation-ceg-suffers-214503252.html",
-          "published": 1798667103,
-          "sentiment": -0.477
         }
       ],
-      "news_sentiment": -0.246,
+      "news_sentiment": -0.151,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -759,6 +759,13 @@
       "vol_1m": 89845700,
       "news": [
         {
+          "title": "NRG's AI Plant Costs Five Times Its Spare Cash",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/nrg/articles/640740/nrg-s-ai-plant-costs-five-times-its-spare-cash/2026-12-31",
+          "published": 1798810305,
+          "sentiment": 0.0
+        },
+        {
           "title": "Fermi Stock Is Down 78% in 2026, and Good News Just Made It Worse",
           "publisher": "24/7 Wall St.",
           "url": "https://247wallst.com/investing/2026/12/31/fermi-stock-is-down-78-in-2026-and-good-news-just-made-it-worse/",
@@ -785,16 +792,9 @@
           "url": "https://www.barchart.com/story/news/9492015/amazons-20-year-nuclear-deal-could-make-this-energy-stock-the-next-big-winner",
           "published": 1798720203,
           "sentiment": 0.733
-        },
-        {
-          "title": "Latest News In Energy Transition - Powering The Future: $566M Cormorant Energy Storage Project",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html",
-          "published": 1798717021,
-          "sentiment": 0.494
         }
       ],
-      "news_sentiment": 0.198,
+      "news_sentiment": 0.099,
       "markets": [
         "sp500"
       ],
@@ -1037,6 +1037,20 @@
       "vol_1m": 60996100,
       "news": [
         {
+          "title": "\u201cSingle Best Long Idea\u201d for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/single-best-long-idea-for-2027-bloom-energy-ripped-137-in-2026-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-8c4g49h9",
+          "published": 1798810640,
+          "sentiment": 0.743
+        },
+        {
+          "title": "Where Does Your Electric Bill Go?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/d/articles/631690/where-does-your-electric-bill-go/2027-01-01",
+          "published": 1798809055,
+          "sentiment": 0.0
+        },
+        {
           "title": "Here's Why GE Vernova (GEV) Fell More Than Broader Market",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/heres-why-ge-vernova-gev-220004062.html",
@@ -1056,23 +1070,9 @@
           "url": "https://finance.yahoo.com/energy/articles/latest-news-energy-transition-powering-113701598.html",
           "published": 1798717021,
           "sentiment": 0.494
-        },
-        {
-          "title": "Wall Street Wrap: Analysts Back SPCX, SHOP and ANT\u2013 GEV, PANW, PEP Draw Downgrades",
-          "publisher": "Stocktwits",
-          "url": "https://stocktwits.com/news-articles/markets/equity/wall-street-wrap-analysts-back-spcx-shop-and-ant-gev-panw-pep-draw-downgrades/cN3G6h1RaXr",
-          "published": 1798704128,
-          "sentiment": 0.0
-        },
-        {
-          "title": "\u201cIf Things Are So Tight,\u201d Why Write Down $3.7 Billion of Power Equipment? SoftBank\u2019s Move Questioned",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/if-things-are-so-tight-why-write-down-3-7-billion-of-power-equipment-softbanks-move-questioned?ref=yahoofinance&tlnk=yf-261231-5cq6pffq",
-          "published": 1798683172,
-          "sentiment": -0.103
         }
       ],
-      "news_sentiment": 0.18,
+      "news_sentiment": 0.35,
       "markets": [
         "sp500"
       ],
@@ -1746,6 +1746,13 @@
       "vol_1m": 51415100,
       "news": [
         {
+          "title": "Where Does Your Electric Bill Go?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/d/articles/631690/where-does-your-electric-bill-go/2027-01-01",
+          "published": 1798809055,
+          "sentiment": 0.0
+        },
+        {
           "title": "Eaton (ETN) Registers a Bigger Fall Than the Market: Important Facts to Note",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-etn-registers-bigger-fall-214505752.html",
@@ -1772,16 +1779,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/eaton-corporation-plc-etn-trending-130003307.html",
           "published": 1798722003,
           "sentiment": 0.0
-        },
-        {
-          "title": "3 AI Infrastructure Stocks for Rising Data Center Power Demand",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/3-ai-infrastructure-stocks-rising-011015067.html",
-          "published": 1798679415,
-          "sentiment": -0.128
         }
       ],
-      "news_sentiment": 0.015,
+      "news_sentiment": 0.04,
       "markets": [
         "sp500"
       ],
@@ -2144,42 +2144,42 @@
       "vol_1m": 631320600,
       "news": [
         {
-          "title": "Broadcom, Marvell or Google? Michael Burry Picks a Winner on Nvidia\u2019s Fall",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/technology/ai/articles/broadcom-marvell-google-michael-burry-023005191.html",
-          "published": 1798770605,
-          "sentiment": 0.586
-        },
-        {
-          "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
-          "publisher": "Barchart",
-          "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027",
-          "published": 1798763403,
-          "sentiment": 0.34
-        },
-        {
-          "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8",
-          "published": 1798762824,
-          "sentiment": 0.586
-        },
-        {
-          "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
+          "title": "Why SentinelOne Stock Jumped This Week",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
-          "published": 1798761901,
-          "sentiment": -0.153
+          "url": "https://www.fool.com/coverage/market-movers/2027/01/01/why-sentinelone-stock-jumped-this-week/",
+          "published": 1798817424,
+          "sentiment": 0.0
         },
         {
-          "title": "Bill Ackman Warns of \u201ca Massive Global Cyber Security Problem.\u201d That\u2019s Great News for Palo Alto",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/bill-ackman-warns-of-a-massive-global-cyber-security-problem-thats-great-news-for-palo-alto?ref=yahoofinance&tlnk=yf-261231-mgrj722c",
-          "published": 1798757986,
-          "sentiment": 0.727
+          "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/",
+          "published": 1798812757,
+          "sentiment": 0.178
+        },
+        {
+          "title": "How Should Your Child Empty A $2 Million IRA?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/vti/articles/638528/leaving-a-2-million-ira-in-the-vti-fund-should-your-child-withdraw-yearly-or-wait/2027-01-01",
+          "published": 1798810305,
+          "sentiment": -0.202
+        },
+        {
+          "title": "Is Your Advisor Losing You Money, Or The Market?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/voo/articles/640859/is-your-advisor-losing-you-money-or-the-market/2026-12-31",
+          "published": 1798810305,
+          "sentiment": -0.382
+        },
+        {
+          "title": "How Long Does $2 Million Last If AI Crashes?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/spy/articles/638777/2-million-in-retirement-if-ai-crashes-and-prices-keep-rising-how-long-does-it-last/2027-01-01",
+          "published": 1798808428,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.417,
+      "news_sentiment": -0.081,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2227,42 +2227,42 @@
       "vol_1m": 507609100,
       "news": [
         {
-          "title": "This Mag 7 Dividend Stock Whipsawed in 2026. How to Play It in 2027.",
-          "publisher": "Barchart",
-          "url": "https://www.barchart.com/story/news/9500241/this-mag-7-dividend-stock-whipsawed-in-2026-how-to-play-it-in-2027",
-          "published": 1798763403,
-          "sentiment": 0.34
-        },
-        {
-          "title": "Microsoft (MSFT) Declines More Than Market: Some Information for Investors",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/microsoft-msft-declines-more-market-214503765.html",
-          "published": 1798753503,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Opinion: \u201cThe Next Bailout\u201d Will Be for Altman, Huang and Nadella, per Scott Galloway. Nvidia and Microsoft Holders Should Worry",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/opinion-the-next-bailout-will-be-for-altman-huang-and-nadella-per-scott-galloway-nvidia-and-microsoft-holders-should-worry?ref=yahoofinance&tlnk=yf-261231-pg2xf73c",
-          "published": 1798751234,
-          "sentiment": -0.44
-        },
-        {
-          "title": "IonQ\u2019s Index Inclusion Is Not Why I\u2019m Bullish on the Stock",
-          "publisher": "TipRanks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/ionq-index-inclusion-not-why-200718128.html",
-          "published": 1798747638,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
+          "title": "A Congressman on the Panel Investigating Nvidia Just Sold Nvidia Stock",
           "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/",
-          "published": 1798746817,
-          "sentiment": 0.296
+          "url": "https://247wallst.com/investing/2027/01/01/a-congressman-on-the-panel-investigating-nvidia-just-sold-nvidia-stock/",
+          "published": 1798813367,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/",
+          "published": 1798812757,
+          "sentiment": 0.178
+        },
+        {
+          "title": "Snowflake vs. Microsoft: 45% Data Growth vs. a $457B CapEx Hangover\u2014The \u201cSafe\u201d Giant Might Crack First",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/snowflake-vs-microsoft-45-data-growth-vs-a-457b-capex-hangover-the-safe-giant-might-crack-first/",
+          "published": 1798811134,
+          "sentiment": 0.382
+        },
+        {
+          "title": "Is Your Advisor Losing You Money, Or The Market?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/voo/articles/640859/is-your-advisor-losing-you-money-or-the-market/2026-12-31",
+          "published": 1798810305,
+          "sentiment": -0.382
+        },
+        {
+          "title": "How Should Your Child Empty A $2 Million IRA?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/vti/articles/638528/leaving-a-2-million-ira-in-the-vti-fund-should-your-child-withdraw-yearly-or-wait/2027-01-01",
+          "published": 1798810305,
+          "sentiment": -0.202
         }
       ],
-      "news_sentiment": 0.039,
+      "news_sentiment": -0.005,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2310,42 +2310,42 @@
       "vol_1m": 762824300,
       "news": [
         {
-          "title": "Amazon.com (AMZN) Starts Delivery Robot Trials In Austin",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/technology/ai/articles/amazon-com-amzn-starts-delivery-001018241.html",
-          "published": 1798762218,
-          "sentiment": 0.0
+          "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/",
+          "published": 1798812757,
+          "sentiment": 0.178
         },
         {
-          "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
-          "published": 1798758811,
-          "sentiment": 0.382
+          "title": "Anthropic Shared Private Chat Titles. Should You Sell?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/ant/articles/640941/anthropic-shared-private-chat-titles-should-you-sell/2027-01-01",
+          "published": 1798809055,
+          "sentiment": 0.34
         },
         {
-          "title": "3 Tech Giants to Buy in January and Hold for 20 Years",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/3-tech-giants-to-buy-in-january-and-hold-for-20-years/",
-          "published": 1798756562,
-          "sentiment": 0.0
+          "title": "Grand Theft Auto VI Sales Won't Decide Take-Two Stock",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/ttwo/articles/640261/grand-theft-auto-vi-sales-won-t-decide-take-two-stock/2026-12-31",
+          "published": 1798808428,
+          "sentiment": 0.459
         },
         {
-          "title": "MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/31/mercadolibre-vs-shopify-which-stock-is-a-better-buy-for-2027/",
-          "published": 1798756562,
+          "title": "The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/the-better-anthropic-stock-does-the-longer-it-may-wait-for-the-sp-500/",
+          "published": 1798808320,
           "sentiment": 0.44
         },
         {
-          "title": "Anthropic's privacy problem just hit Wall Street",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
-          "published": 1798754849,
-          "sentiment": -0.402
+          "title": "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/",
+          "published": 1798807662,
+          "sentiment": 0.178
         }
       ],
-      "news_sentiment": 0.084,
+      "news_sentiment": 0.319,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2393,42 +2393,42 @@
       "vol_1m": 278510700,
       "news": [
         {
-          "title": "The 2027 AI trade: Buy intelligence, question infrastructure",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/the-2027-ai-trade-buy-intelligence-question-infrastructure-212812917.html",
-          "published": 1798752492,
-          "sentiment": 0.477
+          "title": "Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-was-the-only-hyperscaler-stock-to-beat-the-nasdaq-100-in-2026/",
+          "published": 1798812757,
+          "sentiment": 0.178
         },
         {
-          "title": "Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/corning-glw-undervalued-ai-data-231331540.html",
-          "published": 1798758811,
-          "sentiment": 0.382
+          "title": "AMD\u2019s 2027 Bull Case Starts at $466\u2014With Wall Street\u2019s Top Target Sitting Much Higher",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amds-2027-bull-case-starts-at-466-with-wall-streets-top-target-sitting-much-higher/",
+          "published": 1798807752,
+          "sentiment": 0.202
         },
         {
-          "title": "Anthropic's privacy problem just hit Wall Street",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/anthropics-privacy-problem-just-hit-wall-street-220729280.html",
-          "published": 1798754849,
-          "sentiment": -0.402
+          "title": "Amazon, Meta and Google Keep Ohio\u2019s Full Tax Break Into the 2050s",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/amazon-meta-and-google-keep-ohios-full-tax-break-into-the-2050s/",
+          "published": 1798807662,
+          "sentiment": 0.178
         },
         {
-          "title": "Bad Timing for Meta: Its AI Chief Says AI Will Beat Humans \u201cat Building Businesses\u201d Before Zuckerberg Testifies",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/bad-timing-for-meta-its-ai-chief-says-ai-will-beat-humans-at-building-businesses-before-zuckerberg-testifies?ref=yahoofinance&tlnk=yf-261231-m9cxr2m4",
-          "published": 1798752027,
-          "sentiment": -0.542
-        },
-        {
-          "title": "Netflix Stock At Half Off Was Never The Bottom",
+          "title": "Living On AOM? One Fall Took $200,000 Off $1M",
           "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/nflx/articles/640788/netflix-stock-at-half-off-was-never-the-bottom/2026-12-31",
-          "published": 1798744202,
+          "url": "https://www.trefis.com/stock/aom/articles/640860/living-on-aom-one-fall-took-200-000-off-1-million/2026-12-31",
+          "published": 1798807231,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Opinion: \u201cThree to Four Trillion\u201d Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-three-to-four-trillion-is-going-to-be-spent-on-ai-infrastructure-per-dan-ives-time-to-buy-nvidia?ref=yahoofinance&tlnk=yf-270101-wcw2rgx5",
+          "published": 1798807060,
           "sentiment": 0.0
         }
       ],
-      "news_sentiment": -0.017,
+      "news_sentiment": 0.112,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -2634,6 +2634,13 @@
       "vol_1m": 960259900,
       "news": [
         {
+          "title": "Galaxy Digital Is Down 14% in a Week. What Will It Take to Get GLXY Stock Back to $10?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/galaxy-digital-is-down-14-in-a-week-what-will-it-take-to-get-glxy-stock-back-to-10?ref=yahoofinance&tlnk=yf-270101-jjjmw2cq",
+          "published": 1798799676,
+          "sentiment": 0.0
+        },
+        {
           "title": "SpaceX Lost Anthropic\u2019s AI for Grok \u201cAfter Getting Caught.\u201d TeraWulf, Anthropic\u2019s $19 Billion Landlord, Could Win",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/spacex-lost-anthropics-ai-for-grok-after-getting-caught-terawulf-anthropics-19-billion-landlord-could-win?ref=yahoofinance&tlnk=yf-261231-53vjm5mj",
@@ -2659,13 +2666,6 @@
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/iren-is-down-12-in-a-month-what-will-it-take-to-get-iren-stock-back-to-14?ref=yahoofinance&tlnk=yf-261231-hr78r7fm",
           "published": 1798716071,
-          "sentiment": 0.0
-        },
-        {
-          "title": "VanEck Reveals 6 Stocks To Watch For 2027",
-          "publisher": "BeInCrypto",
-          "url": "https://beincrypto.com/6-stocks-vaneck-ai-bottleneck-2027/?utm_source=yahoo&utm_medium=syndication",
-          "published": 1798693200,
           "sentiment": 0.0
         }
       ],
@@ -2713,6 +2713,13 @@
       "vol_1m": 81205600,
       "news": [
         {
+          "title": "Galaxy Digital Is Down 14% in a Week. What Will It Take to Get GLXY Stock Back to $10?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/galaxy-digital-is-down-14-in-a-week-what-will-it-take-to-get-glxy-stock-back-to-10?ref=yahoofinance&tlnk=yf-270101-jjjmw2cq",
+          "published": 1798799676,
+          "sentiment": 0.0
+        },
+        {
           "title": "Why Applied Digital's Real Test Is In January",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/apld/articles/640806/why-applied-digital-s-real-test-is-in-january/2026-12-31",
@@ -2739,16 +2746,9 @@
           "url": "https://www.trefis.com/stock/cifr/articles/638960/cipher-digital-s-debt-is-the-risk-behind-its-leases/2026-12-28",
           "published": 1798465805,
           "sentiment": -0.557
-        },
-        {
-          "title": "Forget Anthropic: Hut 8 Has $10.7 Billion of River Bend Upside Riding on Its Reported Slowdown",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/forget-anthropic-hut-8-has-10-7-billion-of-river-bend-upside-riding-on-its-reported-slowdown?ref=yahoofinance&tlnk=yf-261228-4rv38jj4",
-          "published": 1798447153,
-          "sentiment": -0.226
         }
       ],
-      "news_sentiment": -0.069,
+      "news_sentiment": -0.023,
       "markets": [],
       "sector": "Technology",
       "industry": "Data Centers & Crypto Mining",
@@ -2791,6 +2791,13 @@
       "vol_1m": 587670400,
       "news": [
         {
+          "title": "An Nvidia Inspector Was \u201cPaid Off,\u201d a Lawsuit Claims. Super Micro Has More to Lose From It",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/an-nvidia-inspector-was-paid-off-a-lawsuit-claims-super-micro-has-more-to-lose-from-it?ref=yahoofinance&tlnk=yf-270101-j74rjw23",
+          "published": 1798794018,
+          "sentiment": 0.006
+        },
+        {
           "title": "Super Micro Computer (SMCI) Unveiled New AI Storage Hardware, Where Does Fair Value Sit?",
           "publisher": "Simply Wall St.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/super-micro-computer-smci-unveiled-180701153.html",
@@ -2817,16 +2824,9 @@
           "url": "https://247wallst.com/investing/2026/12/31/super-micro-lawsuit-claims-an-nvidia-inspector-was-paid-off-to-pass-data-centers/",
           "published": 1798723341,
           "sentiment": 0.459
-        },
-        {
-          "title": "Can HPE Sustain Its Operating Margin Expansion Through 2027?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/hpe-sustain-operating-margin-expansion-123600157.html",
-          "published": 1798720560,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.256,
+      "news_sentiment": 0.258,
       "markets": [
         "sp500"
       ],
@@ -2951,6 +2951,13 @@
       "vol_1m": 132556600,
       "news": [
         {
+          "title": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/coherent-is-betting-601-million-on-a-chinese-supplier-for-its-ai-lasers/",
+          "published": 1798816723,
+          "sentiment": 0.0
+        },
+        {
           "title": "Applied Optoelectronics Falls 4% as It Sets a Shareholder Vote to Raise Its Authorized Share Count, Extending a 31% Monthly Slide",
           "publisher": "24/7 Wall St.",
           "url": "https://247wallst.com/investing/2026/12/31/applied-optoelectronics-falls-4-as-it-sets-a-shareholder-vote-to-raise-its-authorized-share-count-extending-a-31-monthly-slide/",
@@ -2977,16 +2984,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/coherents-3-34b-inventory-build-174100713.html",
           "published": 1798652460,
           "sentiment": 0.382
-        },
-        {
-          "title": "Applied Optoelectronics Is Down 14% in 2026 While Corning Is Up 20%: Which Is the Better Buy?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/applied-optoelectronics-is-down-14-in-2026-while-corning-is-up-20-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261230-q8g72wq4",
-          "published": 1798651636,
-          "sentiment": 0.44
         }
       ],
-      "news_sentiment": 0.224,
+      "news_sentiment": 0.136,
       "markets": [
         "sp500"
       ],
@@ -3268,6 +3268,13 @@
       "vol_1m": 26257200,
       "news": [
         {
+          "title": "M/A-Com (MTSI) May Find a Bottom Soon, Here's Why You Should Buy the Stock Now",
+          "publisher": "Zacks",
+          "url": "https://finance.yahoo.com/markets/stocks/articles/m-com-mtsi-may-bottom-135502887.html",
+          "published": 1798811702,
+          "sentiment": 0.0
+        },
+        {
           "title": "Stifel Sees Major Upside in 2 Unlikely AI Winners",
           "publisher": "GuruFocus.com",
           "url": "https://finance.yahoo.com/technology/ai/articles/stifel-sees-major-upside-2-213041057.html",
@@ -3294,16 +3301,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/strong-buy-stocks-december-24th-091500693.html",
           "published": 1798103700,
           "sentiment": 0.511
-        },
-        {
-          "title": "Will Rising Laser Demand Accelerate Semtech's Photonics Growth?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/technology/articles/rising-laser-demand-accelerate-semtechs-134500184.html",
-          "published": 1798033500,
-          "sentiment": 0.273
         }
       ],
-      "news_sentiment": 0.395,
+      "news_sentiment": 0.34,
       "markets": [],
       "sector": "Technology",
       "industry": "Semiconductors",
@@ -3738,6 +3738,13 @@
       "vol_1m": 140390900,
       "news": [
         {
+          "title": "Coherent Is Betting $601 Million on a Chinese Supplier for Its AI Lasers",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/coherent-is-betting-601-million-on-a-chinese-supplier-for-its-ai-lasers/",
+          "published": 1798816723,
+          "sentiment": 0.0
+        },
+        {
           "title": "Is AXTI Stock's Fall A Bargain Or A Warning?",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/axti/articles/637892/is-axti-stock-s-fall-a-bargain-or-a-warning/2026-12-23",
@@ -3763,13 +3770,6 @@
           "publisher": "Stocktwits",
           "url": "https://stocktwits.com/news-articles/markets/equity/cohr-stock-plunges-as-chip-export-curbs-rattle-ai-infrastructure-trade-lite-axti-aaoi-also-fall/cNdhNzMRaI3",
           "published": 1797959984,
-          "sentiment": 0.0
-        },
-        {
-          "title": "China resumes gallium shipments to U.S. after more than three years",
-          "publisher": "Investing.com",
-          "url": "https://finance.yahoo.com/economy/policy/articles/china-resumes-gallium-shipments-u-100946926.html",
-          "published": 1797761386,
           "sentiment": 0.0
         }
       ],

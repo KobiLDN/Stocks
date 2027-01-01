@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01 07:39",
+  "updated": "2027-01-01 15:35",
   "fx_gbp_usd": 1.2667,
   "stocks": [
     {
@@ -33,6 +33,20 @@
       "vol_1m": 19666000,
       "news": [
         {
+          "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2027/01/01/heres-what-10000-split-across-lockheed-martin-rtx-and-northrop-grumman-could-be-worth-by-2035/",
+          "published": 1798813202,
+          "sentiment": 0.226
+        },
+        {
+          "title": "Lockheed Martin Stock: Should You Sell It Now?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/lmt/articles/640908/lockheed-martin-stock-should-you-sell-it-now/2026-12-31",
+          "published": 1798809919,
+          "sentiment": 0.0
+        },
+        {
           "title": "Musk: \u201cSpaceX Will Build a Civilization on the Moon.\u201d Critics Say SpaceX Is Why the US Is Losing. Who\u2019s Right?",
           "publisher": "TIKR",
           "url": "https://www.tikr.com/blog/musk-spacex-will-build-a-civilization-on-the-moon-critics-say-spacex-is-why-the-us-is-losing-whos-right?ref=yahoofinance&tlnk=yf-261231-wfjvjv6p",
@@ -52,23 +66,9 @@
           "url": "https://finance.yahoo.com/technology/articles/redwires-esa-selection-expand-orbit-113300041.html",
           "published": 1798716780,
           "sentiment": 0.318
-        },
-        {
-          "title": "Can RTX's $53M Expansion Scale Its Advanced Radar Production?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-53m-expansion-scale-advanced-113000417.html",
-          "published": 1798716600,
-          "sentiment": 0.25
-        },
-        {
-          "title": "Lockheed Martin (LMT) Stock Could Be A Bargain After Its 102% Run",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/lockheed-martin-lmt-stock-could-090741688.html",
-          "published": 1798708061,
-          "sentiment": 0.202
         }
       ],
-      "news_sentiment": 0.037,
+      "news_sentiment": -0.008,
       "markets": [
         "sp500"
       ],
@@ -113,6 +113,20 @@
       "vol_1m": 80682200,
       "news": [
         {
+          "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2027/01/01/heres-what-10000-split-across-lockheed-martin-rtx-and-northrop-grumman-could-be-worth-by-2035/",
+          "published": 1798813202,
+          "sentiment": 0.226
+        },
+        {
+          "title": "Lockheed Martin Stock: Should You Sell It Now?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/lmt/articles/640908/lockheed-martin-stock-should-you-sell-it-now/2026-12-31",
+          "published": 1798809919,
+          "sentiment": 0.0
+        },
+        {
           "title": "RTX Has Paid Dividends Since 1936 but L3Harris Offers Retirees a Higher Yield Today",
           "publisher": "24/7 Wall St.",
           "url": "https://247wallst.com/investing/2026/12/31/rtx-has-paid-dividends-since-1936-but-l3harris-offers-retirees-a-higher-yield-today/",
@@ -132,23 +146,9 @@
           "url": "https://stocktwits.com/news-articles/markets/equity/lockheed-led-the-big-defense-stocks-early-in-2026-did-it-hold-off-rtx-and-l3-harris/cN3be5ZRag3",
           "published": 1798723754,
           "sentiment": 0.0
-        },
-        {
-          "title": "Can RTX's $53M Expansion Scale Its Advanced Radar Production?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-53m-expansion-scale-advanced-113000417.html",
-          "published": 1798716600,
-          "sentiment": 0.25
-        },
-        {
-          "title": "Kratos Is Down 59% in 2026 While GE Aerospace Is Up 15%: Which Is the Better Buy?",
-          "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/kratos-is-down-59-in-2026-while-ge-aerospace-is-up-15-which-is-the-better-buy?ref=yahoofinance&tlnk=yf-261231-g4qjj592",
-          "published": 1798681223,
-          "sentiment": 0.44
         }
       ],
-      "news_sentiment": 0.164,
+      "news_sentiment": 0.071,
       "markets": [
         "sp500"
       ],
@@ -194,6 +194,20 @@
       "vol_1m": 14992100,
       "news": [
         {
+          "title": "Here's What $10,000 Split Across Lockheed Martin, RTX, and Northrop Grumman Could Be Worth by 2035",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2027/01/01/heres-what-10000-split-across-lockheed-martin-rtx-and-northrop-grumman-could-be-worth-by-2035/",
+          "published": 1798813202,
+          "sentiment": 0.226
+        },
+        {
+          "title": "Lockheed Martin Stock: Should You Sell It Now?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/lmt/articles/640908/lockheed-martin-stock-should-you-sell-it-now/2026-12-31",
+          "published": 1798809919,
+          "sentiment": 0.0
+        },
+        {
           "title": "How Raised 2026 Guidance At Northrop Grumman Stock Has Changed Its Investment Story",
           "publisher": "Simply Wall St.",
           "url": "https://finance.yahoo.com/markets/stocks/articles/raised-2026-guidance-northrop-grumman-121026883.html",
@@ -213,23 +227,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/rtxs-53m-expansion-scale-advanced-113000417.html",
           "published": 1798716600,
           "sentiment": 0.25
-        },
-        {
-          "title": "Northrop Grumman (NOC) Stock May Be Fairly Priced Following Lunar Base News",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-stock-may-110709106.html",
-          "published": 1798715229,
-          "sentiment": 0.0
-        },
-        {
-          "title": "Northrop Grumman (NOC) Just Put Itself Back In The Spotlight",
-          "publisher": "Simply Wall St.",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/northrop-grumman-noc-just-put-051016106.html",
-          "published": 1798693816,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.114,
+      "news_sentiment": 0.159,
       "markets": [
         "sp500"
       ],
@@ -514,6 +514,27 @@
       "vol_1m": 161567800,
       "news": [
         {
+          "title": "Why Are Investors Still Not Selling Archer Aviation Stock?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/achr/articles/640658/why-are-investors-still-not-selling-archer-aviation-stock/2026-12-31",
+          "published": 1798810305,
+          "sentiment": 0.0
+        },
+        {
+          "title": "If You'd Invested $10,000 in Boeing 10 Years Ago, Here's How Much You'd Have Today",
+          "publisher": "Motley Fool",
+          "url": "https://www.fool.com/investing/2027/01/01/if-youd-invested-10000-in-boeing-10-years-ago-heres-how-much-youd-have-today/",
+          "published": 1798808701,
+          "sentiment": 0.0
+        },
+        {
+          "title": "When Should You Buy Joby Aviation Stock?",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/joby/articles/640782/when-should-you-buy-joby-aviation-stock/2026-12-31",
+          "published": 1798807529,
+          "sentiment": 0.0
+        },
+        {
           "title": "Boeing (BA) Declines More Than Market: Some Information for Investors",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/boeing-ba-declines-more-market-214504270.html",
@@ -526,30 +547,9 @@
           "url": "https://www.barchart.com/story/news/9497700/achr-stock-alert-wisk-aero-is-laying-off-75-of-its-staff-after-archer-aviation-acquired-the-air-taxi-startup",
           "published": 1798744045,
           "sentiment": 0.296
-        },
-        {
-          "title": "Tesla\u2019s (TSLA) Global EV and Charging Infrastructure Supports Its Competitive Position",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/tesla-tsla-global-ev-charging-181104800.html",
-          "published": 1798740664,
-          "sentiment": 0.494
-        },
-        {
-          "title": "Fund Highlights Nvidia\u2019s (NVDA) Unappreciated Free Cash Flow Growth Potential",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/fund-highlights-nvidia-nvda-unappreciated-180716424.html",
-          "published": 1798740436,
-          "sentiment": 0.494
-        },
-        {
-          "title": "Meta Platforms\u2019 (META) New AI Agent Muse Is Reinforcing Investor Confidence in Its AI Strategy",
-          "publisher": "Insider Monkey",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/meta-platforms-meta-ai-agent-180220372.html",
-          "published": 1798740140,
-          "sentiment": 0.511
         }
       ],
-      "news_sentiment": 0.359,
+      "news_sentiment": 0.059,
       "markets": [
         "sp500"
       ],
@@ -569,18 +569,18 @@
       "company_name": "BAE Systems",
       "category": "uk-european",
       "exchange": "LSE",
-      "price_gbp": 21.65,
-      "price_usd": 27.42,
-      "change_1d": 0.05,
-      "change_1w": 0.28,
-      "change_1m": 12.47,
-      "change_ytd": 26.34,
-      "return_1yr": 26,
+      "price_gbp": 21.75,
+      "price_usd": 27.55,
+      "change_1d": 0.46,
+      "change_1w": 0.55,
+      "change_1m": 11.54,
+      "change_ytd": 26.92,
+      "return_1yr": 27,
       "low_gbp": 15.29,
       "low_usd": 19.37,
       "high_gbp": 23.6,
       "high_usd": 29.89,
-      "bar_pct": 77,
+      "bar_pct": 78,
       "market_cap_gbp_b": 63.513,
       "market_cap_usd_b": 80.451,
       "beta": -0.023,
@@ -590,9 +590,9 @@
       "short_pct": null,
       "analyst": "buy",
       "analyst_score": 2.4,
-      "vol_1d": 1161833,
-      "vol_1w": 9570675,
-      "vol_1m": 99017530,
+      "vol_1d": 1632132,
+      "vol_1w": 8956085,
+      "vol_1m": 97728708,
       "news": [
         {
           "title": "Warship flooding was mistake not Russian sabotage, BAE admits",
@@ -642,25 +642,25 @@
       "t212": "yes",
       "isin": "GB0002634946",
       "currency": "GBp",
-      "price_as_of": "2026-12-30"
+      "price_as_of": "2026-12-31"
     },
     {
       "ticker": "RR.L",
       "company_name": "Rolls-Royce Holdings",
       "category": "uk-european",
       "exchange": "LSE",
-      "price_gbp": 14.97,
-      "price_usd": 18.96,
-      "change_1d": -0.37,
-      "change_1w": 0.15,
-      "change_1m": 13.34,
-      "change_ytd": 30.15,
-      "return_1yr": 30,
+      "price_gbp": 14.78,
+      "price_usd": 18.72,
+      "change_1d": -1.24,
+      "change_1w": -1.47,
+      "change_1m": 9.9,
+      "change_ytd": 28.53,
+      "return_1yr": 29,
       "low_gbp": 9.9,
       "low_usd": 12.54,
       "high_gbp": 15.86,
       "high_usd": 20.09,
-      "bar_pct": 85,
+      "bar_pct": 82,
       "market_cap_gbp_b": 120.258,
       "market_cap_usd_b": 152.329,
       "beta": 1.267,
@@ -670,9 +670,9 @@
       "short_pct": null,
       "analyst": "strong_buy",
       "analyst_score": 1.45,
-      "vol_1d": 11822627,
-      "vol_1w": 46249979,
-      "vol_1m": 307500164,
+      "vol_1d": 5336589,
+      "vol_1w": 43597750,
+      "vol_1m": 296515730,
       "news": [
         {
           "title": "FTSE 100 today: Stocks close higher as defense offsets retail slump",
@@ -723,7 +723,7 @@
       "t212": "yes",
       "isin": "GB00B63H8491",
       "currency": "GBp",
-      "price_as_of": "2026-12-30"
+      "price_as_of": "2026-12-31"
     },
     {
       "ticker": "QQ.L",
@@ -732,11 +732,11 @@
       "exchange": "LSE",
       "price_gbp": 5.46,
       "price_usd": 6.92,
-      "change_1d": -0.64,
-      "change_1w": 0.09,
-      "change_1m": 14.0,
+      "change_1d": 0.0,
+      "change_1w": 0.28,
+      "change_1m": 14.47,
       "change_ytd": 23.78,
-      "return_1yr": 23,
+      "return_1yr": 24,
       "low_gbp": 4.01,
       "low_usd": 5.08,
       "high_gbp": 5.76,
@@ -751,9 +751,9 @@
       "short_pct": null,
       "analyst": null,
       "analyst_score": null,
-      "vol_1d": 484275,
-      "vol_1w": 2967302,
-      "vol_1m": 25149394,
+      "vol_1d": 343958,
+      "vol_1w": 2556977,
+      "vol_1m": 23576837,
       "news": [
         {
           "title": "3 Defense Stocks Retail Investors Are Watching After New AI Chip Export Controls",
@@ -801,7 +801,7 @@
       "t212": "yes",
       "isin": "GB00B0WMWD03",
       "currency": "GBp",
-      "price_as_of": "2026-12-30"
+      "price_as_of": "2026-12-31"
     },
     {
       "ticker": "PLTR",
@@ -834,42 +834,42 @@
       "vol_1m": 370495700,
       "news": [
         {
+          "title": "The Nasdaq-100 Just Dumped CoreWeave And Smart Money Quietly Rotated Into Profitable AI Software Instead",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/the-nasdaq-100-just-dumped-coreweave-and-smart-money-quietly-rotated-into-profitable-ai-software-instead/",
+          "published": 1798810622,
+          "sentiment": 0.44
+        },
+        {
+          "title": "Salesforce's Sales Sped Up While Its Stock Sank",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/crm/articles/640684/salesforce-s-sales-sped-up-while-its-stock-sank/2026-12-31",
+          "published": 1798808132,
+          "sentiment": 0.0
+        },
+        {
+          "title": "Palantir Guided to 91% Revenue Growth, but Its Stock Is Up Just 18% in a Year. Time to Buy?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/palantir-guided-to-91-revenue-growth-but-its-stock-is-up-just-18-in-a-year-time-to-buy?ref=yahoofinance&tlnk=yf-270101-x58h38gr",
+          "published": 1798805267,
+          "sentiment": 0.202
+        },
+        {
+          "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What\u2019s the Catch?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh",
+          "published": 1798804044,
+          "sentiment": 0.0
+        },
+        {
           "title": "Palantir Stock at a Record High: Strong Business, Steep Price",
           "publisher": "Motley Fool",
           "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-at-a-record-high-strong-business-steep-price/",
           "published": 1798750059,
           "sentiment": 0.511
-        },
-        {
-          "title": "Palantir Stock Just Hit a Record High. Here's the Big Software Stock I Think Has an Easier 2027 Ahead.",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/palantir-stock-just-hit-a-record-high-here-s-the-big-software-stock-i-think-has-an-easier-2027-ahead/",
-          "published": 1798744021,
-          "sentiment": 0.421
-        },
-        {
-          "title": "Figma vs. Palantir Technologies: Which Tech Stock Is a Better Buy for 2027?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/coverage/better-buy/2026/12/31/figma-vs-palantir-technologies-which-tech-stock-is-a-better-buy-for-2027/",
-          "published": 1798734902,
-          "sentiment": 0.44
-        },
-        {
-          "title": "Palantir Stock Has Nearly Doubled From Its June Low. Time to Take Profits?",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/31/palantir-stock-has-nearly-doubled-from-its-june-low-time-to-take-profits/",
-          "published": 1798728177,
-          "sentiment": 0.202
-        },
-        {
-          "title": "Palantir stock closes at a record high, up 20% this year",
-          "publisher": "Yahoo Finance Video",
-          "url": "https://finance.yahoo.com/video/palantir-stock-closes-at-a-record-high-up-20-this-year-144127963.html",
-          "published": 1798728087,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.315,
+      "news_sentiment": 0.231,
       "markets": [
         "nasdaq100",
         "sp500"
@@ -916,6 +916,13 @@
       "vol_1m": 25525800,
       "news": [
         {
+          "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What\u2019s the Catch?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh",
+          "published": 1798804044,
+          "sentiment": 0.0
+        },
+        {
           "title": "Planet Labs Stock's Problem Is Cash, Not Growth",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/pl/articles/640655/planet-labs-stock-s-problem-is-cash-not-growth/2026-12-31",
@@ -942,16 +949,9 @@
           "url": "https://www.trefis.com/stock/pltr/articles/637499/what-just-happened-to-pltr-stock/2026-12-22",
           "published": 1797954616,
           "sentiment": 0.0
-        },
-        {
-          "title": "Can Archer's ZEE AI Improve Air Traffic Management in Abu Dhabi?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/technology/ai/articles/archers-zee-ai-improve-air-123800605.html",
-          "published": 1797943080,
-          "sentiment": 0.44
         }
       ],
-      "news_sentiment": -0.031,
+      "news_sentiment": -0.119,
       "markets": [
         "sp500"
       ],
@@ -1152,6 +1152,13 @@
       "vol_1m": 54924500,
       "news": [
         {
+          "title": "Palantir Crosses a $500 Billion Valuation as Its Biggest Pentagon Contract Surges. So What\u2019s the Catch?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/palantir-crosses-a-500-billion-valuation-as-its-biggest-pentagon-contract-surges-so-whats-the-catch?ref=yahoofinance&tlnk=yf-270101-9g5r7whh",
+          "published": 1798804044,
+          "sentiment": 0.0
+        },
+        {
           "title": "Accenture Stock Rallied. What Changed, And What Did Not?",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/acn/articles/640668/accenture-stock-rallied-what-changed-and-what-did-not/2026-12-31",
@@ -1178,16 +1185,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/booz-allen-hamilton-bah-stock-134005828.html",
           "published": 1798551605,
           "sentiment": 0.0
-        },
-        {
-          "title": "Accenture Says Currency Alone Lowered Its Profit Forecast",
-          "publisher": "Trefis",
-          "url": "https://www.trefis.com/stock/acn/articles/639053/accenture-says-currency-alone-lowered-its-profit-forecast/2026-12-28",
-          "published": 1798463426,
-          "sentiment": 0.103
         }
       ],
-      "news_sentiment": 0.021,
+      "news_sentiment": 0.0,
       "markets": [],
       "sector": "Industrials",
       "industry": "Consulting Services",
@@ -1544,42 +1544,42 @@
       "vol_1m": 2274159800,
       "news": [
         {
-          "title": "Is SpaceX Worth $2.1 Trillion? 1 Reason Why It Is.",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2027/01/01/is-spacex-worth-usd2-1-trillion-1-reason-why-it-is/",
-          "published": 1798788002,
-          "sentiment": 0.226
+          "title": "8 bold AI predictions for 2027",
+          "publisher": "Yahoo Finance Video",
+          "url": "https://finance.yahoo.com/video/8-bold-ai-predictions-2027-120000017.html",
+          "published": 1798804800,
+          "sentiment": 0.382
         },
         {
-          "title": "This Dirt Cheap $9 Space Stock Could Make You Filthy Rich",
+          "title": "Your Child Now Owns 2 Shares of SpaceX. Should You Buy More for Them?",
           "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/this-dirt-cheap-usd9-space-stock-could-make-you-filthy-rich/",
-          "published": 1798766402,
+          "url": "https://www.fool.com/investing/2027/01/01/your-child-now-owns-2-shares-of-spacex-should-you-buy-more-for-them/",
+          "published": 1798816802,
           "sentiment": 0.296
         },
         {
-          "title": "Elon Musk\u2019s Starlink Is Getting Too Big for Europe\u2019s Telecom Giants, Warns Ericsson CEO \u2014 Says SpaceX\u2019s Service Is Going to Have \u2018Enormous Scale\u2019",
-          "publisher": "Benzinga",
-          "url": "https://finance.yahoo.com/technology/articles/elon-musk-starlink-getting-too-003004334.html",
-          "published": 1798763404,
-          "sentiment": -0.103
+          "title": "Bloom Energy Soared 137% in 2026 as AI Data Centers Lined Up for Its Fuel Cells. Can BE Stock Hit $250 in 2027?",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/bloom-energy-soared-137-in-2026-as-ai-data-centers-lined-up-for-its-fuel-cells-can-be-stock-hit-250-in-2027/",
+          "published": 1798816038,
+          "sentiment": 0.273
         },
         {
-          "title": "Musk on Google\u2019s Gemini: \u201cWe Probably Need the 3.6T to Match Neon 2.\u201d That\u2019s a Win for Alphabet",
+          "title": "\u201cSingle Best Long Idea\u201d for 2027: Bloom Energy Ripped 137% in 2026. Is It Too Late to Buy?",
           "publisher": "TIKR",
-          "url": "https://www.tikr.com/blog/musk-on-googles-gemini-we-probably-need-the-3-6t-to-match-neon-2-thats-a-win-for-alphabet?ref=yahoofinance&tlnk=yf-261231-chm4p4m8",
-          "published": 1798762824,
-          "sentiment": 0.586
+          "url": "https://www.tikr.com/blog/single-best-long-idea-for-2027-bloom-energy-ripped-137-in-2026-is-it-too-late-to-buy?ref=yahoofinance&tlnk=yf-270101-8c4g49h9",
+          "published": 1798810640,
+          "sentiment": 0.743
         },
         {
-          "title": "SpaceX Is Reportedly Nvidia's Biggest Customer. Is That Good News or Bad News for SpaceX Stock?",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/spacex-is-reportedly-nvidias-biggest-customer-is-that-good-news-or-bad-news-for-spacex-stock/",
-          "published": 1798761901,
-          "sentiment": -0.153
+          "title": "SpaceX Is Selling Grok 5 at Half Price to Chase Claude and GPT",
+          "publisher": "24/7 Wall St.",
+          "url": "https://247wallst.com/investing/2027/01/01/spacex-is-selling-grok-5-at-half-price-to-chase-claude-and-gpt/",
+          "published": 1798809536,
+          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.17,
+      "news_sentiment": 0.339,
       "markets": [
         "nasdaq100"
       ],
@@ -1624,6 +1624,13 @@
       "vol_1m": 338212800,
       "news": [
         {
+          "title": "Trump\u2019s FCC Clears a Second Data Center in Space. SpaceX\u2019s 1 Million Modules Are Over 11x Starcloud\u2019s 88,000",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/trumps-fcc-clears-a-second-data-center-in-space-spacexs-1-million-modules-are-over-11x-starclouds-88000?ref=yahoofinance&tlnk=yf-270101-jrwj2wg3",
+          "published": 1798802321,
+          "sentiment": 0.077
+        },
+        {
           "title": "RKLB, LUNR: Cathie Wood Loads Up on One Space Stock, Trims the Other",
           "publisher": "TipRanks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/rklb-lunr-cathie-wood-loads-215101813.html",
@@ -1650,16 +1657,9 @@
           "url": "https://247wallst.com/investing/2026/12/31/a-65-year-old-who-bought-1000-ast-spacemobile-shares-at-8-just-watched-a-space-stock-selloff-send-it-down-4-heres-whats-left-of-his-16000-gain/",
           "published": 1798739767,
           "sentiment": 0.681
-        },
-        {
-          "title": "Beyond SpaceX. This Space Stock Is Building a Space Empire of Its Own.",
-          "publisher": "Motley Fool",
-          "url": "https://www.fool.com/investing/2026/12/31/beyond-spacex-this-space-stock-is-building-a-space-empire-of-its-own/",
-          "published": 1798734062,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.177,
+      "news_sentiment": 0.192,
       "markets": [
         "nasdaq100"
       ],
@@ -1704,6 +1704,13 @@
       "vol_1m": 261227800,
       "news": [
         {
+          "title": "Trump\u2019s FCC Clears a Second Data Center in Space. SpaceX\u2019s 1 Million Modules Are Over 11x Starcloud\u2019s 88,000",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/trumps-fcc-clears-a-second-data-center-in-space-spacexs-1-million-modules-are-over-11x-starclouds-88000?ref=yahoofinance&tlnk=yf-270101-jrwj2wg3",
+          "published": 1798802321,
+          "sentiment": 0.077
+        },
+        {
           "title": "Planet Labs Stock's Problem Is Cash, Not Growth",
           "publisher": "Trefis",
           "url": "https://www.trefis.com/stock/pl/articles/640655/planet-labs-stock-s-problem-is-cash-not-growth/2026-12-31",
@@ -1730,16 +1737,9 @@
           "url": "https://www.trefis.com/stock/rklb/articles/639810/rocket-lab-fell-nearly-two-thirds-and-still-isn-t-cheap/2026-12-29",
           "published": 1798580690,
           "sentiment": 0.0
-        },
-        {
-          "title": "Planet Labs' Q4 Revenue Outlook: Can Sales Growth Stay Above 30%?",
-          "publisher": "Zacks",
-          "url": "https://finance.yahoo.com/markets/stocks/articles/planet-labs-q4-revenue-outlook-123000005.html",
-          "published": 1798547400,
-          "sentiment": 0.382
         }
       ],
-      "news_sentiment": -0.09,
+      "news_sentiment": -0.151,
       "markets": [],
       "sector": "Industrials",
       "industry": "Aerospace & Defense",
@@ -1782,6 +1782,13 @@
       "vol_1m": 324939500,
       "news": [
         {
+          "title": "ASTS Stock Fell 66% Despite Carrier Deal As Debt Swelled",
+          "publisher": "Trefis",
+          "url": "https://www.trefis.com/stock/asts/articles/640675/what-matters-now-for-asts-stock/2026-12-31",
+          "published": 1798806763,
+          "sentiment": -0.361
+        },
+        {
           "title": "Cathie Wood Holds Rocket Lab in Three ARK Funds. Today It\u2019s Dropping 4% as Space Stocks Retreat, Leaving It Down 26% for 2026",
           "publisher": "24/7 Wall St.",
           "url": "https://247wallst.com/investing/2026/12/31/cathie-wood-holds-rocket-lab-in-three-ark-funds-today-its-dropping-4-as-space-stocks-retreat-leaving-it-down-26-for-2026/",
@@ -1808,16 +1815,9 @@
           "url": "https://247wallst.com/investing/2026/12/31/the-1-trillion-satellite-opportunity-behind-asts/",
           "published": 1798736682,
           "sentiment": 0.421
-        },
-        {
-          "title": "Rocket Lab Is Down 25% in 2026 as Investors Wait for Its First Neutron Launch. What Will It Take to Get RKLB Stock Back to $65?",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/31/rocket-lab-is-down-25-in-2026-as-investors-wait-for-its-first-neutron-launch-what-will-it-take-to-get-rklb-stock-back-to-65/",
-          "published": 1798732932,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.136,
+      "news_sentiment": 0.064,
       "markets": [],
       "sector": "Technology",
       "industry": "Communication Equipment",
@@ -2018,6 +2018,13 @@
       "vol_1m": 27751500,
       "news": [
         {
+          "title": "Opinion: Even at a 30x Exit Multiple, Axon\u2019s Fair Price Is \u201cOnly About $260 per Share.\u201d Time to Sell?",
+          "publisher": "TIKR",
+          "url": "https://www.tikr.com/blog/opinion-even-at-a-30x-exit-multiple-axons-fair-price-is-only-about-260-per-share-time-to-sell?ref=yahoofinance&tlnk=yf-270101-v49rgh65",
+          "published": 1798804376,
+          "sentiment": 0.318
+        },
+        {
           "title": "Axon Enterprise (AXON) Dips More Than Broader Market: What You Should Know",
           "publisher": "Zacks",
           "url": "https://finance.yahoo.com/markets/stocks/articles/axon-enterprise-axon-dips-more-220006366.html",
@@ -2044,16 +2051,9 @@
           "url": "https://finance.yahoo.com/markets/stocks/articles/investors-heavily-search-axon-enterprise-130005833.html",
           "published": 1798635605,
           "sentiment": 0.0
-        },
-        {
-          "title": "Taser Maker Axon Bets $1.1 Billion on Drone Maker Skydio",
-          "publisher": "24/7 Wall St.",
-          "url": "https://247wallst.com/investing/2026/12/30/taser-maker-axon-bets-1-1-billion-on-drone-maker-skydio/",
-          "published": 1798633704,
-          "sentiment": 0.0
         }
       ],
-      "news_sentiment": 0.088,
+      "news_sentiment": 0.152,
       "markets": [
         "nasdaq100",
         "sp500"
