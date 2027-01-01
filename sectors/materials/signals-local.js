@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,359 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "921e60f196d0",
-  "code_commit": "21f2955502e2",
+  "code_commit": "e3a3d7dff42c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "GLEN.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "GLEN.L surged 6.4% on Dec 31 after US copper tariff announcement and Jefferies named it a top 2027 pick; +20.86% YTD, P/E 16.18, analyst score 1.60 (buy).",
+      "drivers": [
+        "+20.86% YTD",
+        "P/E 16.18",
+        "analyst score 1.60",
+        "copper tariff catalyst"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.851
+    },
+    {
+      "rank": 2,
+      "ticker": "FCX",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "FCX surged +12.53% in 1D and +10% in 1W on copper tariff news; +11.88% YTD, P/E 23.66, strong momentum.",
+      "drivers": [
+        "+12.53% 1D",
+        "+10% 1W",
+        "copper tariff catalyst",
+        "P/E 23.66"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.849
+    },
+    {
+      "rank": 3,
+      "ticker": "RIO.L",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "RIO.L trades at 5.4x 2028 EBITDA, P/E 11.16, div yield 5.68%; UBS upgraded to buy citing attractive valuation after 30% decline.",
+      "drivers": [
+        "P/E 11.16",
+        "div yield 5.68%",
+        "UBS upgrade",
+        "low valuation"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 4,
+      "ticker": "ANTO.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "ANTO.L trades at 7x 2028 EBITDA vs 5-yr avg 9.5x; UBS upgraded to buy, sees 25% upside at spot copper; +4.24% 1M.",
+      "drivers": [
+        "7x 2028 EBITDA",
+        "UBS upgrade",
+        "+4.24% 1M",
+        "copper exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 5,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "MT.AS +48.86% YTD, +4.95% 1M, analyst score 1.57 (buy); strong steel demand and tariff tailwinds.",
+      "drivers": [
+        "+48.86% YTD",
+        "+4.95% 1M",
+        "analyst score 1.57",
+        "steel tariff catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 6,
+      "ticker": "CRDA.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "CRDA.L +52.71% YTD, +6.14% 1M, strong momentum in specialty chemicals; P/E 71.77 reflects growth premium.",
+      "drivers": [
+        "+52.71% YTD",
+        "+6.14% 1M",
+        "strong momentum",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 7,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "SY1.DE +47.76% YTD, +2.69% 1M, beta 0.567; consistent momentum in flavors & fragrances.",
+      "drivers": [
+        "+47.76% YTD",
+        "+2.69% 1M",
+        "beta 0.567",
+        "consistent momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 8,
+      "ticker": "GIVN.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "GIVN.SW +39.41% YTD, +4.33% 1M, P/E 41.56; strong demand for specialty chemicals.",
+      "drivers": [
+        "+39.41% YTD",
+        "+4.33% 1M",
+        "P/E 41.56",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 9,
+      "ticker": "EDV.L",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "EDV.L P/E 13.2, div yield 4.04%, +3.05% 1M; gold miner with attractive valuation and yield.",
+      "drivers": [
+        "P/E 13.2",
+        "div yield 4.04%",
+        "+3.05% 1M",
+        "gold exposure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "NEM",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "NEM P/E 12.29, analyst score 1.60 (buy), +7.07% YTD; gold as safe-haven amid macro uncertainty.",
+      "drivers": [
+        "P/E 12.29",
+        "analyst score 1.60",
+        "+7.07% YTD",
+        "gold safe-haven"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.505
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "AI.PA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 30.71,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 30.71 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 30.71 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "CF",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 45.05,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 45.05 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 45.05 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "NUE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 69.71,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 69.71 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 69.71 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "STLD",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 32.5,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 32.5 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 32.5 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SIKA.SW",
+      "signal": "strong_buy",
+      "confidence": 0.962,
+      "ytd": 23.57,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.57 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.57 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BALL",
+      "signal": "strong_buy",
+      "confidence": 0.916,
+      "ytd": 22.43,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 22.43 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 22.43 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "PKG",
+      "signal": "buy",
+      "confidence": 0.851,
+      "ytd": 11.91,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 11.91 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 11.91 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "APD",
+      "signal": "strong_buy",
+      "confidence": 0.822,
+      "ytd": 20.14,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 20.14 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 20.14 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BAS.DE",
+      "signal": "strong_buy",
+      "confidence": 0.789,
+      "ytd": 19.33,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 19.33 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 19.33 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "LIN",
+      "signal": "strong_buy",
+      "confidence": 0.758,
+      "ytd": 18.57,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 18.57 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 18.57 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DOW",
+      "signal": "strong_buy",
+      "confidence": 0.738,
+      "ytd": 18.08,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 18.08 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 18.08 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "IFF",
+      "signal": "strong_buy",
+      "confidence": 0.693,
+      "ytd": 16.97,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 16.97 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 16.97 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BNR.DE",
+      "signal": "strong_buy",
+      "confidence": 0.642,
+      "ytd": 15.72,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.72 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.72 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ECL",
+      "signal": "strong_buy",
+      "confidence": 0.627,
+      "ytd": 15.35,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.35 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.35 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "LYB",
+      "signal": "strong_buy",
+      "confidence": 0.594,
+      "ytd": 14.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 14.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 14.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "PPG",
+      "signal": "strong_buy",
+      "confidence": 0.561,
+      "ytd": 13.75,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 13.75 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 13.75 \u2265 12.3% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "NUE",
@@ -178,179 +528,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CRH",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Strong buy consensus, deeply undervalued after -30% 1Y, P/E 16.7, recent weekly bounce +3.8%.",
-      "drivers": [
-        "Strong buy consensus",
-        "-30% 1Y deep value",
-        "P/E 16.7",
-        "Weekly bounce +3.8%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "GLEN.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Buy rating, +23% 1Y, P/E 14.2, M&A speculation and copper growth catalysts per web search.",
-      "drivers": [
-        "Buy rating",
-        "P/E 14.2",
-        "M&A catalyst",
-        "Copper growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "RIO.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Buy rating, cheap P/E 11.0, 5.74% yield, upgraded by UBS and J.P. Morgan.",
-      "drivers": [
-        "P/E 11.0",
-        "5.74% dividend yield",
-        "UBS/JPM upgrades",
-        "M&A speculation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "NEM",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Buy rating, low P/E 12.6, gold exposure, +9.3% 1M momentum.",
-      "drivers": [
-        "P/E 12.6",
-        "Gold exposure",
-        "+9.3% 1M",
-        "Low beta 0.58"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "EDV.L",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Buy rating, cheap P/E 13.6, 3.93% yield, +13.4% 1M momentum.",
-      "drivers": [
-        "P/E 13.6",
-        "3.93% dividend yield",
-        "+13.4% 1M",
-        "Gold miner"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "NUE",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong buy, +70% YTD, P/E 17.6, steel demand momentum but high beta 1.82.",
-      "drivers": [
-        "Strong buy",
-        "+70% YTD",
-        "P/E 17.6",
-        "Steel momentum"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "STLD",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Buy rating, +32% YTD, P/E 16.5, strong weekly momentum +8.8%.",
-      "drivers": [
-        "Buy rating",
-        "+32% YTD",
-        "P/E 16.5",
-        "Weekly +8.8%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "MT.AS",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy rating, J.P. Morgan highest conviction pick, +48% YTD, but high P/E 48.6.",
-      "drivers": [
-        "JPM conviction pick",
-        "+48% YTD",
-        "High beta 1.68",
-        "Steel"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SW",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Strong buy, 4.62% yield, packaging leader, but P/E 43.5.",
-      "drivers": [
-        "Strong buy",
-        "4.62% dividend yield",
-        "Packaging",
-        "Low beta 0.93"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong buy, +30% YTD, P/E 33.5, stable industrial gases.",
-      "drivers": [
-        "Strong buy",
-        "+30% YTD",
-        "P/E 33.5",
-        "Low beta 0.59"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
       "momentum_label": null,
       "momentum_score": null
     }

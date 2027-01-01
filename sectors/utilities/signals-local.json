@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,414 @@
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "1610732a1b2f",
-  "code_commit": "21f2955502e2",
+  "code_commit": "e3a3d7dff42c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Analyst strong_buy score 1.36, 1M +6.02%, P/E 18.25; signed 20-year Amazon PPA for 1,872 MW and joint nuclear study, analysts raised targets to $215.",
+      "drivers": [
+        "strong_buy consensus",
+        "20-year Amazon PPA",
+        "nuclear study with X-energy",
+        "1M momentum +6%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "YTD +43.34%, 1M +10.65%; completed corporate simplification, TSX buyback of 35.9M shares (10% float), S&P BBB+ rating, low short 0.71%.",
+      "drivers": [
+        "+43% YTD",
+        "corporate simplification",
+        "10% share buyback",
+        "BBB+ rating from S&P & Fitch"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 3,
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Analyst strong_buy score 1.5, 1M +13.48%, YTD +15.45%; independent power producer tied to data centre demand, high growth potential.",
+      "drivers": [
+        "strong_buy consensus",
+        "+13% 1M",
+        "data centre power play",
+        "high beta 1.49"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.631
+    },
+    {
+      "rank": 4,
+      "ticker": "DNNGY",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Highest analyst score 1.0 (strong_buy), YTD +16.03%, 1M +8.14%; global offshore wind leader benefitting from renewables build-out.",
+      "drivers": [
+        "#1 analyst consensus",
+        "+16% YTD",
+        "offshore wind leader",
+        "1M momentum +8%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.654
+    },
+    {
+      "rank": 5,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +24.59%, 1M +5.23%, P/E 16.1, div yield 5.11%, analyst buy score 1.53; strong gas utility and renewable exposure with attractive valuation.",
+      "drivers": [
+        "+25% YTD",
+        "low P/E 16.1",
+        "high dividend yield 5.1%",
+        "buy rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 6,
+      "ticker": "ENEL.MI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +19.43%, 1M +4.24%, div yield 4.86%, P/E 22.9, analyst buy; large cap European utility with strong renewable pipeline.",
+      "drivers": [
+        "+19% YTD",
+        "4.9% dividend yield",
+        "buy rating",
+        "large cap 105B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.793
+    },
+    {
+      "rank": 7,
+      "ticker": "XEL",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Analyst strong_buy score 1.43, YTD +9.64%, P/E 18.31, div yield 3.02%; regulated utility with clean energy transition strategy.",
+      "drivers": [
+        "strong_buy consensus",
+        "P/E 18.3",
+        "3% yield",
+        "regulated stability"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.689
+    },
+    {
+      "rank": 8,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD -23.91% but 1M +5.43%, analyst buy score 1.77, P/E 21.48; AI data centre power demand catalyst expected to drive rebound.",
+      "drivers": [
+        "AI data centre demand",
+        "analyst buy",
+        "1M momentum +5%",
+        "potential turnaround"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "D",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "YTD +16.65%, analyst buy score 2.5, div yield 4.07%, P/E 21.67; solid regulated multi-utility with attractive yield.",
+      "drivers": [
+        "+17% YTD",
+        "4.1% dividend yield",
+        "buy rating",
+        "regulated earnings"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.68
+    },
+    {
+      "rank": 10,
+      "ticker": "NRG",
+      "signal": "strong_buy",
+      "confidence": 0.55,
+      "rationale": "Analyst strong_buy score 1.47, 1M +3.29%, P/E 18.33; deep value after -33% YTD, potential turnaround in independent power space.",
+      "drivers": [
+        "strong_buy consensus",
+        "deep value post -33%",
+        "P/E 18.3",
+        "1M positive"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "IBE.MC",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 33.4,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 33.4 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 33.4 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "RWE.DE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 36.54,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 36.54 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 36.54 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "UU.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 26.6,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 26.6 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 26.6 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EOAN.DE",
+      "signal": "strong_buy",
+      "confidence": 0.974,
+      "ytd": 23.86,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.86 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.86 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SSE.L",
+      "signal": "strong_buy",
+      "confidence": 0.968,
+      "ytd": 23.71,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.71 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.71 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DUK",
+      "signal": "buy",
+      "confidence": 0.872,
+      "ytd": 12.21,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.21 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 12.21 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "ED",
+      "signal": "strong_buy",
+      "confidence": 0.831,
+      "ytd": 20.36,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 20.36 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 20.36 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "AWK",
+      "signal": "strong_buy",
+      "confidence": 0.776,
+      "ytd": 19.02,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 19.02 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 19.02 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "NG.L",
+      "signal": "buy",
+      "confidence": 0.773,
+      "ytd": 10.82,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.82 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.82 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "AEP",
+      "signal": "buy",
+      "confidence": 0.76,
+      "ytd": 10.64,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.64 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.64 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "LNT",
+      "signal": "buy",
+      "confidence": 0.749,
+      "ytd": 10.48,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.48 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.48 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "AEE",
+      "signal": "buy",
+      "confidence": 0.747,
+      "ytd": 10.46,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.46 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.46 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "EVRG",
+      "signal": "strong_buy",
+      "confidence": 0.726,
+      "ytd": 17.78,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 17.78 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 17.78 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "AES",
+      "signal": "buy",
+      "confidence": 0.715,
+      "ytd": 10.01,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.01 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.01 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "SO",
+      "signal": "buy",
+      "confidence": 0.695,
+      "ytd": 9.73,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 9.73 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 9.73 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "ETR",
+      "signal": "strong_buy",
+      "confidence": 0.648,
+      "ytd": 15.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.87 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.87 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "PNW",
+      "signal": "strong_buy",
+      "confidence": 0.607,
+      "ytd": 14.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 14.87 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 14.87 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SVT.L",
+      "signal": "strong_buy",
+      "confidence": 0.583,
+      "ytd": 14.28,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 14.28 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 14.28 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "WEC",
+      "signal": "strong_buy",
+      "confidence": 0.562,
+      "ytd": 13.77,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 13.77 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 13.77 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DTE",
+      "signal": "buy",
+      "confidence": 0.547,
+      "ytd": 7.66,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 7.66 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 7.66 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "EIX",
+      "signal": "strong_buy",
+      "confidence": 0.516,
+      "ytd": 12.63,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.63 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 12.63 \u2265 12.3% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "VST",
@@ -175,179 +580,6 @@
         "dividend yield 4.5%",
         "corporate simplification catalyst",
         "no analyst consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "VST",
-      "signal": "strong_buy",
-      "confidence": 0.9,
-      "rationale": "Vistra surged +23.4% in 1M and +9.94% in 1W after Amazon signed a 20-year nuclear PPA; trades at 20.1x P/E with strong_buy consensus (score 1.36).",
-      "drivers": [
-        "Amazon nuclear deal",
-        "strong_buy consensus",
-        "1M +23.4%",
-        "P/E 20.1"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "TLN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Talen Energy rallied +26.36% in 1M and +12.77% in 1W, YTD +17.2%, with strong_buy analyst score of 1.5.",
-      "drivers": [
-        "1M +26.36%",
-        "strong_buy consensus",
-        "YTD +17.2%",
-        "data center demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "NRG",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "NRG Energy gained +20.41% in 1M, P/E 19.13, and carries a strong_buy rating (score 1.47), benefiting from IPP tailwinds.",
-      "drivers": [
-        "1M +20.41%",
-        "strong_buy consensus",
-        "P/E 19.13",
-        "IPP tailwinds"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Constellation Energy rose +14.63% in 1M and +4.71% in 1W, with buy rating (score 1.77) and nuclear deals with Amazon/Google.",
-      "drivers": [
-        "nuclear PPA catalysts",
-        "1M +14.63%",
-        "buy consensus",
-        "P/E 22.56"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "DNNGY",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "\u00d8rsted has a perfect strong_buy score of 1.0, YTD +18.89%, and 1M +12.29%, driven by renewables build-out.",
-      "drivers": [
-        "strong_buy score 1.0",
-        "YTD +18.89%",
-        "1M +12.29%",
-        "renewables growth"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Engie offers a 5.07% dividend yield, P/E 16.33, YTD +24.73%, with buy rating (score 1.53) and strong value.",
-      "drivers": [
-        "dividend 5.07%",
-        "P/E 16.33",
-        "YTD +24.73%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Xcel Energy has a strong_buy rating (score 1.43), low beta 0.34, P/E 18.7, and steady YTD +11.13%.",
-      "drivers": [
-        "strong_buy consensus",
-        "beta 0.34",
-        "P/E 18.7",
-        "YTD +11.13%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "AEP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "American Electric Power trades at P/E 20.71, YTD +13.28%, with buy rating (score 1.87) and low beta 0.45.",
-      "drivers": [
-        "YTD +13.28%",
-        "buy consensus",
-        "P/E 20.71",
-        "low beta 0.45"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "ETR",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Entergy gained +18.28% YTD, P/E 24.42, buy rating (score 1.71), benefiting from regulated utility stability.",
-      "drivers": [
-        "YTD +18.28%",
-        "buy consensus",
-        "P/E 24.42",
-        "regulated utility"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "DUK",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Duke Energy has a low beta of 0.30, P/E 18.91, YTD +14.02%, and buy rating (score 2.17), offering defensive exposure.",
-      "drivers": [
-        "low beta 0.30",
-        "P/E 18.91",
-        "YTD +14.02%",
-        "buy consensus"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

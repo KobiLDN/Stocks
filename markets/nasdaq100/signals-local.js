@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,228 @@ window.SIGNALS_DATA = {
   "group_kind": "market",
   "note": "Picks from the 11 sector runs that are members of the Nasdaq-100; no separate AI run (too many stocks for one prompt).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "CSCO",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "CSCO has rallied +77.6% YTD and +32.1% in the last month, with a reasonable P/E of 35.7 and a 1.25% dividend yield, benefiting from AI-driven networking demand. According to [tipranks.com](https://www.tipranks.com/news/article/3-buy-rated-cybersecurity-stocks-trading-above-wall-street-price-targets-heading-into-2027), CSCO carries a Moderate Buy rating with upside potential.",
+      "drivers": [
+        "+77.6% YTD",
+        "P/E 35.7",
+        "1.25% dividend yield",
+        "AI networking catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "P/E 21.83, +2.87% 1M, +16.98% YTD, strong_buy consensus (score 1.32); broadline retail leader with solid fundamentals.",
+      "drivers": [
+        "strong_buy consensus",
+        "+16.98% YTD",
+        "P/E 21.83",
+        "+2.87% 1M"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.693,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 10
+    },
+    {
+      "rank": 3,
+      "ticker": "APP",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "AppLovin has strong analyst support ('strong_buy' consensus) and a +15.29% monthly gain, with catalysts including a $1.5B Criteo acquisition and $1.4B free cash flow, though high beta (2.212) and short interest (4.41%) add risk.",
+      "drivers": [
+        "strong_buy consensus",
+        "+15.29% 1M",
+        "$1.5B Criteo deal",
+        "high beta 2.212"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 4
+    },
+    {
+      "rank": 4,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "Meta Platforms has a 'strong_buy' consensus with a low P/E of 23.99 and +6.88% YTD, supported by strong advertising revenue and AI investments, though recent weekly weakness (-4.58%) is a minor concern.",
+      "drivers": [
+        "strong_buy consensus",
+        "P/E 23.99",
+        "+6.88% YTD",
+        "advertising strength"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 7
+    },
+    {
+      "rank": 5,
+      "ticker": "FTNT",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "FTNT skyrocketed +169.1% YTD and +46.9% in the last month, but analyst consensus is hold; P/E is 69.8. It was part of the cybersecurity rally mentioned in [investing.com](https://www.investing.com/news/stock-market-news/palo-altos-raised-sales-forecast-powers-cybersecurity-stock-rally-5038632).",
+      "drivers": [
+        "+169.1% YTD",
+        "+46.9% 1M",
+        "P/E 69.8",
+        "hold consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 6
+    },
+    {
+      "rank": 6,
+      "ticker": "MNST",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Monster Beverage has solid YTD (+14.39%) and 1M (+3.27%) returns, a 'buy' analyst consensus, and a low short interest of 3.93%, though its P/E of 39.86 is elevated.",
+      "drivers": [
+        "+14.4% YTD",
+        "+3.3% 1M",
+        "analyst consensus buy",
+        "short interest 3.93%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.587,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 6
+    },
+    {
+      "rank": 7,
+      "ticker": "XEL",
+      "signal": "strong_buy",
+      "confidence": 0.65,
+      "rationale": "Analyst strong_buy score 1.43, YTD +9.64%, P/E 18.31, div yield 3.02%; regulated utility with clean energy transition strategy.",
+      "drivers": [
+        "strong_buy consensus",
+        "P/E 18.3",
+        "3% yield",
+        "regulated stability"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.689,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 7
+    },
+    {
+      "rank": 8,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "-26% YTD but +20% 1M, P/E 136 high, but BofA maintains Buy; Dedrone delays are timing, federal demand solid.",
+      "drivers": [
+        "1M bounce",
+        "Analyst buy",
+        "Timing issue catalyst",
+        "Federal drone demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 7
+    },
+    {
+      "rank": 9,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "YTD -23.91% but 1M +5.43%, analyst buy score 1.77, P/E 21.48; AI data centre power demand catalyst expected to drive rebound.",
+      "drivers": [
+        "AI data centre demand",
+        "analyst buy",
+        "1M momentum +5%",
+        "potential turnaround"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 8
+    },
+    {
+      "rank": 10,
+      "ticker": "SHOP",
+      "signal": "buy",
+      "confidence": 0.55,
+      "rationale": "SHOP is up +6.9% YTD but +22.2% in the last month, with a buy consensus and P/E of 105.6, reflecting high growth expectations.",
+      "drivers": [
+        "+22.2% 1M",
+        "buy consensus",
+        "P/E 105.6"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 8
+    },
+    {
+      "rank": 11,
+      "ticker": "PANW",
+      "signal": "buy",
+      "confidence": 0.4,
+      "rationale": "PANW surged +179.1% YTD and +29.3% in the last month, with a buy consensus, but its P/E of 902 is extremely stretched. According to [finance.yahoo.com](https://finance.yahoo.com/markets/stocks/articles/palo-alto-stock-closes-above-123217742.html), the stock closed above $500 for the first time but valuation concerns persist.",
+      "drivers": [
+        "+179.1% YTD",
+        "+29.3% 1M",
+        "buy consensus",
+        "P/E 902"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "technology",
+      "from_group_name": "Technology",
+      "group_rank": 10
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AMZN",
@@ -278,307 +500,6 @@ window.SIGNALS_DATA = {
       "momentum_score": 1.0,
       "from_group": "health-care",
       "from_group_name": "Health Care",
-      "group_rank": 10
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "CSCO",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "CSCO is up 76% YTD, P/E 35, and raised its hyperscaler AI revenue forecast to $9B, with firewall orders rising 30%+ for a third straight quarter, signalling strong demand [investing.com]. Low short interest (1.7%) and a buy consensus support further upside.",
-      "drivers": [
-        "+76% YTD momentum",
-        "P/E 35 (reasonable)",
-        "AI revenue forecast $9B",
-        "Firewall orders +30%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 1
-    },
-    {
-      "rank": 2,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "META has strong momentum (+25% 1M, +12% YTD) with a P/E of 25.14 and a strong_buy consensus (an_score 1.4). KeyBanc lowered its target to $880 but maintained Overweight, citing AI cost headwinds offset by future monetization potential.",
-      "drivers": [
-        "+25% 1M momentum",
-        "strong_buy consensus",
-        "P/E 25.14",
-        "AI monetization upside"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 1
-    },
-    {
-      "rank": 3,
-      "ticker": "XEL",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Xcel Energy has a strong_buy rating (score 1.43), low beta 0.34, P/E 18.7, and steady YTD +11.13%.",
-      "drivers": [
-        "strong_buy consensus",
-        "beta 0.34",
-        "P/E 18.7",
-        "YTD +11.13%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 7
-    },
-    {
-      "rank": 4,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Strong momentum with +8.69% in 1M and +5.70% in 1W, backed by a strong_buy consensus (score 1.32) and solid P/E of 22.17, making it a top pick in broadline retail.",
-      "drivers": [
-        "+8.69% 1M return",
-        "strong_buy consensus",
-        "P/E 22.17"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 1
-    },
-    {
-      "rank": 5,
-      "ticker": "APP",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "APP surged +32.68% in 1M and +12.35% in 1W, backed by a strong_buy rating (an_score 1.5) and a cheap Criteo bid ($1.5B) adding 17K advertisers. Evercore raised target to $600.",
-      "drivers": [
-        "+32.68% 1M momentum",
-        "strong_buy consensus",
-        "Criteo acquisition catalyst",
-        "P/E 34.05"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 2
-    },
-    {
-      "rank": 6,
-      "ticker": "CEG",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Constellation Energy rose +14.63% in 1M and +4.71% in 1W, with buy rating (score 1.77) and nuclear deals with Amazon/Google.",
-      "drivers": [
-        "nuclear PPA catalysts",
-        "1M +14.63%",
-        "buy consensus",
-        "P/E 22.56"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 4
-    },
-    {
-      "rank": 7,
-      "ticker": "ADI",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "ADI has a strong_buy consensus (1.37), +34% YTD, P/E 35, and a 1.2% dividend yield. Its analog and mixed-signal chips are essential for AI infrastructure, with solid fundamentals and low beta of 1.3.",
-      "drivers": [
-        "Strong_buy consensus",
-        "+34% YTD",
-        "P/E 35",
-        "AI infrastructure exposure"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 6
-    },
-    {
-      "rank": 8,
-      "ticker": "AEP",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "American Electric Power trades at P/E 20.71, YTD +13.28%, with buy rating (score 1.87) and low beta 0.45.",
-      "drivers": [
-        "YTD +13.28%",
-        "buy consensus",
-        "P/E 20.71",
-        "low beta 0.45"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 8
-    },
-    {
-      "rank": 9,
-      "ticker": "MU",
-      "signal": "strong_buy",
-      "confidence": 0.79,
-      "rationale": "MU is up 167% YTD with a P/E of just 7 (very low) and a strong_buy consensus (1.43). Memory demand from AI and data centers is strong, and the low valuation offers upside despite high beta (2.5).",
-      "drivers": [
-        "+167% YTD",
-        "P/E 7 (undervalued)",
-        "Strong_buy consensus",
-        "AI memory demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.665,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 8
-    },
-    {
-      "rank": 10,
-      "ticker": "PANW",
-      "signal": "buy",
-      "confidence": 0.78,
-      "rationale": "PANW has surged 172% YTD and closed above $500 for the first time after raising its fiscal 2027 revenue guidance to $14.5B+, with 20+ brokerages raising price targets [investing.com]. Although P/E is 879, strong demand for AI-driven cybersecurity and a buy consensus support the rally.",
-      "drivers": [
-        "+172% YTD",
-        "Raised revenue guidance",
-        "20+ analyst PT hikes",
-        "AI cybersecurity demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.687,
-      "from_group": "technology",
-      "from_group_name": "Technology",
-      "group_rank": 2
-    },
-    {
-      "rank": 11,
-      "ticker": "DASH",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Strong_buy consensus (score 1.48) with +10.75% 1M and +4.35% 1W momentum, though P/E is elevated at 73.59 the analyst outlook is bullish on delivery demand.",
-      "drivers": [
-        "+10.75% 1M return",
-        "strong_buy consensus",
-        "delivery demand catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 3
-    },
-    {
-      "rank": 12,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +37.96% 1M recovery on public safety tech demand and TASER adoption; analyst consensus is buy with a score of 1.73, though P/E of 141.65 is elevated.",
-      "drivers": [
-        "+37.96% 1M recovery",
-        "buy analyst consensus",
-        "public safety tech demand",
-        "P/E 141.65 high but justified"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 4
-    },
-    {
-      "rank": 13,
-      "ticker": "MNST",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Good +16% YTD, +5.6% 1M, buy consensus, though P/E 40.5.",
-      "drivers": [
-        "+16% YTD",
-        "+5.6% 1-month",
-        "Buy consensus",
-        "Momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 5
-    },
-    {
-      "rank": 14,
-      "ticker": "SPCX",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Gained +23.32% in 1M on Starship progress and Starlink revenue growth; analyst consensus is buy with a score of 1.72, but P/E of 674.57 is extremely high and market cap is $2.1T.",
-      "drivers": [
-        "+23.32% 1M",
-        "buy analyst score 1.72",
-        "Starship & Starlink catalyst",
-        "P/E 674.57 extreme"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 9
-    },
-    {
-      "rank": 15,
-      "ticker": "RKLB",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Recovered +22.75% in 1M on launch contract wins and space systems growth; analyst consensus is buy with a score of 1.77, but beta of 3.157 and negative earnings add risk.",
-      "drivers": [
-        "+22.75% 1M",
-        "buy analyst score 1.77",
-        "launch contract wins",
-        "beta 3.157 high risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
       "group_rank": 10
     }
   ]

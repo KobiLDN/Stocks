@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,920 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "bfc424ff54cc",
-  "code_commit": "21f2955502e2",
+  "code_commit": "e3a3d7dff42c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "RR.L",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "+30% YTD, +13% 1M, P/E 41, analyst strong_buy; \u00a31.5bn buyback and UK submarine reactor contract provide live catalysts.",
+      "drivers": [
+        "Strong YTD return",
+        "Analyst strong_buy",
+        "Buyback programme",
+        "Defence contract win"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 2,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+28% YTD, +22% 1M, P/E 40, strong momentum in defence electronics with European budget tailwinds.",
+      "drivers": [
+        "High 1M momentum",
+        "Defence exposure",
+        "European budget boost",
+        "No analyst downgrade"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 3,
+      "ticker": "ENR.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+17% YTD, +15% 1M, P/E 32, analyst buy; grid and energy transition investments support order growth.",
+      "drivers": [
+        "Strong 1M momentum",
+        "Analyst buy",
+        "Energy transition theme",
+        "Grid infrastructure demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.683
+    },
+    {
+      "rank": 4,
+      "ticker": "DTG.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+35% YTD, +15% 1M, P/E 26, analyst buy; commercial vehicle demand and cost restructuring drive margins.",
+      "drivers": [
+        "High YTD return",
+        "Reasonable P/E",
+        "Analyst buy",
+        "Margin improvement"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 5,
+      "ticker": "MRO.L",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "+17% YTD, +39% 1M, P/E 53, analyst buy; aerospace restructuring and aftermarket recovery fuel sharp rebound.",
+      "drivers": [
+        "Exceptional 1M gain",
+        "Aerospace restructuring",
+        "Aftermarket recovery",
+        "Analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.705
+    },
+    {
+      "rank": 6,
+      "ticker": "AVAV",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "-47% YTD but +24% 1M, record $2.0B backlog (up 80% YoY), analyst buy; counter-drone demand intact.",
+      "drivers": [
+        "Record backlog",
+        "1M rebound",
+        "Counter-drone demand",
+        "Analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 7,
+      "ticker": "AXON",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "-26% YTD but +20% 1M, P/E 136 high, but BofA maintains Buy; Dedrone delays are timing, federal demand solid.",
+      "drivers": [
+        "1M bounce",
+        "Analyst buy",
+        "Timing issue catalyst",
+        "Federal drone demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 8,
+      "ticker": "BA.L",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+26% YTD, +12% 1M, P/E 32, analyst buy; UK defence spending uplift and strong order backlog support.",
+      "drivers": [
+        "Steady YTD gain",
+        "Defence budget tailwind",
+        "Analyst buy",
+        "Order backlog"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 9,
+      "ticker": "LMT",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+33% YTD, +5% 1M, P/E 22, analyst buy; F-35 and missile defence programmes underpin long-term revenue.",
+      "drivers": [
+        "Attractive P/E",
+        "Strong YTD",
+        "Analyst buy",
+        "Programme backlog"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 10,
+      "ticker": "DRS",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "+10% YTD, +6% 1M, P/E 27, analyst strong_buy; defence electronics and C5ISR demand provide steady growth.",
+      "drivers": [
+        "Analyst strong_buy",
+        "Reasonable P/E",
+        "Defence electronics",
+        "C5ISR demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.711
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "ADP",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 27.06,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 27.06 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 27.06 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BAH",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 34.2,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 34.2 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 34.2 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BBY.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 36.94,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 36.94 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 36.94 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 136.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 136.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 136.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BNZL.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 42.33,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 42.33 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 42.33 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BVI.PA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 25.08,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 25.08 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 25.08 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "CSX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 37.2,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 37.2 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 37.2 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DCC.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 39.99,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 39.99 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 39.99 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DD",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 26.64,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 26.64 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 26.64 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 33.62,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 33.62 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 33.62 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DHL.DE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 32.47,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 32.47 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 32.47 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DPLM.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 40.81,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 40.81 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 40.81 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EXPD",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 37.85,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 37.85 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 37.85 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "FAST",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 29.4,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 29.4 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 29.4 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "FDX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 34.06,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 34.06 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 34.06 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "G1A.DE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 27.36,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 27.36 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 27.36 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GNRC",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 72.76,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 72.76 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 72.76 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GWW",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 39.25,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 39.25 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 39.25 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "IEX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 28.57,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 28.57 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 28.57 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "IMI.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 25.1,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 25.1 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 25.1 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ITRK.L",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 28.21,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 28.21 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 28.21 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "NDSN",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 33.49,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 33.49 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 33.49 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 44.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 44.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 44.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "PWR",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 56.33,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 56.33 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 56.33 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SWK",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 35.5,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 35.5 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 35.5 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "UNP",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 27.32,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 27.32 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 27.32 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "URI",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 35.76,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 35.76 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 35.76 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "VIE.PA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 25.41,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 25.41 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 25.41 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "WAB",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 32.79,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 32.79 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 32.79 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "FIX",
+      "signal": "strong_buy",
+      "confidence": 0.976,
+      "ytd": 23.9,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.9 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.9 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "QQ.L",
+      "signal": "strong_buy",
+      "confidence": 0.971,
+      "ytd": 23.78,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.78 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.78 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "UPS",
+      "signal": "strong_buy",
+      "confidence": 0.907,
+      "ytd": 22.22,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 22.22 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 22.22 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GEV",
+      "signal": "strong_buy",
+      "confidence": 0.906,
+      "ytd": 22.19,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 22.19 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 22.19 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EMR",
+      "signal": "strong_buy",
+      "confidence": 0.895,
+      "ytd": 21.93,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 21.93 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 21.93 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SMIN.L",
+      "signal": "strong_buy",
+      "confidence": 0.893,
+      "ytd": 21.88,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 21.88 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 21.88 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "CTAS",
+      "signal": "strong_buy",
+      "confidence": 0.864,
+      "ytd": 21.18,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 21.18 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 21.18 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ABBN.SW",
+      "signal": "strong_buy",
+      "confidence": 0.851,
+      "ytd": 20.84,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 20.84 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 20.84 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GE",
+      "signal": "buy",
+      "confidence": 0.807,
+      "ytd": 11.3,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 11.3 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 11.3 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "MAS",
+      "signal": "strong_buy",
+      "confidence": 0.798,
+      "ytd": 19.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 19.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 19.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "WM",
+      "signal": "buy",
+      "confidence": 0.797,
+      "ytd": 11.16,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 11.16 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 11.16 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "RSG",
+      "signal": "strong_buy",
+      "confidence": 0.792,
+      "ytd": 19.41,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 19.41 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 19.41 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DAL",
+      "signal": "strong_buy",
+      "confidence": 0.776,
+      "ytd": 19.0,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 19.0 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 19.0 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MRCY",
+      "signal": "strong_buy",
+      "confidence": 0.749,
+      "ytd": 18.34,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 18.34 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 18.34 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MMM",
+      "signal": "strong_buy",
+      "confidence": 0.739,
+      "ytd": 18.11,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 18.11 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 18.11 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "LR.PA",
+      "signal": "buy",
+      "confidence": 0.729,
+      "ytd": 10.21,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.21 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.21 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "EME",
+      "signal": "buy",
+      "confidence": 0.724,
+      "ytd": 10.13,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 10.13 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 10.13 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "JCI",
+      "signal": "strong_buy",
+      "confidence": 0.711,
+      "ytd": 17.43,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 17.43 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 17.43 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "HWM",
+      "signal": "strong_buy",
+      "confidence": 0.696,
+      "ytd": 17.05,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 17.05 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 17.05 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "VLTO",
+      "signal": "strong_buy",
+      "confidence": 0.689,
+      "ytd": 16.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 16.87 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 16.87 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SPX.L",
+      "signal": "strong_buy",
+      "confidence": 0.66,
+      "ytd": 16.16,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 16.16 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 16.16 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "NSC",
+      "signal": "strong_buy",
+      "confidence": 0.653,
+      "ytd": 15.99,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.99 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.99 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "JBHT",
+      "signal": "strong_buy",
+      "confidence": 0.648,
+      "ytd": 15.88,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.88 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.88 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "J",
+      "signal": "buy",
+      "confidence": 0.634,
+      "ytd": 8.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 8.87 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 8.87 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "signal": "buy",
+      "confidence": 0.632,
+      "ytd": 8.85,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 8.85 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 8.85 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "AME",
+      "signal": "strong_buy",
+      "confidence": 0.622,
+      "ytd": 15.24,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.24 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.24 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GD",
+      "signal": "strong_buy",
+      "confidence": 0.619,
+      "ytd": 15.16,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.16 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.16 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "FTV",
+      "signal": "strong_buy",
+      "confidence": 0.618,
+      "ytd": 15.15,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.15 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.15 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "RTX",
+      "signal": "strong_buy",
+      "confidence": 0.608,
+      "ytd": 14.89,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 14.89 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 14.89 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ALLE",
+      "signal": "strong_buy",
+      "confidence": 0.605,
+      "ytd": 14.82,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 14.82 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 14.82 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ODFL",
+      "signal": "buy",
+      "confidence": 0.582,
+      "ytd": 8.15,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 8.15 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 8.15 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "SIE.DE",
+      "signal": "strong_buy",
+      "confidence": 0.566,
+      "ytd": 13.87,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 13.87 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 13.87 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "ITW",
+      "signal": "strong_buy",
+      "confidence": 0.553,
+      "ytd": 13.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 13.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 13.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EN.PA",
+      "signal": "strong_buy",
+      "confidence": 0.55,
+      "ytd": 13.48,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 13.48 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 13.48 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "FERG",
+      "signal": "buy",
+      "confidence": 0.546,
+      "ytd": 7.65,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 7.65 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 7.65 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "AIR.PA",
+      "signal": "buy",
+      "confidence": 0.541,
+      "ytd": 7.57,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 7.57 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 7.57 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "HON",
+      "signal": "strong_buy",
+      "confidence": 0.528,
+      "ytd": 12.93,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.93 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 12.93 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SAF.PA",
+      "signal": "strong_buy",
+      "confidence": 0.508,
+      "ytd": 12.45,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.45 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 12.45 \u2265 12.3% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "AVAV",
@@ -178,191 +1089,6 @@ window.SIGNALS_DATA = {
       ],
       "pre_momentum_label": "strong_buy",
       "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.559,
-      "ytd": 139.97,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 139.97 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 139.97 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "AVAV",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Record Q2 revenue of $549.5M (+16% YoY) and funded backlog of $2B (+80% YoY) drove a +51.44% 1M surge; analyst consensus is buy with a score of 1.64 and Barclays raised its target to $239 [tradingview.com](https://www.tradingview.com/news/tradingview:7f8add1596ae1:0-key-facts-aerovironment-posts-record-q2-revenue-ark-adds-shares-barclays-lifts-target/).",
-      "drivers": [
-        "+51.44% 1M momentum",
-        "record Q2 revenue $549.5M",
-        "funded backlog $2B +80%",
-        "analyst score 1.64 (buy)"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "MRO.L",
-      "signal": "buy",
-      "confidence": 0.8,
-      "rationale": "Massive +45.75% 1M momentum driven by aerospace restructuring and aftermarket strength; analyst consensus is buy with a score of 2.0 and P/E of 53.15 reflects growth expectations.",
-      "drivers": [
-        "+45.75% 1M momentum",
-        "buy analyst consensus",
-        "aerospace restructuring catalyst",
-        "P/E 53.15 growth priced in"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "RCAT",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "Surged +41.45% in 1M on Steyr Motors takeover reaching minimum acceptance threshold and U.S. Army xTech win; analyst consensus is strong_buy with a score of 1.43 [benzinga.com](https://www.benzinga.com/trading-ideas/movers/26/12/64408237/drone-stock-tracker-ondas-lands-counter-drone-mega-contract-and-more-sector-news).",
-      "drivers": [
-        "+41.45% 1M momentum",
-        "strong_buy analyst score 1.43",
-        "Steyr Motors takeover progress",
-        "U.S. Army xTech win"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "AXON",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +37.96% 1M recovery on public safety tech demand and TASER adoption; analyst consensus is buy with a score of 1.73, though P/E of 141.65 is elevated.",
-      "drivers": [
-        "+37.96% 1M recovery",
-        "buy analyst consensus",
-        "public safety tech demand",
-        "P/E 141.65 high but justified"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "BE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Exceptional +144.47% YTD and +35.81% 1M on fuel cell momentum and data center demand; analyst consensus is buy with a score of 2.18, but beta of 3.616 signals high risk.",
-      "drivers": [
-        "+144.47% YTD",
-        "+35.81% 1M",
-        "fuel cell & data center catalyst",
-        "beta 3.616 high risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.577
-    },
-    {
-      "rank": 6,
-      "ticker": "BAH",
-      "signal": "buy",
-      "confidence": 0.75,
-      "rationale": "Strong +30.84% YTD and +26.95% 1M on defense and intelligence contract wins; P/E of 16.64 is attractive and analyst consensus is hold (2.56) but momentum is compelling.",
-      "drivers": [
-        "+30.84% YTD",
-        "+26.95% 1M",
-        "P/E 16.64 attractive",
-        "defense contract wins"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "BWXT",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Gained +24.67% in 1M on nuclear propulsion and defense spending tailwinds; analyst consensus is buy with a score of 1.65 and P/E of 34.66 reflects growth.",
-      "drivers": [
-        "+24.67% 1M",
-        "buy analyst score 1.65",
-        "nuclear defense catalyst",
-        "P/E 34.66 growth"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "HO.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +23.79% 1M on defense electronics and cybersecurity demand; analyst consensus is buy with a score of 2.05 and P/E of 38.99 reflects premium valuation.",
-      "drivers": [
-        "+23.79% 1M",
-        "buy analyst consensus",
-        "defense electronics demand",
-        "P/E 38.99 premium"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "SPCX",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Gained +23.32% in 1M on Starship progress and Starlink revenue growth; analyst consensus is buy with a score of 1.72, but P/E of 674.57 is extremely high and market cap is $2.1T.",
-      "drivers": [
-        "+23.32% 1M",
-        "buy analyst score 1.72",
-        "Starship & Starlink catalyst",
-        "P/E 674.57 extreme"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RKLB",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Recovered +22.75% in 1M on launch contract wins and space systems growth; analyst consensus is buy with a score of 1.77, but beta of 3.157 and negative earnings add risk.",
-      "drivers": [
-        "+22.75% 1M",
-        "buy analyst score 1.77",
-        "launch contract wins",
-        "beta 3.157 high risk"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
       "momentum_label": null,
       "momentum_score": null
     }

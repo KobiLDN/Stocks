@@ -1,13 +1,418 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-30 08:02",
+  "updated": "2027-01-01 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
   "variant": "live-2",
   "prompt_version": "a6e04ed12f02",
-  "code_commit": "21f2955502e2",
+  "code_commit": "e3a3d7dff42c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "VST",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "VST gains 6.5% on Amazon 20-year nuclear PPA for 1,872 MW, strong_buy consensus with 16 buys, P/E 18.25, 1M +6.02%, news sentiment 0.198.",
+      "drivers": [
+        "Amazon 20-year nuclear PPA",
+        "Strong buy consensus 16 buys",
+        "P/E 18.25 attractive",
+        "1M momentum +6.02%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 2,
+      "ticker": "RR.",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "RR. has strong_buy consensus, P/E 41.06, 1M +13.34%, YTD +30%, news sentiment 0.414 positive.",
+      "drivers": [
+        "Strong buy analyst consensus",
+        "1M momentum +13.34%",
+        "Positive news sentiment 0.414",
+        "YTD +30%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 3,
+      "ticker": "AMT",
+      "signal": "strong_buy",
+      "confidence": 0.8,
+      "rationale": "AMT strong_buy, P/E 27.58, 1M +8.45%, YTD +16%, news sentiment 0.175, low beta 0.835, dividend 3.66%.",
+      "drivers": [
+        "Strong buy consensus",
+        "1M momentum +8.45%",
+        "Low beta 0.835",
+        "Dividend yield 3.66%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.652
+    },
+    {
+      "rank": 4,
+      "ticker": "BEP",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "BEP surged +6.92% on $35.9M share buyback (10% of float), YTD +43%, 1M +10.65%, news sentiment 0.142, dividend 4.25%.",
+      "drivers": [
+        "$35.9M share buyback authorized",
+        "1M momentum +10.65%",
+        "Dividend yield 4.25%",
+        "YTD +43%"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 5,
+      "ticker": "META",
+      "signal": "strong_buy",
+      "confidence": 0.75,
+      "rationale": "META strong_buy, P/E 23.99, 1M +8.60%, YTD +7%, news sentiment -0.017 but analyst support strong.",
+      "drivers": [
+        "Strong buy consensus",
+        "1M momentum +8.60%",
+        "P/E 23.99 reasonable",
+        "Hyperscaler AI exposure"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 6,
+      "ticker": "SMTC",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "SMTC strong_buy with best analyst score 1.22, P/E 40.69, YTD +44%, news sentiment 0.264.",
+      "drivers": [
+        "Top analyst score 1.22",
+        "YTD +44%",
+        "Positive news sentiment 0.264",
+        "Strong buy consensus"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 7,
+      "ticker": "KEYS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "KEYS buy, P/E 33.18, YTD +45%, 1M -1.76% but record orders signal strong FY27, news sentiment 0.343.",
+      "drivers": [
+        "Record orders signal strong FY27",
+        "YTD +45%",
+        "Positive news sentiment 0.343",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 8,
+      "ticker": "CEG",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "CEG buy, P/E 21.48, 1M +5.43%, catalyst from Brookfield's $3.4B private-market valuation read-through, news sentiment -0.246 but analyst support.",
+      "drivers": [
+        "Brookfield private-market read-through",
+        "P/E 21.48 attractive",
+        "1M momentum +5.43%",
+        "Buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 9,
+      "ticker": "BEPC",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "BEPC 1M +20.45%, 1W +3.97%, news sentiment 0.164, dividend 4.5%, benefits from BEP buyback and simplification.",
+      "drivers": [
+        "1M momentum +20.45%",
+        "Dividend yield 4.5%",
+        "Corporate simplification completed",
+        "Positive news sentiment 0.164"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null
+    },
+    {
+      "rank": 10,
+      "ticker": "P",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "P buy, 1M +22.00%, YTD +103%, news sentiment 0.294, riding South Korea's export boom, but P/E 158.16 high.",
+      "drivers": [
+        "1M momentum +22%",
+        "YTD +103%",
+        "Positive news sentiment 0.294",
+        "South Korea export boom"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "SNDK",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 182.32,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 182.32 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 182.32 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "WDC",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 101.2,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 101.2 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 101.2 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "285A",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 161.51,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 161.51 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 161.51 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MU",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 138.49,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 138.49 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 138.49 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "STX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 118.84,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 118.84 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 118.84 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 83.34,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 83.34 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 83.34 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "POWL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 44.55,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 44.55 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 44.55 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EQIX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 39.73,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 39.73 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 39.73 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DELL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 187.08,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 187.08 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 187.08 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "COHR",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 29.74,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 29.74 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 29.74 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "LITE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 64.26,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 64.26 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 64.26 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MTSI",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 32.08,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 32.08 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 32.08 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MXL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 146.59,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 146.59 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 146.59 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "VIAV",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 78.68,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 78.68 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 78.68 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "AXTI",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 87.46,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 87.46 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 87.46 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "GEV",
+      "signal": "strong_buy",
+      "confidence": 0.906,
+      "ytd": 22.19,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 22.19 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 22.19 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DLR",
+      "signal": "buy",
+      "confidence": 0.811,
+      "ytd": 11.35,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 11.35 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 11.35 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "AMZN",
+      "signal": "strong_buy",
+      "confidence": 0.693,
+      "ytd": 16.98,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 16.98 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 16.98 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "VRT",
+      "signal": "buy",
+      "confidence": 0.632,
+      "ytd": 8.85,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 8.85 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 8.85 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "TLN",
+      "signal": "strong_buy",
+      "confidence": 0.631,
+      "ytd": 15.45,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 15.45 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 15.45 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "HUT",
+      "signal": "strong_buy",
+      "confidence": 0.529,
+      "ytd": 12.95,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.95 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 12.95 \u2265 12.3% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "VST",
@@ -177,202 +582,6 @@ window.SIGNALS_DATA = {
       "post_momentum_label": "strong_buy",
       "momentum_label": "buy",
       "momentum_score": 0.598
-    }
-  ],
-  "momentum_picks": [
-    {
-      "ticker": "285A",
-      "signal": "buy",
-      "confidence": 0.645,
-      "ytd": 161.51,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 161.51 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 161.51 \u2265 125.2% B"
-      ]
-    },
-    {
-      "ticker": "MXL",
-      "signal": "buy",
-      "confidence": 0.634,
-      "ytd": 158.75,
-      "ret_1y": "",
-      "rationale": "Momentum screener: 158.75 YTD exceeds buy threshold.",
-      "drivers": [
-        "YTD 158.75 \u2265 125.2% B"
-      ]
-    }
-  ],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "DELL",
-      "signal": "buy",
-      "confidence": 0.9,
-      "rationale": "Dell has surged +196.8% YTD with a low P/E of 15.39, a 1M gain of +25.21%, and a record AI backlog backed by Jim Cramer.",
-      "drivers": [
-        "+196.8% YTD",
-        "P/E 15.39",
-        "1M +25.21%",
-        "record AI backlog"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.786
-    },
-    {
-      "rank": 2,
-      "ticker": "STX",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Seagate is up 15% in a week, trades at ~13x forward earnings (half its 5-year average), and analysts expect normalized EPS to more than double in FY2027 [tikr.com](https://www.tikr.com/blog/seagate-is-up-15-in-a-week-and-western-digital-is-up-12-take-profits-or-buy-more). With a 1M gain of +24.73% and positive news sentiment 0.211, it remains attractive.",
-      "drivers": [
-        "+24.73% 1M",
-        "13x forward P/E",
-        "EPS doubling expected",
-        "news sentiment 0.211"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "WDC",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Western Digital beat Q1 estimates with EPS $4.64 vs $4.11 consensus, revenue up 55.5% YoY, and has a consensus 'Moderate Buy' with average target $625.43 [americanbankingnews.com](https://www.americanbankingnews.com/2026/12/28/western-digital-corporation-wdc-what-are-brokerages-saying-about-this-stock.html). Its 1M gain is +31.40% and P/E is just 12.65.",
-      "drivers": [
-        "+31.40% 1M",
-        "P/E 12.65",
-        "earnings beat",
-        "consensus Moderate Buy"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "META",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Meta has a strong 1M gain of +25.03%, a reasonable P/E of 25.14, and a strong_buy analyst consensus with news sentiment 0.144.",
-      "drivers": [
-        "+25.03% 1M",
-        "P/E 25.14",
-        "strong_buy consensus",
-        "news sentiment 0.144"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "AMZN",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Amazon is up +18.80% YTD with a low P/E of 22.17, strong_buy consensus, and a 1W gain of +5.70%.",
-      "drivers": [
-        "+18.80% YTD",
-        "P/E 22.17",
-        "strong_buy consensus",
-        "1W +5.70%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "AMT",
-      "signal": "strong_buy",
-      "confidence": 0.75,
-      "rationale": "American Tower has a 1M gain of +11.74%, P/E of 28.77, strong_buy consensus, and positive news sentiment 0.076.",
-      "drivers": [
-        "+11.74% 1M",
-        "P/E 28.77",
-        "strong_buy consensus",
-        "news sentiment 0.076"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "SMCI",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Super Micro has a very low P/E of 5.84, a 1M gain of +22.37%, and the highest news sentiment in the universe at 0.474, despite a hold analyst rating.",
-      "drivers": [
-        "P/E 5.84",
-        "1M +22.37%",
-        "news sentiment 0.474",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 8,
-      "ticker": "LITE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Lumentum has a YTD return of +71.55%, a 1M gain of +29.81%, and positive news sentiment 0.326 with a buy analyst consensus.",
-      "drivers": [
-        "+71.55% YTD",
-        "1M +29.81%",
-        "news sentiment 0.326",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "COHR",
-      "signal": "strong_buy",
-      "confidence": 0.65,
-      "rationale": "Coherent has a 1M gain of +31.17%, strong_buy analyst consensus, and news sentiment 0.207, though its P/E of 53.29 is elevated.",
-      "drivers": [
-        "1M +31.17%",
-        "strong_buy consensus",
-        "news sentiment 0.207",
-        "AI optical demand"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "RR.",
-      "signal": "strong_buy",
-      "confidence": 0.7,
-      "rationale": "Rolls-Royce has a 1M gain of +15.17%, strong_buy consensus, and the highest news sentiment in the nuclear category at 0.414, with a P/E of 41.67.",
-      "drivers": [
-        "1M +15.17%",
-        "strong_buy consensus",
-        "news sentiment 0.414",
-        "defense & nuclear catalyst"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
     }
   ]
 };

@@ -1,5 +1,5 @@
 window.SIGNALS_DATA = {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "model": "deepseek/deepseek-v4-flash",
   "endpoint": "https://openrouter.ai/api/v1/chat/completions",
   "source": "openrouter",
@@ -8,9 +8,370 @@ window.SIGNALS_DATA = {
   "group_kind": "sector",
   "variant": "live-2",
   "prompt_version": "2262522702cf",
-  "code_commit": "21f2955502e2",
+  "code_commit": "e3a3d7dff42c",
   "input_version": "2026-11-11",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "SHEL.L",
+      "signal": "strong_buy",
+      "confidence": 0.85,
+      "rationale": "Shell's Q3 net profit nearly doubled to $10.81B, beating estimates, and it raised buybacks to $5B; YTD +41.89%, P/E 9.13, dividend yield 3.07%.",
+      "drivers": [
+        "+41.89% YTD",
+        "P/E 9.13",
+        "dividend yield 3.07%",
+        "strong buyback program"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 2,
+      "ticker": "VLO",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "Valero is up 3.2% on refinery tailwinds and geopolitical supply risk; YTD +136.84%, P/E 8.62, with strong refining margins and a large share repurchase authorization.",
+      "drivers": [
+        "+136.84% YTD",
+        "P/E 8.62",
+        "strong refining margins",
+        "share repurchase authorization"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 3,
+      "ticker": "PSX",
+      "signal": "buy",
+      "confidence": 0.78,
+      "rationale": "Phillips 66 has YTD +106.98%, P/E 8.35, and a 2.04% dividend yield, benefiting from record refining margins and strong sector momentum.",
+      "drivers": [
+        "+106.98% YTD",
+        "P/E 8.35",
+        "dividend yield 2.04%",
+        "record refining margins"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 4,
+      "ticker": "ENI.MI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Eni has YTD +65.78%, P/E 17.19, and a 4.46% dividend yield, with strong momentum and attractive shareholder returns.",
+      "drivers": [
+        "+65.78% YTD",
+        "P/E 17.19",
+        "dividend yield 4.46%",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 5,
+      "ticker": "TRGP",
+      "signal": "strong_buy",
+      "confidence": 0.73,
+      "rationale": "Targa Resources has YTD +71.91%, a strong_buy analyst consensus (score 1.26), and benefits from robust NGL demand and infrastructure expansion.",
+      "drivers": [
+        "+71.91% YTD",
+        "strong_buy consensus",
+        "analyst score 1.26",
+        "NGL demand"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 6,
+      "ticker": "WMB",
+      "signal": "strong_buy",
+      "confidence": 0.7,
+      "rationale": "Williams Companies has a strong_buy consensus (score 1.40), YTD +24.44%, and a 2.89% dividend yield, supported by stable natural gas transportation demand.",
+      "drivers": [
+        "strong_buy consensus",
+        "analyst score 1.40",
+        "YTD +24.44%",
+        "dividend yield 2.89%"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.998
+    },
+    {
+      "rank": 7,
+      "ticker": "OKE",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Oneok has YTD +32.78%, P/E 14.44, and a 4.6% dividend yield, with strong momentum in natural gas storage and transportation.",
+      "drivers": [
+        "YTD +32.78%",
+        "P/E 14.44",
+        "dividend yield 4.6%",
+        "natural gas infrastructure"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 8,
+      "ticker": "ITH.L",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Ithaca Energy has YTD +50.54%, a high dividend yield of 8.11%, and benefits from North Sea production and favorable oil prices.",
+      "drivers": [
+        "YTD +50.54%",
+        "dividend yield 8.11%",
+        "North Sea production",
+        "favorable oil prices"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 9,
+      "ticker": "BP.L",
+      "signal": "buy",
+      "confidence": 0.63,
+      "rationale": "BP has YTD +33.08%, P/E 13.87, and a 4.38% dividend yield, with a buy rating and potential upside from energy price tailwinds.",
+      "drivers": [
+        "YTD +33.08%",
+        "P/E 13.87",
+        "dividend yield 4.38%",
+        "buy rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    },
+    {
+      "rank": 10,
+      "ticker": "TTE.PA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "TotalEnergies has YTD +50.25%, P/E 9.23, and a 4.47% dividend yield, with strong Q3 profits and a $2.5B buyback plan.",
+      "drivers": [
+        "YTD +50.25%",
+        "P/E 9.23",
+        "dividend yield 4.47%",
+        "strong buyback plan"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0
+    }
+  ],
+  "momentum_picks": [
+    {
+      "ticker": "APA",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 79.31,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 79.31 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 79.31 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "BP",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 34.2,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 34.2 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 34.2 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "COP",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 53.22,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 53.22 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 53.22 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "CVX",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 46.8,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 46.8 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 46.8 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EOG",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 46.6,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 46.6 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 46.6 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "EQNR",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 75.08,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 75.08 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 75.08 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "KMI",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 25.97,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 25.97 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 25.97 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "MPC",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 136.48,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 136.48 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 136.48 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "OXY",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 31.7,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 31.7 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 31.7 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SHEL",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 39.9,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 39.9 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 39.9 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "TTE",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 34.33,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 34.33 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 34.33 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "XOM",
+      "signal": "strong_buy",
+      "confidence": 1.0,
+      "ytd": 39.66,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 39.66 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 39.66 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "SLB",
+      "signal": "strong_buy",
+      "confidence": 0.991,
+      "ytd": 24.28,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 24.28 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 24.28 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "DVN",
+      "signal": "strong_buy",
+      "confidence": 0.956,
+      "ytd": 23.42,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 23.42 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 23.42 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "HAL",
+      "signal": "buy",
+      "confidence": 0.873,
+      "ytd": 12.22,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 12.22 YTD exceeds buy threshold.",
+      "drivers": [
+        "YTD 12.22 \u2265 7.0% B"
+      ]
+    },
+    {
+      "ticker": "FANG",
+      "signal": "strong_buy",
+      "confidence": 0.767,
+      "ytd": 18.79,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 18.79 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 18.79 \u2265 12.3% SB"
+      ]
+    },
+    {
+      "ticker": "2222.SR",
+      "signal": "strong_buy",
+      "confidence": 0.653,
+      "ytd": 16.01,
+      "ret_1y": "",
+      "rationale": "Momentum screener: 16.01 YTD exceeds strong buy threshold.",
+      "drivers": [
+        "YTD 16.01 \u2265 12.3% SB"
+      ]
+    }
+  ],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "TRGP",
@@ -175,179 +536,6 @@ window.SIGNALS_DATA = {
         "8.09% dividend yield",
         "6.75% 1-month gain",
         "high yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "TRGP",
-      "signal": "strong_buy",
-      "confidence": 0.85,
-      "rationale": "Targa Resources has the best analyst score (1.26) in the sector, with a strong_buy consensus, +74.79% YTD, and strong 1M (+11.78%) and 1W (+5.89%) momentum.",
-      "drivers": [
-        "an_score 1.26 (strong_buy)",
-        "+74.79% YTD",
-        "+11.78% 1M",
-        "Permian NGL exposure"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 2,
-      "ticker": "WMB",
-      "signal": "strong_buy",
-      "confidence": 0.8,
-      "rationale": "Williams Companies has a strong_buy consensus (an_score 1.40), +28.14% YTD, +14.19% 1M momentum, and recent analyst price target upgrades to $92.",
-      "drivers": [
-        "an_score 1.40 (strong_buy)",
-        "+14.19% 1M",
-        "P/E 28.77",
-        "analyst upgrades to $92"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 3,
-      "ticker": "DVN",
-      "signal": "strong_buy",
-      "confidence": 0.78,
-      "rationale": "Devon Energy shows a strong_buy analyst consensus (an_score 1.38), +22.22% YTD, +9.30% 1W momentum, and a low P/E of 9.97.",
-      "drivers": [
-        "an_score 1.38 (strong_buy)",
-        "P/E 9.97",
-        "+9.30% 1W",
-        "dividend yield 2.94%"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 4,
-      "ticker": "OKE",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "ONEOK has a buy consensus, +35.53% YTD, +11.92% 1M momentum, and a P/E of 14.74 with a 4.51% dividend yield, though Wells Fargo recently downgraded on fading commodity tailwinds.",
-      "drivers": [
-        "+35.53% YTD",
-        "+11.92% 1M",
-        "P/E 14.74",
-        "dividend yield 4.51%"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 5,
-      "ticker": "KMI",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Kinder Morgan has a buy consensus, +28.57% YTD, +9.59% 1M momentum, and a 3.49% dividend yield, supported by stable midstream cash flows.",
-      "drivers": [
-        "+28.57% YTD",
-        "+9.59% 1M",
-        "dividend yield 3.49%",
-        "P/E 21.02"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 6,
-      "ticker": "PSX",
-      "signal": "buy",
-      "confidence": 0.68,
-      "rationale": "Phillips 66 has a buy consensus, +101.04% YTD, a low P/E of 8.11, and recent analyst upgrades (Evercore ISI raised target to $270, Goldman Sachs upgraded to Buy).",
-      "drivers": [
-        "+101.04% YTD",
-        "P/E 8.11",
-        "analyst upgrades to $270",
-        "beta 0.717"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 7,
-      "ticker": "VLO",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Valero Energy has a buy consensus, +128.69% YTD, +12.58% 1M momentum, and a low P/E of 8.31, though recent refinery flare events add operational risk.",
-      "drivers": [
-        "+128.69% YTD",
-        "+12.58% 1M",
-        "P/E 8.31",
-        "consensus target $396.99"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": "buy",
-      "momentum_score": 0.514
-    },
-    {
-      "rank": 8,
-      "ticker": "CCJ",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Cameco has a buy consensus (an_score 1.52), +13.44% 1M momentum, and recent leadership changes to support growth, though P/E is high at 102.5 and YTD is -25.86%.",
-      "drivers": [
-        "an_score 1.52 (buy)",
-        "+13.44% 1M",
-        "leadership changes",
-        "nuclear fuel demand"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 9,
-      "ticker": "TPL",
-      "signal": "buy",
-      "confidence": 0.55,
-      "rationale": "Texas Pacific Land has no analyst consensus but shows +11.30% 1M momentum and a low beta of 0.647, though P/E is elevated at 32.77 and short interest is 8.94%.",
-      "drivers": [
-        "+11.30% 1M",
-        "beta 0.647",
-        "low debt",
-        "royalty business model"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null
-    },
-    {
-      "rank": 10,
-      "ticker": "SHEL.L",
-      "signal": "buy",
-      "confidence": 0.5,
-      "rationale": "Shell plc (London listing) has +40.05% YTD, +8.00% 1M momentum, a low P/E of 8.92, and a 3.14% dividend yield, with no analyst score available.",
-      "drivers": [
-        "+40.05% YTD",
-        "+8.00% 1M",
-        "P/E 8.92",
-        "dividend yield 3.14%"
       ],
       "pre_momentum_label": "buy",
       "post_momentum_label": "buy",

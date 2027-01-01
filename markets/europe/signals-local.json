@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30 08:03",
+  "updated": "2027-01-01 08:02",
   "derived": true,
   "derived_from": [
     "communication-services",
@@ -20,6 +20,588 @@
   "group_kind": "market",
   "note": "The 11 sector runs' picks that are European (Euro Stoxx 50, DAX, CAC 40 or SMI); no Europe AI run of its own yet (it waits for the run review).",
   "picks": [
+    {
+      "rank": 1,
+      "ticker": "ARGX.BR",
+      "signal": "strong_buy",
+      "confidence": 0.95,
+      "rationale": "Argenx has +53% YTD, +21.27% 1M, and a strong buy consensus (an_score 1.53) after empasiprubart Phase 2 MMN data showed superiority over standard of care, with analysts calling it a 'slam dunk' and raising price targets to $1,291 [investors.com](https://www.investors.com/news/technology/argenx-stock-mmn-treatment/).",
+      "drivers": [
+        "+53% YTD",
+        "+21.27% 1M",
+        "strong_buy consensus",
+        "empasiprubart Phase 2 superiority"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 1
+    },
+    {
+      "rank": 2,
+      "ticker": "BMW.DE",
+      "signal": "strong_buy",
+      "confidence": 0.9,
+      "rationale": "P/E 6.21, +7.21% 1M, 7.01% dividend yield; JPMorgan and Barclays upgrades and buyback programme provide strong catalysts.",
+      "drivers": [
+        "P/E 6.21",
+        "+7.21% 1M",
+        "7.01% dividend yield",
+        "analyst upgrades"
+      ],
+      "pre_momentum_label": "strong_buy",
+      "post_momentum_label": "strong_buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 1
+    },
+    {
+      "rank": 3,
+      "ticker": "ORA.PA",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "Orange shows strong momentum with +27.26% YTD and +14.90% in the last month, a very low P/E of 4.27, and a high 4.34% dividend yield, supported by a 'buy' analyst consensus.",
+      "drivers": [
+        "+27.26% YTD",
+        "P/E 4.27",
+        "4.34% dividend yield",
+        "buy analyst consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 2
+    },
+    {
+      "rank": 4,
+      "ticker": "PRX.AS",
+      "signal": "buy",
+      "confidence": 0.85,
+      "rationale": "P/E 8.53, +9.88% 1M, analyst buy; H1 FY27 showed 12% adjusted EPS growth and US$5bn buyback.",
+      "drivers": [
+        "P/E 8.53",
+        "+9.88% 1M",
+        "adjusted EPS +12%",
+        "US$5bn buyback"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 2
+    },
+    {
+      "rank": 5,
+      "ticker": "GLE.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "GLE.PA: +10.48% 1M, P/E 8.64, \u20ac1.25B buyback 43% completed, analyst Buy target \u20ac88.75.",
+      "drivers": [
+        "10.5% 1M",
+        "P/E 8.6",
+        "\u20ac1.25B buyback",
+        "analyst Buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 2
+    },
+    {
+      "rank": 6,
+      "ticker": "HO.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+28% YTD, +22% 1M, P/E 40, strong momentum in defence electronics with European budget tailwinds.",
+      "drivers": [
+        "High 1M momentum",
+        "Defence exposure",
+        "European budget boost",
+        "No analyst downgrade"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 2
+    },
+    {
+      "rank": 7,
+      "ticker": "ENR.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+17% YTD, +15% 1M, P/E 32, analyst buy; grid and energy transition investments support order growth.",
+      "drivers": [
+        "Strong 1M momentum",
+        "Analyst buy",
+        "Energy transition theme",
+        "Grid infrastructure demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.683,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 3
+    },
+    {
+      "rank": 8,
+      "ticker": "UCG.MI",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "UCG.MI: +25.29% YTD, +9.39% 1M, P/E 11.09, 7.2% dividend yield, analyst Buy.",
+      "drivers": [
+        "25% YTD",
+        "9.4% 1M",
+        "P/E 11.1",
+        "7.2% dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 3
+    },
+    {
+      "rank": 9,
+      "ticker": "CS.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "CS.PA: +27.00% YTD, +7.30% 1M, P/E 13.21, 4.73% dividend, analyst Buy.",
+      "drivers": [
+        "27% YTD",
+        "7.3% 1M",
+        "P/E 13.2",
+        "analyst Buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 4
+    },
+    {
+      "rank": 10,
+      "ticker": "DTG.DE",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "+35% YTD, +15% 1M, P/E 26, analyst buy; commercial vehicle demand and cost restructuring drive margins.",
+      "drivers": [
+        "High YTD return",
+        "Reasonable P/E",
+        "Analyst buy",
+        "Margin improvement"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "industrials",
+      "from_group_name": "Industrials",
+      "group_rank": 4
+    },
+    {
+      "rank": 11,
+      "ticker": "ML.PA",
+      "signal": "buy",
+      "confidence": 0.8,
+      "rationale": "P/E 3.2, +5.59% 1M, +21.46% YTD, analyst buy; extremely low valuation.",
+      "drivers": [
+        "P/E 3.2",
+        "+5.59% 1M",
+        "+21.46% YTD",
+        "analyst buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.876,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 4
+    },
+    {
+      "rank": 12,
+      "ticker": "ENI.MI",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "Eni has YTD +65.78%, P/E 17.19, and a 4.46% dividend yield, with strong momentum and attractive shareholder returns.",
+      "drivers": [
+        "+65.78% YTD",
+        "P/E 17.19",
+        "dividend yield 4.46%",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 4
+    },
+    {
+      "rank": 13,
+      "ticker": "BNP.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "BNP.PA: +27.78% YTD, +6.23% 1M, P/E 8.42, 6.68% dividend, strong capital returns.",
+      "drivers": [
+        "27.8% YTD",
+        "P/E 8.4",
+        "6.7% dividend",
+        "strong momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 5
+    },
+    {
+      "rank": 14,
+      "ticker": "ENGI.PA",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "YTD +24.59%, 1M +5.23%, P/E 16.1, div yield 5.11%, analyst buy score 1.53; strong gas utility and renewable exposure with attractive valuation.",
+      "drivers": [
+        "+25% YTD",
+        "low P/E 16.1",
+        "high dividend yield 5.1%",
+        "buy rating"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 5
+    },
+    {
+      "rank": 15,
+      "ticker": "CON.DE",
+      "signal": "buy",
+      "confidence": 0.75,
+      "rationale": "P/E 19.97, +11.98% 1M, +21.20% YTD, 3.42% dividend yield; strong short-term momentum.",
+      "drivers": [
+        "+11.98% 1M",
+        "+21.20% YTD",
+        "P/E 19.97",
+        "3.42% dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.865,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 6
+    },
+    {
+      "rank": 16,
+      "ticker": "AD.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Ahold Delhaize has positive YTD (+8.17%) and 1M (+2.93%) returns, a low P/E of 14.11, a 3.41% dividend yield, and a \u20ac1 billion buyback plan for 2027, despite a cyber incident impact.",
+      "drivers": [
+        "+8.2% YTD",
+        "P/E 14.1",
+        "dividend 3.41%",
+        "\u20ac1B buyback plan"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.584,
+      "from_group": "consumer-staples",
+      "from_group_name": "Consumer Staples",
+      "group_rank": 4
+    },
+    {
+      "rank": 17,
+      "ticker": "MT.AS",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "MT.AS +48.86% YTD, +4.95% 1M, analyst score 1.57 (buy); strong steel demand and tariff tailwinds.",
+      "drivers": [
+        "+48.86% YTD",
+        "+4.95% 1M",
+        "analyst score 1.57",
+        "steel tariff catalyst"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 5
+    },
+    {
+      "rank": 18,
+      "ticker": "ENEL.MI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "YTD +19.43%, 1M +4.24%, div yield 4.86%, P/E 22.9, analyst buy; large cap European utility with strong renewable pipeline.",
+      "drivers": [
+        "+19% YTD",
+        "4.9% dividend yield",
+        "buy rating",
+        "large cap 105B"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.793,
+      "from_group": "utilities",
+      "from_group_name": "Utilities",
+      "group_rank": 6
+    },
+    {
+      "rank": 19,
+      "ticker": "PUB.PA",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "Publicis has delivered +24.62% YTD with a low P/E of 16.43 and a 3.56% dividend yield, benefiting from advertising spend recovery, though no analyst consensus is available.",
+      "drivers": [
+        "+24.62% YTD",
+        "P/E 16.43",
+        "3.56% dividend yield",
+        "advertising recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "communication-services",
+      "from_group_name": "Communication Services",
+      "group_rank": 8
+    },
+    {
+      "rank": 20,
+      "ticker": "ZURN.SW",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "ZURN.SW: +22.64% YTD, +7.21% 1M, P/E 17.84, 4.29% dividend, solid insurer.",
+      "drivers": [
+        "22.6% YTD",
+        "7.2% 1M",
+        "4.3% dividend"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.924,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 8
+    },
+    {
+      "rank": 21,
+      "ticker": "RACE.MI",
+      "signal": "buy",
+      "confidence": 0.7,
+      "rationale": "P/E 40.92, +5.21% 1M, +23.37% YTD, analyst buy; luxury brand strength and strong YTD performance.",
+      "drivers": [
+        "+23.37% YTD",
+        "+5.21% 1M",
+        "analyst buy",
+        "luxury demand"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 0.954,
+      "from_group": "consumer-discretionary",
+      "from_group_name": "Consumer Discretionary",
+      "group_rank": 9
+    },
+    {
+      "rank": 22,
+      "ticker": "URW.PA",
+      "signal": "buy",
+      "confidence": 0.68,
+      "rationale": "Unibail-Rodamco-Westfield gained +8% YTD and +3.65% 1M, with a low P/E of 8.78 and a buy rating (score 1.67), benefiting from retail recovery.",
+      "drivers": [
+        "+3.65% 1M",
+        "low P/E 8.78",
+        "buy analyst",
+        "retail REIT recovery"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "buy",
+      "momentum_score": 0.592,
+      "from_group": "real-estate",
+      "from_group_name": "Real Estate",
+      "group_rank": 8
+    },
+    {
+      "rank": 23,
+      "ticker": "ERF.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "Eurofins Scientific has +53% YTD, +8.98% 1M, a P/E of 32.88, and a hold consensus (an_score 3.0) but strong momentum and a beta of 0.865 suggest continued upside.",
+      "drivers": [
+        "+53% YTD",
+        "+8.98% 1M",
+        "P/E 32.88",
+        "strong YTD return"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 7
+    },
+    {
+      "rank": 24,
+      "ticker": "SY1.DE",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "SY1.DE +47.76% YTD, +2.69% 1M, beta 0.567; consistent momentum in flavors & fragrances.",
+      "drivers": [
+        "+47.76% YTD",
+        "+2.69% 1M",
+        "beta 0.567",
+        "consistent momentum"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 7
+    },
+    {
+      "rank": 25,
+      "ticker": "ENX.PA",
+      "signal": "buy",
+      "confidence": 0.65,
+      "rationale": "ENX.PA: +44.56% YTD, +3.60% 1M, P/E 24.62, analyst Buy, exchange revenue growth.",
+      "drivers": [
+        "44.6% YTD",
+        "3.6% 1M",
+        "P/E 24.6",
+        "analyst Buy"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "financials",
+      "from_group_name": "Financials",
+      "group_rank": 9
+    },
+    {
+      "rank": 26,
+      "ticker": "FME.DE",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "Fresenius Medical Care has +4% YTD, +8.57% 1M, a low P/E of 13.74, and a dividend yield of 3.66%, offering value with a hold consensus (an_score 3.35) but recent momentum.",
+      "drivers": [
+        "+8.57% 1M",
+        "P/E 13.74",
+        "dividend yield 3.66%",
+        "value play"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 8
+    },
+    {
+      "rank": 27,
+      "ticker": "GIVN.SW",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "GIVN.SW +39.41% YTD, +4.33% 1M, P/E 41.56; strong demand for specialty chemicals.",
+      "drivers": [
+        "+39.41% YTD",
+        "+4.33% 1M",
+        "P/E 41.56",
+        "specialty chemicals"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "materials",
+      "from_group_name": "Materials",
+      "group_rank": 8
+    },
+    {
+      "rank": 28,
+      "ticker": "TTE.PA",
+      "signal": "buy",
+      "confidence": 0.6,
+      "rationale": "TotalEnergies has YTD +50.25%, P/E 9.23, and a 4.47% dividend yield, with strong Q3 profits and a $2.5B buyback plan.",
+      "drivers": [
+        "YTD +50.25%",
+        "P/E 9.23",
+        "dividend yield 4.47%",
+        "strong buyback plan"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": "strong_buy",
+      "momentum_score": 1.0,
+      "from_group": "energy",
+      "from_group_name": "Energy",
+      "group_rank": 10
+    },
+    {
+      "rank": 29,
+      "ticker": "SHL.DE",
+      "signal": "buy",
+      "confidence": 0.5,
+      "rationale": "Siemens Healthineers has +6% YTD, +7.80% 1M, a P/E of 23.51, a dividend yield of 2.16%, and a buy consensus (an_score 2.0) with steady healthcare equipment demand.",
+      "drivers": [
+        "+7.80% 1M",
+        "P/E 23.51",
+        "dividend yield 2.16%",
+        "buy consensus"
+      ],
+      "pre_momentum_label": "buy",
+      "post_momentum_label": "buy",
+      "momentum_label": null,
+      "momentum_score": null,
+      "from_group": "health-care",
+      "from_group_name": "Health Care",
+      "group_rank": 10
+    }
+  ],
+  "momentum_picks": [],
+  "previous_picks": [
     {
       "rank": 1,
       "ticker": "ARGX.BR",
@@ -398,346 +980,6 @@
       "momentum_score": null,
       "from_group": "consumer-staples",
       "from_group_name": "Consumer Staples",
-      "group_rank": 10
-    }
-  ],
-  "momentum_picks": [],
-  "previous_picks": [
-    {
-      "rank": 1,
-      "ticker": "ENGI.PA",
-      "signal": "buy",
-      "confidence": 0.85,
-      "rationale": "Engie offers a 5.07% dividend yield, P/E 16.33, YTD +24.73%, with buy rating (score 1.53) and strong value.",
-      "drivers": [
-        "dividend 5.07%",
-        "P/E 16.33",
-        "YTD +24.73%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "utilities",
-      "from_group_name": "Utilities",
-      "group_rank": 6
-    },
-    {
-      "rank": 2,
-      "ticker": "ARGX.BR",
-      "signal": "buy",
-      "confidence": 0.82,
-      "rationale": "YTD +51.86%, 1M +22.14%, P/E 43.8, analyst buy with an_score 1.53, and recent earnings beat (EPS $7.80 vs $7.44) with 56.9% revenue growth.",
-      "drivers": [
-        "YTD +51.86%",
-        "1M +22.14% strong momentum",
-        "earnings beat and revenue growth",
-        "low beta -0.093"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 2
-    },
-    {
-      "rank": 3,
-      "ticker": "LONN.SW",
-      "signal": "buy",
-      "confidence": 0.74,
-      "rationale": "YTD +34.34%, 1M +8.40%, P/E 47.35, analyst buy with an_score 1.58, and catalysts from CHF 500M buyback and ADC acquisition.",
-      "drivers": [
-        "YTD +34.34%",
-        "1M +8.40% momentum",
-        "CHF 500M buyback catalyst",
-        "ADC acquisition"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "health-care",
-      "from_group_name": "Health Care",
-      "group_rank": 6
-    },
-    {
-      "rank": 4,
-      "ticker": "ZURN.SW",
-      "signal": "buy",
-      "confidence": 0.74,
-      "rationale": "ZURN.SW gained +21.83% YTD and +9.39% in the last month, with a dividend yield of 4.32% and low beta of 0.25.",
-      "drivers": [
-        "+21.83% YTD",
-        "+9.39% 1M",
-        "div yield 4.32%",
-        "low beta 0.25"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 8
-    },
-    {
-      "rank": 5,
-      "ticker": "GLE.PA",
-      "signal": "buy",
-      "confidence": 0.72,
-      "rationale": "GLE.PA rose +10.73% in the last month and +4.46% YTD, with a P/E of 8.59 and a buy analyst consensus (score 1.75).",
-      "drivers": [
-        "+10.73% 1M",
-        "P/E 8.59",
-        "buy consensus",
-        "low valuation"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "financials",
-      "from_group_name": "Financials",
-      "group_rank": 7
-    },
-    {
-      "rank": 6,
-      "ticker": "PRX.AS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Attractive value play with +12.47% 1M, low P/E of 8.68, and a buy rating (score 1.58), benefiting from e-commerce and tech investment recovery.",
-      "drivers": [
-        "+12.47% 1M return",
-        "P/E 8.68",
-        "buy consensus 1.58"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 4
-    },
-    {
-      "rank": 7,
-      "ticker": "CON.DE",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong all-round performance with +10.84% 1M, +20.92% YTD, and a buy rating (score 1.69); P/E of 19.93 is reasonable for the auto parts supplier.",
-      "drivers": [
-        "+10.84% 1M return",
-        "+20.92% YTD",
-        "buy consensus 1.69"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 6
-    },
-    {
-      "rank": 8,
-      "ticker": "AD.AS",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Steady +8% YTD, low beta 0.31, P/E 14.2, div 3.4%, buy.",
-      "drivers": [
-        "Low beta 0.31",
-        "P/E 14.2",
-        "Dividend yield 3.4%",
-        "Buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 7
-    },
-    {
-      "rank": 9,
-      "ticker": "HO.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Strong +23.79% 1M on defense electronics and cybersecurity demand; analyst consensus is buy with a score of 2.05 and P/E of 38.99 reflects premium valuation.",
-      "drivers": [
-        "+23.79% 1M",
-        "buy analyst consensus",
-        "defense electronics demand",
-        "P/E 38.99 premium"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "industrials",
-      "from_group_name": "Industrials",
-      "group_rank": 8
-    },
-    {
-      "rank": 10,
-      "ticker": "RNO.PA",
-      "signal": "buy",
-      "confidence": 0.7,
-      "rationale": "Solid momentum with +9.12% 1M and +9.45% 1W, low P/E of 8.93, high dividend yield of 7.53%, and a buy rating (score 2.16), making it a value-oriented auto pick.",
-      "drivers": [
-        "+9.12% 1M return",
-        "P/E 8.93",
-        "7.53% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 8
-    },
-    {
-      "rank": 11,
-      "ticker": "BMW.DE",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Massive 1M rally of +17.24% driven by a double-notch Barclays upgrade and a \u20ac500M buyback [investing.com](https://www.investing.com/news/stock-market-news/why-is-bayerische-motoren-werke-stock-rallying-today-93CH-5085068); P/E 6.2 and 7.02% dividend yield offer deep value despite hold consensus.",
-      "drivers": [
-        "+17.24% 1M return",
-        "P/E 6.2",
-        "Barclays upgrade",
-        "7.02% dividend yield"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 7
-    },
-    {
-      "rank": 12,
-      "ticker": "MT.AS",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Buy rating, J.P. Morgan highest conviction pick, +48% YTD, but high P/E 48.6.",
-      "drivers": [
-        "JPM conviction pick",
-        "+48% YTD",
-        "High beta 1.68",
-        "Steel"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 8
-    },
-    {
-      "rank": 13,
-      "ticker": "OR.PA",
-      "signal": "buy",
-      "confidence": 0.65,
-      "rationale": "Impressive +27% YTD, +3.4% 1M, buy consensus, though P/E 38.7.",
-      "drivers": [
-        "+27% YTD",
-        "+3.4% 1-month",
-        "Buy consensus",
-        "Momentum"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-staples",
-      "from_group_name": "Consumer Staples",
-      "group_rank": 10
-    },
-    {
-      "rank": 14,
-      "ticker": "ORA.PA",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "ORA.PA gained +15.14% in 1M and +27.11% YTD, with a buy consensus (an_score 1.56) and a very low P/E of 4.25. Dividend yield of 4.35% adds income appeal.",
-      "drivers": [
-        "+15.14% 1M momentum",
-        "P/E 4.25",
-        "dividend yield 4.35%",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "communication-services",
-      "from_group_name": "Communication Services",
-      "group_rank": 8
-    },
-    {
-      "rank": 15,
-      "ticker": "VOW3.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Rallying with +8.57% 1M and +7.46% 1W, supported by a buy rating (score 2.15) and a high 7.57% dividend yield; P/E 32.91 is elevated but the stock is recovering from YTD losses [stooq.com](https://proxy1.stooq.com/t/?d=20261223&i=560&o=2&v=4).",
-      "drivers": [
-        "+8.57% 1M return",
-        "7.57% dividend yield",
-        "buy consensus"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
-      "group_rank": 9
-    },
-    {
-      "rank": 16,
-      "ticker": "AI.PA",
-      "signal": "strong_buy",
-      "confidence": 0.6,
-      "rationale": "Strong buy, +30% YTD, P/E 33.5, stable industrial gases.",
-      "drivers": [
-        "Strong buy",
-        "+30% YTD",
-        "P/E 33.5",
-        "Low beta 0.59"
-      ],
-      "pre_momentum_label": "strong_buy",
-      "post_momentum_label": "strong_buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "materials",
-      "from_group_name": "Materials",
-      "group_rank": 10
-    },
-    {
-      "rank": 17,
-      "ticker": "MBG.DE",
-      "signal": "buy",
-      "confidence": 0.6,
-      "rationale": "Attractive value with P/E of 6.98 and 8.8% dividend yield, +5.73% 1M and +8.66% 1W momentum, and a buy rating (score 2.48), offering upside in the auto recovery.",
-      "drivers": [
-        "P/E 6.98",
-        "8.8% dividend yield",
-        "buy consensus",
-        "+8.66% 1W return"
-      ],
-      "pre_momentum_label": "buy",
-      "post_momentum_label": "buy",
-      "momentum_label": null,
-      "momentum_score": null,
-      "from_group": "consumer-discretionary",
-      "from_group_name": "Consumer Discretionary",
       "group_rank": 10
     }
   ]
