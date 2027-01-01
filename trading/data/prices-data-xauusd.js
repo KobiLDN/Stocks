@@ -1,9 +1,9 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2027-01-01T01:59:08Z",
+  "generated": "2027-01-01T15:57:30Z",
   "date": "2027-01-01",
-  "price": 3575.92,
+  "price": 3575.96,
   "atr": 77.08,
   "atr_pips": 77,
   "pip_label": "pts",
@@ -12,10 +12,10 @@ window.PRICES_DATA_XAUUSD = {
   "decimals": 2,
   "ema50": 3762.7,
   "ema200": 4079.79,
-  "rsi": 42.1,
-  "macd_line": -56.474928,
-  "macd_signal": -55.22915,
-  "macd_hist": -1.245778,
+  "rsi": 42.11,
+  "macd_line": -56.472129,
+  "macd_signal": -55.22859,
+  "macd_hist": -1.243539,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [],
@@ -720,7 +720,7 @@ window.PRICES_DATA_XAUUSD = {
       "open": 3576.8,
       "high": 3580.38,
       "low": 3569.96,
-      "close": 3575.92
+      "close": 3575.96
     }
   ],
   "history": [
@@ -2036,7 +2036,7 @@ window.PRICES_DATA_XAUUSD = {
     ],
     [
       "2027-01-01",
-      3575.92,
+      3575.96,
       77.08
     ]
   ]

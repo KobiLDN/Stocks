@@ -1,21 +1,21 @@
 {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2027-01-01T01:59:08Z",
+  "generated": "2027-01-01T15:57:29Z",
   "date": "2027-01-01",
-  "price": 162.981,
-  "atr": 0.705,
-  "atr_pips": 71,
+  "price": 162.983,
+  "atr": 0.735,
+  "atr_pips": 74,
   "pip_label": "pips",
   "pip_mult": 100,
-  "pip_value": 6.13569e-05,
+  "pip_value": 6.13562e-05,
   "decimals": 3,
   "ema50": 160.613,
   "ema200": 159.171,
-  "rsi": 69.15,
-  "macd_line": 0.741359,
-  "macd_signal": 0.709852,
-  "macd_hist": 0.031507,
+  "rsi": 69.16,
+  "macd_line": 0.74152,
+  "macd_signal": 0.709884,
+  "macd_hist": 0.031636,
   "trend": "STRONG UPTREND",
   "divergence": "None",
   "patterns": [
@@ -24,6 +24,12 @@
       "name": "Bearish Engulfing",
       "signal": "STRONG BEARISH",
       "strength": 4
+    },
+    {
+      "date": "2027-01-01",
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
     }
   ],
   "score": 4,
@@ -725,9 +731,9 @@
     {
       "date": "2027-01-01",
       "open": 162.943,
-      "high": 163.067,
-      "low": 162.448,
-      "close": 162.981
+      "high": 163.357,
+      "low": 162.322,
+      "close": 162.983
     }
   ],
   "history": [
@@ -2043,8 +2049,8 @@
     ],
     [
       "2027-01-01",
-      162.981,
-      0.705
+      162.983,
+      0.735
     ]
   ]
 }

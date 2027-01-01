@@ -1,9 +1,9 @@
 {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2027-01-01T01:59:07Z",
+  "generated": "2027-01-01T15:57:28Z",
   "date": "2027-01-01",
-  "price": 1.26686,
+  "price": 1.26691,
   "atr": 0.00671,
   "atr_pips": 67,
   "pip_label": "pips",
@@ -12,10 +12,10 @@
   "decimals": 5,
   "ema50": 1.2991,
   "ema200": 1.32406,
-  "rsi": 25.52,
-  "macd_line": -0.010218,
-  "macd_signal": -0.010095,
-  "macd_hist": -0.000123,
+  "rsi": 25.55,
+  "macd_line": -0.010214,
+  "macd_signal": -0.010094,
+  "macd_hist": -0.00012,
   "trend": "STRONG DOWNTREND",
   "divergence": "None",
   "patterns": [],
@@ -720,7 +720,7 @@
       "open": 1.26747,
       "high": 1.26844,
       "low": 1.26596,
-      "close": 1.26686
+      "close": 1.26691
     }
   ],
   "history": [
@@ -2036,7 +2036,7 @@
     ],
     [
       "2027-01-01",
-      1.26686,
+      1.26691,
       0.00671
     ]
   ]

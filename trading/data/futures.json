@@ -1,5 +1,5 @@
 {
-  "generated": "2027-01-01 02:00 UTC",
+  "generated": "2027-01-01 15:58 UTC",
   "cot_updated": "2026-12-28",
   "sessions_utc": {
     "asia": {
@@ -44,8 +44,8 @@
       "prev_close": 7391.5,
       "change_pts": -85.5,
       "change_pct": -1.16,
-      "atr_14": 641.39,
-      "atr_usd": 32069.5,
+      "atr_14": 122.11,
+      "atr_usd": 6105.5,
       "pdh": 7472.0,
       "pdl": 7359.0,
       "sessions": {
@@ -91,8 +91,8 @@
       "prev_close": 7391.5,
       "change_pts": -85.5,
       "change_pct": -1.16,
-      "atr_14": 641.39,
-      "atr_usd": 3206.95,
+      "atr_14": 122.11,
+      "atr_usd": 610.55,
       "pdh": 7472.0,
       "pdl": 7359.0,
       "sessions": {
@@ -138,8 +138,8 @@
       "prev_close": 27819.25,
       "change_pts": -348.25,
       "change_pct": -1.25,
-      "atr_14": 2594.15,
-      "atr_usd": 51883.0,
+      "atr_14": 651.13,
+      "atr_usd": 13022.6,
       "pdh": 28196.0,
       "pdl": 27631.0,
       "sessions": {
@@ -185,8 +185,8 @@
       "prev_close": 27819.25,
       "change_pts": -348.25,
       "change_pct": -1.25,
-      "atr_14": 2594.15,
-      "atr_usd": 5188.3,
+      "atr_14": 651.13,
+      "atr_usd": 1302.26,
       "pdh": 28196.0,
       "pdl": 27631.0,
       "sessions": {
@@ -232,8 +232,8 @@
       "prev_close": 3533.6,
       "change_pts": 55.3,
       "change_pct": 1.56,
-      "atr_14": 326.64,
-      "atr_usd": 32664.0,
+      "atr_14": 80.43,
+      "atr_usd": 8043.0,
       "pdh": 3583.0,
       "pdl": 3524.7,
       "sessions": {
@@ -279,8 +279,8 @@
       "prev_close": 3533.6,
       "change_pts": 55.3,
       "change_pct": 1.56,
-      "atr_14": 326.64,
-      "atr_usd": 3266.4,
+      "atr_14": 80.43,
+      "atr_usd": 804.3,
       "pdh": 3583.0,
       "pdl": 3524.7,
       "sessions": {
@@ -326,8 +326,8 @@
       "prev_close": 76.36,
       "change_pts": 4.28,
       "change_pct": 5.61,
-      "atr_14": 8.15,
-      "atr_usd": 8150.0,
+      "atr_14": 3.08,
+      "atr_usd": 3080.0,
       "pdh": 78.85,
       "pdl": 76.18,
       "sessions": {
@@ -373,8 +373,8 @@
       "prev_close": 76.36,
       "change_pts": 4.28,
       "change_pct": 5.61,
-      "atr_14": 8.15,
-      "atr_usd": 815.0,
+      "atr_14": 3.08,
+      "atr_usd": 308.0,
       "pdh": 78.85,
       "pdl": 76.18,
       "sessions": {
@@ -420,8 +420,8 @@
       "prev_close": 1.0603,
       "change_pts": -0.0029,
       "change_pct": -0.27,
-      "atr_14": 0.08113,
-      "atr_usd": 10141.25,
+      "atr_14": 0.0059,
+      "atr_usd": 737.5,
       "pdh": 1.0637,
       "pdl": 1.0602,
       "sessions": {
@@ -467,8 +467,8 @@
       "prev_close": 1.27,
       "change_pts": -0.0027,
       "change_pct": -0.21,
-      "atr_14": 0.0962,
-      "atr_usd": 6012.5,
+      "atr_14": 0.0058,
+      "atr_usd": 362.5,
       "pdh": 1.2731,
       "pdl": 1.27,
       "sessions": {
