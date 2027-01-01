@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 20:37",
+ "updated": "2027-01-01 07:53",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,36 +15,8 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 32,
+ "count": 28,
  "situations": [
-  {
-   "ticker": "SMCI",
-   "type": "financing",
-   "source": "Super Micro Seeks Approval for 750 Million More Shares as Its Headroom Runs Low",
-   "title": "Super Micro seeks approval for 750M share dilution",
-   "summary": "Super Micro is seeking shareholder approval to issue 750 million new shares, which would massively dilute existing holders. The vote outcome is pending. If approved, the stock could fall further; if denied, the company may face a cash crunch.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Dilution approved, stock drops",
-     "probability": 0.7,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Dilution rejected, relief rally",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 1.0,
-   "p_up": 0.3,
-   "expected_move": -9.5,
-   "lean": "down",
-   "id": "SMCI:financing",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 27.68
-  },
   {
    "ticker": "NCLH",
    "type": "other",
@@ -180,35 +152,58 @@
   {
    "ticker": "IMB.L",
    "type": "takeover",
-   "source": "Imperial Brands Finally Warms to Big Tobacco’s Takeover Bid",
-   "title": "Imperial Brands warms to takeover bid",
-   "summary": "Imperial Brands reportedly considering takeover bid from big tobacco. Outcome of bid could move stock.",
+   "source": null,
+   "title": "Imperial Brands considers takeover bid",
+   "summary": "Imperial Brands is warming to a takeover bid from a larger tobacco company. Acceptance would give shareholders a premium; rejection could see stock fall.",
    "key_date": null,
    "outcomes": [
     {
      "label": "Bid accepted",
-     "probability": 0.5,
-     "move_pct": 10.0
+     "probability": 0.6,
+     "move_pct": 15.0
     },
     {
      "label": "Bid rejected",
-     "probability": 0.3,
+     "probability": 0.4,
      "move_pct": -10.0
-    },
-    {
-     "label": "Higher bid",
-     "probability": 0.2,
-     "move_pct": 15.0
     }
    ],
    "p_big": 1.0,
-   "p_up": 0.7,
+   "p_up": 0.6,
    "expected_move": 5.0,
    "lean": "up",
    "id": "IMB.L:takeover",
    "first_flagged": "2026-12-15",
-   "last_seen": "2026-12-31",
+   "last_seen": "2027-01-01",
    "price_at_flag": 47.37
+  },
+  {
+   "ticker": "IREN",
+   "type": "regulatory",
+   "source": null,
+   "title": "Texas may block IREN's data center expansion",
+   "summary": "Texas governor-elect vows to block data center permits, threatening IREN's power expansion. IREN is challenging a decision; outcome could significantly impact stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Permits granted",
+     "probability": 0.5,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Permits denied",
+     "probability": 0.5,
+     "move_pct": -25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.5,
+   "expected_move": -2.5,
+   "lean": "either way",
+   "id": "IREN:regulatory",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 12.63
   },
   {
    "ticker": "CRWV",
@@ -376,39 +371,6 @@
    "price_at_flag": 160.42
   },
   {
-   "ticker": "GIS",
-   "type": "leadership",
-   "source": null,
-   "title": "General Mills CEO transition and dividend risk",
-   "summary": "New CEO Dana McNabb starts Jan 1 amid 100% FCF dividend payout, falling sales, and potential dividend cut. Market awaits strategy refresh at CAGNY and Q3 cash flow proof point.",
-   "key_date": "2027-01-01",
-   "outcomes": [
-    {
-     "label": "Dividend maintained, Q3 cash flow improves",
-     "probability": 0.4,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Dividend cut announced (25-35%)",
-     "probability": 0.35,
-     "move_pct": -15.0
-    },
-    {
-     "label": "No change, weak Q3 cash flow",
-     "probability": 0.25,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.75,
-   "p_up": 0.4,
-   "expected_move": -2.5,
-   "lean": "down",
-   "id": "GIS:leadership",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 31.47
-  },
-  {
    "ticker": "CHTR",
    "type": "legal",
    "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
@@ -506,39 +468,6 @@
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-30",
    "price_at_flag": 185.51
-  },
-  {
-   "ticker": "MSTR",
-   "type": "regulatory",
-   "source": "Strategy Pauses Bitcoin Buying to Fund $243 Million STRC Buyback, Strive Adds 94 BTC",
-   "title": "MicroStrategy Bitcoin strategy and buyback",
-   "summary": "MicroStrategy paused Bitcoin buying to fund a $243M STRC buyback, while Bitcoin fell below $50K. The unresolved situation is whether the company will resume aggressive Bitcoin purchases or shift strategy, and how further Bitcoin price drops affect its leveraged position.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bitcoin stays flat, MSTR holds course",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Bitcoin rebounds, MSTR resumes buying",
-     "probability": 0.3,
-     "move_pct": 20.0
-    },
-    {
-     "label": "Bitcoin falls further, MSTR faces margin pressure",
-     "probability": 0.3,
-     "move_pct": -25.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "MSTR:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 62.69
   },
   {
    "ticker": "HOOD",
@@ -645,39 +574,6 @@
    "price_at_flag": 26.21
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": "Reform join calls for US takeover of British defence giant to be blocked",
-   "title": "Takeover bid for Melrose faces political opposition",
-   "summary": "Reform party calls for UK government to block US takeover of British defence firm. Outcome of bid (accepted, blocked, or revised) could move stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Bid accepted at current terms",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Bid blocked",
-     "probability": 0.3,
-     "move_pct": -15.0
-    },
-    {
-     "label": "Higher bid emerges",
-     "probability": 0.3,
-     "move_pct": 10.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 8.78
-  },
-  {
    "ticker": "SMCI",
    "type": "legal",
    "source": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
@@ -744,39 +640,6 @@
    "price_at_flag": 1398.83
   },
   {
-   "ticker": "KER.PA",
-   "type": "leadership",
-   "source": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
-   "title": "CEO future in doubt after controversial remarks",
-   "summary": "CEO Luca de Meo apologized for calling Gucci's top clients 'crazies' to milk. Board support may be tested if customer backlash hurts sales. His ouster or retention could significantly impact stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "CEO remains, sales impact minimal",
-     "probability": 0.6,
-     "move_pct": 5.0
-    },
-    {
-     "label": "CEO ousted",
-     "probability": 0.2,
-     "move_pct": 15.0
-    },
-    {
-     "label": "Severe customer backlash",
-     "probability": 0.2,
-     "move_pct": -15.0
-    }
-   ],
-   "p_big": 0.4,
-   "p_up": 0.8,
-   "expected_move": 3.0,
-   "lean": "up",
-   "id": "KER.PA:leadership",
-   "first_flagged": "2026-12-31",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 158.99
-  },
-  {
    "ticker": "UNH",
    "type": "takeover",
    "source": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
@@ -810,37 +673,93 @@
    "price_at_flag": 353.86
   },
   {
-   "ticker": "ARM",
+   "ticker": "GIS",
    "type": "leadership",
-   "source": "Linked to Nvidia’s Top Job, Arm’s CEO Is Now Up for a $273 Million Package",
-   "title": "Arm CEO potentially leaving for Nvidia",
-   "summary": "Arm's CEO Rene Haas is reportedly a candidate for Nvidia's top job, creating uncertainty about his future at Arm. A decision could significantly affect Arm's leadership and stock.",
-   "key_date": null,
+   "source": null,
+   "title": "New CEO Dana McNabb takes over at General Mills",
+   "summary": "Dana McNabb becomes CEO on Jan 1, inheriting a dividend that consumed all free cash flow over the last 12 months. The board votes on the next dividend in late January, and a cut is possible, as seen at Conagra after a CEO change.",
+   "key_date": "2027-01-24",
    "outcomes": [
     {
-     "label": "CEO stays at Arm",
-     "probability": 0.4,
-     "move_pct": 8.0
+     "label": "Dividend maintained, cash flow improves",
+     "probability": 0.5,
+     "move_pct": 5.0
     },
     {
-     "label": "CEO leaves for Nvidia",
+     "label": "Dividend cut of 35% or more",
      "probability": 0.3,
-     "move_pct": -12.0
+     "move_pct": -15.0
     },
     {
-     "label": "Uncertainty continues",
-     "probability": 0.3,
-     "move_pct": -2.0
+     "label": "Dividend maintained, cash flow disappoints",
+     "probability": 0.2,
+     "move_pct": -5.0
     }
    ],
    "p_big": 0.3,
-   "p_up": 0.4,
-   "expected_move": -1.0,
-   "lean": "down",
-   "id": "ARM:leadership",
+   "p_up": 0.5,
+   "expected_move": -3.0,
+   "lean": "either way",
+   "id": "GIS:leadership",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 31.47
+  },
+  {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": null,
+   "title": "UK may block US takeover of Melrose Industries",
+   "summary": "Reform party calls for blocking a US takeover of British defence firm Melrose. Government decision pending; if blocked, stock could lose takeover premium.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Takeover approved",
+     "probability": 0.7,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Takeover blocked",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.7,
+   "expected_move": -2.5,
+   "lean": "up",
+   "id": "MRO.L:takeover",
    "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 179.93
+   "last_seen": "2027-01-01",
+   "price_at_flag": 8.78
+  },
+  {
+   "ticker": "KER.PA",
+   "type": "leadership",
+   "source": null,
+   "title": "Kering CEO's future in doubt after client backlash",
+   "summary": "CEO Luca de Meo's leaked remarks calling top clients 'crazies' to be 'milked like cows' has sparked backlash. Board supports him but could change if sales suffer. Unresolved: will he be ousted?",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "CEO remains",
+     "probability": 0.7,
+     "move_pct": -5.0
+    },
+    {
+     "label": "CEO ousted",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.3,
+   "p_up": 0.3,
+   "expected_move": 1.0,
+   "lean": "down",
+   "id": "KER.PA:leadership",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 158.99
   },
   {
    "ticker": "RCAT",
@@ -996,72 +915,6 @@
    "first_flagged": "2026-12-30",
    "last_seen": "2026-12-30",
    "price_at_flag": 0.046656
-  },
-  {
-   "ticker": "CRM",
-   "type": "takeover",
-   "source": "Will Anthropic Buy Salesforce? It Would Cost Just 6% of Anthropic’s Market Value",
-   "title": "Anthropic acquisition speculation",
-   "summary": "Speculation that AI company Anthropic could acquire Salesforce, given its large market value. Though unlikely, any confirmation or denial could move the stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "No acquisition, rumor fades",
-     "probability": 0.6,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Continued speculation",
-     "probability": 0.3,
-     "move_pct": 2.0
-    },
-    {
-     "label": "Acquisition announced",
-     "probability": 0.1,
-     "move_pct": 25.0
-    }
-   ],
-   "p_big": 0.1,
-   "p_up": 0.4,
-   "expected_move": 0.1,
-   "lean": "down",
-   "id": "CRM:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 155.9
-  },
-  {
-   "ticker": "CHTR",
-   "type": "regulatory",
-   "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
-   "title": "Charter Seeks Court Ruling to End Lakers Deal",
-   "summary": "Charter is seeking a court ruling to end its broadcasting deal with the Lakers. The outcome is unresolved and could significantly impact costs and revenue.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Court allows termination",
-     "probability": 0.4,
-     "move_pct": 8.0
-    },
-    {
-     "label": "Court forces continuation",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "Settlement reached",
-     "probability": 0.2,
-     "move_pct": 2.0
-    }
-   ],
-   "p_big": 0,
-   "p_up": 0.6,
-   "expected_move": 1.6,
-   "lean": "up",
-   "id": "CHTR:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-29",
-   "price_at_flag": 182.83
   }
  ]
 }

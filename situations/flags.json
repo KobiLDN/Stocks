@@ -3892,5 +3892,16 @@
 "p_up": 0.4,
 "expected_move": -0.8,
 "lean": "down"
+},
+{
+"id": "IREN:regulatory",
+"date": "2027-01-01",
+"ticker": "IREN",
+"type": "regulatory",
+"price_usd": 12.63,
+"p_big": 1.0,
+"p_up": 0.5,
+"expected_move": -2.5,
+"lean": "either way"
 }
 ]
