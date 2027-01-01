@@ -3903,5 +3903,49 @@
 "p_up": 0.5,
 "expected_move": -2.5,
 "lean": "either way"
+},
+{
+"id": "IREN:policy",
+"date": "2027-01-01",
+"ticker": "IREN",
+"type": "policy",
+"price_usd": 12.63,
+"p_big": 1.0,
+"p_up": 0.6,
+"expected_move": 1.0,
+"lean": "up"
+},
+{
+"id": "RDDT:regulatory",
+"date": "2027-01-01",
+"ticker": "RDDT",
+"type": "regulatory",
+"price_usd": 104.87,
+"p_big": 0.7,
+"p_up": 0.4,
+"expected_move": -3.5,
+"lean": "down"
+},
+{
+"id": "RKT.L:legal",
+"date": "2027-01-01",
+"ticker": "RKT.L",
+"type": "legal",
+"price_usd": 64.88,
+"p_big": 0.5,
+"p_up": 0.5,
+"expected_move": -4.5,
+"lean": "either way"
+},
+{
+"id": "CHRW:legal",
+"date": "2027-01-01",
+"ticker": "CHRW",
+"type": "legal",
+"price_usd": 150.23,
+"p_big": 0.2,
+"p_up": 0.5,
+"expected_move": -2.0,
+"lean": "either way"
 }
 ]

@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 07:53",
+ "updated": "2027-01-01 15:40",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 28,
+ "count": 32,
  "situations": [
   {
    "ticker": "NCLH",
@@ -239,6 +239,39 @@
    "price_at_flag": 54.92
   },
   {
+   "ticker": "IREN",
+   "type": "policy",
+   "source": null,
+   "title": "Texas governor-elect vows to block data center permits, threatening IREN expansion",
+   "summary": "Texas's governor-elect has vowed to block new data center permits, which could affect IREN's planned 150 MW expansion. IREN is challenging a Texas decision over its power expansion. The pending policy decision could significantly impact IREN's growth.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Expansion blocked",
+     "probability": 0.4,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Expansion approved with conditions",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Expansion approved without conditions",
+     "probability": 0.2,
+     "move_pct": 25.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.6,
+   "expected_move": 1.0,
+   "lean": "up",
+   "id": "IREN:policy",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 12.63
+  },
+  {
    "ticker": "MRVL",
    "type": "regulatory",
    "source": "Marvell Is Down 52% From Its June High. What Will It Take to Get Back to $320?",
@@ -270,39 +303,6 @@
    "first_flagged": "2026-12-31",
    "last_seen": "2026-12-31",
    "price_at_flag": 155.27
-  },
-  {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
-   "title": "DOJ delays DoorDash's Instacart acquisition",
-   "summary": "DOJ requests more information on $17B Instacart deal, delaying grocery payoff. Regulatory approval outcome could move stock.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal approved",
-     "probability": 0.5,
-     "move_pct": 10.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Deal delayed further",
-     "probability": 0.2,
-     "move_pct": -5.0
-    }
-   ],
-   "p_big": 0.8,
-   "p_up": 0.5,
-   "expected_move": -2.0,
-   "lean": "either way",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 174.36
   },
   {
    "ticker": "HOOD",
@@ -371,6 +371,72 @@
    "price_at_flag": 160.42
   },
   {
+   "ticker": "RDDT",
+   "type": "regulatory",
+   "source": null,
+   "title": "Reddit's Google deal clock starts Jan 1",
+   "summary": "Reddit's exclusive data licensing deal with Google expires Jan 1, 2027. Renewal terms or loss of the deal could significantly impact revenue and AI monetization prospects.",
+   "key_date": "2027-01-01",
+   "outcomes": [
+    {
+     "label": "Deal renewed on similar terms",
+     "probability": 0.4,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Deal renewed on worse terms",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Deal not renewed",
+     "probability": 0.3,
+     "move_pct": -20.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -3.5,
+   "lean": "down",
+   "id": "RDDT:regulatory",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 104.87
+  },
+  {
+   "ticker": "HOOD",
+   "type": "legal",
+   "source": null,
+   "title": "Judge halts Robinhood's stock perpetuals; final ruling pending",
+   "summary": "A federal judge temporarily halted Robinhood's stock perpetuals product, ruling that the CFTC likely overstepped its authority. The final ruling on the legality of the product is pending. If upheld, it could impact revenue; if reversed, it could continue.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Permanent injunction",
+     "probability": 0.4,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Temporary halt lifted, product allowed",
+     "probability": 0.3,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Compromise or limited restrictions",
+     "probability": 0.3,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.6,
+   "expected_move": -1.5,
+   "lean": "up",
+   "id": "HOOD:legal",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 76.64
+  },
+  {
    "ticker": "CHTR",
    "type": "legal",
    "source": "Update: Market Chatter: Charter Communications Seeks Court Ruling to End Lakers Broadcasting Deal",
@@ -437,6 +503,72 @@
    "price_at_flag": 104.9
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": null,
+   "title": "UK government may block US takeover of Melrose",
+   "summary": "Reform party and others call for UK to block a US takeover of British defence company Melrose Industries on national security grounds. The UK government is reviewing the deal; a block could halt the takeover, while approval would allow it. The outcome is pending.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Blocked",
+     "probability": 0.4,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Approved with conditions",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Approved without conditions",
+     "probability": 0.2,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.6,
+   "expected_move": -5.0,
+   "lean": "up",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 8.78
+  },
+  {
+   "ticker": "ASML",
+   "type": "regulatory",
+   "source": null,
+   "title": "US Congress targets ASML's China sales with new export controls",
+   "summary": "The US Congress is considering legislation to further restrict ASML's sales to China, which could impact a significant portion of revenue. ASML has a $7 billion cushion but the pending decision could tighten restrictions. The outcome is uncertain.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Moderate restrictions",
+     "probability": 0.4,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Strict new restrictions",
+     "probability": 0.35,
+     "move_pct": -15.0
+    },
+    {
+     "label": "No new restrictions",
+     "probability": 0.25,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.25,
+   "expected_move": -4.8,
+   "lean": "down",
+   "id": "ASML:regulatory",
+   "first_flagged": "2026-12-28",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 1398.83
+  },
+  {
    "ticker": "CHTR",
    "type": "results",
    "source": "Charter Stock Is Cheap Because Lenders Come First",
@@ -470,37 +602,37 @@
    "price_at_flag": 185.51
   },
   {
-   "ticker": "HOOD",
-   "type": "legal",
-   "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
-   "title": "Judge Temporarily Halts Stock Perpetuals; CFTC Authority Challenged",
-   "summary": "A federal judge temporarily halted Robinhood's stock perpetuals, ruling the CFTC likely overstepped. A permanent decision could impact Robinhood's product lineup.",
+   "ticker": "KER.PA",
+   "type": "leadership",
+   "source": null,
+   "title": "Kering CEO future uncertain after customer backlash",
+   "summary": "Kering CEO Luca de Meo's leaked comments calling top Gucci clients 'crazies' and 'milked like cows' has sparked customer boycott calls. Board currently supports him but may be tested if sales drop further. The unresolved event is whether de Meo will be ousted or retained.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Settlement or further proceedings",
+     "label": "CEO stays, no major fallout",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Permanent injunction against CFTC",
+     "label": "CEO ousted",
      "probability": 0.3,
      "move_pct": 15.0
     },
     {
-     "label": "CFTC rule upheld",
+     "label": "CEO stays, significant boycott",
      "probability": 0.3,
-     "move_pct": -15.0
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.6,
    "p_up": 0.3,
-   "expected_move": -2.0,
+   "expected_move": -3.5,
    "lean": "down",
-   "id": "HOOD:legal",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-30",
-   "price_at_flag": 76.64
+   "id": "KER.PA:leadership",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 158.99
   },
   {
    "ticker": "FFIV",
@@ -574,6 +706,39 @@
    "price_at_flag": 26.21
   },
   {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": null,
+   "title": "DOJ review delays DoorDash's Instacart acquisition",
+   "summary": "The US Justice Department requested more information on DoorDash's $17 billion acquisition of Instacart, indicating a prolonged antitrust review. The deal could be blocked, modified, or approved. This is a pending regulatory decision.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Deal approved with divestitures",
+     "probability": 0.4,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Deal blocked",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Deal approved without conditions",
+     "probability": 0.3,
+     "move_pct": 15.0
+    }
+   ],
+   "p_big": 0.6,
+   "p_up": 0.7,
+   "expected_move": 0.5,
+   "lean": "up",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 174.36
+  },
+  {
    "ticker": "SMCI",
    "type": "legal",
    "source": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
@@ -607,37 +772,37 @@
    "price_at_flag": 26.07
   },
   {
-   "ticker": "ASML",
-   "type": "regulatory",
-   "source": "ASML Dips As US Advances New Export Curbs — China Relies Heavily On Foreign Chip Machines, Report Says",
-   "title": "US advances new export curbs on chip equipment to China",
-   "summary": "US considering new export restrictions on semiconductor equipment to China, which could impact ASML's sales. Decision pending.",
+   "ticker": "RKT.L",
+   "type": "legal",
+   "source": null,
+   "title": "Reckitt baby formula lawsuit settlement pending",
+   "summary": "Reckitt agreed to a $425M settlement in baby formula litigation, but court approval and potential follow-on lawsuits remain unresolved. Outcome could set precedent for further liability.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Curbs imposed",
+     "label": "Settlement approved, no further suits",
      "probability": 0.5,
-     "move_pct": -10.0
-    },
-    {
-     "label": "Curbs not imposed",
-     "probability": 0.3,
      "move_pct": 5.0
     },
     {
-     "label": "Less severe curbs",
+     "label": "Settlement approved, more suits filed",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Settlement rejected by court",
      "probability": 0.2,
-     "move_pct": -2.0
+     "move_pct": -20.0
     }
    ],
    "p_big": 0.5,
-   "p_up": 0.3,
-   "expected_move": -3.9,
-   "lean": "down",
-   "id": "ASML:regulatory",
-   "first_flagged": "2026-12-28",
-   "last_seen": "2026-12-31",
-   "price_at_flag": 1398.83
+   "p_up": 0.5,
+   "expected_move": -4.5,
+   "lean": "either way",
+   "id": "RKT.L:legal",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 64.88
   },
   {
    "ticker": "UNH",
@@ -676,90 +841,34 @@
    "ticker": "GIS",
    "type": "leadership",
    "source": null,
-   "title": "New CEO Dana McNabb takes over at General Mills",
-   "summary": "Dana McNabb becomes CEO on Jan 1, inheriting a dividend that consumed all free cash flow over the last 12 months. The board votes on the next dividend in late January, and a cut is possible, as seen at Conagra after a CEO change.",
-   "key_date": "2027-01-24",
+   "title": "General Mills CEO handover this week may signal strategic shift",
+   "summary": "General Mills is set to hand over the CEO role this week. The new CEO's strategy could differ from the previous one, potentially affecting the company's direction and stock performance. The pending event is the actual transition and initial signals.",
+   "key_date": "2027-01-03",
    "outcomes": [
     {
-     "label": "Dividend maintained, cash flow improves",
+     "label": "New CEO maintains current strategy",
      "probability": 0.5,
-     "move_pct": 5.0
+     "move_pct": 2.0
     },
     {
-     "label": "Dividend cut of 35% or more",
+     "label": "New CEO announces aggressive turnaround",
      "probability": 0.3,
-     "move_pct": -15.0
+     "move_pct": 12.0
     },
     {
-     "label": "Dividend maintained, cash flow disappoints",
+     "label": "New CEO disappoints with no change",
      "probability": 0.2,
-     "move_pct": -5.0
+     "move_pct": -8.0
     }
    ],
    "p_big": 0.3,
-   "p_up": 0.5,
-   "expected_move": -3.0,
-   "lean": "either way",
+   "p_up": 0.8,
+   "expected_move": 3.0,
+   "lean": "up",
    "id": "GIS:leadership",
    "first_flagged": "2026-12-28",
    "last_seen": "2027-01-01",
    "price_at_flag": 31.47
-  },
-  {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "UK may block US takeover of Melrose Industries",
-   "summary": "Reform party calls for blocking a US takeover of British defence firm Melrose. Government decision pending; if blocked, stock could lose takeover premium.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Takeover approved",
-     "probability": 0.7,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Takeover blocked",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.7,
-   "expected_move": -2.5,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2027-01-01",
-   "price_at_flag": 8.78
-  },
-  {
-   "ticker": "KER.PA",
-   "type": "leadership",
-   "source": null,
-   "title": "Kering CEO's future in doubt after client backlash",
-   "summary": "CEO Luca de Meo's leaked remarks calling top clients 'crazies' to be 'milked like cows' has sparked backlash. Board supports him but could change if sales suffer. Unresolved: will he be ousted?",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "CEO remains",
-     "probability": 0.7,
-     "move_pct": -5.0
-    },
-    {
-     "label": "CEO ousted",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.3,
-   "p_up": 0.3,
-   "expected_move": 1.0,
-   "lean": "down",
-   "id": "KER.PA:leadership",
-   "first_flagged": "2026-12-31",
-   "last_seen": "2027-01-01",
-   "price_at_flag": 158.99
   },
   {
    "ticker": "RCAT",
@@ -854,6 +963,39 @@
    "first_flagged": "2026-12-31",
    "last_seen": "2026-12-31",
    "price_at_flag": 110.6
+  },
+  {
+   "ticker": "CHRW",
+   "type": "legal",
+   "source": null,
+   "title": "C.H. Robinson faces Texas verdict fallout",
+   "summary": "A Texas jury verdict against C.H. Robinson could lead to higher insurance costs or further litigation. The company flagged limited insurance increases for 2027, but uncertainty remains.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Insurance costs contained",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Moderate insurance cost increase",
+     "probability": 0.3,
+     "move_pct": -5.0
+    },
+    {
+     "label": "Major insurance cost spike",
+     "probability": 0.2,
+     "move_pct": -15.0
+    }
+   ],
+   "p_big": 0.2,
+   "p_up": 0.5,
+   "expected_move": -2.0,
+   "lean": "either way",
+   "id": "CHRW:legal",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 150.23
   },
   {
    "ticker": "NCLH",
