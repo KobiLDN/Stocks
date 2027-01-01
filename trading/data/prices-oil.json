@@ -1,21 +1,21 @@
 {
   "symbol": "USO",
   "slug": "oil",
-  "generated": "2026-12-31T20:38:38Z",
+  "generated": "2027-01-01T02:00:15Z",
   "date": "2026-12-31",
-  "price": 136.29,
+  "price": 136.22,
   "atr": 4.23,
   "atr_pips": 4,
   "pip_label": "pts",
   "pip_mult": 1,
   "pip_value": 1.0,
   "decimals": 2,
-  "ema50": 139.83,
+  "ema50": 139.82,
   "ema200": 130.21,
-  "rsi": 48.78,
-  "macd_line": -1.858115,
-  "macd_signal": -2.209087,
-  "macd_hist": 0.350971,
+  "rsi": 48.69,
+  "macd_line": -1.8637,
+  "macd_signal": -2.210204,
+  "macd_hist": 0.346504,
   "trend": "NEUTRAL",
   "divergence": "None",
   "patterns": [
@@ -45,15 +45,9 @@
     },
     {
       "date": "2026-12-31",
-      "name": "Inverted Hammer",
-      "signal": "BULLISH REVERSAL",
-      "strength": 3
-    },
-    {
-      "date": "2026-12-31",
-      "name": "Morning Star",
-      "signal": "STRONG BULLISH REVERSAL",
-      "strength": 5
+      "name": "Doji",
+      "signal": "INDECISION",
+      "strength": 2
     }
   ],
   "score": 4,
@@ -754,10 +748,10 @@
     },
     {
       "date": "2026-12-31",
-      "open": 136.11,
-      "high": 137.92,
-      "low": 136.0,
-      "close": 136.29
+      "open": 136.17,
+      "high": 137.95,
+      "low": 135.8,
+      "close": 136.22
     }
   ],
   "history": [
@@ -2023,7 +2017,7 @@
     ],
     [
       "2026-12-31",
-      136.29,
+      136.22,
       4.23
     ]
   ]

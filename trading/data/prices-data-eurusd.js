@@ -1,10 +1,10 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2026-12-31T20:37:30Z",
+  "generated": "2027-01-01T01:59:08Z",
   "date": "2027-01-01",
-  "price": 1.05415,
-  "atr": 0.00588,
+  "price": 1.05414,
+  "atr": 0.00592,
   "atr_pips": 59,
   "pip_label": "pips",
   "pip_mult": 10000,
@@ -12,10 +12,10 @@ window.PRICES_DATA_EURUSD = {
   "decimals": 5,
   "ema50": 1.08799,
   "ema200": 1.12626,
-  "rsi": 25.62,
-  "macd_line": -0.009486,
+  "rsi": 25.61,
+  "macd_line": -0.009487,
   "macd_signal": -0.00886,
-  "macd_hist": -0.000626,
+  "macd_hist": -0.000627,
   "trend": "STRONG DOWNTREND",
   "divergence": "BULLISH",
   "patterns": [
@@ -726,8 +726,8 @@ window.PRICES_DATA_EURUSD = {
       "date": "2027-01-01",
       "open": 1.05452,
       "high": 1.05454,
-      "low": 1.05399,
-      "close": 1.05415
+      "low": 1.05334,
+      "close": 1.05414
     }
   ],
   "history": [
@@ -2043,8 +2043,8 @@ window.PRICES_DATA_EURUSD = {
     ],
     [
       "2027-01-01",
-      1.05415,
-      0.00588
+      1.05414,
+      0.00592
     ]
   ]
 };
