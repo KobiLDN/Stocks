@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 15:40",
+ "updated": "2027-01-01 20:37",
  "model": "deepseek/deepseek-v4-flash",
  "big_move_pct": 10.0,
  "type_labels": {
@@ -15,7 +15,7 @@
   "activist": "Activist investor",
   "other": "Other"
  },
- "count": 32,
+ "count": 34,
  "situations": [
   {
    "ticker": "NCLH",
@@ -206,6 +206,39 @@
    "price_at_flag": 12.63
   },
   {
+   "ticker": "HUM",
+   "type": "regulatory",
+   "source": null,
+   "title": "CMS Audit Rule Threatens Humana's Medicare Revenue",
+   "summary": "CMS proposed audit rule could claw back $3.4B from Humana in 2028, nearly offsetting star rating bonus. Rule not final; outcome uncertain and could significantly impact earnings.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Rule modified, less severe",
+     "probability": 0.5,
+     "move_pct": 10.0
+    },
+    {
+     "label": "Rule finalized as proposed",
+     "probability": 0.3,
+     "move_pct": -25.0
+    },
+    {
+     "label": "Rule withdrawn or blocked",
+     "probability": 0.2,
+     "move_pct": 20.0
+    }
+   ],
+   "p_big": 1.0,
+   "p_up": 0.7,
+   "expected_move": 1.5,
+   "lean": "up",
+   "id": "HUM:regulatory",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 439.6
+  },
+  {
    "ticker": "CRWV",
    "type": "takeover",
    "source": null,
@@ -305,6 +338,39 @@
    "price_at_flag": 155.27
   },
   {
+   "ticker": "APP",
+   "type": "takeover",
+   "source": "AppLovin Is Down 20% in 2026 Despite 55% Growth. Its $1.5 Billion Criteo Bid Targets Europe",
+   "title": "AppLovin's $1.5B Criteo Bid Pending",
+   "summary": "AppLovin's bid for Criteo faces regulatory and shareholder approval. Success could boost growth; failure or block could hurt sentiment. Stock already down 29% from high.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Bid accepted and approved",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "Bid rejected or blocked",
+     "probability": 0.4,
+     "move_pct": -10.0
+    },
+    {
+     "label": "Competing bid emerges",
+     "probability": 0.2,
+     "move_pct": 5.0
+    }
+   ],
+   "p_big": 0.8,
+   "p_up": 0.6,
+   "expected_move": 3.0,
+   "lean": "up",
+   "id": "APP:takeover",
+   "first_flagged": "2027-01-01",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 493.24
+  },
+  {
    "ticker": "HOOD",
    "type": "regulatory",
    "source": "Judge temporarily halts stock perpetuals, finding Trump's CFTC likely overstepped",
@@ -371,6 +437,39 @@
    "price_at_flag": 160.42
   },
   {
+   "ticker": "MRO.L",
+   "type": "takeover",
+   "source": "3 UK Defence Stocks In Play As Melrose Industries Draws Takeover Interest",
+   "title": "Potential US takeover of Melrose Industries",
+   "summary": "Melrose has drawn takeover interest, but political calls to block a US acquisition create uncertainty. Whether a bid materializes and is approved is unresolved.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Takeover bid announced and accepted",
+     "probability": 0.4,
+     "move_pct": 20.0
+    },
+    {
+     "label": "Bid announced but blocked by government",
+     "probability": 0.3,
+     "move_pct": -10.0
+    },
+    {
+     "label": "No bid materializes",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": 3.5,
+   "lean": "down",
+   "id": "MRO.L:takeover",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 8.78
+  },
+  {
    "ticker": "RDDT",
    "type": "regulatory",
    "source": null,
@@ -402,6 +501,39 @@
    "first_flagged": "2027-01-01",
    "last_seen": "2027-01-01",
    "price_at_flag": 104.87
+  },
+  {
+   "ticker": "DASH",
+   "type": "regulatory",
+   "source": "Trump’s Justice Department Wants More on DoorDash’s $17 Billion Instacart Deal. That Delays DoorDash’s Grocery Payoff",
+   "title": "DOJ review of DoorDash's Instacart acquisition",
+   "summary": "The Justice Department is seeking more information on DoorDash's $17B Instacart deal, delaying approval. The outcome could significantly impact DoorDash's strategy and stock.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "DOJ approves deal",
+     "probability": 0.4,
+     "move_pct": 15.0
+    },
+    {
+     "label": "DOJ blocks deal",
+     "probability": 0.3,
+     "move_pct": -20.0
+    },
+    {
+     "label": "Further delays, uncertainty",
+     "probability": 0.3,
+     "move_pct": -5.0
+    }
+   ],
+   "p_big": 0.7,
+   "p_up": 0.4,
+   "expected_move": -1.5,
+   "lean": "down",
+   "id": "DASH:regulatory",
+   "first_flagged": "2026-12-29",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 174.36
   },
   {
    "ticker": "HOOD",
@@ -503,65 +635,32 @@
    "price_at_flag": 104.9
   },
   {
-   "ticker": "MRO.L",
-   "type": "takeover",
-   "source": null,
-   "title": "UK government may block US takeover of Melrose",
-   "summary": "Reform party and others call for UK to block a US takeover of British defence company Melrose Industries on national security grounds. The UK government is reviewing the deal; a block could halt the takeover, while approval would allow it. The outcome is pending.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Blocked",
-     "probability": 0.4,
-     "move_pct": -25.0
-    },
-    {
-     "label": "Approved with conditions",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Approved without conditions",
-     "probability": 0.2,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.6,
-   "expected_move": -5.0,
-   "lean": "up",
-   "id": "MRO.L:takeover",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2027-01-01",
-   "price_at_flag": 8.78
-  },
-  {
    "ticker": "ASML",
    "type": "regulatory",
-   "source": null,
-   "title": "US Congress targets ASML's China sales with new export controls",
-   "summary": "The US Congress is considering legislation to further restrict ASML's sales to China, which could impact a significant portion of revenue. ASML has a $7 billion cushion but the pending decision could tighten restrictions. The outcome is uncertain.",
+   "source": "ASML gets $7 billion cushion as Congress targets China sales",
+   "title": "US Congress targets ASML's China sales",
+   "summary": "Congress is considering new export restrictions on ASML's sales to China. The company has a $7B cushion but any tightening could materially affect revenue and growth.",
    "key_date": null,
    "outcomes": [
     {
-     "label": "Moderate restrictions",
+     "label": "Mild restrictions imposed",
      "probability": 0.4,
      "move_pct": -5.0
     },
     {
-     "label": "Strict new restrictions",
-     "probability": 0.35,
+     "label": "Strict export restrictions imposed",
+     "probability": 0.3,
      "move_pct": -15.0
     },
     {
      "label": "No new restrictions",
-     "probability": 0.25,
+     "probability": 0.3,
      "move_pct": 10.0
     }
    ],
    "p_big": 0.6,
-   "p_up": 0.25,
-   "expected_move": -4.8,
+   "p_up": 0.3,
+   "expected_move": -3.5,
    "lean": "down",
    "id": "ASML:regulatory",
    "first_flagged": "2026-12-28",
@@ -600,39 +699,6 @@
    "first_flagged": "2026-12-29",
    "last_seen": "2026-12-30",
    "price_at_flag": 185.51
-  },
-  {
-   "ticker": "KER.PA",
-   "type": "leadership",
-   "source": null,
-   "title": "Kering CEO future uncertain after customer backlash",
-   "summary": "Kering CEO Luca de Meo's leaked comments calling top Gucci clients 'crazies' and 'milked like cows' has sparked customer boycott calls. Board currently supports him but may be tested if sales drop further. The unresolved event is whether de Meo will be ousted or retained.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "CEO stays, no major fallout",
-     "probability": 0.4,
-     "move_pct": -5.0
-    },
-    {
-     "label": "CEO ousted",
-     "probability": 0.3,
-     "move_pct": 15.0
-    },
-    {
-     "label": "CEO stays, significant boycott",
-     "probability": 0.3,
-     "move_pct": -20.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.3,
-   "expected_move": -3.5,
-   "lean": "down",
-   "id": "KER.PA:leadership",
-   "first_flagged": "2026-12-31",
-   "last_seen": "2027-01-01",
-   "price_at_flag": 158.99
   },
   {
    "ticker": "FFIV",
@@ -706,39 +772,6 @@
    "price_at_flag": 26.21
   },
   {
-   "ticker": "DASH",
-   "type": "regulatory",
-   "source": null,
-   "title": "DOJ review delays DoorDash's Instacart acquisition",
-   "summary": "The US Justice Department requested more information on DoorDash's $17 billion acquisition of Instacart, indicating a prolonged antitrust review. The deal could be blocked, modified, or approved. This is a pending regulatory decision.",
-   "key_date": null,
-   "outcomes": [
-    {
-     "label": "Deal approved with divestitures",
-     "probability": 0.4,
-     "move_pct": 5.0
-    },
-    {
-     "label": "Deal blocked",
-     "probability": 0.3,
-     "move_pct": -20.0
-    },
-    {
-     "label": "Deal approved without conditions",
-     "probability": 0.3,
-     "move_pct": 15.0
-    }
-   ],
-   "p_big": 0.6,
-   "p_up": 0.7,
-   "expected_move": 0.5,
-   "lean": "up",
-   "id": "DASH:regulatory",
-   "first_flagged": "2026-12-29",
-   "last_seen": "2027-01-01",
-   "price_at_flag": 174.36
-  },
-  {
    "ticker": "SMCI",
    "type": "legal",
    "source": "Super Micro Lawsuit Claims an Nvidia Inspector Was Paid Off to Pass Data Centers",
@@ -805,6 +838,39 @@
    "price_at_flag": 64.88
   },
   {
+   "ticker": "KER.PA",
+   "type": "leadership",
+   "source": "Kering CEO apologizes for saying Gucci’s biggest spenders were milked ‘like cows’",
+   "title": "Gucci CEO controversy and potential leadership change",
+   "summary": "Kering CEO's leaked remarks calling top clients 'crazies' to be milked have sparked backlash. Board support may be tested if sales suffer, creating uncertainty about his tenure.",
+   "key_date": null,
+   "outcomes": [
+    {
+     "label": "Controversy fades, CEO stays",
+     "probability": 0.5,
+     "move_pct": 5.0
+    },
+    {
+     "label": "Backlash worsens, CEO ousted",
+     "probability": 0.3,
+     "move_pct": -15.0
+    },
+    {
+     "label": "Board removes CEO, new leader",
+     "probability": 0.2,
+     "move_pct": 10.0
+    }
+   ],
+   "p_big": 0.5,
+   "p_up": 0.7,
+   "expected_move": 0.0,
+   "lean": "up",
+   "id": "KER.PA:leadership",
+   "first_flagged": "2026-12-31",
+   "last_seen": "2027-01-01",
+   "price_at_flag": 158.99
+  },
+  {
    "ticker": "UNH",
    "type": "takeover",
    "source": "UnitedHealth Bids $28 For Surgery Partners. The Stock Is Already $27.53. Too Late To Buy?",
@@ -840,31 +906,31 @@
   {
    "ticker": "GIS",
    "type": "leadership",
-   "source": null,
-   "title": "General Mills CEO handover this week may signal strategic shift",
-   "summary": "General Mills is set to hand over the CEO role this week. The new CEO's strategy could differ from the previous one, potentially affecting the company's direction and stock performance. The pending event is the actual transition and initial signals.",
-   "key_date": "2027-01-03",
+   "source": "General Mills Is Down 14% in a Month. What Will It Take to Get GIS Stock Back to $35?",
+   "title": "New CEO Dana McNabb takes over amid dividend sustainability fears",
+   "summary": "Dana McNabb becomes CEO on Jan 1, inheriting a stock down 30% in 2026, a 7.8% dividend yield consuming all free cash flow, and a board dividend vote due late Jan. The unresolved question is whether the dividend will be cut, as Conagra's new CEO did.",
+   "key_date": "2027-01-24",
    "outcomes": [
     {
-     "label": "New CEO maintains current strategy",
-     "probability": 0.5,
-     "move_pct": 2.0
+     "label": "Dividend maintained, cost savings reassure",
+     "probability": 0.4,
+     "move_pct": 5.0
     },
     {
-     "label": "New CEO announces aggressive turnaround",
-     "probability": 0.3,
-     "move_pct": 12.0
+     "label": "Dividend cut announced (25-35%)",
+     "probability": 0.35,
+     "move_pct": -12.0
     },
     {
-     "label": "New CEO disappoints with no change",
-     "probability": 0.2,
+     "label": "Weak Q3 cash flow raises cut risk",
+     "probability": 0.25,
      "move_pct": -8.0
     }
    ],
-   "p_big": 0.3,
-   "p_up": 0.8,
-   "expected_move": 3.0,
-   "lean": "up",
+   "p_big": 0.35,
+   "p_up": 0.4,
+   "expected_move": -4.2,
+   "lean": "down",
    "id": "GIS:leadership",
    "first_flagged": "2026-12-28",
    "last_seen": "2027-01-01",
