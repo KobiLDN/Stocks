@@ -1,13 +1,13 @@
 {
- "updated": "2026-12-31 20:35",
+ "updated": "2027-01-01 07:39",
  "fx": {
-  "USD": 1.2672985792160034,
-  "EUR": 1.20169997215271,
-  "JPY": 206.4720001220703,
-  "CHF": 1.1081000566482544,
-  "CAD": 1.8321199417114258,
-  "AUD": 1.9567500352859497,
-  "HKD": 9.935999870300293
+  "USD": 1.266688585281372,
+  "EUR": 1.2021000385284424,
+  "JPY": 206.30499267578125,
+  "CHF": 1.1088999509811401,
+  "CAD": 1.8334100246429443,
+  "AUD": 1.9574099779129028,
+  "HKD": 9.9399995803833
  },
  "groups": {
   "sp500": {
@@ -941,14 +941,16 @@
   "series": {},
   "flat": {},
   "currency": {},
-  "gap": {}
+  "gap": {
+   "SGRO.L": "1W reference close 2026-12-22 (LSE 2026-12-23): 1W left blank"
+  }
  },
  "all": {
   "path": "All/all-data.js",
   "stocks": 805
  },
  "gate": {
-  "checked_at": "2026-12-31T20:36:54Z",
+  "checked_at": "2027-01-01T07:53:08Z",
   "ok": true,
   "kept_files": [],
   "hard": [],
@@ -958,6 +960,12 @@
     "ticker": "BEPC",
     "check": "behind",
     "detail": "price from 2026-12-23, NYSE has 2026-12-31"
+   },
+   {
+    "file": "markets/ftse100/prices-data.js",
+    "ticker": "SGRO.L",
+    "check": "gap",
+    "detail": "1W reference close 2026-12-22 (LSE 2026-12-23): 1W left blank"
    },
    {
     "file": "markets/sp500/prices-data.js",
