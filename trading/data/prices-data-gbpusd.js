@@ -1,7 +1,7 @@
 window.PRICES_DATA_GBPUSD = {
   "symbol": "GBP/USD",
   "slug": "gbpusd",
-  "generated": "2027-01-01T20:57:08Z",
+  "generated": "2027-01-02T02:07:26Z",
   "date": "2027-01-01",
   "price": 1.26681,
   "atr": 0.00674,

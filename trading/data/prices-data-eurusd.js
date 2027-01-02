@@ -1,7 +1,7 @@
 window.PRICES_DATA_EURUSD = {
   "symbol": "EUR/USD",
   "slug": "eurusd",
-  "generated": "2027-01-01T20:57:09Z",
+  "generated": "2027-01-02T02:07:27Z",
   "date": "2027-01-01",
   "price": 1.05418,
   "atr": 0.00597,

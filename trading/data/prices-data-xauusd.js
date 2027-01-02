@@ -1,7 +1,7 @@
 window.PRICES_DATA_XAUUSD = {
   "symbol": "XAU/USD",
   "slug": "xauusd",
-  "generated": "2027-01-01T20:57:10Z",
+  "generated": "2027-01-02T02:07:28Z",
   "date": "2027-01-01",
   "price": 3575.88,
   "atr": 77.08,

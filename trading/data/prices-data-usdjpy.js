@@ -1,7 +1,7 @@
 window.PRICES_DATA_USDJPY = {
   "symbol": "USD/JPY",
   "slug": "usdjpy",
-  "generated": "2027-01-01T20:57:09Z",
+  "generated": "2027-01-02T02:07:27Z",
   "date": "2027-01-01",
   "price": 162.975,
   "atr": 0.735,

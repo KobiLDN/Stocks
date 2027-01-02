@@ -1,5 +1,5 @@
 window.OPTIONS_DATA = {
-  "generated": "2027-01-01T20:58:19Z",
+  "generated": "2027-01-02T02:08:37Z",
   "source": "CBOE delayed quotes (previous session totals)",
   "rule": {
     "vol_oi_ratio": 3,
@@ -24,20 +24,20 @@ window.OPTIONS_DATA = {
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
-          "expiry": "2027-01-06",
+          "expiry": "2027-01-07",
           "dte": 5,
           "atm_strike": 723.0,
-          "straddle": 9.14,
-          "expected_move": 7.77,
-          "expected_move_pct": 1.08,
-          "upper": 730.37,
-          "lower": 714.83,
-          "atm_iv": 12.3
+          "straddle": 10.38,
+          "expected_move": 8.82,
+          "expected_move_pct": 1.22,
+          "upper": 731.42,
+          "lower": 713.78,
+          "atm_iv": 12.9
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 723.0,
           "straddle": 23.98,
           "expected_move": 20.38,
@@ -49,7 +49,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 725.0,
           "straddle": 42.38,
           "expected_move": 36.02,
@@ -173,7 +173,7 @@ window.OPTIONS_DATA = {
           "price": 10.77,
           "premium": 23088726,
           "iv": 0.1948,
-          "dte": 89
+          "dte": 88
         },
         {
           "expiry": "2027-03-31",
@@ -185,7 +185,7 @@ window.OPTIONS_DATA = {
           "price": 7.9,
           "premium": 16910740,
           "iv": 0.1283,
-          "dte": 89
+          "dte": 88
         },
         {
           "expiry": "2027-12-31",
@@ -197,7 +197,7 @@ window.OPTIONS_DATA = {
           "price": 23.78,
           "premium": 16443870,
           "iv": 0.224,
-          "dte": 364
+          "dte": 363
         },
         {
           "expiry": "2027-03-19",
@@ -209,7 +209,7 @@ window.OPTIONS_DATA = {
           "price": 3.08,
           "premium": 14831124,
           "iv": 0.2648,
-          "dte": 77
+          "dte": 76
         },
         {
           "expiry": "2027-01-15",
@@ -221,7 +221,7 @@ window.OPTIONS_DATA = {
           "price": 24.02,
           "premium": 9833788,
           "iv": 0.0947,
-          "dte": 14
+          "dte": 13
         },
         {
           "expiry": "2027-01-29",
@@ -233,7 +233,7 @@ window.OPTIONS_DATA = {
           "price": 3.64,
           "premium": 6943664,
           "iv": 0.189,
-          "dte": 28
+          "dte": 27
         },
         {
           "expiry": "2027-01-15",
@@ -245,7 +245,7 @@ window.OPTIONS_DATA = {
           "price": 8.96,
           "premium": 5709312,
           "iv": 0.1419,
-          "dte": 14
+          "dte": 13
         },
         {
           "expiry": "2028-03-17",
@@ -257,7 +257,7 @@ window.OPTIONS_DATA = {
           "price": 51.03,
           "premium": 5705154,
           "iv": 0.1745,
-          "dte": 441
+          "dte": 440
         },
         {
           "expiry": "2027-03-31",
@@ -269,7 +269,7 @@ window.OPTIONS_DATA = {
           "price": 2.23,
           "premium": 4773315,
           "iv": 0.2954,
-          "dte": 89
+          "dte": 88
         },
         {
           "expiry": "2027-01-15",
@@ -281,7 +281,7 @@ window.OPTIONS_DATA = {
           "price": 9.57,
           "premium": 3923700,
           "iv": 0.1434,
-          "dte": 14
+          "dte": 13
         }
       ]
     },
@@ -302,20 +302,20 @@ window.OPTIONS_DATA = {
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
-          "expiry": "2027-01-06",
+          "expiry": "2027-01-07",
           "dte": 5,
           "atm_strike": 662.0,
-          "straddle": 12.06,
-          "expected_move": 10.25,
-          "expected_move_pct": 1.55,
-          "upper": 672.2,
-          "lower": 651.7,
-          "atm_iv": 17.8
+          "straddle": 13.79,
+          "expected_move": 11.72,
+          "expected_move_pct": 1.77,
+          "upper": 673.67,
+          "lower": 650.23,
+          "atm_iv": 18.7
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 662.0,
           "straddle": 31.43,
           "expected_move": 26.71,
@@ -327,7 +327,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 660.0,
           "straddle": 55.66,
           "expected_move": 47.31,
@@ -451,7 +451,7 @@ window.OPTIONS_DATA = {
           "price": 23.55,
           "premium": 499723935,
           "iv": 0.2648,
-          "dte": 167
+          "dte": 166
         },
         {
           "expiry": "2027-05-21",
@@ -463,7 +463,7 @@ window.OPTIONS_DATA = {
           "price": 29.3,
           "premium": 22218190,
           "iv": 0.2437,
-          "dte": 140
+          "dte": 139
         },
         {
           "expiry": "2027-01-29",
@@ -475,7 +475,7 @@ window.OPTIONS_DATA = {
           "price": 123.0,
           "premium": 8634600,
           "iv": 0.3954,
-          "dte": 28
+          "dte": 27
         },
         {
           "expiry": "2027-01-22",
@@ -487,7 +487,7 @@ window.OPTIONS_DATA = {
           "price": 4.99,
           "premium": 7709550,
           "iv": 0.24,
-          "dte": 21
+          "dte": 20
         },
         {
           "expiry": "2027-06-30",
@@ -499,7 +499,7 @@ window.OPTIONS_DATA = {
           "price": 40.55,
           "premium": 6897555,
           "iv": 0.2389,
-          "dte": 180
+          "dte": 179
         },
         {
           "expiry": "2027-01-29",
@@ -511,7 +511,7 @@ window.OPTIONS_DATA = {
           "price": 11.5,
           "premium": 6688400,
           "iv": 0.2205,
-          "dte": 28
+          "dte": 27
         },
         {
           "expiry": "2027-06-30",
@@ -523,7 +523,7 @@ window.OPTIONS_DATA = {
           "price": 36.1,
           "premium": 6147830,
           "iv": 0.2256,
-          "dte": 180
+          "dte": 179
         },
         {
           "expiry": "2028-03-17",
@@ -535,7 +535,7 @@ window.OPTIONS_DATA = {
           "price": 46.85,
           "premium": 5401805,
           "iv": 0.2577,
-          "dte": 441
+          "dte": 440
         },
         {
           "expiry": "2027-01-15",
@@ -547,7 +547,7 @@ window.OPTIONS_DATA = {
           "price": 11.88,
           "premium": 4289868,
           "iv": 0.2062,
-          "dte": 14
+          "dte": 13
         },
         {
           "expiry": "2027-05-21",
@@ -559,7 +559,7 @@ window.OPTIONS_DATA = {
           "price": 9.95,
           "premium": 4081490,
           "iv": 0.3106,
-          "dte": 140
+          "dte": 139
         }
       ]
     },
@@ -580,20 +580,20 @@ window.OPTIONS_DATA = {
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
-          "expiry": "2027-01-06",
+          "expiry": "2027-01-07",
           "dte": 5,
           "atm_strike": 259.0,
-          "straddle": 3.84,
-          "expected_move": 3.27,
-          "expected_move_pct": 1.26,
-          "upper": 262.67,
-          "lower": 256.13,
-          "atm_iv": 14.2
+          "straddle": 4.29,
+          "expected_move": 3.64,
+          "expected_move_pct": 1.4,
+          "upper": 263.04,
+          "lower": 255.76,
+          "atm_iv": 14.7
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 259.0,
           "straddle": 10.23,
           "expected_move": 8.7,
@@ -605,7 +605,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 260.0,
           "straddle": 17.86,
           "expected_move": 15.18,
@@ -729,7 +729,7 @@ window.OPTIONS_DATA = {
           "price": 2.58,
           "premium": 9346566,
           "iv": 0.1925,
-          "dte": 28
+          "dte": 27
         },
         {
           "expiry": "2027-02-19",
@@ -741,7 +741,7 @@ window.OPTIONS_DATA = {
           "price": 2.85,
           "premium": 9140805,
           "iv": 0.2065,
-          "dte": 49
+          "dte": 48
         },
         {
           "expiry": "2027-08-20",
@@ -753,7 +753,7 @@ window.OPTIONS_DATA = {
           "price": 17.28,
           "premium": 8921664,
           "iv": 0.2005,
-          "dte": 231
+          "dte": 230
         },
         {
           "expiry": "2027-02-19",
@@ -765,7 +765,7 @@ window.OPTIONS_DATA = {
           "price": 2.73,
           "premium": 6306573,
           "iv": 0.2096,
-          "dte": 49
+          "dte": 48
         },
         {
           "expiry": "2027-04-16",
@@ -777,7 +777,7 @@ window.OPTIONS_DATA = {
           "price": 12.03,
           "premium": 6064323,
           "iv": 0.1888,
-          "dte": 105
+          "dte": 104
         },
         {
           "expiry": "2027-02-19",
@@ -789,7 +789,7 @@ window.OPTIONS_DATA = {
           "price": 5.86,
           "premium": 1758000,
           "iv": 0.1673,
-          "dte": 49
+          "dte": 48
         },
         {
           "expiry": "2027-01-22",
@@ -801,7 +801,7 @@ window.OPTIONS_DATA = {
           "price": 3.87,
           "premium": 1754271,
           "iv": 0.1598,
-          "dte": 21
+          "dte": 20
         },
         {
           "expiry": "2027-10-15",
@@ -813,7 +813,7 @@ window.OPTIONS_DATA = {
           "price": 6.8,
           "premium": 1376320,
           "iv": 0.2469,
-          "dte": 287
+          "dte": 286
         },
         {
           "expiry": "2027-01-11",
@@ -825,7 +825,7 @@ window.OPTIONS_DATA = {
           "price": 1.29,
           "premium": 1330377,
           "iv": 0.1385,
-          "dte": 10
+          "dte": 9
         },
         {
           "expiry": "2027-01-11",
@@ -837,7 +837,7 @@ window.OPTIONS_DATA = {
           "price": 1.64,
           "premium": 549236,
           "iv": 0.1405,
-          "dte": 10
+          "dte": 9
         }
       ]
     },
@@ -858,20 +858,20 @@ window.OPTIONS_DATA = {
       "expected_moves": [
         {
           "label": "Weekly / Nearest",
-          "expiry": "2027-01-06",
+          "expiry": "2027-01-07",
           "dte": 5,
           "atm_strike": 327.0,
-          "straddle": 7.35,
-          "expected_move": 6.25,
-          "expected_move_pct": 1.91,
-          "upper": 333.52,
-          "lower": 321.02,
-          "atm_iv": 21.9
+          "straddle": 8.35,
+          "expected_move": 7.1,
+          "expected_move_pct": 2.17,
+          "upper": 334.37,
+          "lower": 320.17,
+          "atm_iv": 23.0
         },
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 327.0,
           "straddle": 19.3,
           "expected_move": 16.41,
@@ -883,7 +883,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 325.0,
           "straddle": 31.4,
           "expected_move": 26.69,
@@ -1007,7 +1007,7 @@ window.OPTIONS_DATA = {
           "price": 103.0,
           "premium": 9331800,
           "iv": 0.3121,
-          "dte": 77
+          "dte": 76
         },
         {
           "expiry": "2027-06-17",
@@ -1019,7 +1019,7 @@ window.OPTIONS_DATA = {
           "price": 102.9,
           "premium": 7511700,
           "iv": 0.2778,
-          "dte": 167
+          "dte": 166
         },
         {
           "expiry": "2027-01-11",
@@ -1031,7 +1031,7 @@ window.OPTIONS_DATA = {
           "price": 1.91,
           "premium": 289174,
           "iv": 0.2338,
-          "dte": 10
+          "dte": 9
         }
       ]
     },
@@ -1053,7 +1053,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Weekly / Nearest",
           "expiry": "2027-01-06",
-          "dte": 5,
+          "dte": 4,
           "atm_strike": 137.0,
           "straddle": 5.91,
           "expected_move": 5.02,
@@ -1065,7 +1065,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 136.5,
           "straddle": 12.42,
           "expected_move": 10.56,
@@ -1077,7 +1077,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 137.0,
           "straddle": 20.15,
           "expected_move": 17.13,
@@ -1201,7 +1201,7 @@ window.OPTIONS_DATA = {
           "price": 4.02,
           "premium": 2108892,
           "iv": 0.4083,
-          "dte": 231
+          "dte": 230
         },
         {
           "expiry": "2027-07-16",
@@ -1213,7 +1213,7 @@ window.OPTIONS_DATA = {
           "price": 5.0,
           "premium": 2004500,
           "iv": 0.4045,
-          "dte": 196
+          "dte": 195
         },
         {
           "expiry": "2027-09-17",
@@ -1225,7 +1225,7 @@ window.OPTIONS_DATA = {
           "price": 7.04,
           "premium": 1904320,
           "iv": 0.4057,
-          "dte": 259
+          "dte": 258
         },
         {
           "expiry": "2027-04-16",
@@ -1237,7 +1237,7 @@ window.OPTIONS_DATA = {
           "price": 4.0,
           "premium": 506400,
           "iv": 0.4213,
-          "dte": 105
+          "dte": 104
         },
         {
           "expiry": "2027-04-16",
@@ -1249,7 +1249,7 @@ window.OPTIONS_DATA = {
           "price": 7.54,
           "premium": 381524,
           "iv": 0.4078,
-          "dte": 105
+          "dte": 104
         },
         {
           "expiry": "2027-02-19",
@@ -1261,7 +1261,7 @@ window.OPTIONS_DATA = {
           "price": 0.56,
           "premium": 243936,
           "iv": 0.4643,
-          "dte": 49
+          "dte": 48
         }
       ]
     },
@@ -1283,7 +1283,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Weekly / Nearest",
           "expiry": "2027-01-06",
-          "dte": 5,
+          "dte": 4,
           "atm_strike": 38.0,
           "straddle": 1.58,
           "expected_move": 1.34,
@@ -1295,7 +1295,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Monthly (~30 DTE)",
           "expiry": "2027-01-29",
-          "dte": 28,
+          "dte": 27,
           "atm_strike": 38.0,
           "straddle": 4.07,
           "expected_move": 3.46,
@@ -1307,7 +1307,7 @@ window.OPTIONS_DATA = {
         {
           "label": "Quarterly (~75 DTE)",
           "expiry": "2027-03-19",
-          "dte": 77,
+          "dte": 76,
           "atm_strike": 38.0,
           "straddle": 6.6,
           "expected_move": 5.61,
@@ -1431,7 +1431,7 @@ window.OPTIONS_DATA = {
           "price": 1.13,
           "premium": 227582,
           "iv": 0.4368,
-          "dte": 10
+          "dte": 9
         },
         {
           "expiry": "2027-01-22",
@@ -1443,7 +1443,7 @@ window.OPTIONS_DATA = {
           "price": 0.78,
           "premium": 187200,
           "iv": 0.4738,
-          "dte": 21
+          "dte": 20
         },
         {
           "expiry": "2027-01-22",
@@ -1455,7 +1455,7 @@ window.OPTIONS_DATA = {
           "price": 1.23,
           "premium": 121647,
           "iv": 0.4645,
-          "dte": 21
+          "dte": 20
         }
       ]
     }
